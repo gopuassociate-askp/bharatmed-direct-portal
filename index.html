@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BharatMed Direct Foundation — Independent All-India &amp; Global Medical Advocacy Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .page-section { display: none; }
+    .page-section.active { display: block; animation: fadeIn 0.2s ease-in-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; }
+      .print-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- TOP 1-CLICK WORLD-TO-INR CONVERTER BAR -->
+  <div class="bg-slate-900 text-white text-xs border-b border-slate-800 no-print">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-semibold border border-emerald-500/30">195-COUNTRY LIVE ATLAS</span>
+        <span class="text-slate-300 hidden sm:inline">Zero Hospital Commissions • Direct Hospital Tariffs • ₹15,000 (~$180) Operational Token Only</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="text-slate-400 font-medium">1-Click Convert to ₹ INR:</span>
+        <input id="quickCurrAmt" type="number" value="1000" min="1" class="w-20 px-2 py-1 rounded bg-slate-800 border border-slate-700 text-white text-xs focus:outline-none focus:border-emerald-400" oninput="runQuickInrConvert()" />
+        <select id="quickCurrCode" class="px-2 py-1 rounded bg-slate-800 border border-slate-700 text-white text-xs focus:outline-none focus:border-emerald-400" onchange="runQuickInrConvert()"></select>
+        <span class="text-slate-400">=</span>
+        <span id="quickCurrResult" class="font-bold text-emerald-300 bg-slate-800 px-2.5 py-1 rounded border border-emerald-500/30">₹84,500 (₹0.85L)</span>
+        <button type="button" onclick="toggleGlobalInrMode()" id="globalInrToggleBtn" class="px-2.5 py-1 rounded bg-emerald-600 hover:bg-emerald-500 text-white font-semibold transition">
+          Show All World Rates in ₹ INR
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION HEADER -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 cursor-pointer" onclick="switchPage('home')">
+        <div class="w-10 h-10 rounded-xl bg-blue-900 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">BM</div>
+        <div>
+          <div class="font-extrabold text-slate-900 text-base leading-tight tracking-tight">BharatMed Direct Foundation</div>
+          <div class="text-[11px] text-slate-500 font-medium">Independent Indian Medical Mediation &amp; Global Cost Atlas</div>
+        </div>
+      </div>
+
+      <nav class="flex flex-wrap items-center gap-1.5 text-xs font-semibold">
+        <button type="button" onclick="switchPage('home')" data-nav="home" class="nav-btn px-3 py-2 rounded-lg bg-blue-900 text-white">Mission &amp; Fee Charter</button>
+        <button type="button" onclick="switchPage('specialties')" data-nav="specialties" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Specialty Masters (12)</button>
+        <button type="button" onclick="switchPage('directory')" data-nav="directory" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">India Hospitals</button>
+        <button type="button" onclick="switchPage('aiims')" data-nav="aiims" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">23 AIIMS &amp; Gateway</button>
+        <button type="button" onclick="switchPage('global')" data-nav="global" class="nav-btn px-3 py-2 rounded-lg text-emerald-800 bg-emerald-50 border border-emerald-200 hover:bg-emerald-100">195-Country Cost Atlas &amp; Calculator</button>
+        <button type="button" onclick="switchPage('beyond-india')" data-nav="beyond-india" class="nav-btn px-3 py-2 rounded-lg text-purple-900 bg-purple-50 border border-purple-200 hover:bg-purple-100">Global-Only Tech (Not in India)</button>
+        <button type="button" onclick="switchPage('rd-horizon')" data-nav="rd-horizon" class="nav-btn px-3 py-2 rounded-lg text-cyan-900 bg-cyan-50 border border-cyan-200 hover:bg-cyan-100">Global R&amp;D &amp; Future Tech</button>
+        <button type="button" onclick="switchPage('dossier')" data-nav="dossier" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Case Dossier &amp; Upload</button>
+        <button type="button" onclick="openStaffGate()" class="px-3 py-2 rounded-lg bg-amber-50 text-amber-900 border border-amber-300 hover:bg-amber-100 flex items-center gap-1">
+          <span>+91 Team Console</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-6 space-y-8">
+
+    <!-- PAGE 1: HOME & HUMANITARIAN MISSION -->
+    <section id="page-home" class="page-section active space-y-8">
+      <div class="bg-gradient-to-br from-blue-950 via-blue-900 to-slate-900 text-white rounded-2xl p-6 md:p-10 shadow-lg">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-800/70 border border-blue-600/50 text-blue-100 text-xs font-semibold">
+              <span>100% Patient-Side Advocacy • Zero Hospital Referral Commissions</span>
+            </div>
+            <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight leading-tight">
+              Direct Access to India's Apex Medical Institutes &amp; Super-Specialty Surgeons—Cutting Foreign Bills by 50% to 80%.
+            </h1>
+            <p class="text-blue-100 text-sm md:text-base leading-relaxed">
+              Unlike commercial medical tourism brokers who collect 15%–25% hidden kickbacks from private hospital chains, BharatMed Direct Foundation acts strictly as your independent Indian mediator. You pay the hospital directly at its official published tariff—and pay only a nominal operational token fee upfront, with any post-treatment honorarium entirely voluntary upon your satisfaction.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <button type="button" onclick="switchPage('global')" class="px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm shadow">
+                Compare Your Country's Cost (195 Nations) →
+              </button>
+              <button type="button" onclick="switchPage('directory')" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/20">
+                Explore Verified Indian Institutes &amp; Direct Contacts
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 space-y-4">
+            <h2 class="font-bold text-base text-emerald-300 uppercase tracking-wider">Transparent Humanitarian Fee Model</h2>
+            <div class="space-y-3 text-sm">
+              <div class="p-3 rounded-xl bg-slate-900/60 border border-white/10">
+                <div class="font-bold text-white">1. Direct Hospital Billing (₹0 Markup)</div>
+                <div class="text-xs text-blue-100 mt-0.5">You pay the hospital directly at their official counter/bank account (e.g., ~₹7,00,000 instead of ₹20,00,000 abroad).</div>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-900/60 border border-white/10">
+                <div class="font-bold text-emerald-300">2. Nominal Operational Token: ₹15,000 (~$180 USD)</div>
+                <div class="text-xs text-blue-100 mt-0.5">Covers medical dossier compilation, 3 independent hospital estimates, ORS/appointment booking, and Medical Visa invitation processing.</div>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-900/60 border border-white/10">
+                <div class="font-bold text-amber-300">3. Voluntary Post-Treatment Honorarium (Up to ₹3,00,000 / $3,500)</div>
+                <div class="text-xs text-blue-100 mt-0.5">Strictly optional. Paid only after successful treatment and discharge if you are satisfied with our on-ground Indian accompaniment.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Tier Institutional Architecture -->
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm space-y-2">
+          <span class="px-2.5 py-1 rounded-md bg-blue-50 text-blue-800 text-xs font-bold">TIER 1: GOVERNMENT APEX INIs</span>
+          <h3 class="font-bold text-lg text-slate-900">All 23 AIIMS, SGPGIMS, PGIMER, JIPMER, NIMHANS &amp; Tata Memorial</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            India's premier autonomous Institutes of National Importance. Lowest clinical costs globally (~₹80,000–₹4.5L), best suited for planned non-emergency cases able to accommodate 2–6 week scheduling queues.
+          </p>
+          <button type="button" onclick="switchPage('aiims')" class="text-xs font-bold text-blue-700 hover:underline pt-1">View 23 AIIMS &amp; ORS Appointment Protocol →</button>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm space-y-2">
+          <span class="px-2.5 py-1 rounded-md bg-teal-50 text-teal-800 text-xs font-bold">TIER 2: CHARITABLE TRUST SUPER-SPECIALTIES</span>
+          <h3 class="font-bold text-lg text-slate-900">CMC Vellore, MPUH Nadiad, Sir Ganga Ram, Ganga Hospital &amp; Sankara Nethralaya</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Non-profit mission and trust hospitals combining rapid 48–72 hour surgical scheduling with ethical, transparent pricing—ideal for Urology, Spine, BMT, Eye, and Complex GI surgeries.
+          </p>
+          <button type="button" onclick="filterDirectoryByType('Charitable Trust')" class="text-xs font-bold text-teal-700 hover:underline pt-1">Filter Charitable Trust Hospitals →</button>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm space-y-2">
+          <span class="px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-800 text-xs font-bold">TIER 3: JCI / NABH PRIVATE QUATERNARY</span>
+          <h3 class="font-bold text-lg text-slate-900">Medanta, Apollo, Fortis FMRI, AIG Hyderabad, Max, Kokilaben, Narayana, Nova IVF, Cloudnine &amp; Milann</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Zero-waitlist international wings and fertility centers equipped with da Vinci Xi robots, Proton Beam therapy, MR-Linac, specialized implants, and ART-registered embryology labs.
+          </p>
+          <button type="button" onclick="filterDirectoryByType('JCI / NABH Private')" class="text-xs font-bold text-indigo-700 hover:underline pt-1">Filter JCI / NABH Private Centers →</button>
+        </div>
+      </div>
+
+      <!-- 6-Point Hospital Vetting Protocol -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+          <div>
+            <h2 class="text-xl font-extrabold text-slate-900">6-Point Hospital Vetting Protocol &amp; Tripartite Commitment Charter</h2>
+            <p class="text-xs text-slate-500">Mandatory pre-arrival verification executed before any overseas patient boards a flight to India</p>
+          </div>
+          <button type="button" onclick="switchPage('dossier')" class="px-4 py-2 rounded-lg bg-blue-900 text-white text-xs font-bold hover:bg-blue-800">Generate Printable Charter &amp; Dossier</button>
+        </div>
+        <div class="grid md:grid-cols-3 gap-4 text-xs">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900 mb-1">1. Statutory &amp; Accreditation Audit</div>
+            <p class="text-slate-600">Verify active JCI/NABH status, ART Act registration, and THOTA organ transplant authorization.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900 mb-1">2. Medical Visa &amp; Form-C Compliance</div>
+            <p class="text-slate-600">Confirm official Visa Invitation Letter issuance (MED/MED-X) and FRRO Form-C registered recovery accommodation.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900 mb-1">3. Written Capped Package Estimate</div>
+            <p class="text-slate-600">Lock ward category, ICU days, surgeon fee, and exact implant/cycle inclusions in writing prior to arrival.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900 mb-1">4. Confirmed Bed &amp; OT Scheduling SLA</div>
+            <p class="text-slate-600">Pre-book OPD slots (via NIC ORS / institutional portal) and surgical/clinical dates to prevent hotel wait delays.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900 mb-1">5. Language &amp; Dietary Mediation</div>
+            <p class="text-slate-600">Arrange certified medical interpreters and cultural/dietary support for international families.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900 mb-1">6. Fit-to-Fly &amp; Digital Record Handover</div>
+            <p class="text-slate-600">Verify ICU backup, collect complete imaging + discharge summaries, and secure Fit-to-Fly clearance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: SUPER-SPECIALTY MASTERS HUB -->
+    <section id="page-specialties" class="page-section space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <h2 class="text-2xl font-extrabold text-slate-900">12 Super-Specialty Hubs, Masters &amp; Scientific Equipment</h2>
+        <p class="text-xs text-slate-600 mt-1">Select a specialty vertical to view India's apex institutions, lead specialists, equipment infrastructure, and direct hospital contacts.</p>
+        <div id="specialtyPills" class="flex flex-wrap gap-2 mt-4"></div>
+      </div>
+
+      <div id="specialtyDetailContainer" class="space-y-4"></div>
+
+      <div class="bg-blue-50 border border-blue-200 rounded-xl p-5 text-xs text-blue-950 space-y-2">
+        <div class="font-extrabold text-sm">ART Act (2021) &amp; Surrogacy (Regulation) Act (2021) Compliance Note for Foreign Patients</div>
+        <p>
+          Under Indian law, foreign nationals (women aged 21–50 and men aged 21–55) may access regulated Assisted Reproductive Technology (IVF/ICSI and registered-bank donor gametes) on a valid Medical Visa, while sex selection is prohibited and <strong>surrogacy is restricted to eligible Indian citizens/couples</strong>—foreign nationals and OCI cardholders cannot commission surrogacy in India.
+        </p>
+      </div>
+
+      <div class="bg-amber-50 border border-amber-300 rounded-xl p-5 text-xs text-amber-950 space-y-2">
+        <div class="font-extrabold text-sm">Statutory NOTTO / THOTA Organ Transplant Compliance (THOA &amp; NOTTO Rules for Foreign Nationals)</div>
+        <p>
+          Under India's <strong>Transplantation of Human Organs and Tissues Act (THOTA)</strong> and <strong>NOTTO</strong> regulations, commercial organ trading or unrelated paid organ donation is strictly illegal. Foreign nationals seeking kidney or liver transplants in India must bring a medically compatible <strong>near-relative donor</strong>, obtain Embassy certification (<strong>Form 21</strong>), and pass mandatory video-recorded <strong>Authorisation Committee</strong> approval. Deceased-donor organs are prioritized for Indian citizens per NOTTO rules.
+        </p>
+      </div>
+    </section>
+
+    <!-- PAGE 3: ALL-INDIA HOSPITAL DIRECTORY -->
+    <section id="page-directory" class="page-section space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-2xl font-extrabold text-slate-900">All-India Verified Hospital &amp; Apex Institute Directory</h2>
+            <p class="text-xs text-slate-500">Complete with direct official websites, online booking portals, International Desk emails, and phone helplines.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="dirCountBadge" class="px-3 py-1.5 rounded-lg bg-blue-50 text-blue-900 font-bold text-xs border border-blue-200">Institutes Loaded</span>
+            <button type="button" onclick="openStaffGate()" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800">+ Add / Export Hospitals</button>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <input id="dirSearchInput" type="text" placeholder="Search hospital, city, doctor, or procedure..." class="px-3 py-2 rounded-lg border border-slate-300 text-xs focus:outline-none focus:border-blue-600" oninput="renderHospitalDirectory()" />
+          <select id="dirTypeFilter" class="px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white" onchange="renderHospitalDirectory()">
+            <option value="ALL">All Hospital Categories</option>
+            <option value="Government Apex">Government Apex INIs &amp; AIIMS</option>
+            <option value="Charitable Trust">Charitable Trust Super-Specialties</option>
+            <option value="JCI / NABH Private">JCI / NABH Private Quaternary</option>
+          </select>
+          <select id="dirSpecFilter" class="px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white" onchange="renderHospitalDirectory()">
+            <option value="ALL">All Super-Specialties</option>
+          </select>
+          <select id="dirCityFilter" class="px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white" onchange="renderHospitalDirectory()">
+            <option value="ALL">All Cities &amp; Hubs</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="hospitalCardsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- PAGE 4: 23 AIIMS MASTER REGISTRY & APPOINTMENT GATEWAY -->
+    <section id="page-aiims" class="page-section space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-2xl font-extrabold text-slate-900">Complete 23 AIIMS Campuses &amp; Apex Appointment Gateway</h2>
+            <p class="text-xs text-slate-600">Direct portal links, NIC ORS (ors.gov.in) integration, International Desk emails, and 1-click Coordinator Booking Launchpad.</p>
+          </div>
+          <a href="https://ors.gov.in/orsportal/" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-blue-900 text-white text-xs font-bold hover:bg-blue-800">
+            Launch NIC ORS Central Portal (ors.gov.in) ↗
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-3 text-xs bg-slate-50 p-4 rounded-xl border border-slate-200">
+          <div>
+            <div class="font-bold text-blue-900">Route A: NIC ORS + Foreign Cell</div>
+            <p class="text-slate-600 mt-0.5">Used for AIIMS New Delhi &amp; regional AIIMS. Coordinator books OPD via +91 OTP while emailing Foreign Cell for Visa Invitation Letter.</p>
+          </div>
+          <div>
+            <div class="font-bold text-indigo-900">Route B: Autonomous Institute Portals</div>
+            <p class="text-slate-600 mt-0.5">SGPGIMS Lucknow, PGIMER Chandigarh, JIPMER, NIMHANS, ILBS &amp; Tata Memorial use dedicated pre-registration portals.</p>
+          </div>
+          <div>
+            <div class="font-bold text-teal-900">Route C: Charitable Trust IRO Desks</div>
+            <p class="text-slate-600 mt-0.5">CMC Vellore, MPUH Nadiad, Sir Ganga Ram &amp; Ganga Hospital issue direct priority international dates within 48–72 hours.</p>
+          </div>
+          <div>
+            <div class="font-bold text-emerald-900">Route D: JCI Private International Desks</div>
+            <p class="text-slate-600 mt-0.5">Medanta, Apollo, Fortis, Max, AIG, Nova IVF, Cloudnine &amp; Milann provide rapid written estimates and Visa Invitation Letters.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <select id="gatewayRouteFilter" class="px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white" onchange="renderGatewayTable()">
+            <option value="ALL">All Institutes &amp; Booking Routes</option>
+            <option value="AIIMS_ONLY">All 23 AIIMS Campuses Only</option>
+            <option value="ORS + Foreign Cell">Route A: ORS + Foreign Cell</option>
+            <option value="Autonomous Portal">Route B: Autonomous Institute Portal</option>
+            <option value="Trust IRO Desk">Route C: Charitable Trust IRO Desk</option>
+            <option value="Corporate International Desk">Route D: Corporate International Desk</option>
+          </select>
+          <input id="gatewaySearchInput" type="text" placeholder="Filter by institute name, city, email, or phone..." class="flex-1 min-w-[220px] px-3 py-2 rounded-lg border border-slate-300 text-xs" oninput="renderGatewayTable()" />
+        </div>
+
+        <div class="overflow-x-auto border border-slate-200 rounded-xl">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-100 text-slate-700 font-bold uppercase text-[11px]">
+              <tr>
+                <th class="p-3">Institute &amp; City</th>
+                <th class="p-3">Booking Route</th>
+                <th class="p-3">Direct Desk Email &amp; Phone</th>
+                <th class="p-3">Appointment Portal</th>
+                <th class="p-3 text-right">Coordinator Action</th>
+              </tr>
+            </thead>
+            <tbody id="gatewayTableBody" class="divide-y divide-slate-200 bg-white"></tbody>
+          </table>
+        </div>
+      </div>
+    </section><!-- PAGE 5: 195-COUNTRY GLOBAL COST ATLAS & PROFITABILITY CALCULATOR -->
+    <section id="page-global" class="page-section space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded bg-emerald-100 text-emerald-900 font-bold text-[11px]">ALL 195 SOVEREIGN COUNTRIES • DIRECT INDIA COST COMPARATOR</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Global Treatment Cost Atlas &amp; Caller City Rate Comparator</h2>
+            <p class="text-xs text-slate-600">Select the caller's Country, Province/State, and City/Town to compare home-country treatment costs against India (including flights &amp; stay).</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="downloadAtlasJson()" class="px-3 py-2 rounded-lg bg-slate-800 text-white text-xs font-semibold hover:bg-slate-700">Download 195-Country JSON</button>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+          <div>
+            <label class="block text-[11px] font-bold text-slate-700 mb-1">1. Caller Country (195 Nations)</label>
+            <select id="calcCountrySelect" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white font-medium" onchange="onCalcCountryChange()"></select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-700 mb-1">2. Province / State / Region</label>
+            <select id="calcProvinceSelect" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white font-medium" onchange="onCalcProvinceChange()"></select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-700 mb-1">3. City / Town</label>
+            <select id="calcCitySelect" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white font-medium" onchange="onCalcCityChange()"></select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-700 mb-1">4. Disease / Procedure / Implant</label>
+            <select id="calcProcSelect" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white font-medium" onchange="recalculateProfitability()"></select>
+          </div>
+        </div>
+
+        <div id="callerCityIntelBanner" class="p-4 rounded-xl bg-blue-50/80 border border-blue-200 grid md:grid-cols-4 gap-4 text-xs"></div>
+
+        <div class="grid lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-5 bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3 text-xs">
+            <div class="font-bold text-slate-900 text-sm">Customize Patient Quote &amp; Travel Inputs</div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block font-semibold text-slate-700 mb-1">Home Country Quote (USD $)</label>
+                <input id="calcHomeQuoteUsd" type="number" value="24000" min="500" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white font-bold" oninput="recalculateProfitability()" />
+              </div>
+              <div>
+                <label class="block font-semibold text-slate-700 mb-1">India Hospital Est. (USD $)</label>
+                <input id="calcIndiaHospUsd" type="number" value="8200" min="200" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white font-bold" oninput="recalculateProfitability()" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block font-semibold text-slate-700 mb-1">Ward &amp; Implant Tier</label>
+                <select id="calcTierMult" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white" onchange="recalculateProfitability()">
+                  <option value="0.75">Public Apex / Trust General (0.75x)</option>
+                  <option value="1.0" selected>Standard Twin-Sharing / Standard Implant (1.0x)</option>
+                  <option value="1.35">Private Deluxe / Imported Premium Implant (1.35x)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block font-semibold text-slate-700 mb-1">Round-Trip Flights (Patient + 1)</label>
+                <input id="calcFlightUsd" type="number" value="1600" min="100" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white" oninput="recalculateProfitability()" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block font-semibold text-slate-700 mb-1">Recovery Stay Nights</label>
+                <input id="calcStayNights" type="number" value="14" min="1" max="90" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white" oninput="recalculateProfitability()" />
+              </div>
+              <div>
+                <label class="block font-semibold text-slate-700 mb-1">Hotel / Night (USD $)</label>
+                <input id="calcHotelPerNight" type="number" value="45" min="10" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white" oninput="recalculateProfitability()" />
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <label class="inline-flex items-center gap-2 font-semibold text-slate-800 cursor-pointer">
+                <input id="calcIncludeHonorarium" type="checkbox" checked class="rounded text-blue-900" onchange="recalculateProfitability()" />
+                <span>Include Voluntary Honorarium (₹3,00,000 / ~$3,550)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-gradient-to-br from-slate-900 to-blue-950 text-white rounded-xl p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Net Patient Profitability Verdict</span>
+              <span id="calcVerdictBadge" class="px-3 py-1 rounded-full bg-emerald-500 text-slate-950 font-extrabold text-xs">HIGHLY PROFITABLE TO TRAVEL</span>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-3">
+              <div class="p-3.5 rounded-xl bg-white/10 border border-white/10">
+                <div class="text-[11px] text-slate-300">Home Country Bill</div>
+                <div id="resHomeTotal" class="text-xl font-extrabold text-rose-300 mt-0.5">$24,000</div>
+                <div id="resHomeInr" class="text-[11px] text-slate-300">₹20,28,000 (₹20.28L)</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-white/10 border border-white/10">
+                <div class="text-[11px] text-slate-300">All-In India Trip + Token + Opt. Fee</div>
+                <div id="resIndiaAllIn" class="text-xl font-extrabold text-white mt-0.5">$14,160</div>
+                <div id="resIndiaInr" class="text-[11px] text-slate-300">₹11,96,520 (₹11.97L)</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-emerald-500/20 border border-emerald-400/40">
+                <div class="text-[11px] text-emerald-200">Net Patient Savings</div>
+                <div id="resNetSavings" class="text-xl font-extrabold text-emerald-300 mt-0.5">$9,840 (41%)</div>
+                <div id="resNetSavingsInr" class="text-[11px] text-emerald-200">₹8,31,480 Saved</div>
+              </div>
+            </div>
+
+            <div id="calcBreakdownLine" class="text-xs text-blue-100 bg-white/5 p-3 rounded-lg border border-white/10"></div>
+
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="pushCalcToDossier()" class="px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs">
+                Transfer Quote &amp; Caller Location to Case Dossier →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="text-xl font-extrabold text-slate-900">195-Country Healthcare, Calling Code, Postal/PIN &amp; Savings Index</h3>
+            <p class="text-xs text-slate-500">Click any country card to inspect procedures, hubs, and India savings.</p>
+          </div>
+          <span id="atlasCountryCount" class="px-3 py-1 rounded-lg bg-emerald-50 text-emerald-900 font-bold text-xs border border-emerald-200">195 Countries</span>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-3">
+          <input id="atlasSearchInput" type="text" placeholder="Search country, city, +calling code, currency, or PIN/ZIP..." class="px-3 py-2 rounded-lg border border-slate-300 text-xs" oninput="renderCountryCards()" />
+          <select id="atlasRegionFilter" class="px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white" onchange="renderCountryCards()">
+            <option value="ALL">All 6 Global Regions (195 Countries)</option>
+            <option value="North America">North America &amp; Caribbean</option>
+            <option value="Europe & UK">Europe &amp; UK</option>
+            <option value="Middle East & GCC">Middle East &amp; GCC</option>
+            <option value="Asia-Pacific">Asia-Pacific &amp; Central Asia</option>
+            <option value="Africa">Africa</option>
+            <option value="South America">South America</option>
+          </select>
+          <select id="atlasSortSelect" class="px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white" onchange="renderCountryCards()">
+            <option value="SAVINGS_DESC">Sort: Highest ₹ Savings Margin First</option>
+            <option value="NAME_ASC">Sort: Country Name (A–Z)</option>
+          </select>
+        </div>
+
+        <div id="countryCardsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: PRINTABLE CASE DOSSIER & MEDICAL DOCUMENT VAULT -->
+    <section id="page-dossier" class="page-section space-y-6">
+      <div class="grid lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4 no-print">
+          <h2 class="text-xl font-extrabold text-slate-900">Patient Case Intake &amp; Medical Document Vault</h2>
+          <p class="text-xs text-slate-600">Attach medical reports or passport copies. Saved in your browser's IndexedDB vault with optional server webhook sync.</p>
+
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">Patient Full Name (As on Passport)</label>
+              <input id="dosPatientName" type="text" placeholder="e.g., Johnathan Miller" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">Passport Number</label>
+                <input id="dosPassport" type="text" placeholder="e.g., P89234102" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">Nationality / Country</label>
+                <select id="dosCountry" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white" onchange="onDossierCountryChange()"></select>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">Caller City / Province</label>
+                <input id="dosCity" type="text" placeholder="e.g., London, UK" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">Postal / PIN / ZIP Code</label>
+                <input id="dosPostal" type="text" placeholder="e.g., SW1A 1AA" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+              </div>
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">WhatsApp / Calling Number (Auto-Prefixed)</label>
+              <input id="dosPhone" type="text" placeholder="+44 7700 900077" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">Diagnosis / Required Procedure or Implant</label>
+              <input id="dosDiagnosis" type="text" placeholder="e.g., IVF + ICSI / CABG / Liver Transplant" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">Target Indian Hospital #1</label>
+              <select id="dosHospital1" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white"></select>
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">Upload Medical Reports / Scans / Passport</label>
+              <input id="dosFileInput" type="file" multiple class="w-full px-3 py-2 rounded-lg border border-dashed border-blue-400 bg-blue-50/50 text-xs" />
+            </div>
+            <label class="flex items-start gap-2 text-[11px] text-slate-600 pt-1">
+              <input id="dosDpdpConsent" type="checkbox" checked class="mt-0.5 rounded text-blue-900" />
+              <span>I consent under India's Digital Personal Data Protection (DPDP) Act to share these records with the selected Indian hospitals strictly for obtaining direct treatment estimates.</span>
+            </label>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <button type="button" onclick="saveCaseToVault()" class="flex-1 px-4 py-2.5 rounded-xl bg-blue-900 hover:bg-blue-800 text-white font-bold">
+                Save to Vault &amp; Update Dossier
+              </button>
+              <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold">
+                Print / Save PDF
+              </button>
+            </div>
+          </div>
+
+          <div class="border-t border-slate-200 pt-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-xs text-slate-900">Saved Patient History Vault (IndexedDB)</span>
+              <button type="button" onclick="exportVaultJson()" class="text-[11px] font-bold text-blue-700 hover:underline">Export Backup JSON</button>
+            </div>
+            <div id="vaultHistoryList" class="space-y-2 max-h-60 overflow-y-auto text-xs"></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-300 p-6 md:p-8 shadow-sm print-card space-y-5 text-xs leading-relaxed">
+          <div class="flex items-start justify-between border-b-2 border-blue-900 pb-4">
+            <div>
+              <div class="text-lg font-extrabold text-blue-950 uppercase tracking-tight">BharatMed Direct Foundation</div>
+              <div class="text-[11px] text-slate-600">Independent Non-Commission Medical Mediation &amp; Patient Advocacy</div>
+            </div>
+            <div class="text-right text-[11px] text-slate-600">
+              <div class="font-bold text-slate-900">CASE DOSSIER &amp; AUTHORIZATION</div>
+              <div id="printCaseDate">Date: 14 Dec 2026</div>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div>
+              <div class="text-[10px] font-bold uppercase text-slate-500">International Patient Details</div>
+              <div id="printPatName" class="font-bold text-sm text-slate-900 mt-0.5">[Patient Name]</div>
+              <div id="printPatMeta" class="text-slate-700 mt-0.5">Passport: [Passport No.] • Country: [Country]</div>
+              <div id="printPatContact" class="text-slate-700">Phone: [Phone] • Postal: [Postal]</div>
+            </div>
+            <div>
+              <div class="text-[10px] font-bold uppercase text-slate-500">Target Clinical Institute &amp; Diagnosis</div>
+              <div id="printHospName" class="font-bold text-sm text-blue-900 mt-0.5">[Selected Indian Hospital]</div>
+              <div id="printDiagText" class="text-slate-700 mt-0.5">Diagnosis/Procedure: [Procedure]</div>
+              <div id="printAttachedCount" class="text-emerald-800 font-semibold mt-0.5">Attached Clinical Files: 0</div>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <h3 class="font-extrabold text-sm text-slate-900 uppercase">Article I — Third-Party Appointment &amp; Medical Desk Authorization Letter</h3>
+            <p>
+              To: <strong>The Head of International Patient Services / Medical Superintendent</strong>,<br/>
+              I, <strong id="authPatInline">[Patient Name]</strong> (Passport No. <strong id="authPassInline">[Passport No.]</strong>), hereby authorize <strong>BharatMed Direct Foundation</strong> and its designated Indian coordinators to submit my clinical records, schedule appointments, obtain direct hospital tariff estimates, and request an official <strong>Medical Visa Invitation Letter</strong> on my behalf.
+            </p>
+          </div>
+
+          <div class="space-y-2">
+            <h3 class="font-extrabold text-sm text-slate-900 uppercase">Article II — Zero-Commission &amp; Operational Token Charter</h3>
+            <ul class="list-disc pl-5 space-y-1 text-slate-700">
+              <li><strong>Zero Hospital Commission:</strong> BharatMed Direct Foundation accepts ₹0 referral commission from the treating hospital. All clinical bills are paid <strong>directly by the Patient</strong> to the hospital's official account.</li>
+              <li><strong>Operational Token Fee:</strong> Nominal operational token of <strong>₹15,000 (~$180 USD)</strong> for dossier compilation, quote verification, and appointment/visa coordination.</li>
+              <li><strong>Voluntary Post-Treatment Honorarium:</strong> Any additional honorarium (up to <strong>₹3,00,000 / $3,500 USD</strong>) is strictly voluntary after treatment completion.</li>
+            </ul>
+          </div>
+
+          <div class="grid grid-cols-2 gap-8 pt-8 border-t border-slate-200">
+            <div>
+              <div class="border-b border-slate-400 h-8"></div>
+              <div class="font-bold text-slate-800 mt-1">Patient / Attendant Signature</div>
+            </div>
+            <div>
+              <div class="border-b border-slate-400 h-8"></div>
+              <div class="font-bold text-slate-800 mt-1">Authorized Signatory — BharatMed Direct Foundation</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 7: GLOBAL-ONLY MEDICAL FACILITIES -->
+    <section id="page-beyond-india" class="page-section space-y-6">
+      <div class="bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 text-white rounded-2xl p-6 md:p-8 shadow-lg space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/30 text-purple-200 text-xs font-semibold">
+          <span>HONEST CLINICAL TRANSPARENCY • OUTBOUND &amp; HYBRID REFERRAL INTELLIGENCE</span>
+        </div>
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">
+          Advanced Medical Technologies &amp; Facilities Available Abroad That India Does Not Yet Have
+        </h2>
+        <p class="text-xs md:text-sm text-purple-100 leading-relaxed max-w-4xl">
+          Frontier technologies currently unavailable in India that require travel to specialized centers abroad.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2" id="beyondCategoryPills"></div>
+        <input id="beyondSearchInput" type="text" placeholder="Search Carbon Ion, BNCT, CRISPR, SynCardia, country..." class="px-3 py-2 rounded-lg border border-slate-300 text-xs w-full sm:w-72" oninput="renderBeyondIndiaCards()" />
+      </div>
+
+      <div id="beyondIndiaGrid" class="grid md:grid-cols-2 gap-5"></div>
+    </section>
+
+    <!-- PAGE 8: GLOBAL HEALTHCARE R&D -->
+    <section id="page-rd-horizon" class="page-section space-y-6">
+      <div class="bg-gradient-to-br from-slate-900 via-cyan-950 to-blue-950 text-white rounded-2xl p-6 md:p-8 shadow-lg space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/30 text-cyan-200 text-xs font-semibold">
+          <span>GLOBAL R&amp;D INTELLIGENCE • CLINICAL HORIZON</span>
+        </div>
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">
+          Latest Worldwide Healthcare Research &amp; Development and Upcoming Medical Technologies
+        </h2>
+        <p class="text-xs md:text-sm text-cyan-100 leading-relaxed max-w-4xl">
+          Breakthrough therapies moving from clinical trials into medicine and their relevance to Indian healthcare.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2" id="rdDomainPills"></div>
+        <input id="rdSearchInput" type="text" placeholder="Search CRISPR, mRNA vaccine, digital twin, bioprinting..." class="px-3 py-2 rounded-lg border border-slate-300 text-xs w-full sm:w-72" oninput="renderRdCards()" />
+      </div>
+
+      <div id="rdPipelineGrid" class="grid md:grid-cols-2 gap-5"></div>
+    </section>
+
+  </main>
+
+  <!-- MODAL 1: HOSPITAL AUDIT -->
+  <div id="hospitalAuditModal" class="fixed inset-0 bg-slate-950/60 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-4 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <span id="modHospBadge" class="px-2.5 py-0.5 rounded bg-blue-100 text-blue-900 font-bold text-[11px]"></span>
+          <h3 id="modHospName" class="text-xl font-extrabold text-slate-900 mt-1"></h3>
+          <p id="modHospLoc" class="text-xs text-slate-500"></p>
+        </div>
+        <button type="button" onclick="closeHospitalModal()" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs">✕ Close</button>
+      </div>
+      <div id="modHospBody" class="space-y-3 text-xs"></div>
+      <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-200">
+        <a id="modOfficialLink" href="#" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-slate-900 text-white font-bold text-xs hover:bg-slate-800">Official Website ↗</a>
+        <a id="modBookingLink" href="#" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-blue-700 text-white font-bold text-xs hover:bg-blue-600">Direct Appointment Portal ↗</a>
+        <button type="button" id="modLaunchTeamBtn" class="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs hover:bg-amber-400">Open in +91 Team Console</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: COUNTRY DOSSIER -->
+  <div id="countryDossierModal" class="fixed inset-0 bg-slate-950/60 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-4 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <span id="cModRegion" class="px-2.5 py-0.5 rounded bg-emerald-100 text-emerald-900 font-bold text-[11px]"></span>
+          <h3 id="cModTitle" class="text-xl font-extrabold text-slate-900 mt-1"></h3>
+        </div>
+        <button type="button" onclick="closeCountryModal()" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs">✕ Close</button>
+      </div>
+      <div id="cModMetaStrip" class="grid sm:grid-cols-4 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-xs"></div>
+      <div id="cModCitiesBox" class="space-y-2 text-xs"></div>
+      <div id="cModProcTableBox" class="overflow-x-auto border border-slate-200 rounded-xl"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: +91 TEAM CONSOLE -->
+  <div id="staffConsoleModal" class="fixed inset-0 bg-slate-950/70 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <div>
+          <span class="px-2.5 py-0.5 rounded bg-amber-100 text-amber-900 font-bold text-[11px]">INTERNAL INDIAN OPERATIONS DESK</span>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-1">+91 Coordinator Appointment Launchpad &amp; Webhook Sync</h3>
+        </div>
+        <button type="button" onclick="closeStaffModal()" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 font-bold text-xs">✕ Close</button>
+      </div>
+
+      <div id="staffPinGateView" class="p-6 bg-slate-50 rounded-xl border border-slate-200 text-center space-y-3 max-w-md mx-auto">
+        <div class="font-bold text-sm text-slate-900">Enter Indian Operations Team PIN</div>
+        <p class="text-xs text-slate-500">Default PIN: <strong>2026</strong></p>
+        <div class="flex gap-2 justify-center">
+          <input id="staffPinInput" type="password" value="2026" maxlength="8" class="px-3 py-2 rounded-lg border border-slate-300 text-center font-bold tracking-widest w-32" />
+          <button type="button" onclick="unlockStaffConsole()" class="px-4 py-2 rounded-lg bg-blue-900 text-white font-bold text-xs">Unlock Console</button>
+        </div>
+      </div>
+
+      <div id="staffUnlockedView" class="hidden space-y-6 text-xs">
+        <div class="grid md:grid-cols-2 gap-4 bg-amber-50/60 p-4 rounded-xl border border-amber-200">
+          <div class="space-y-2">
+            <div class="font-bold text-slate-900 text-sm">1. Select Target Hospital &amp; Launch Portal</div>
+            <select id="teamHospSelect" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white font-medium" onchange="updateTeamConsoleHospital()"></select>
+            <div id="teamHospContactBox" class="p-3 rounded-lg bg-white border border-slate-200 space-y-1"></div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a id="teamPortalLaunchBtn" href="https://ors.gov.in/orsportal/" target="_blank" rel="noopener" class="px-3 py-2 rounded-lg bg-blue-900 text-white font-bold">Open Booking Portal ↗</a>
+              <button type="button" onclick="logSimBookingSlot()" class="px-3 py-2 rounded-lg bg-emerald-600 text-white font-bold">+ Log +91 SIM Slot Used</button>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="font-bold text-slate-900 text-sm">2. 1-Click Copy-Paste Patient Packet</div>
+            <div id="teamCopyFieldsBox" class="space-y-1.5"></div>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-slate-900 text-sm">3. Direct International Desk / Foreign Cell Email Composer</span>
+            <button type="button" onclick="copyForeignDeskEmail()" class="px-3 py-1 rounded bg-blue-900 text-white font-bold">Copy Full Email</button>
+          </div>
+          <textarea id="teamEmailComposer" rows="6" class="w-full p-3 rounded-lg border border-slate-300 font-mono text-[11px] bg-white"></textarea>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-3">
+          <div class="font-bold text-slate-900 text-sm">4. Add Newly Vetted Indian Hospital to Live Directory</div>
+          <div class="grid sm:grid-cols-3 gap-2">
+            <input id="newHospName" type="text" placeholder="Hospital Name" class="px-3 py-2 rounded-lg border border-slate-300" />
+            <input id="newHospCity" type="text" placeholder="City & Airport" class="px-3 py-2 rounded-lg border border-slate-300" />
+            <select id="newHospType" class="px-3 py-2 rounded-lg border border-slate-300 bg-white">
+              <option value="JCI / NABH Private">JCI / NABH Private</option>
+              <option value="Charitable Trust">Charitable Trust</option>
+              <option value="Government Apex">Government Apex</option>
+            </select>
+            <input id="newHospEmail" type="email" placeholder="International Desk Email" class="px-3 py-2 rounded-lg border border-slate-300" />
+            <input id="newHospPhone" type="text" placeholder="Desk Phone / Helpline" class="px-3 py-2 rounded-lg border border-slate-300" />
+            <input id="newHospUrl" type="url" placeholder="Booking Portal URL (https://...)" class="px-3 py-2 rounded-lg border border-slate-300" />
+          </div>
+          <button type="button" onclick="addCustomHospital()" class="px-4 py-2 rounded-lg bg-slate-900 text-white font-bold">+ Save Hospital to Directory</button>
+        </div>
+
+        <div class="bg-blue-50/70 p-4 rounded-xl border border-blue-200 space-y-2">
+          <div class="font-bold text-slate-900 text-sm">5. Self-Hosted Server Webhook Sync (/webhook/bharatmed-case)</div>
+          <p class="text-[11px] text-slate-600">Syncs patient dossiers and metadata automatically to your self-hosted backend.</p>
+          <div class="flex flex-wrap gap-2">
+            <input id="serverWebhookUrl" type="url" placeholder="https://api.yourdomain.com/webhook/bharatmed-case" class="flex-1 min-w-[240px] px-3 py-2 rounded-lg border border-slate-300 bg-white font-mono text-[11px]" />
+            <button type="button" onclick="saveServerWebhook()" class="px-4 py-2 rounded-lg bg-blue-900 text-white font-bold">Save Server Endpoint</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const USD_TO_INR = 84.50;
+    const SPECIALTIES_LIST = [
+      "Urology & Robotic Renal",
+      "Gastroenterology & Hepatobiliary",
+      "Specialized Implants",
+      "Organ Transplants",
+      "Cardiac & Pediatric Heart",
+      "Oncology & BMT",
+      "Neuro & Spine",
+      "Orthopedics & Joint Implants",
+      "Bariatric & Metabolic",
+      "IVF & Fertility",
+      "Dental Implants & Maxillofacial",
+      "Integrative Ayurveda & Rehab"
+    ];
+
+    const BASE_HOSPITALS = [
+      { id: "aiims-delhi", name: "AIIMS New Delhi", city: "New Delhi", state: "Delhi NCR", airport: "DEL", type: "Government Apex", accreditation: "Autonomous INI", specialties: ["Urology & Robotic Renal", "Cardiac & Pediatric Heart", "Oncology & BMT", "Neuro & Spine", "Organ Transplants"], masters: "Urology, CTVS & BRAIRCH Oncology Teams", equipment: "da Vinci Xi Robot, CyberKnife, Gamma Knife, 3T MRI", sample_proc: "Robotic Surgery / Valve / Transplant", india_inr: "₹1,20,000 – ₹3,50,000", india_usd: "$1,420 – $4,140", abroad_usd: "$35,000 – $85,000", wait_time: "2 – 6 weeks", official_url: "https://www.aiims.edu", booking_url: "https://ors.gov.in/orsportal/", booking_route: "ORS + Foreign Cell", intl_email: "director@aiims.edu", intl_phone: "+91-11-26588500", stay_info: "Form-C Guest Houses near AIIMS" },
+      { id: "sgpgims-lucknow", name: "SGPGIMS Lucknow", city: "Lucknow", state: "Uttar Pradesh", airport: "LKO", type: "Government Apex", accreditation: "Autonomous INI", specialties: ["Gastroenterology & Hepatobiliary", "Urology & Robotic Renal", "Organ Transplants", "Neuro & Spine"], masters: "Surgical GI, Urology & Transplant Teams", equipment: "Robotic Suite, ERCP/EUS, Transplant ICUs", sample_proc: "Complex GI / Kidney Transplant", india_inr: "₹1,40,000 – ₹4,20,000", india_usd: "$1,655 – $4,970", abroad_usd: "$65,000 – $140,000", wait_time: "2 – 5 weeks", official_url: "https://sgpgims.org.in", booking_url: "https://ors.gov.in/orsportal/", booking_route: "Autonomous Portal", intl_email: "director@sgpgi.ac.in", intl_phone: "+91-522-2494000", stay_info: "Form-C Stays near SGPGI" },
+      { id: "pgimer-chandigarh", name: "PGIMER Chandigarh", city: "Chandigarh", state: "Chandigarh", airport: "IXC", type: "Government Apex", accreditation: "Autonomous INI", specialties: ["Gastroenterology & Hepatobiliary", "Organ Transplants", "Urology & Robotic Renal", "Neuro & Spine"], masters: "Hepatology, Renal & Neuro Teams", equipment: "Robotic Urology, Gamma Knife, Cath Lab", sample_proc: "Renal / Hepatobiliary Care", india_inr: "₹1,50,000 – ₹4,50,000", india_usd: "$1,775 – $5,325", abroad_usd: "$85,000 – $150,000", wait_time: "3 – 6 weeks", official_url: "https://pgimer.edu.in", booking_url: "https://ors.gov.in/orsportal/", booking_route: "Autonomous Portal", intl_email: "pgimer-chd@nic.in", intl_phone: "+91-172-2747585", stay_info: "Form-C Stays in Chandigarh" },
+      { id: "jipmer-puducherry", name: "JIPMER Puducherry", city: "Puducherry", state: "Puducherry", airport: "PNY", type: "Government Apex", accreditation: "Autonomous INI", specialties: ["Urology & Robotic Renal", "Oncology & BMT", "Cardiac & Pediatric Heart"], masters: "Urology, Oncology & Cardiac Teams", equipment: "Robotic Platform, LINAC, Cath Lab", sample_proc: "Urology / Oncology / Cardiac", india_inr: "₹1,00,000 – ₹2,80,000", india_usd: "$1,180 – $3,310", abroad_usd: "$35,000 – $75,000", wait_time: "2 – 5 weeks", official_url: "https://jipmer.edu.in", booking_url: "https://ors.jipmer.edu.in", booking_route: "Autonomous Portal", intl_email: "director@jipmer.edu.in", intl_phone: "+91-413-2298288", stay_info: "Form-C Stays in Puducherry" },
+      { id: "nimhans-bengaluru", name: "NIMHANS Bengaluru", city: "Bengaluru", state: "Karnataka", airport: "BLR", type: "Government Apex", accreditation: "Autonomous INI", specialties: ["Neuro & Spine", "Integrative Ayurveda & Rehab"], masters: "Neurosurgery & Neuro-Rehab Teams", equipment: "Gamma Knife, Intra-op MRI, Neuro-Rehab", sample_proc: "Neurosurgery / Gamma Knife", india_inr: "₹1,20,000 – ₹3,40,000", india_usd: "$1,420 – $4,025", abroad_usd: "$55,000 – $110,000", wait_time: "2 – 5 weeks", official_url: "https://nimhans.ac.in", booking_url: "https://ors.gov.in/orsportal/", booking_route: "Autonomous Portal", intl_email: "ms@nimhans.ac.in", intl_phone: "+91-80-26995201", stay_info: "Form-C Stays in Bengaluru" },
+      { id: "tata-memorial-mumbai", name: "Tata Memorial Hospital (TMC Mumbai)", city: "Mumbai", state: "Maharashtra", airport: "BOM", type: "Government Apex", accreditation: "DAE Autonomous / NABH", specialties: ["Oncology & BMT", "Gastroenterology & Hepatobiliary"], masters: "Surgical Oncology & BMT Specialists", equipment: "Tomotherapy, CyberKnife, Robotic Oncology, BMT", sample_proc: "Cancer Resection / BMT", india_inr: "₹2,20,000 – ₹6,50,000", india_usd: "$2,600 – $7,690", abroad_usd: "$85,000 – $180,000", wait_time: "2 – 5 weeks", official_url: "https://tmc.gov.in", booking_url: "https://tmc.gov.in/m_appointment", booking_route: "Autonomous Portal", intl_email: "msoffice@tmc.gov.in", intl_phone: "+91-22-24177000", stay_info: "Parel / Dadar Form-C Stays" },
+      { id: "cmc-vellore", name: "Christian Medical College (CMC Vellore)", city: "Vellore", state: "Tamil Nadu", airport: "MAA", type: "Charitable Trust", accreditation: "NABH Accredited", specialties: ["Oncology & BMT", "Gastroenterology & Hepatobiliary", "Urology & Robotic Renal", "Neuro & Spine", "Organ Transplants"], masters: "Hematology/BMT, Urology & GI Masters", equipment: "BMT Suites, Robotic Urology, GI Endoscopy", sample_proc: "Allogeneic BMT / Urology", india_inr: "₹11,50,000 – ₹16,50,000", india_usd: "$13,610 – $19,525", abroad_usd: "$150,000 – $250,000", wait_time: "1 – 3 weeks", official_url: "https://www.cmch-vellore.edu", booking_url: "https://clin.cmcvellore.ac.in/", booking_route: "Trust IRO Desk", intl_email: "callcentre@cmcvellore.ac.in", intl_phone: "+91-416-2281000", stay_info: "Vellore Form-C Guest Stays" },
+      { id: "mpuh-nadiad", name: "MPUH Nadiad (Muljibhai Patel Urological Hospital)", city: "Nadiad", state: "Gujarat", airport: "AMD", type: "Charitable Trust", accreditation: "NABH Accredited", specialties: ["Urology & Robotic Renal", "Organ Transplants", "Specialized Implants"], masters: "Robotic Urology & Renal Transplant Team", equipment: "da Vinci Xi, Holmium/Thulium Laser, PCNL", sample_proc: "Robotic Renal / Transplant", india_inr: "₹2,80,000 – ₹7,50,000", india_usd: "$3,310 – $8,875", abroad_usd: "$45,000 – $120,000", wait_time: "48 – 96 hours", official_url: "https://www.mpuh.org", booking_url: "https://www.mpuh.org/international-patients", booking_route: "Trust IRO Desk", intl_email: "info@mpuh.org", intl_phone: "+91-268-2520323", stay_info: "Nadiad / Ahmedabad Stays" },
+      { id: "sir-ganga-ram-delhi", name: "Sir Ganga Ram Hospital", city: "New Delhi", state: "Delhi NCR", airport: "DEL", type: "Charitable Trust", accreditation: "NABH Accredited", specialties: ["Gastroenterology & Hepatobiliary", "Urology & Robotic Renal", "Organ Transplants", "Neuro & Spine"], masters: "Surgical GI, Hepatology & Urology Teams", equipment: "Robotic Surgery, EUS/ERCP, Transplant ICU", sample_proc: "GI / Kidney Transplant / Spine", india_inr: "₹3,80,000 – ₹8,50,000", india_usd: "$4,500 – $10,060", abroad_usd: "$65,000 – $140,000", wait_time: "48 – 72 hours", official_url: "https://sgrh.com", booking_url: "https://sgrh.com/international-patients", booking_route: "Trust IRO Desk", intl_email: "international@sgrh.com", intl_phone: "+91-11-25750000", stay_info: "Rajinder Nagar Form-C Stays" },
+      { id: "medanta-gurugram", name: "Medanta – The Medicity", city: "Gurugram", state: "Delhi NCR", airport: "DEL", type: "JCI / NABH Private", accreditation: "JCI & NABH Accredited", specialties: ["Organ Transplants", "Cardiac & Pediatric Heart", "Urology & Robotic Renal", "Specialized Implants", "Gastroenterology & Hepatobiliary"], masters: "Cardiac, Liver Transplant & Robotic Urology Masters", equipment: "da Vinci Xi & Hugo RAS, Hybrid OT, CyberKnife", sample_proc: "Liver Transplant / Robotic CABG / Implants", india_inr: "₹5,50,000 – ₹19,50,000", india_usd: "$6,510 – $23,075", abroad_usd: "$45,000 – $280,000", wait_time: "24 – 48 hours", official_url: "https://www.medanta.org", booking_url: "https://www.medanta.org/international-patient-help-desk", booking_route: "Corporate International Desk", intl_email: "internationalservices@medanta.org", intl_phone: "+91-880-000-1068", stay_info: "Sector 38 / 39 Form-C Stays" },
+      { id: "apollo-chennai", name: "Apollo Hospitals (Greams Road)", city: "Chennai", state: "Tamil Nadu", airport: "MAA", type: "JCI / NABH Private", accreditation: "JCI & NABH Accredited", specialties: ["Orthopedics & Joint Implants", "Cardiac & Pediatric Heart", "Organ Transplants", "Oncology & BMT", "Specialized Implants"], masters: "Robotic Ortho, Proton & Transplant Masters", equipment: "Mako Robot, Proton Therapy, da Vinci Xi", sample_proc: "Robotic Knee / Proton / Valve", india_inr: "₹4,50,000 – ₹14,50,000", india_usd: "$5,325 – $17,160", abroad_usd: "$45,000 – $160,000", wait_time: "24 – 48 hours", official_url: "https://www.apollohospitals.com", booking_url: "https://www.apollohospitals.com/international-patient-services/", booking_route: "Corporate International Desk", intl_email: "internationalcare@apollohospitals.com", intl_phone: "+91-40-43441066", stay_info: "Greams Road / Nungambakkam Stays" },
+      { id: "aig-hyderabad", name: "AIG Hospitals", city: "Hyderabad", state: "Telangana", airport: "HYD", type: "JCI / NABH Private", accreditation: "JCI & NABH Accredited", specialties: ["Gastroenterology & Hepatobiliary", "Organ Transplants", "Bariatric & Metabolic"], masters: "Gastroenterology, Surgical GI & Liver Teams", equipment: "POEM Endoscopy, SpyGlass DS, EUS, Liver OT", sample_proc: "POEM / ERCP / Whipple / Liver", india_inr: "₹2,40,000 – ₹17,50,000", india_usd: "$2,840 – $20,71
