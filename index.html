@@ -298,7 +298,261 @@
             <tbody id="gatewayTableBody" class="divide-y divide-slate-200 bg-white"></tbody>
           </table>
         </div>
-      </div>
+      </div>const city = prov.cities[cIdx] || prov.cities[0];
+      const procKey = document.getElementById('calcProcSelect').value || 'penile';
+      const procObj = c.healthcare_benchmark.procedures[procKey];
+
+      document.getElementById('calcHomeQuoteUsd').value = Math.round((procObj.est_usd * (city.rate_mult || 1)) / 50) * 50;
+      document.getElementById('calcIndiaHospUsd').value = procObj.india_usd;
+
+      document.getElementById('callerCityIntelBanner').innerHTML = `
+        <div>
+          <div class="text-[10px] font-bold uppercase text-blue-800">Caller Identity &amp; Telecom</div>
+          <div class="font-extrabold text-slate-900 mt-0.5">${c.name} (${c.iso2})</div>
+          <div class="text-slate-700">Calling Code: <strong>${c.calling_code}</strong> • Currency: <strong>${c.currency.code}</strong></div>
+        </div>
+        <div>
+          <div class="text-[10px] font-bold uppercase text-blue-800">Postal / PIN / ZIP Format</div>
+          <div class="font-bold text-slate-900 mt-0.5">${c.postal.system}: ${city.postal_prefix}</div>
+          <div class="text-slate-700">Sample: ${c.postal.sample}</div>
+        </div>
+        <div>
+          <div class="text-[10px] font-bold uppercase text-blue-800">Local Hospitals in ${city.city}</div>
+          <div class="font-bold text-slate-900 mt-0.5">${city.hospital_count} Tertiary / Private Hospitals</div>
+          <div class="text-slate-700 truncate">${city.flagships.join(', ')}</div>
+        </div>
+        <div>
+          <div class="text-[10px] font-bold uppercase text-blue-800">India Travel &amp; Visa Route</div>
+          <div class="font-bold text-emerald-800 mt-0.5">${c.healthcare_benchmark.india_visa_category}</div>
+          <div class="text-slate-700">Flight: ${c.healthcare_benchmark.flight_time_to_india} • 1 ${c.currency.code} = ₹${c.currency.to_inr_rate}</div>
+        </div>
+      `;
+      recalculateProfitability();
+    }
+
+    function recalculateProfitability() {
+      const homeUsd = parseFloat(document.getElementById('calcHomeQuoteUsd').value) || 0;
+      const baseIndiaUsd = parseFloat(document.getElementById('calcIndiaHospUsd').value) || 0;
+      const tierMult = parseFloat(document.getElementById('calcTierMult').value) || 1.0;
+      const flightUsd = parseFloat(document.getElementById('calcFlightUsd').value) || 0;
+      const nights = parseFloat(document.getElementById('calcStayNights').value) || 14;
+      const hotelRate = parseFloat(document.getElementById('calcHotelPerNight').value) || 45;
+      const includeHon = document.getElementById('calcIncludeHonorarium').checked;
+
+      const adjIndiaHospUsd = Math.round(baseIndiaUsd * tierMult);
+      const tokenUsd = Math.round(15000 / USD_TO_INR);
+      const honUsd = includeHon ? Math.round(300000 / USD_TO_INR) : 0;
+      const hotelTotalUsd = Math.round(nights * hotelRate);
+      const allInIndiaUsd = adjIndiaHospUsd + flightUsd + hotelTotalUsd + tokenUsd + honUsd;
+      const netSavUsd = homeUsd - allInIndiaUsd;
+      const savPct = homeUsd > 0 ? Math.round((netSavUsd / homeUsd) * 100) : 0;
+
+      document.getElementById('resHomeTotal').textContent = `$${homeUsd.toLocaleString()}`;
+      document.getElementById('resHomeInr').textContent = formatInrLakhs(homeUsd * USD_TO_INR);
+      document.getElementById('resIndiaAllIn').textContent = `$${allInIndiaUsd.toLocaleString()}`;
+      document.getElementById('resIndiaInr').textContent = formatInrLakhs(allInIndiaUsd * USD_TO_INR);
+      document.getElementById('resNetSavings').textContent = netSavUsd >= 0 ? `$${netSavUsd.toLocaleString()} (${savPct}%)` : `-$${Math.abs(netSavUsd).toLocaleString()}`;
+      document.getElementById('resNetSavingsInr').textContent = netSavUsd >= 0 ? `${formatInrLakhs(netSavUsd * USD_TO_INR)} Saved` : 'Select Public/Trust Tier for Higher Margin';
+
+      const badge = document.getElementById('calcVerdictBadge');
+      if (netSavUsd >= 2000) {
+        badge.textContent = `PROFITABLE: SAVE ${savPct}% INCLUDING FLIGHTS & STAY`;
+        badge.className = 'px-3 py-1 rounded-full bg-emerald-500 text-slate-950 font-extrabold text-xs';
+      } else {
+        badge.textContent = 'SELECT TIER-1/TIER-2 HOSPITAL FOR HIGHER SAVINGS';
+        badge.className = 'px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs';
+      }
+
+      document.getElementById('calcBreakdownLine').innerHTML =
+        `<strong>Exact India Trip Breakdown:</strong> Direct Hospital Bill <strong>$${adjIndiaHospUsd.toLocaleString()}</strong> + Flights <strong>$${flightUsd.toLocaleString()}</strong> + ${nights}-Night Stay <strong>$${hotelTotalUsd.toLocaleString()}</strong> + Token <strong>$${tokenUsd}</strong> (₹15,000) + Optional Honorarium <strong>$${honUsd.toLocaleString()}</strong>.`;
+    }
+
+    function renderCountryCards() {
+      const q = (document.getElementById('atlasSearchInput').value || '').toLowerCase();
+      const regF = document.getElementById('atlasRegionFilter').value;
+      const sortF = document.getElementById('atlasSortSelect').value;
+
+      let list = GLOBAL_ATLAS.countries.filter(c => {
+        if (regF !== 'ALL' && c.region !== regF) return false;
+        if (q && !`${c.name} ${c.iso2} ${c.calling_code} ${c.currency.code} ${c.postal.sample}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      if (sortF === 'SAVINGS_DESC') list.sort((a, b) => b.healthcare_benchmark.cost_multiplier_vs_india - a.healthcare_benchmark.cost_multiplier_vs_india);
+      else list.sort((a, b) => a.name.localeCompare(b.name));
+
+      document.getElementById('atlasCountryCount').textContent = `${list.length} of ${GLOBAL_ATLAS.countries.length} Countries`;
+      document.getElementById('countryCardsGrid').innerHTML = list.map(c => {
+        const cabg = c.healthcare_benchmark.procedures.cabg;
+        const firstCity = c.provinces[0]?.cities[0];
+        const priceDisplay = GLOBAL_INR_MODE ? `${formatInrLakhs(cabg.est_inr)} vs ₹4.39L India` : `$${cabg.est_usd.toLocaleString()} vs $5,200 India`;
+        return `
+          <div onclick="openCountryModal('${c.iso2}')" class="bg-slate-50 hover:bg-white rounded-xl border border-slate-200 hover:border-blue-500 p-3.5 cursor-pointer transition shadow-sm space-y-2 text-xs">
+            <div class="flex items-center justify-between gap-1">
+              <span class="font-extrabold text-slate-900 text-sm truncate">${c.name}</span>
+              <span class="px-2 py-0.5 rounded bg-blue-900 text-white font-mono font-bold text-[10px]">${c.calling_code}</span>
+            </div>
+            <div class="flex flex-wrap gap-1 text-[10px]">
+              <span class="px-1.5 py-0.5 rounded bg-white border border-slate-200 font-semibold">${c.currency.code} = ₹${c.currency.to_inr_rate}</span>
+              <span class="px-1.5 py-0.5 rounded bg-white border border-slate-200">${c.postal.system}: ${c.postal.sample}</span>
+            </div>
+            <div class="text-[11px] text-slate-600">Hub: <strong>${firstCity ? firstCity.city : c.name}</strong> (${firstCity ? firstCity.hospital_count : 10} Hospitals)</div>
+            <div class="pt-1.5 border-t border-slate-200 flex items-center justify-between">
+              <span class="font-bold text-emerald-800">${priceDisplay}</span>
+              <span class="text-blue-700 font-bold">14 Rates →</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openCountryModal(iso2) {
+      const c = GLOBAL_ATLAS.countries.find(x => x.iso2 === iso2);
+      if (!c) return;
+      document.getElementById('cModRegion').textContent = `${c.region} • ${c.iso2}`;
+      document.getElementById('cModTitle').textContent = `${c.name} — Healthcare Benchmark & India Savings Matrix`;
+      document.getElementById('cModMetaStrip').innerHTML = `
+        <div><div class="text-[10px] font-bold text-slate-500">CALLING CODE</div><div class="font-extrabold text-sm text-blue-900">${c.calling_code}</div></div>
+        <div><div class="text-[10px] font-bold text-slate-500">CURRENCY TO ₹ INR</div><div class="font-extrabold text-sm text-slate-900">1 ${c.currency.code} = ₹${c.currency.to_inr_rate}</div></div>
+        <div><div class="text-[10px] font-bold text-slate-500">POSTAL / PIN SYSTEM</div><div class="font-bold text-slate-900">${c.postal.system} (${c.postal.sample})</div></div>
+        <div><div class="text-[10px] font-bold text-slate-500">FLIGHT &amp; VISA</div><div class="font-bold text-emerald-800">${c.healthcare_benchmark.flight_time_to_india} • ${c.healthcare_benchmark.india_visa_category}</div></div>
+      `;
+      document.getElementById('cModCitiesBox').innerHTML = c.provinces.flatMap(p => p.cities.map(ct =>
+        `<div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>${ct.city}, ${p.province}</strong> (${ct.postal_prefix}) — ${ct.hospital_count} Hospitals</div>`
+      )).join('');
+      const procs = Object.values(c.healthcare_benchmark.procedures);
+      document.getElementById('cModProcTableBox').innerHTML = `
+        <table class="w-full text-left text-xs">
+          <thead class="bg-slate-100 font-bold text-slate-700">
+            <tr><th class="p-2.5">Procedure</th><th class="p-2.5">${c.name} Est.</th><th class="p-2.5">India Direct</th><th class="p-2.5 text-emerald-800">Net Savings</th></tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            ${procs.map(pr => `
+              <tr>
+                <td class="p-2.5 font-semibold text-slate-900">${pr.procedure}</td>
+                <td class="p-2.5 text-rose-700 font-bold">$${pr.est_usd.toLocaleString()} (₹${pr.est_inr.toLocaleString('en-IN')})</td>
+                <td class="p-2.5 text-slate-800 font-bold">$${pr.india_usd.toLocaleString()} (₹${pr.india_inr.toLocaleString('en-IN')})</td>
+                <td class="p-2.5 text-emerald-700 font-extrabold">$${pr.net_savings_usd.toLocaleString()} (₹${pr.net_savings_inr.toLocaleString('en-IN')})</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `;
+      const mod = document.getElementById('countryDossierModal');
+      mod.classList.remove('hidden'); mod.classList.add('flex');
+    }
+
+    function closeCountryModal() {
+      const mod = document.getElementById('countryDossierModal');
+      mod.classList.add('hidden'); mod.classList.remove('flex');
+    }
+
+    function downloadAtlasJson() {
+      const blob = new Blob([JSON.stringify(GLOBAL_ATLAS, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob); a.download = 'global_atlas_data.json'; a.click();
+    }
+
+    function openHospitalModal(hospId) {
+      const h = INDIAN_HOSPITALS.find(x => x.id === hospId);
+      if (!h) return;
+      document.getElementById('modHospBadge').textContent = `${h.type} • ${h.accreditation}`;
+      document.getElementById('modHospName').textContent = h.name;
+      document.getElementById('modHospLoc').textContent = `${h.city}, ${h.state} • Airport: ${h.airport}`;
+      document.getElementById('modHospBody').innerHTML = `
+        <div class="grid sm:grid-cols-2 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+          <div><div class="text-[10px] font-bold text-slate-500">DIRECT DESK EMAIL</div><div class="font-mono font-bold text-blue-900">${h.intl_email}</div></div>
+          <div><div class="text-[10px] font-bold text-slate-500">HELPLINE PHONE</div><div class="font-bold text-slate-900">${h.intl_phone}</div></div>
+          <div><div class="text-[10px] font-bold text-slate-500">INDIA TARIFF</div><div class="font-extrabold text-emerald-800">${h.india_inr} (${h.india_usd})</div></div>
+          <div><div class="text-[10px] font-bold text-slate-500">WAITLIST</div><div class="font-bold text-slate-900">${h.wait_time}</div></div>
+        </div>
+        <div><strong>Specialties:</strong> ${h.specialties.join(', ')}</div>
+        <div><strong>Lead Teams:</strong> ${h.masters}</div>
+        <div><strong>Equipment:</strong> ${h.equipment}</div>
+        <div><strong>Accommodation:</strong> ${h.stay_info}</div>
+      `;
+      document.getElementById('modOfficialLink').href = h.official_url;
+      document.getElementById('modBookingLink').href = h.booking_url;
+      document.getElementById('modLaunchTeamBtn').onclick = () => { closeHospitalModal(); launchTeamForHospital(h.id); };
+      const mod = document.getElementById('hospitalAuditModal');
+      mod.classList.remove('hidden'); mod.classList.add('flex');
+    }
+
+    function closeHospitalModal() {
+      const mod = document.getElementById('hospitalAuditModal');
+      mod.classList.add('hidden'); mod.classList.remove('flex');
+    }
+
+    let dbInstance = null;
+    function initIndexedDB() {
+      const req = indexedDB.open('BharatMedCaseVaultDB', 1);
+      req.onupgradeneeded = e => {
+        const db = e.target.result;
+        if (!db.objectStoreNames.contains('cases')) db.createObjectStore('cases', { keyPath: 'id' });
+      };
+      req.onsuccess = e => { dbInstance = e.target.result; renderVaultHistory(); };
+    }
+
+    function onDossierCountryChange() {
+      const iso2 = document.getElementById('dosCountry').value;
+      const c = GLOBAL_ATLAS.countries.find(x => x.iso2 === iso2);
+      if (!c) return;
+      document.getElementById('dosPhone').value = `${c.calling_code} `;
+      document.getElementById('dosPostal').placeholder = `${c.postal.system}: ${c.postal.sample}`;
+      const firstCity = c.provinces[0]?.cities[0];
+      if (firstCity) document.getElementById('dosCity').value = `${firstCity.city}, ${c.provinces[0].province}`;
+    }
+
+    function pushCalcToDossier() {
+      const c = getSelectedCalcCountry();
+      const procKey = document.getElementById('calcProcSelect').value;
+      const procName = GLOBAL_ATLAS.metadata.procedure_baselines_usd[procKey]?.name || procKey;
+      document.getElementById('dosCountry').value = c.iso2;
+      document.getElementById('dosPostal').value = c.postal.sample;
+      document.getElementById('dosPhone').value = `${c.calling_code} `;
+      document.getElementById('dosDiagnosis').value = procName;
+      switchPage('dossier');
+    }
+
+    async function saveCaseToVault() {
+      const name = document.getElementById('dosPatientName').value.trim() || 'International Patient';
+      const passport = document.getElementById('dosPassport').value.trim() || 'Pending Verification';
+      const iso2 = document.getElementById('dosCountry').value;
+      const c = GLOBAL_ATLAS.countries.find(x => x.iso2 === iso2) || { name: iso2 };
+      const city = document.getElementById('dosCity').value.trim();
+      const postal = document.getElementById('dosPostal').value.trim();
+      const phone = document.getElementById('dosPhone').value.trim();
+      const diagnosis = document.getElementById('dosDiagnosis').value.trim() || 'Specialty Evaluation';
+      const hospId = document.getElementById('dosHospital1').value;
+      const hosp = INDIAN_HOSPITALS.find(h => h.id === hospId) || INDIAN_HOSPITALS[0];
+
+      const filesData = [];
+      for (const f of document.getElementById('dosFileInput').files) {
+        filesData.push({ name: f.name, type: f.type, size: f.size, buffer: await f.arrayBuffer() });
+      }
+
+      document.getElementById('printPatName').textContent = name;
+      document.getElementById('printPatMeta').textContent = `Passport: ${passport} • Nationality: ${c.name}`;
+      document.getElementById('printPatContact').textContent = `Phone: ${phone} • ${city} (${postal})`;
+      document.getElementById('printHospName').textContent = hosp.name;
+      document.getElementById('printDiagText').textContent = `Procedure: ${diagnosis} • Desk: ${hosp.intl_email}`;
+      document.getElementById('printAttachedCount').textContent = `Attached Clinical Files: ${filesData.length}`;
+      document.getElementById('authPatInline').textContent = name;
+      document.getElementById('authPassInline').textContent = passport;
+
+      if (dbInstance) {
+        const tx = dbInstance.transaction('cases', 'readwrite');
+        tx.objectStore('cases').put({
+          id: 'CASE-' + Date.now(), createdAt: new Date().toLocaleString(),
+          name, passport, country: c.name, city, postal, phone, diagnosis,
+          hospitalName: hosp.name, hospitalEmail: hosp.intl_email, files: filesData
+        });
+        tx.oncomplete = () => renderVaultHistory();
+      }
+
+      const wh = localStorage.getItem('bharatmed_server_webhook');
+      if (wh) {
+        fetch(wh, {
+          method: 'POST',
     </section><!-- PAGE 5: 195-COUNTRY GLOBAL COST ATLAS & PROFITABILITY CALCULATOR -->
     <section id="page-global" class="page-section space-y-6">
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
@@ -758,4 +1012,189 @@
       { id: "sir-ganga-ram-delhi", name: "Sir Ganga Ram Hospital", city: "New Delhi", state: "Delhi NCR", airport: "DEL", type: "Charitable Trust", accreditation: "NABH Accredited", specialties: ["Gastroenterology & Hepatobiliary", "Urology & Robotic Renal", "Organ Transplants", "Neuro & Spine"], masters: "Surgical GI, Hepatology & Urology Teams", equipment: "Robotic Surgery, EUS/ERCP, Transplant ICU", sample_proc: "GI / Kidney Transplant / Spine", india_inr: "₹3,80,000 – ₹8,50,000", india_usd: "$4,500 – $10,060", abroad_usd: "$65,000 – $140,000", wait_time: "48 – 72 hours", official_url: "https://sgrh.com", booking_url: "https://sgrh.com/international-patients", booking_route: "Trust IRO Desk", intl_email: "international@sgrh.com", intl_phone: "+91-11-25750000", stay_info: "Rajinder Nagar Form-C Stays" },
       { id: "medanta-gurugram", name: "Medanta – The Medicity", city: "Gurugram", state: "Delhi NCR", airport: "DEL", type: "JCI / NABH Private", accreditation: "JCI & NABH Accredited", specialties: ["Organ Transplants", "Cardiac & Pediatric Heart", "Urology & Robotic Renal", "Specialized Implants", "Gastroenterology & Hepatobiliary"], masters: "Cardiac, Liver Transplant & Robotic Urology Masters", equipment: "da Vinci Xi & Hugo RAS, Hybrid OT, CyberKnife", sample_proc: "Liver Transplant / Robotic CABG / Implants", india_inr: "₹5,50,000 – ₹19,50,000", india_usd: "$6,510 – $23,075", abroad_usd: "$45,000 – $280,000", wait_time: "24 – 48 hours", official_url: "https://www.medanta.org", booking_url: "https://www.medanta.org/international-patient-help-desk", booking_route: "Corporate International Desk", intl_email: "internationalservices@medanta.org", intl_phone: "+91-880-000-1068", stay_info: "Sector 38 / 39 Form-C Stays" },
       { id: "apollo-chennai", name: "Apollo Hospitals (Greams Road)", city: "Chennai", state: "Tamil Nadu", airport: "MAA", type: "JCI / NABH Private", accreditation: "JCI & NABH Accredited", specialties: ["Orthopedics & Joint Implants", "Cardiac & Pediatric Heart", "Organ Transplants", "Oncology & BMT", "Specialized Implants"], masters: "Robotic Ortho, Proton & Transplant Masters", equipment: "Mako Robot, Proton Therapy, da Vinci Xi", sample_proc: "Robotic Knee / Proton / Valve", india_inr: "₹4,50,000 – ₹14,50,000", india_usd: "$5,325 – $17,160", abroad_usd: "$45,000 – $160,000", wait_time: "24 – 48 hours", official_url: "https://www.apollohospitals.com", booking_url: "https://www.apollohospitals.com/international-patient-services/", booking_route: "Corporate International Desk", intl_email: "internationalcare@apollohospitals.com", intl_phone: "+91-40-43441066", stay_info: "Greams Road / Nungambakkam Stays" },
-      { id: "aig-hyderabad", name: "AIG Hospitals", city: "Hyderabad", state: "Telangana", airport: "HYD", type: "JCI / NABH Private", accreditation: "JCI & NABH Accredited", specialties: ["Gastroenterology & Hepatobiliary", "Organ Transplants", "Bariatric & Metabolic"], masters: "Gastroenterology, Surgical GI & Liver Teams", equipment: "POEM Endoscopy, SpyGlass DS, EUS, Liver OT", sample_proc: "POEM / ERCP / Whipple / Liver", india_inr: "₹2,40,000 – ₹17,50,000", india_usd: "$2,840 – $20,71
+      { id: "aig-hyderabad", name: "AIG Hospitals", city: "Hyderabad", state: "Telangana", airport: "HYD", type: "JCI / NABH Private", accreditation: "JCI & NABH Accredited", specialties: ["Gastroenterology & Hepatobiliary", "Organ Transplants", "Bariatric & Metabolic"], masters: "Gastroenterology, Surgical GI & Liver Teams", equipment: "POEM Endoscopy, SpyGlass DS, EUS, Liver OT", sample_proc: "POEM / ERCP / Whipple / Liver", india_inr: "₹2,40,000 – ₹17,50,000", india_usd: "$2,840 – $20,71headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            source: 'BharatMed-Vercel-Portal',
+            timestamp: new Date().toISOString(),
+            patient: { name, passport, country: c.name, city, postal, phone, diagnosis },
+            hospital: { id: hosp.id, name: hosp.name, email: hosp.intl_email },
+            attachments: filesData.map(f => ({ name: f.name, type: f.type, size: f.size }))
+          })
+        }).catch(() => {});
+      }
+      alert('Case dossier saved to IndexedDB vault!');
+    }
+
+    function renderVaultHistory() {
+      if (!dbInstance) return;
+      const req = dbInstance.transaction('cases', 'readonly').objectStore('cases').getAll();
+      req.onsuccess = () => {
+        const list = (req.result || []).reverse();
+        const box = document.getElementById('vaultHistoryList');
+        box.innerHTML = list.length ? list.map(item => `
+          <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900">${item.name} (${item.country})</div>
+            <div class="text-[11px] text-slate-600">${item.diagnosis} → ${item.hospitalName}</div>
+            <div class="text-[10px] text-slate-400">${item.createdAt} • ${item.files?.length || 0} file(s)</div>
+          </div>
+        `).join('') : '<div class="text-slate-400 italic">No patient cases saved yet.</div>';
+      };
+    }
+
+    function exportVaultJson() {
+      if (!dbInstance) return;
+      const req = dbInstance.transaction('cases', 'readonly').objectStore('cases').getAll();
+      req.onsuccess = () => {
+        const clean = (req.result || []).map(x => ({ ...x, files: (x.files || []).map(f => ({ name: f.name, size: f.size })) }));
+        const blob = new Blob([JSON.stringify(clean, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob); a.download = 'bharatmed_patient_vault_backup.json'; a.click();
+      };
+    }
+
+    let simSlotsUsed = parseInt(localStorage.getItem('bharatmed_sim_slots') || '1');
+    function openStaffGate() { const m = document.getElementById('staffConsoleModal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+    function closeStaffModal() { const m = document.getElementById('staffConsoleModal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+    function saveServerWebhook() {
+      const url = document.getElementById('serverWebhookUrl').value.trim();
+      localStorage.setItem('bharatmed_server_webhook', url);
+      alert(url ? 'Self-hosted server webhook saved!' : 'Server webhook cleared.');
+    }
+    function unlockStaffConsole() {
+      if (document.getElementById('staffPinInput').value === '2026') {
+        document.getElementById('staffPinGateView').classList.add('hidden');
+        document.getElementById('staffUnlockedView').classList.remove('hidden');
+        document.getElementById('serverWebhookUrl').value = localStorage.getItem('bharatmed_server_webhook') || '';
+        updateTeamConsoleHospital();
+      } else alert('Invalid PIN. Default PIN is 2026.');
+    }
+    function launchTeamForHospital(hospId) { openStaffGate(); document.getElementById('teamHospSelect').value = hospId; updateTeamConsoleHospital(); }
+    function updateTeamConsoleHospital() {
+      const h = INDIAN_HOSPITALS.find(x => x.id === document.getElementById('teamHospSelect').value) || INDIAN_HOSPITALS[0];
+      document.getElementById('teamPortalLaunchBtn').href = h.booking_url;
+      document.getElementById('teamHospContactBox').innerHTML = `<div><strong>Route:</strong> ${h.booking_route} | <strong>SIM Slots:</strong> ${simSlotsUsed}/6</div><div><strong>Email:</strong> ${h.intl_email}</div><div><strong>Phone:</strong> ${h.intl_phone}</div>`;
+      const pName = document.getElementById('dosPatientName').value || 'Johnathan Miller';
+      const pPass = document.getElementById('dosPassport').value || 'P89234102';
+      const pDiag = document.getElementById('dosDiagnosis').value || h.sample_proc;
+      document.getElementById('teamCopyFieldsBox').innerHTML = [
+        ['Patient Name', pName], ['Passport No.', pPass], ['Coordinator +91', '+91-98260-00000'], ['Procedure', pDiag]
+      ].map(([l, v]) => `<div class="flex items-center justify-between p-2 rounded bg-white border border-slate-200"><span>${l}: <strong>${v}</strong></span><button type="button" onclick="navigator.clipboard.writeText('${v}')" class="px-2 py-0.5 rounded bg-slate-800 text-white text-[10px] font-bold">Copy</button></div>`).join('');
+      document.getElementById('teamEmailComposer').value = `To: ${h.intl_email}\nSubject: International Patient Referral — ${pName} (${pPass})\n\nDear International Desk (${h.name}),\nPatient: ${pName} | Passport: ${pPass} | Procedure: ${pDiag}\nDirect hospital billing requested with Medical Visa Invitation Letter.`;
+    }
+    function logSimBookingSlot() { simSlotsUsed = simSlotsUsed >= 6 ? 1 : simSlotsUsed + 1; localStorage.setItem('bharatmed_sim_slots', String(simSlotsUsed)); updateTeamConsoleHospital(); }
+    function copyForeignDeskEmail() { const ta = document.getElementById('teamEmailComposer'); ta.select(); navigator.clipboard.writeText(ta.value); alert('Copied!'); }
+    function addCustomHospital() {
+      const name = document.getElementById('newHospName').value.trim();
+      const city = document.getElementById('newHospCity').value.trim();
+      if (!name || !city) return alert('Enter Hospital Name and City.');
+      const newObj = {
+        id: 'custom-' + Date.now(), name, city, state: 'India', airport: 'INTL',
+        type: document.getElementById('newHospType').value, accreditation: 'Vetted Partner',
+        specialties: ['Urology & Robotic Renal', 'Gastroenterology & Hepatobiliary'],
+        masters: 'Verified Specialists', equipment: 'Tertiary Facility', sample_proc: 'Specialty Care',
+        india_inr: '₹3,50,000 – ₹7,50,000', india_usd: '$4,140 – $8,875', abroad_usd: '$45,000 – $95,000',
+        wait_time: '48 – 72 hours',
+        official_url: document.getElementById('newHospUrl').value.trim() || 'https://ors.gov.in/orsportal/',
+        booking_url: document.getElementById('newHospUrl').value.trim() || 'https://ors.gov.in/orsportal/',
+        booking_route: 'Corporate International Desk',
+        intl_email: document.getElementById('newHospEmail').value.trim() || 'international@hospital.org',
+        intl_phone: document.getElementById('newHospPhone').value.trim() || '+91-11-00000000',
+        stay_info: 'Form-C Recovery Stay Nearby'
+      };
+      INDIAN_HOSPITALS.push(newObj);
+      const prev = JSON.parse(localStorage.getItem('bharatmed_custom_hospitals') || '[]');
+      prev.push(newObj);
+      localStorage.setItem('bharatmed_custom_hospitals', JSON.stringify(prev));
+      initAllSelectors(); renderHospitalDirectory(); renderGatewayTable(); alert('Hospital added!');
+    }
+
+    const GLOBAL_ONLY_FACILITIES = [
+      { category: "Heavy-Ion Radiotherapy", name: "Carbon-Ion Radiotherapy (CIRT)", india_status: "Not Available in India", available_countries: ["Japan", "Germany", "Italy", "China", "South Korea"], flagship_centers: ["QST Hospital (Chiba, Japan)", "HIT (Heidelberg, Germany)"], clinical_indications: "Radioresistant tumors, skull-base chordomas & sarcomas.", est_cost_usd: "$60,000 – $140,000", est_cost_inr: "₹50.7L – ₹1.18Cr", india_alternative: "Proton Beam Therapy at Apollo Chennai or ACTREC Mumbai (~₹12L–₹18L)." },
+      { category: "Targeted Nuclear Oncology", name: "Boron Neutron Capture Therapy (AB-BNCT)", india_status: "Not Available in India", available_countries: ["Japan", "Finland", "China"], flagship_centers: ["Southern Tohoku BNCT Center (Japan)", "Helsinki University Hospital (Finland)"], clinical_indications: "Recurrent head & neck cancers and high-grade gliomas.", est_cost_usd: "$45,000 – $85,000", est_cost_inr: "₹38.0L – ₹71.8L", india_alternative: "CyberKnife VSI / MR-Linac Adaptive SBRT in India (~₹3.5L–₹6.5L)." },
+      { category: "Commercial CRISPR Gene Editing", name: "Ex-Vivo CRISPR Gene Therapies (Casgevy / Lyfgenia)", india_status: "Not Commercially Approved in India", available_countries: ["United States", "United Kingdom", "Germany", "UAE", "Saudi Arabia"], flagship_centers: ["Cleveland Clinic Abu Dhabi (UAE)", "Boston Children's Hospital (USA)"], clinical_indications: "Sickle Cell Disease and Beta-Thalassemia.", est_cost_usd: "$2,100,000 – $3,100,000", est_cost_inr: "₹17.7Cr – ₹26.2Cr", india_alternative: "Allogeneic Bone Marrow Transplant at CMC Vellore or Fortis FMRI (~₹13.5L–₹21L)." },
+      { category: "Mechanical Circulatory Replacement", name: "Biventricular Total Artificial Heart (SynCardia / Carmat)", india_status: "Not Available in India", available_countries: ["United States", "France", "Germany"], flagship_centers: ["Texas Heart Institute (USA)", "Hôpital Européen Georges-Pompidou (France)"], clinical_indications: "End-stage biventricular heart failure.", est_cost_usd: "$250,000 – $450,000", est_cost_inr: "₹2.11Cr – ₹3.80Cr", india_alternative: "LVAD or Heart Transplant at major Indian cardiac centers (~₹16L–₹28L)." }
+    ];
+    let activeBeyondCat = 'ALL';
+
+    function renderBeyondIndiaCards() {
+      const cats = ['ALL', ...new Set(GLOBAL_ONLY_FACILITIES.map(x => x.category))];
+      document.getElementById('beyondCategoryPills').innerHTML = cats.map(c =>
+        `<button type="button" onclick="activeBeyondCat='${c}'; renderBeyondIndiaCards();" class="px-3 py-1.5 rounded-full text-xs font-bold border transition ${c === activeBeyondCat ? 'bg-purple-900 text-white border-purple-900' : 'bg-slate-50 text-slate-700 border-slate-200'}">${c === 'ALL' ? 'All Technologies' : c}</button>`
+      ).join('');
+      const q = (document.getElementById('beyondSearchInput').value || '').toLowerCase();
+      const filtered = GLOBAL_ONLY_FACILITIES.filter(i => (activeBeyondCat === 'ALL' || i.category === activeBeyondCat) && (!q || `${i.name} ${i.category} ${i.available_countries.join(' ')} ${i.clinical_indications}`.toLowerCase().includes(q)));
+      document.getElementById('beyondIndiaGrid').innerHTML = filtered.map(i => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2.5 text-xs">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded bg-purple-100 text-purple-900 font-bold text-[10px] uppercase">${i.category}</span>
+            <span class="px-2.5 py-0.5 rounded bg-rose-50 text-rose-800 border border-rose-200 font-bold text-[10px]">Not in India</span>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-900">${i.name}</h3>
+          <div class="text-slate-600"><strong>Countries:</strong> ${i.available_countries.join(', ')}</div>
+          <div class="text-slate-600"><strong>Centers:</strong> ${i.flagship_centers.join(', ')}</div>
+          <div class="text-slate-600"><strong>Indications:</strong> ${i.clinical_indications}</div>
+          <div class="p-2.5 rounded-lg bg-slate-900 text-white font-bold">Global Cost: ${i.est_cost_usd} (${i.est_cost_inr})</div>
+          <div class="p-2.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-950"><strong>India Alternative:</strong> ${i.india_alternative}</div>
+        </div>
+      `).join('');
+    }
+
+    const GLOBAL_RD_PIPELINE = [
+      { domain: "Genomics & Precision Medicine", stage: "Phase II / III", eta: "2027–2029", title: "In-Vivo Base & Prime Editing", summary: "Single-injection liver and cardiovascular gene therapies without bone marrow harvest.", lead_hubs: ["United States", "United Kingdom", "Australia"], india_impact: "Intravenous delivery suits Indian quaternary hospitals once approved." },
+      { domain: "Immuno-Oncology", stage: "Phase III", eta: "2027–2028", title: "Personalized Neoantigen mRNA Cancer Vaccines", summary: "Bespoke mRNA vaccines paired with immunotherapy to prevent tumor recurrence.", lead_hubs: ["United States", "Germany", "United Kingdom"], india_impact: "India's biologics manufacturing base supports future scaling." },
+      { domain: "AI Diagnostics", stage: "Early Commercial", eta: "2026–2028", title: "Multi-Cancer Liquid Biopsy Panels", summary: "Circulating tumor DNA methylation screening from blood samples.", lead_hubs: ["United States", "United Kingdom", "Singapore"], india_impact: "Expanding across Indian oncology hubs at lower lab costs." },
+      { domain: "Computational Medicine", stage: "Clinical Pilot", eta: "2026–2029", title: "Whole-Organ Patient Digital Twins", summary: "Virtual organ models for pre-surgical planning and simulation.", lead_hubs: ["France", "United States", "Germany"], india_impact: "Useful for pre-arrival DICOM review for international patients." }
+    ];
+    let activeRdDomain = 'ALL';
+
+    function renderRdCards() {
+      const domains = ['ALL', ...new Set(GLOBAL_RD_PIPELINE.map(x => x.domain))];
+      document.getElementById('rdDomainPills').innerHTML = domains.map(d =>
+        `<button type="button" onclick="activeRdDomain='${d}'; renderRdCards();" class="px-3 py-1.5 rounded-full text-xs font-bold border transition ${d === activeRdDomain ? 'bg-cyan-900 text-white border-cyan-900' : 'bg-slate-50 text-slate-700 border-slate-200'}">${d === 'ALL' ? 'All R&D' : d}</button>`
+      ).join('');
+      const q = (document.getElementById('rdSearchInput').value || '').toLowerCase();
+      const filtered = GLOBAL_RD_PIPELINE.filter(i => (activeRdDomain === 'ALL' || i.domain === activeRdDomain) && (!q || `${i.title} ${i.domain} ${i.summary} ${i.india_impact}`.toLowerCase().includes(q)));
+      document.getElementById('rdPipelineGrid').innerHTML = filtered.map(i => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2.5 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded bg-cyan-100 text-cyan-950 font-bold text-[10px] uppercase">${i.domain}</span>
+            <span class="px-2.5 py-0.5 rounded bg-amber-50 text-amber-900 border border-amber-200 font-bold text-[10px]">${i.stage} • ${i.eta}</span>
+          </div>
+          <h3 class="font-extrabold text-base text-slate-900">${i.title}</h3>
+          <p class="text-slate-600">${i.summary}</p>
+          <div class="text-slate-600"><strong>Lead Hubs:</strong> ${i.lead_hubs.join(', ')}</div>
+          <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950"><strong>India Outlook:</strong> ${i.india_impact}</div>
+        </div>
+      `).join('');
+    }
+
+    function initAllSelectors() {
+      document.getElementById('dirSpecFilter').innerHTML = '<option value="ALL">All Super-Specialties</option>' + SPECIALTIES_LIST.map(s => `<option value="${s}">${s}</option>`).join('');
+      const cities = [...new Set(INDIAN_HOSPITALS.map(h => h.city))].sort();
+      document.getElementById('dirCityFilter').innerHTML = '<option value="ALL">All Cities &amp; Hubs</option>' + cities.map(c => `<option value="${c}">${c}</option>`).join('');
+      const sortedCountries = [...GLOBAL_ATLAS.countries].sort((a, b) => a.name.localeCompare(b.name));
+      document.getElementById('calcCountrySelect').innerHTML = sortedCountries.map(c => `<option value="${c.iso2}" ${c.iso2 === 'US' ? 'selected' : ''}>${c.name} (${c.calling_code} • ${c.currency.code})</option>`).join('');
+      document.getElementById('dosCountry').innerHTML = sortedCountries.map(c => `<option value="${c.iso2}" ${c.iso2 === 'US' ? 'selected' : ''}>${c.name} (${c.calling_code})</option>`).join('');
+      const procs = GLOBAL_ATLAS.metadata.procedure_baselines_usd;
+      document.getElementById('calcProcSelect').innerHTML = Object.entries(procs).map(([k, v]) => `<option value="${k}" ${k === 'ivf' ? 'selected' : ''}>${v.name} (India ~$${v.india_usd.toLocaleString()})</option>`).join('');
+      const hospOpts = INDIAN_HOSPITALS.map(h => `<option value="${h.id}">${h.name} (${h.city})</option>`).join('');
+      document.getElementById('dosHospital1').innerHTML = hospOpts;
+      document.getElementById('teamHospSelect').innerHTML = hospOpts;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initCurrencyBar();
+      initAllSelectors();
+      renderSpecialtyHub();
+      renderHospitalDirectory();
+      renderGatewayTable();
+      onCalcCountryChange();
+      renderCountryCards();
+      onDossierCountryChange();
+      renderBeyondIndiaCards();
+      renderRdCards();
+      initIndexedDB();
+    });
+  </script>
+</body>
+</html>
