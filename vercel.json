@@ -6,10 +6,90 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "query",
+          "key": "view",
+          "value": "all"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Set-Cookie",
+          "value": "bm_view=all; Path=/; Max-Age=2592000; Secure; SameSite=Lax"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "IN"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "view"
+        },
+        {
+          "type": "cookie",
+          "key": "bm_view"
+        }
+      ],
+      "destination": "/india",
+      "permanent": false
+    },
+    {
+      "source": "/india",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country"
+        }
+      ],
+      "missing": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "IN"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(bot|Bot|crawler|spider).*"
+        },
+        {
+          "type": "query",
+          "key": "view"
+        },
+        {
+          "type": "cookie",
+          "key": "bm_view"
+        }
+      ],
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
