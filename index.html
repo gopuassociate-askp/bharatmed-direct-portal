@@ -62,6 +62,7 @@
         <button type="button" onclick="switchPage('beyond-india')" data-nav="beyond-india" class="nav-btn px-3 py-2 rounded-lg text-purple-900 bg-purple-50 border border-purple-200 hover:bg-purple-100">Global-Only Tech (Not in India)</button>
         <button type="button" onclick="switchPage('rd-horizon')" data-nav="rd-horizon" class="nav-btn px-3 py-2 rounded-lg text-cyan-900 bg-cyan-50 border border-cyan-200 hover:bg-cyan-100">Global R&amp;D &amp; Future Tech</button>
         <button type="button" onclick="switchPage('dossier')" data-nav="dossier" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Case Dossier &amp; Upload</button>
+        <button type="button" onclick="switchPage('videos')" data-nav="videos" id="videosNavBtn" style="display:none" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Patient Videos</button>
         <button type="button" onclick="openStaffGate()" class="px-3 py-2 rounded-lg bg-amber-50 text-amber-900 border border-amber-300 hover:bg-amber-100 flex items-center gap-1">
           <span>+91 Team Console</span>
         </button>
@@ -315,6 +316,14 @@
           </div>
         </div>
 
+        <div class="space-y-3">
+          <div>
+            <h3 class="font-extrabold text-base text-slate-900">Where our patients come from</h3>
+            <p class="text-[11px] text-slate-500">Leading countries for medical travel to India in 2025. Source: <a class="underline" target="_blank" rel="noopener" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257447&reg=3&lang=1">Government of India, Press Information Bureau</a>. Tap a country to see its states and cities.</p>
+          </div>
+          <div id="priorityCountriesGrid" class="grid grid-cols-2 md:grid-cols-5 gap-2"></div>
+        </div>
+
         <div class="grid md:grid-cols-4 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
           <div>
             <label class="block text-[11px] font-bold text-slate-700 mb-1">1. Caller Country (195 Nations)</label>
@@ -471,13 +480,14 @@
             <div class="grid grid-cols-2 gap-2">
               <div>
                 <label class="block font-bold text-slate-700 mb-1">Caller City / Province</label>
-                <input id="dosCity" type="text" placeholder="e.g., London, UK" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
+                <input id="dosCity" type="text" list="dosCityList" placeholder="e.g., London, UK" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
               </div>
               <div>
                 <label class="block font-bold text-slate-700 mb-1">Postal / PIN / ZIP Code</label>
                 <input id="dosPostal" type="text" placeholder="e.g., SW1A 1AA" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
               </div>
             </div>
+            <datalist id="dosCityList"></datalist>
             <div>
               <label class="block font-bold text-slate-700 mb-1">WhatsApp / Calling Number (Auto-Prefixed)</label>
               <input id="dosPhone" type="text" placeholder="+44 7700 900077" class="w-full px-3 py-2 rounded-lg border border-slate-300" />
@@ -619,7 +629,15 @@
       <div id="rdPipelineGrid" class="grid md:grid-cols-2 gap-5"></div>
     </section>
 
+    <section id="page-videos" class="page-section space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <h2 class="text-2xl font-extrabold text-slate-900">Patient Videos</h2>
+        <div id="videosGrid" class="grid md:grid-cols-2 gap-5"></div>
+      </div>
+    </section>
+
   </main>
+  <p class="max-w-7xl mx-auto px-4 pb-6 text-[10px] text-slate-400 no-print">City and state names from the <a class="underline" target="_blank" rel="noopener" href="https://github.com/dr5hn/countries-states-cities-database">Countries States Cities Database</a> (ODbL 1.0).</p>
 
   <!-- MODAL 1: HOSPITAL AUDIT -->
   <div id="hospitalAuditModal" class="fixed inset-0 bg-slate-950/60 z-50 hidden items-center justify-center p-4">
@@ -875,7 +893,7 @@
       ];
 
       const extraNames = [
-        ["AF","Afghanistan","Asia-Pacific","+93","AFN",1.22],["AL","Albania","Europe & UK","+355","ALL",0.91],["DZ","Algeria","Africa","+213","DZD",0.632],["AD","Andorra","Europe & UK","+376","EUR",91.5],["AO","Angola","Africa","+244","AOA",0.092],["AG","Antigua and Barbuda","North America","+1-268","XCD",31.3],["AR","Argentina","South America","+54","ARS",0.084],["AM","Armenia","Asia-Pacific","+374","AMD",0.218],["AT","Austria","Europe & UK","+43","EUR",91.5],["AZ","Azerbaijan","Asia-Pacific","+994","AZN",49.7],
+        ["AF","Afghanistan","Asia-Pacific","+93","AFN",1.22],["NL","Netherlands","Europe & UK","+31","EUR",91.5],["MK","North Macedonia","Europe & UK","+389","MKD",1.49],["AL","Albania","Europe & UK","+355","ALL",0.91],["DZ","Algeria","Africa","+213","DZD",0.632],["AD","Andorra","Europe & UK","+376","EUR",91.5],["AO","Angola","Africa","+244","AOA",0.092],["AG","Antigua and Barbuda","North America","+1-268","XCD",31.3],["AR","Argentina","South America","+54","ARS",0.084],["AM","Armenia","Asia-Pacific","+374","AMD",0.218],["AT","Austria","Europe & UK","+43","EUR",91.5],["AZ","Azerbaijan","Asia-Pacific","+994","AZN",49.7],
         ["BS","Bahamas","North America","+1-242","BSD",84.5],["BH","Bahrain","Middle East & GCC","+973","BHD",224.1],["BB","Barbados","North America","+1-246","BBD",42.25],["BY","Belarus","Europe & UK","+375","BYN",25.8],["BE","Belgium","Europe & UK","+32","EUR",91.5],["BZ","Belize","North America","+501","BZD",42.25],["BJ","Benin","Africa","+229","XOF",0.139],["BT","Bhutan","Asia-Pacific","+975","BTN",1.0],["BO","Bolivia","South America","+591","BOB",12.2],["BA","Bosnia and Herzegovina","Europe & UK","+387","BAM",46.8],
         ["BW","Botswana","Africa","+267","BWP",6.22],["BN","Brunei","Asia-Pacific","+673","BND",62.8],["BG","Bulgaria","Europe & UK","+359","BGN",46.8],["BF","Burkina Faso","Africa","+226","XOF",0.139],["BI","Burundi","Africa","+257","BIF",0.0288],["CV","Cabo Verde","Africa","+238","CVE",0.83],["KH","Cambodia","Asia-Pacific","+855","KHR",0.0208],["CM","Cameroon","Africa","+237","XAF",0.139],["CF","Central African Republic","Africa","+236","XAF",0.139],["TD","Chad","Africa","+235","XAF",0.139],
         ["CL","Chile","South America","+56","CLP",0.087],["CN","China","Asia-Pacific","+86","CNY",11.65],["CO","Colombia","South America","+57","COP",0.0195],["KM","Comoros","Africa","+269","KMF",0.186],["CG","Republic of the Congo","Africa","+242","XAF",0.139],["CD","DR Congo","Africa","+243","CDF",0.0295],["CR","Costa Rica","North America","+506","CRC",0.165],["CI","Côte d'Ivoire","Africa","+225","XOF",0.139],["HR","Croatia","Europe & UK","+385","EUR",91.5],["CU","Cuba","North America","+53","CUP",3.52],
@@ -1143,8 +1161,50 @@
       return GLOBAL_ATLAS.countries.find(c => c.iso2 === iso2) || GLOBAL_ATLAS.countries[1];
     }
 
-    function onCalcCountryChange() {
+    const PRIORITY_COUNTRIES = [
+      ['BD', '3,25,127 patients'], ['IQ', '30,989 patients'], ['UZ', '13,699 patients'], ['SO', '11,506 patients'],
+      ['TM', '10,231 patients'], ['OM', '9,738 patients'], ['KE', '9,357 patients'],
+      ['NG', 'Growth market'], ['YE', 'Growth market'], ['MV', 'Growth market']
+    ];
+
+    function renderPriorityCountries() {
+      document.getElementById('priorityCountriesGrid').innerHTML = PRIORITY_COUNTRIES.map(([iso, label]) => {
+        const c = GLOBAL_ATLAS.countries.find(x => x.iso2 === iso);
+        return c ? `<button type="button" onclick="pickCountry('${iso}')" class="text-left p-3 rounded-xl bg-emerald-50 border border-emerald-200 hover:border-emerald-500 transition"><span class="block font-extrabold text-sm text-slate-900">${c.name}</span><span class="block text-[11px] text-emerald-800 font-semibold">${label}</span></button>` : '';
+      }).join('');
+    }
+
+    function pickCountry(iso) {
+      document.getElementById('calcCountrySelect').value = iso;
+      onCalcCountryChange();
+      document.getElementById('calcCountrySelect').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const cityCache = {};
+    async function loadCities(c) {
+      if (!(c.iso2 in cityCache)) {
+        cityCache[c.iso2] = fetch(`/cities/${c.iso2}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
+      }
+      const data = await cityCache[c.iso2];
+      if (data) c.provinces = Object.entries(data).map(([province, names]) => ({
+        province, cities: names.map(city => ({ city, rate_mult: 1.0 }))
+      }));
+      else delete cityCache[c.iso2];
+    }
+
+    function loadVideos() {
+      fetch('/videos.json').then(r => r.ok ? r.json() : []).then(list => {
+        const ok = (Array.isArray(list) ? list : []).map(v => ({ title: v.title, id: (String(v.url).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [])[1] })).filter(v => v.id);
+        if (!ok.length) return;
+        document.getElementById('videosGrid').innerHTML = ok.map(v => `<div class="space-y-2"><iframe class="w-full rounded-xl" style="aspect-ratio:16/9" src="https://www.youtube-nocookie.com/embed/${v.id}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="font-bold text-sm text-slate-900">${escHtml(v.title || '')}</div></div>`).join('');
+        document.getElementById('videosNavBtn').style.display = '';
+      }).catch(() => {});
+    }
+
+    async function onCalcCountryChange() {
       const c = getSelectedCalcCountry();
+      await loadCities(c);
+      if (c !== getSelectedCalcCountry()) return;
       document.getElementById('calcProvinceSelect').innerHTML = c.provinces.map((p, idx) => `<option value="${idx}">${p.province}</option>`).join('');
       onCalcProvinceChange();
     }
@@ -1153,7 +1213,7 @@
       const c = getSelectedCalcCountry();
       const pIdx = parseInt(document.getElementById('calcProvinceSelect').value) || 0;
       const prov = c.provinces[pIdx] || c.provinces[0];
-      document.getElementById('calcCitySelect').innerHTML = prov.cities.map((ct, idx) => `<option value="${idx}">${ct.city} (${ct.hospital_count} Hospitals)</option>`).join('');
+      document.getElementById('calcCitySelect').innerHTML = prov.cities.map((ct, idx) => `<option value="${idx}">${ct.city}</option>`).join('');
       onCalcCityChange();
     }
 
@@ -1177,13 +1237,13 @@
         </div>
         <div>
           <div class="text-[10px] font-bold uppercase text-blue-800">Postal / PIN / ZIP Format</div>
-          <div class="font-bold text-slate-900 mt-0.5">${c.postal.system}: ${city.postal_prefix}</div>
+          <div class="font-bold text-slate-900 mt-0.5">${c.postal.system}</div>
           <div class="text-slate-700">Sample: ${c.postal.sample}</div>
         </div>
         <div>
-          <div class="text-[10px] font-bold uppercase text-blue-800">Local Hospitals in ${city.city}</div>
-          <div class="font-bold text-slate-900 mt-0.5">${city.hospital_count} Tertiary / Private Hospitals</div>
-          <div class="text-slate-700 truncate">${city.flagships.join(', ')}</div>
+          <div class="text-[10px] font-bold uppercase text-blue-800">Caller Location</div>
+          <div class="font-bold text-slate-900 mt-0.5">${city.city}</div>
+          <div class="text-slate-700">${prov.province}, ${c.name}</div>
         </div>
         <div>
           <div class="text-[10px] font-bold uppercase text-blue-800">India Travel &amp; Visa Route</div>
@@ -1247,7 +1307,6 @@
       document.getElementById('atlasCountryCount').textContent = `${list.length} of ${GLOBAL_ATLAS.countries.length} Countries`;
       document.getElementById('countryCardsGrid').innerHTML = list.map(c => {
         const cabg = c.healthcare_benchmark.procedures.cabg;
-        const firstCity = c.provinces[0]?.cities[0];
         const priceDisplay = GLOBAL_INR_MODE ? `${formatInrLakhs(cabg.est_inr)} vs ₹4.39L India` : `$${cabg.est_usd.toLocaleString()} vs $5,200 India`;
         return `
           <div onclick="openCountryModal('${c.iso2}')" class="bg-slate-50 hover:bg-white rounded-xl border border-slate-200 hover:border-blue-500 p-3.5 cursor-pointer transition shadow-sm space-y-2 text-xs">
@@ -1259,7 +1318,7 @@
               <span class="px-1.5 py-0.5 rounded bg-white border border-slate-200 font-semibold">${c.currency.code} = ₹${c.currency.to_inr_rate}</span>
               <span class="px-1.5 py-0.5 rounded bg-white border border-slate-200">${c.postal.system}: ${c.postal.sample}</span>
             </div>
-            <div class="text-[11px] text-slate-600">Hub: <strong>${firstCity ? firstCity.city : c.name}</strong> (${firstCity ? firstCity.hospital_count : 10} Hospitals)</div>
+            <div class="text-[11px] text-slate-600">${c.region}</div>
             <div class="pt-1.5 border-t border-slate-200 flex items-center justify-between">
               <span class="font-bold text-emerald-800">${priceDisplay}</span>
               <span class="text-blue-700 font-bold">14 Rates →</span>
@@ -1269,9 +1328,10 @@
       }).join('');
     }
 
-    function openCountryModal(iso2) {
+    async function openCountryModal(iso2) {
       const c = GLOBAL_ATLAS.countries.find(x => x.iso2 === iso2);
       if (!c) return;
+      await loadCities(c);
       document.getElementById('cModRegion').textContent = `${c.region} • ${c.iso2}`;
       document.getElementById('cModTitle').textContent = `${c.name} — Healthcare Benchmark & India Savings Matrix`;
       document.getElementById('cModMetaStrip').innerHTML = `
@@ -1281,8 +1341,8 @@
         <div><div class="text-[10px] font-bold text-slate-500">FLIGHT &amp; VISA</div><div class="font-bold text-emerald-800">${c.healthcare_benchmark.flight_time_to_india} • ${c.healthcare_benchmark.india_visa_category}</div></div>
       `;
       document.getElementById('cModCitiesBox').innerHTML = c.provinces.flatMap(p => p.cities.map(ct =>
-        `<div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><strong>${ct.city}, ${p.province}</strong> (${ct.postal_prefix}) — ${ct.hospital_count} Hospitals</div>`
-      )).join('');
+        ct.city
+      )).length.toLocaleString() + ' cities and towns listed:' + c.provinces.map(p => `<details class="p-2.5 rounded-lg bg-slate-50 border border-slate-200"><summary class="font-bold cursor-pointer">${p.province} (${p.cities.length})</summary><p class="mt-1 text-slate-600">${p.cities.map(ct => ct.city).join(', ')}</p></details>`).join('');
       const procs = Object.values(c.healthcare_benchmark.procedures);
       document.getElementById('cModProcTableBox').innerHTML = `
         <table class="w-full text-left text-xs">
@@ -1356,14 +1416,16 @@
       req.onsuccess = e => { dbInstance = e.target.result; renderVaultHistory(); };
     }
 
-    function onDossierCountryChange() {
+    async function onDossierCountryChange() {
       const iso2 = document.getElementById('dosCountry').value;
       const c = GLOBAL_ATLAS.countries.find(x => x.iso2 === iso2);
       if (!c) return;
       document.getElementById('dosPhone').value = `${c.calling_code} `;
       document.getElementById('dosPostal').placeholder = `${c.postal.system}: ${c.postal.sample}`;
-      const firstCity = c.provinces[0]?.cities[0];
-      if (firstCity) document.getElementById('dosCity').value = `${firstCity.city}, ${c.provinces[0].province}`;
+      document.getElementById('dosCity').value = '';
+      await loadCities(c);
+      if (document.getElementById('dosCountry').value !== iso2) return;
+      document.getElementById('dosCityList').innerHTML = c.provinces.flatMap(p => p.cities.map(ct => `<option value="${escHtml(ct.city + ', ' + p.province)}"></option>`)).join('');
     }
 
     function pushCalcToDossier() {
@@ -1586,8 +1648,8 @@
       const cities = [...new Set(INDIAN_HOSPITALS.map(h => h.city))].sort();
       document.getElementById('dirCityFilter').innerHTML = '<option value="ALL">All Cities &amp; Hubs</option>' + cities.map(c => `<option value="${c}">${c}</option>`).join('');
       const sortedCountries = [...GLOBAL_ATLAS.countries].sort((a, b) => a.name.localeCompare(b.name));
-      document.getElementById('calcCountrySelect').innerHTML = sortedCountries.map(c => `<option value="${c.iso2}" ${c.iso2 === 'US' ? 'selected' : ''}>${c.name} (${c.calling_code} • ${c.currency.code})</option>`).join('');
-      document.getElementById('dosCountry').innerHTML = sortedCountries.map(c => `<option value="${c.iso2}" ${c.iso2 === 'US' ? 'selected' : ''}>${c.name} (${c.calling_code})</option>`).join('');
+      document.getElementById('calcCountrySelect').innerHTML = sortedCountries.map(c => `<option value="${c.iso2}" ${c.iso2 === 'BD' ? 'selected' : ''}>${c.name} (${c.calling_code} • ${c.currency.code})</option>`).join('');
+      document.getElementById('dosCountry').innerHTML = sortedCountries.map(c => `<option value="${c.iso2}" ${c.iso2 === 'BD' ? 'selected' : ''}>${c.name} (${c.calling_code})</option>`).join('');
       const procs = GLOBAL_ATLAS.metadata.procedure_baselines_usd;
       document.getElementById('calcProcSelect').innerHTML = Object.entries(procs).map(([k, v]) => `<option value="${k}" ${k === 'ivf' ? 'selected' : ''}>${v.name} (India ~$${v.india_usd.toLocaleString()})</option>`).join('');
       const hospOpts = INDIAN_HOSPITALS.map(h => `<option value="${h.id}">${h.name} (${h.city})</option>`).join('');
@@ -1604,6 +1666,8 @@
       onCalcCountryChange();
       renderCountryCards();
       onDossierCountryChange();
+      renderPriorityCountries();
+      loadVideos();
       renderBeyondIndiaCards();
       renderRdCards();
       document.getElementById('printCaseDate').textContent = 'Date: ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
