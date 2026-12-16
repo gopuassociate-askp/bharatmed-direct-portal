@@ -1,0 +1,508 @@
+[
+ {
+  "name": "AIIMS New Delhi",
+  "city": "New Delhi",
+  "state": "Delhi NCR",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Cardiac & Pediatric Heart",
+   "Oncology & BMT",
+   "Neuro & Spine",
+   "Organ Transplants"
+  ],
+  "url": "https://www.aiims.edu",
+  "status": ""
+ },
+ {
+  "name": "SGPGIMS Lucknow",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "Government Apex",
+  "specialties": [
+   "Gastroenterology & Hepatobiliary",
+   "Urology & Robotic Renal",
+   "Organ Transplants",
+   "Neuro & Spine"
+  ],
+  "url": "https://sgpgims.org.in",
+  "status": ""
+ },
+ {
+  "name": "PGIMER Chandigarh",
+  "city": "Chandigarh",
+  "state": "Chandigarh",
+  "type": "Government Apex",
+  "specialties": [
+   "Gastroenterology & Hepatobiliary",
+   "Organ Transplants",
+   "Urology & Robotic Renal",
+   "Neuro & Spine"
+  ],
+  "url": "https://pgimer.edu.in",
+  "status": ""
+ },
+ {
+  "name": "JIPMER Puducherry",
+  "city": "Puducherry",
+  "state": "Puducherry",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Oncology & BMT",
+   "Cardiac & Pediatric Heart"
+  ],
+  "url": "https://jipmer.edu.in",
+  "status": ""
+ },
+ {
+  "name": "NIMHANS Bengaluru",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "type": "Government Apex",
+  "specialties": [
+   "Neuro & Spine",
+   "Integrative Ayurveda & Rehab"
+  ],
+  "url": "https://nimhans.ac.in",
+  "status": ""
+ },
+ {
+  "name": "Tata Memorial Hospital (TMC Mumbai)",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "type": "Government Apex",
+  "specialties": [
+   "Oncology & BMT",
+   "Gastroenterology & Hepatobiliary"
+  ],
+  "url": "https://tmc.gov.in",
+  "status": ""
+ },
+ {
+  "name": "Christian Medical College (CMC Vellore)",
+  "city": "Vellore",
+  "state": "Tamil Nadu",
+  "type": "Charitable Trust",
+  "specialties": [
+   "Oncology & BMT",
+   "Gastroenterology & Hepatobiliary",
+   "Urology & Robotic Renal",
+   "Neuro & Spine",
+   "Organ Transplants"
+  ],
+  "url": "https://www.cmch-vellore.edu",
+  "status": ""
+ },
+ {
+  "name": "MPUH Nadiad (Muljibhai Patel Urological Hospital)",
+  "city": "Nadiad",
+  "state": "Gujarat",
+  "type": "Charitable Trust",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Organ Transplants",
+   "Specialized Implants"
+  ],
+  "url": "https://www.mpuh.org",
+  "status": ""
+ },
+ {
+  "name": "Sir Ganga Ram Hospital",
+  "city": "New Delhi",
+  "state": "Delhi NCR",
+  "type": "Charitable Trust",
+  "specialties": [
+   "Gastroenterology & Hepatobiliary",
+   "Urology & Robotic Renal",
+   "Organ Transplants",
+   "Neuro & Spine"
+  ],
+  "url": "https://sgrh.com",
+  "status": ""
+ },
+ {
+  "name": "Medanta – The Medicity",
+  "city": "Gurugram",
+  "state": "Delhi NCR",
+  "type": "JCI / NABH Private",
+  "specialties": [
+   "Organ Transplants",
+   "Cardiac & Pediatric Heart",
+   "Urology & Robotic Renal",
+   "Specialized Implants",
+   "Gastroenterology & Hepatobiliary"
+  ],
+  "url": "https://www.medanta.org",
+  "status": ""
+ },
+ {
+  "name": "Apollo Hospitals (Greams Road)",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "type": "JCI / NABH Private",
+  "specialties": [
+   "Orthopedics & Joint Implants",
+   "Cardiac & Pediatric Heart",
+   "Organ Transplants",
+   "Oncology & BMT",
+   "Specialized Implants"
+  ],
+  "url": "https://www.apollohospitals.com",
+  "status": ""
+ },
+ {
+  "name": "AIG Hospitals",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "type": "JCI / NABH Private",
+  "specialties": [
+   "Gastroenterology & Hepatobiliary",
+   "Organ Transplants",
+   "Bariatric & Metabolic"
+  ],
+  "url": "https://aighospitals.com",
+  "status": ""
+ },
+ {
+  "name": "Nova IVF Fertility",
+  "city": "New Delhi",
+  "state": "Delhi NCR",
+  "type": "JCI / NABH Private",
+  "specialties": [
+   "IVF & Fertility"
+  ],
+  "url": "https://www.novaivffertility.com",
+  "status": ""
+ },
+ {
+  "name": "Cloudnine Fertility & Maternity",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "type": "JCI / NABH Private",
+  "specialties": [
+   "IVF & Fertility"
+  ],
+  "url": "https://www.cloudninecare.com/service-types/fertility-hospital",
+  "status": ""
+ },
+ {
+  "name": "Milann Fertility & Birthing Center",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "type": "JCI / NABH Private",
+  "specialties": [
+   "IVF & Fertility"
+  ],
+  "url": "https://milann.co.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Bhopal",
+  "city": "Bhopal",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsbhopal.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Bhubaneswar",
+  "city": "Bhubaneswar",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsbhubaneswar.nic.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Jodhpur",
+  "city": "Jodhpur",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsjodhpur.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Patna",
+  "city": "Patna",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimspatna.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Raipur",
+  "city": "Raipur",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://www.aiimsraipur.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Rishikesh",
+  "city": "Rishikesh",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsrishikesh.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Nagpur",
+  "city": "Nagpur",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsnagpur.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Mangalagiri",
+  "city": "Mangalagiri / Vijayawada",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://www.aiimsmangalagiri.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Kalyani",
+  "city": "Kalyani / Kolkata",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimskalyani.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Gorakhpur",
+  "city": "Gorakhpur",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsgorakhpur.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Bathinda",
+  "city": "Bathinda",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsbathinda.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Bibinagar",
+  "city": "Bibinagar / Hyderabad",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsbibinagar.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Deoghar",
+  "city": "Deoghar",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsdeoghar.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Raebareli",
+  "city": "Raebareli / Lucknow",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsraebareli.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Bilaspur",
+  "city": "Bilaspur",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsbilaspur.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Guwahati",
+  "city": "Guwahati",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsguwahati.ac.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Vijaypur (Jammu)",
+  "city": "Jammu",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsjammu.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Rajkot",
+  "city": "Rajkot",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsrajkot.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Madurai",
+  "city": "Madurai",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsmadurai.edu.in",
+  "status": ""
+ },
+ {
+  "name": "AIIMS Awantipora",
+  "city": "Awantipora / Srinagar",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimskashmir.edu.in",
+  "status": "Opening in phases"
+ },
+ {
+  "name": "AIIMS Darbhanga",
+  "city": "Darbhanga",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsdarbhanga.edu.in",
+  "status": "Under Construction"
+ },
+ {
+  "name": "AIIMS Rewari",
+  "city": "Rewari / Gurugram",
+  "state": "India",
+  "type": "Government Apex",
+  "specialties": [
+   "Urology & Robotic Renal",
+   "Orthopedics & Joint Implants",
+   "Gastroenterology & Hepatobiliary",
+   "Oncology & BMT"
+  ],
+  "url": "https://aiimsrewari.edu.in",
+  "status": "Under Construction"
+ }
+]
