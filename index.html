@@ -56,11 +56,19 @@ footer p+p{margin-top:8px}
 .flinks{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:16px}
 .flinks a{padding:6px 0}
 .lead:empty{display:none}
+#lang{width:auto;margin:0 6px;padding:8px 6px;font-size:14px;min-width:0;max-width:118px}
+.bar{gap:6px}.logo{min-width:0}
+@media(max-width:900px){.logo span{font-size:14px}}
+@media(min-width:901px) and (max-width:1140px){nav a{padding:9px 6px;font-size:13px}.logo span{font-size:13px}}
+.tnote{background:#fff7e8;color:#6d4a00;font-size:13px;text-align:center;padding:7px 14px}
+[dir=rtl] .list{padding-left:0;padding-right:20px}
+a[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
   <a class="logo" href="#home"><b>BM</b><span style="line-height:1.15">BharatMed Direct Foundation</span></a>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="ru">Русский</option><option value="uz">O‘zbekcha</option></select>
   <button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
   <nav id="nav">
     <a href="#home">Home</a>
@@ -207,8 +215,24 @@ footer p+p{margin-top:8px}
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const store={get(k){try{return localStorage.getItem(k)||''}catch(e){return''}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-const opts=(all,items)=>`<option value="">${all}</option>`+items.map(x=>`<option>${esc(x)}</option>`).join('');
+var store={get(k){try{return localStorage.getItem(k)||''}catch(e){return''}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let L=['en','ar','bn','ru','uz'].includes(new URLSearchParams(location.search).get('lang'))?new URLSearchParams(location.search).get('lang'):(store.get('lang')||'en');
+if(!['en','ar','bn','ru','uz'].includes(L))L='en';
+let D={},RN=null;
+const T=s=>D[s]||s;
+const CN=(iso,name)=>{try{return RN&&iso?RN.of(iso):name}catch(e){return name}};
+const CNn=name=>CN((countries.find(c=>c.name==name)||{}).iso,name);
+const opts=(all,items,lab=T)=>`<option value="">${T(all)}</option>`+items.map(x=>`<option value="${esc(x)}">${esc(lab(x))}</option>`).join('');
+$('lang').value=L;
+$('lang').onchange=e=>{store.set('lang',e.target.value);const u=new URL(location);u.searchParams.delete('lang');location.replace(u);if(u.href==location.href)location.reload()};
+const ready=L=='en'?Promise.resolve():fetch(`/i18n/${L}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  D=d;try{RN=new Intl.DisplayNames([L],{type:'region'})}catch(e){}
+  document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';
+  const w=document.createTreeWalker(document.body,4);let n;
+  while(n=w.nextNode()){if(n.parentElement.closest('script,#p-privacy,#p-terms,#lang'))continue;const k=n.data.replace(/\s+/g,' ').trim();if(D[k])n.data=n.data.match(/^\s*/)[0]+D[k]+n.data.match(/\s*$/)[0]}
+  ['p-privacy','p-terms'].forEach(i=>{$(i).dir='ltr';$(i).lang='en'});
+  const t=document.createElement('div');t.className='tnote';t.textContent=T('This translation is new and is still being checked. If anything is unclear, the English version applies.');document.querySelector('header').after(t);
+}).catch(()=>{L='en';$('lang').value='en'});
 const PRIORITY=[['BD','325,127 patients'],['IQ','30,989 patients'],['UZ','13,699 patients'],['SO','11,506 patients'],['TM','10,231 patients'],['OM','9,738 patients'],['KE','9,357 patients'],['NG',''],['YE',''],['MV','']];
 const COSTS=[['Heart bypass surgery',5000,8000,''],['Knee replacement (one knee)',4500,7500,''],['Kidney transplant',13000,18000,'For foreign patients this needs government-supervised approval and usually a donor who is a close relative.'],['IVF (one cycle)',2500,5000,''],['Cancer care',4500,15000,'Varies widely with the type and stage of cancer.']];
 let countries=[],rates=null;
@@ -225,23 +249,23 @@ $('menuBtn').onclick=()=>$('menuBtn').setAttribute('aria-expanded',$('nav').clas
 
 function renderCosts(){
   const c=countries.find(x=>x.iso==$('fromCountry').value), city=$('fromCity').value;
-  $('fromLine').textContent=c?`Showing for a patient from ${city?city+', ':''}${c.name}.`:'Choose your country on the Home page to see prices in your currency too.';
+  $('fromLine').textContent=c?T('Showing for a patient from {}.').replace('{}',(city?city+', ':'')+CN(c.iso,c.name)):T('Choose your country on the Home page to see prices in your currency too.');
   const r=c&&c.cur!='USD'&&rates&&rates[c.cur], f=n=>Math.round(n).toLocaleString('en-US');
   const round=n=>{const p=10**Math.max(0,Math.floor(Math.log10(n))-2);return Math.round(n/p)*p};
   $('rateNote').hidden=!r;
-  $('costs').innerHTML=COSTS.map(([n,lo,hi,w])=>`<div class="card"><h3>${n}</h3><div class="price">$${f(lo)} – $${f(hi)}${n=='Cancer care'?'+':''}</div>${r?`<small>about ${f(round(lo*r))} – ${f(round(hi*r))} ${esc(c.cur)}</small>`:''}${w?`<div class="warn">${w}</div>`:''}</div>`).join('');
+  $('costs').innerHTML=COSTS.map(([n,lo,hi,w])=>`<div class="card"><h3>${T(n)}</h3><div class="price" dir="ltr">$${f(lo)} – $${f(hi)}${n=='Cancer care'?'+':''}</div>${r?`<small>${T('about')} ${f(round(lo*r))} – ${f(round(hi*r))} ${esc(c.cur)}</small>`:''}${w?`<div class="warn">${T(w)}</div>`:''}</div>`).join('');
 }
 async function loadCities(restore){
   const iso=$('fromCountry').value, sel=$('fromCity');
-  if(!iso){sel.innerHTML='<option value="">Choose your country first</option>';renderCosts();return}
-  sel.innerHTML='<option value="">Loading…</option>';
+  if(!iso){sel.innerHTML=`<option value="">${T('Choose your country first')}</option>`;renderCosts();return}
+  sel.innerHTML=`<option value="">${T('Loading…')}</option>`;
   try{
     const res=await fetch(`/cities/${iso}.json`);if(!res.ok)throw 0;
     const names=[...new Set(Object.values(await res.json()).flat())].sort((a,b)=>a.localeCompare(b));
     if(iso!=$('fromCountry').value)return;
-    sel.innerHTML=opts('Choose your city',names);
+    sel.innerHTML=opts('Choose your city',names,x=>x);
     if(restore)sel.value=store.get('city'),sel.selectedIndex<0&&(sel.selectedIndex=0);
-  }catch(e){if(iso==$('fromCountry').value)sel.innerHTML='<option value="">City list not available</option>'}
+  }catch(e){if(iso==$('fromCountry').value)sel.innerHTML=`<option value="">${T('City list not available')}</option>`}
   renderCosts();
 }
 function setCountry(iso){
@@ -249,12 +273,12 @@ function setCountry(iso){
   const c=countries.find(x=>x.iso==iso);
   if(c&&[...$('abCountry').options].some(o=>o.value==c.name)){$('abCountry').value=c.name;renderAbroad(true)}
 }
-fetch('/countries.json').then(r=>r.json()).then(list=>{
+ready.then(()=>fetch('/countries.json')).then(r=>r.json()).then(list=>{
   countries=list;
-  const by=i=>list.find(c=>c.iso==i), o=c=>`<option value="${c.iso}">${esc(c.name)}</option>`;
+  const by=i=>list.find(c=>c.iso==i), o=c=>`<option value="${c.iso}">${esc(CN(c.iso,c.name))}</option>`;
   const top=PRIORITY.map(p=>by(p[0])).filter(Boolean);
-  $('fromCountry').innerHTML=`<option value="">Choose your country</option><optgroup label="Most common">${top.map(o).join('')}</optgroup><optgroup label="All countries">${list.map(o).join('')}</optgroup>`;
-  $('priority').innerHTML=PRIORITY.map(([i,n])=>by(i)?`<a class="card" style="text-decoration:none;color:inherit" href="#treatments" data-iso="${i}"><h3>${esc(by(i).name)}</h3><small>${n||'&nbsp;'}</small></a>`:'').join('');
+  $('fromCountry').innerHTML=`<option value="">${T('Choose your country')}</option><optgroup label="${T('Most common')}">${top.map(o).join('')}</optgroup><optgroup label="${T('All countries')}">${list.map(o).join('')}</optgroup>`;
+  $('priority').innerHTML=PRIORITY.map(([i,n])=>by(i)?`<a class="card" style="text-decoration:none;color:inherit" href="#treatments" data-iso="${i}"><h3>${esc(CN(i,by(i).name))}</h3><small>${n?n.replace('patients',T('patients')):'&nbsp;'}</small></a>`:'').join('');
   $('priority').onclick=e=>{const a=e.target.closest('[data-iso]');if(a)setCountry(a.dataset.iso)};
   const saved=store.get('country');
   if(by(saved)){$('fromCountry').value=saved;loadCities(true)}else renderCosts();
@@ -268,31 +292,31 @@ let india=[];
 function renderIndia(){
   const s=$('inSpec').value,t=$('inType').value;
   const shown=india.filter(h=>(!s||h.specialties.includes(s))&&(!t||(TYPE[h.type]||h.type)==t));
-  $('inCount').textContent=shown.length+(shown.length==1?' hospital':' hospitals');
-  $('inGrid').innerHTML=shown.map(h=>`<div class="card"><h3>${esc(h.name)}</h3><small>${esc(h.city)}${h.state?', '+esc(h.state):''} · ${esc(TYPE[h.type]||h.type)}</small>${h.status?`<div class="warn">${esc(h.status)}. Check whether it is accepting patients.</div>`:''}<small style="margin-top:8px">${h.specialties.map(esc).join(' · ')}</small>${/^https:\/\//.test(h.url||'')?`<p style="margin-top:8px"><a target="_blank" rel="noopener" href="${esc(h.url)}">Hospital website ↗</a></p>`:''}</div>`).join('');
+  $('inCount').textContent=L=='en'?shown.length+(shown.length==1?' hospital':' hospitals'):T('hospitals: {}').replace('{}',shown.length);
+  $('inGrid').innerHTML=shown.map(h=>`<div class="card"><h3>${esc(h.name)}</h3><small>${esc(h.city)}${h.state?', '+esc(h.state):''} · ${esc(T(TYPE[h.type]||h.type))}</small>${h.status?`<div class="warn">${esc(T(h.status))}. ${T('Check whether it is accepting patients.')}</div>`:''}<small style="margin-top:8px">${h.specialties.map(x=>esc(T(x))).join(' · ')}</small>${/^https:\/\//.test(h.url||'')?`<p style="margin-top:8px"><a target="_blank" rel="noopener" href="${esc(h.url)}">${T('Hospital website ↗')}</a></p>`:''}</div>`).join('');
 }
-fetch('/hospitals-india.json').then(r=>r.json()).then(l=>{
+ready.then(()=>fetch('/hospitals-india.json')).then(r=>r.json()).then(l=>{
   india=l;
   $('inSpec').innerHTML=opts('All treatments',[...new Set(l.flatMap(h=>h.specialties))].sort());
   $('inType').innerHTML=opts('All types',[...new Set(l.map(h=>TYPE[h.type]||h.type))]);
   renderIndia();
-}).catch(()=>{$('inCount').textContent='The list could not load. Please refresh the page.'});
+}).catch(()=>{$('inCount').textContent=T('The list could not load. Please refresh the page.')});
 $('inSpec').onchange=$('inType').onchange=renderIndia;
 
 let abroad=[];
 function renderAbroad(changed){
   const c=$('abCountry').value, inC=abroad.filter(h=>!c||h.country==c);
-  if(changed)$('abCity').innerHTML=opts('All cities',[...new Set(inC.map(h=>h.city))]);
+  if(changed)$('abCity').innerHTML=opts('All cities',[...new Set(inC.map(h=>h.city))],x=>x);
   const shown=inC.filter(h=>!$('abCity').value||h.city==$('abCity').value);
-  $('abCount').textContent=shown.length+(shown.length==1?' hospital':' hospitals');
-  $('abGrid').innerHTML=shown.map(h=>`<div class="card"><h3>${esc(h.name)}</h3><small>${esc(h.city)}, ${esc(h.country)} · ${esc(h.type)}</small><div style="margin-top:8px">Postal / PIN code: <strong>${h.postal?esc(h.postal):'not found'}</strong><br>Phone: <a href="tel:${esc(h.phone.replace(/[^+\d]/g,''))}">${esc(h.phone)}</a><br>Email: ${h.email?`<a href="mailto:${esc(h.email)}">${esc(h.email)}</a>`:'not found'}<br>Price: ${h.price?esc(h.price):'awaiting hospital quote'}</div>${h.verified?'':'<div class="warn">From a directory or older list. Confirm before use.</div>'}</div>`).join('');
+  $('abCount').textContent=L=='en'?shown.length+(shown.length==1?' hospital':' hospitals'):T('hospitals: {}').replace('{}',shown.length);
+  $('abGrid').innerHTML=shown.map(h=>`<div class="card"><h3>${esc(h.name)}</h3><small>${esc(h.city)}, ${esc(CNn(h.country))} · ${esc(T(h.type))}</small><div style="margin-top:8px">${T('Postal / PIN code:')} <strong>${h.postal?esc(h.postal):T('not found')}</strong><br>${T('Phone:')} <a href="tel:${esc(h.phone.replace(/[^+\d]/g,''))}">${esc(h.phone)}</a><br>${T('Email:')} ${h.email?`<a href="mailto:${esc(h.email)}">${esc(h.email)}</a>`:T('not found')}<br>${T('Price:')} ${h.price?esc(h.price):T('awaiting hospital quote')}</div>${h.verified?'':`<div class="warn">${T('From a directory or older list. Confirm before use.')}</div>`}</div>`).join('');
 }
-fetch('/hospitals-abroad.json').then(r=>r.json()).then(l=>{
-  abroad=l;$('abCountry').innerHTML=opts('All countries',[...new Set(l.map(h=>h.country))]);
+Promise.all([ready,fetch('/countries.json').then(r=>r.json()).then(l=>{countries=l}).catch(()=>{})]).then(()=>fetch('/hospitals-abroad.json')).then(r=>r.json()).then(l=>{
+  abroad=l;$('abCountry').innerHTML=opts('All countries',[...new Set(l.map(h=>h.country))],CNn);
   const c=countries.find(x=>x.iso==store.get('country'));
   if(c&&l.some(h=>h.country==c.name))$('abCountry').value=c.name;
   renderAbroad(true);
-}).catch(()=>{$('abCount').textContent='The list could not load. Please refresh the page.'});
+}).catch(()=>{$('abCount').textContent=T('The list could not load. Please refresh the page.')});
 $('abCountry').onchange=()=>renderAbroad(true);
 $('abCity').onchange=()=>renderAbroad(false);
 function tab(ab){$('inView').hidden=ab;$('abView').hidden=!ab;$('tabIn').classList.toggle('on',!ab);$('tabAb').classList.toggle('on',ab)}
