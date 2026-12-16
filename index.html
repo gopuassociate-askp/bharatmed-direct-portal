@@ -51,6 +51,11 @@ footer{border-top:1px solid var(--line);background:var(--soft);padding:22px 0 30
 footer p+p{margin-top:8px}
 .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin-top:16px}
 .videos iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
+.card p{margin-top:6px;color:var(--mut)}
+.card.link{text-decoration:none;color:inherit;background:var(--soft)}
+.flinks{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:16px}
+.flinks a{padding:6px 0}
+.lead:empty{display:none}
 </style>
 </head>
 <body>
@@ -83,6 +88,8 @@ footer p+p{margin-top:8px}
   <h2>Countries our service is focused on</h2>
   <p class="lead">Patients who came to India for treatment in 2025. Source: <a target="_blank" rel="noopener" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257447&amp;reg=3&amp;lang=1">Government of India, Press Information Bureau</a></p>
   <div class="grid" id="priority"></div>
+  <h2 style="margin-top:34px">Before you travel</h2>
+  <div class="grid"><a class="card link" href="#fees"><h3>What we charge</h3></a><a class="card link" href="#visa"><h3>Medical visa</h3></a><a class="card link" href="#travel"><h3>Travel and stay</h3></a><a class="card link" href="#family"><h3>For your family</h3></a><a class="card link" href="#problems"><h3>If something goes wrong</h3></a><a class="card link" href="#faq"><h3>Common questions</h3></a></div>
   <div id="videosBox" hidden><h2 style="margin-top:34px">Videos</h2><div class="videos" id="videos"></div></div>
 </section>
 
@@ -143,9 +150,55 @@ footer p+p{margin-top:8px}
   </ul>
   <p class="note">If it is an emergency, do not wait to travel. Go to the nearest hospital.</p>
 </section>
+<section class="page" id="p-fees">
+  <h2>What we charge</h2>
+  <p class="lead">You should know how we earn before you trust us with your treatment.</p>
+  <div class="grid"><div class="card"><h3>You pay us nothing</h3><p>We do not take a registration fee, a file fee or an advance from patients.</p></div><div class="card"><h3>The hospital pays us</h3><p>If we arrange your treatment, the hospital pays us a facilitation fee of 10% of your treatment bill, and never more than 1,500 US dollars.</p></div><div class="card"><h3>We tell you the amount</h3><p>You will see our fee in writing before you agree to anything. Many agents earn 10% to 30% and do not tell the patient.</p></div><div class="card"><h3>Nothing on organ transplants</h3><p>We take no fee of any kind on an organ transplant, and we never help to find or pay a donor.</p></div><div class="card"><h3>It must not raise your price</h3><p>We will work only with hospitals that agree not to add our fee to your bill. You are always free to ask the hospital for its price directly, and compare.</p></div><div class="card"><h3>You can say no</h3><p>You can choose any hospital, change your mind, or continue without us.</p></div></div>
+</section>
+<section class="page" id="p-visa">
+  <h2>Medical visa for India</h2>
+  <p class="lead">The patient needs a medical visa. Family members who come to help need a medical attendant visa.</p>
+  <ol class="steps"><li><div><h3>Get a letter from the hospital</h3><p>Send your reports to an Indian hospital and ask for a visa invitation letter.</p></div></li><li><div><h3>Prepare your documents</h3><p>Passport valid for at least six months, a photograph, the hospital letter, and your medical reports from home.</p></div></li><li><div><h3>Apply</h3><p>Many nationalities can apply online for an e-Medical visa. Some must apply on paper or in person. The official site tells you which applies to your passport.</p></div></li><li><div><h3>Apply for your attendants</h3><p>On the e-Visa, up to two attendants can come with one patient.</p></div></li><li><div><h3>Wait for the visa before you pay for flights</h3><p>Processing times change, and an application can be refused.</p></div></li></ol><div class="grid"><div class="card"><h3>Official website</h3><p>This is where the Government of India takes applications. Beware of copies.</p><p><a target="_blank" rel="noopener" href="https://indianvisaonline.gov.in">indianvisaonline.gov.in</a></p></div><div class="card"><h3>If you are from Bangladesh</h3><p>Regular medical visa applications are handed in at an Indian Visa Application Centre. Check appointments there first.</p><p><a target="_blank" rel="noopener" href="https://www.ivacbd.com">ivacbd.com</a></p></div></div><p class="note">Visa rules differ by country and change without much notice. The official website or the Indian embassy has the final word.</p>
+</section>
+<section class="page" id="p-travel">
+  <h2>Travel and stay</h2>
+  <p class="lead">Plan these before you leave home.</p>
+  <div class="grid"><div class="card"><h3>Flights</h3><p>Ask your doctor if you are fit to fly, and whether you need oxygen or a wheelchair. Book tickets whose dates can be changed.</p></div><div class="card"><h3>Airport pickup</h3><p>Ask the hospital if it sends a car or an ambulance, and what it costs.</p></div><div class="card"><h3>Where to stay</h3><p>Stay close to the hospital. Ask about a lift, a kitchen and the price for a month. Recovery often takes longer than planned.</p></div><div class="card"><h3>Interpreter</h3><p>Ask the hospital for an interpreter in your language, and whether it is free. Never sign a consent form you do not understand.</p></div><div class="card"><h3>Food and prayer</h3><p>Halal food is widely available in large Indian cities. Ask the hospital about diet and a place to pray.</p></div><div class="card"><h3>Money</h3><p>Keep money for extra days, medicines and tests. Pay the hospital into its own official account, and take a receipt every time.</p></div></div>
+</section>
+<section class="page" id="p-family">
+  <h2>For the family member who comes along</h2>
+  <p class="lead">The person who travels with the patient has a hard job. This is what helps.</p>
+  <div class="grid"><div class="card"><h3>Before you go</h3><p>Get your own medical attendant visa, travel insurance and copies of every document.</p></div><div class="card"><h3>Your costs</h3><p>Budget separately for your flight, bed, food, local transport and phone. These are not part of the surgery price.</p></div><div class="card"><h3>At the hospital</h3><p>Ask whether you can sleep in the room, what the visiting hours are, and whom to call at night.</p></div><div class="card"><h3>Keep a notebook</h3><p>Write down the doctors' names, what they said, every medicine and every payment.</p></div></div>
+</section>
+<section class="page" id="p-problems">
+  <h2>If something goes wrong</h2>
+  <p class="lead">Most treatment goes as planned. Some does not, and it is better to know this before you travel.</p>
+  <div class="grid"><div class="card"><h3>A medical emergency in India</h3><p>Call 112 or go to the nearest emergency department.</p></div><div class="card"><h3>A complication</h3><p>Surgery can lead to a longer stay and a bigger bill. Before you agree, ask the hospital in writing who pays if there is a complication.</p></div><div class="card"><h3>You are charged more than quoted</h3><p>Ask for an itemised bill and compare it with the written estimate. Complain in writing to the hospital. Indian consumer commissions hear complaints about hospital services.</p></div><div class="card"><h3>Treatment is cancelled</h3><p>Ask for the hospital's refund policy in writing before you pay an advance.</p></div><div class="card"><h3>You want another opinion</h3><p>You have the right to take your reports to another doctor. Ask for copies of all of them.</p></div><div class="card"><h3>If a patient dies in India</h3><p>Tell the hospital and your country's embassy at once. They will explain the death certificate, police or hospital papers, and how to take your loved one home. Ask about insurance for this before you travel.</p></div></div>
+</section>
+<section class="page" id="p-about">
+  <h2>About us</h2>
+  <p class="lead">BharatMed Direct Foundation is a new service being built in India to help patients from other countries find treatment here.</p>
+  <div class="grid"><div class="card"><h3>What we do</h3><p>We put hospitals, approximate costs and the steps of the journey in one place, in the patient's language.</p></div><div class="card"><h3>What we are not</h3><p>We are not a hospital and we are not doctors. We do not diagnose, and we do not promise results.</p></div><div class="card"><h3>Where we are today</h3><p>We are collecting prices and contacts from hospitals. Our patient desk is not open yet.</p></div></div>
+</section>
+<section class="page" id="p-faq">
+  <h2>Common questions</h2>
+  <p class="lead"></p>
+  <div class="grid"><div class="card"><h3>Is this a hospital?</h3><p>No. We provide information, and later we will help arrange treatment at hospitals.</p></div><div class="card"><h3>Do I have to pay you?</h3><p>No. If we arrange your treatment, the hospital pays us, and we show you the amount first.</p></div><div class="card"><h3>Are the prices on this website final?</h3><p>No. They are approximate. Only a written estimate from the hospital, after it has seen your reports, means anything.</p></div><div class="card"><h3>Can you guarantee the operation will succeed?</h3><p>No, and nobody honest can.</p></div><div class="card"><h3>How long will I be in India?</h3><p>It depends on the treatment, from about a week to a few months. Ask the hospital before you apply for your visa.</p></div><div class="card"><h3>Can you find me a kidney donor?</h3><p>No. Buying or selling an organ is a crime in India. Please report anyone who offers this.</p></div><div class="card"><h3>How do I contact you?</h3><p>Our official email is being set up. Until it appears on this website, do not send money or documents to anyone using our name.</p></div></div>
+</section>
+<section class="page" id="p-privacy">
+  <h2>Privacy policy</h2>
+  <p class="lead">Last updated: 16 December 2026</p>
+  <div class="grid"><div class="card"><h3>What we collect</h3><p>This version of the website has no enquiry form and does not ask for your name, contact details, passport or medical records.</p></div><div class="card"><h3>What your browser stores</h3><p>Your chosen country, city and language, on your own device. You can clear them in your browser settings.</p></div><div class="card"><h3>Other services</h3><p>The website is hosted by Vercel, which processes technical data such as your IP address to deliver pages. Your browser requests exchange rates from open.er-api.com. Videos, when shown, load from YouTube.</p></div><div class="card"><h3>Before this changes</h3><p>If we begin accepting enquiries or medical records, we will update this policy and ask for your consent first, as required by India's Digital Personal Data Protection Act, 2023.</p></div></div>
+</section>
+<section class="page" id="p-terms">
+  <h2>Terms of use</h2>
+  <p class="lead">Last updated: 16 December 2026</p>
+  <div class="grid"><div class="card"><h3>Information only</h3><p>Content on this website is general information and is not medical or legal advice. No doctor-patient relationship is created.</p></div><div class="card"><h3>Prices and listings</h3><p>Prices are approximate. Hospital details come from public sources and may be wrong or out of date. A listing is not an endorsement or a partnership.</p></div><div class="card"><h3>Your decision</h3><p>The choice of hospital, doctor and treatment is yours. Hospitals and doctors are responsible for the care they give.</p></div><div class="card"><h3>Translations</h3><p>Translations are provided for convenience. If a translation differs from the English text, the English text applies.</p></div><div class="card"><h3>Law and courts</h3><p>These terms are governed by the laws of India, subject to the jurisdiction of the courts at Jabalpur, Madhya Pradesh.</p></div></div>
+</section>
 </main>
 
 <footer><div class="wrap">
+  <div class="flinks"><a href="#fees">What we charge</a><a href="#visa">Medical visa</a><a href="#travel">Travel and stay</a><a href="#family">For your family</a><a href="#problems">If something goes wrong</a><a href="#faq">Common questions</a><a href="#about">About us</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms of use</a></div>
   <p><strong>Medical disclaimer.</strong> This website gives general information. It is not medical advice, and BharatMed Direct is not a hospital. Decisions about treatment should be made with a qualified doctor.</p>
   <p><strong>Your privacy.</strong> This website does not currently ask for or collect your name, passport or medical records. The country and city you choose are remembered in your own browser. To show prices in your currency, your browser requests exchange rates from open.er-api.com.</p>
   <p>City names from the <a target="_blank" rel="noopener" href="https://github.com/dr5hn/countries-states-cities-database">Countries States Cities Database</a> (ODbL 1.0).</p>
