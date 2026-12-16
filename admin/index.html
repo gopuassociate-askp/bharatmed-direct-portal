@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow"><title>Admin — BharatMed Direct</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f1f1fb;color:#1e1b4b;line-height:1.55}
+header{background:#312e81;color:#fff}
+.bar{max-width:960px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar b{font-size:17px}
+button{min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid #a5b4fc;background:transparent;color:#fff;font-size:15px;font-weight:600}
+main{max-width:960px;margin:0 auto;padding:26px 18px 48px}
+h1{font-size:26px;line-height:1.25}
+.lead{color:#57537e;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:14px;margin-top:22px}
+.card{background:#fff;border:1px solid #e0e0f2;border-top:4px solid #4f46e5;border-radius:14px;padding:18px;color:inherit;text-decoration:none;display:block}
+.card p{color:#57537e;font-size:15px;margin-top:6px}
+.go{display:inline-block;margin-top:12px;color:#4338ca;font-weight:650}
+.soon{border-top-color:#a5a3c2;background:#fafaff}
+.tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;background:#ececfa;color:#4b4880;border-radius:999px;padding:4px 10px}
+[lang=hi] .en,[lang=en] .hi{display:none}
+</style></head><body>
+<header><div class="bar"><b>BharatMed Admin</b><button id="t"><span class="hi">English</span><span class="en">हिन्दी</span></button></div></header>
+<main>
+<h1><span class="hi">एडमिन पैनल</span><span class="en">Admin panel</span></h1>
+<p class="lead"><span class="hi">दोनों वेबसाइट एक जगह से देखें। अभी यहाँ कोई निजी जानकारी नहीं है।</span><span class="en">See both sides of the website from one place. There is no private information here yet.</span></p>
+<div class="grid">
+<a class="card" href="/india?view=india"><h3><span class="hi">भारत की वेबसाइट</span><span class="en">Indian website</span></h3><p><span class="hi">स्वास्थ्य मैप: अस्पताल, डॉक्टर, मुफ़्त इलाज, खर्च</span><span class="en">Swasthya Map: hospitals, doctors, free treatment, costs</span></p><span class="go"><span class="hi">खोलें →</span><span class="en">Open →</span></span></a>
+<a class="card" href="/?view=world"><h3><span class="hi">विदेशी मरीज़ों की वेबसाइट</span><span class="en">International website</span></h3><p><span class="hi">BharatMed: इलाज का खर्च, वीज़ा, यात्रा, हमारी फ़ीस</span><span class="en">BharatMed: treatment costs, visa, travel, our fee</span></p><span class="go"><span class="hi">खोलें →</span><span class="en">Open →</span></span></a>
+<div class="card soon"><h3><span class="hi">मरीज़ों के संदेश</span><span class="en">Patient messages</span></h3><p><span class="hi">ऑफ़िशियल ईमेल, पासवर्ड और डेटाबेस बनने के बाद चालू होगा।</span><span class="en">Opens once we have the official email, a password and a database.</span></p><span class="tag"><span class="hi">जल्द</span><span class="en">Coming</span></span></div>
+<div class="card soon"><h3><span class="hi">अस्पताल और उनके रेट</span><span class="en">Hospitals and their rates</span></h3><p><span class="hi">यहाँ से अस्पताल जोड़ना और रेट बदलना।</span><span class="en">Add hospitals and change prices from here.</span></p><span class="tag"><span class="hi">जल्द</span><span class="en">Coming</span></span></div>
+</div>
+</main>
+<script>
+const r=document.documentElement;
+try{r.lang=localStorage.getItem('adminLang')=='en'?'en':'hi'}catch(e){}
+document.getElementById('t').onclick=()=>{r.lang=r.lang=='hi'?'en':'hi';try{localStorage.setItem('adminLang',r.lang)}catch(e){}};
+</script></body></html>

@@ -6,12 +6,12 @@
 <title>BharatMed Direct Foundation — Medical treatment in India for international patients</title>
 <meta name="description" content="Compare hospitals and approximate treatment costs, and understand how to travel to India for medical care.">
 <style>
-:root{--ink:#10233f;--mut:#5b6b82;--line:#e3e8ef;--brand:#0f4c5c;--accent:#e07a2f;--soft:#f3f7f8}
+:root{--ink:#1d2b26;--mut:#5c6760;--line:#e8dfcc;--brand:#0f4c3f;--accent:#e3b04b;--soft:#f8f3e7}
 *{box-sizing:border-box;margin:0}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
 a{color:var(--brand)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;border-top:4px solid var(--accent);background:#fff;border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:750;color:var(--ink);text-decoration:none}
 .logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--brand);color:#fff;font-size:14px}
@@ -30,7 +30,7 @@ h3{font-size:17px;line-height:1.35}
 .box{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:20px}
 label{display:block;font-size:14px;font-weight:600;margin-top:12px}
 select{width:100%;margin-top:6px;padding:12px;border:1px solid #c7d0dc;border-radius:10px;background:#fff;font-size:16px;color:var(--ink)}
-.btn{display:block;text-align:center;margin-top:16px;padding:13px;border-radius:11px;background:var(--accent);color:#fff;font-weight:650;text-decoration:none}
+.btn{display:block;text-align:center;margin-top:16px;padding:13px;border-radius:11px;background:var(--accent);color:#2b2100;font-weight:650;text-decoration:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px;margin-top:18px}
 .card{border:1px solid var(--line);border-radius:14px;padding:16px;font-size:15px;overflow-wrap:anywhere}
 .card small{display:block;color:var(--mut);font-size:13px}
@@ -63,9 +63,12 @@ footer p+p{margin-top:8px}
 .tnote{background:#fff7e8;color:#6d4a00;font-size:13px;text-align:center;padding:7px 14px}
 [dir=rtl] .list{padding-left:0;padding-right:20px}
 a[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
+.switch{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;background:#9a3412;color:#fff;font-size:14px;font-weight:600;text-align:center;text-decoration:none}
+[dir=rtl] .switch .arrow{transform:scaleX(-1)}
 </style>
 </head>
 <body>
+<a class="switch" href="/india?view=india"><span aria-hidden="true">🇮🇳</span><span>I live in India. Open the Indian site</span><span class="arrow" aria-hidden="true">→</span></a>
 <header><div class="wrap bar">
   <a class="logo" href="#home"><b>BM</b><span style="line-height:1.15">BharatMed Direct Foundation</span></a>
   <select id="lang" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="ru">Русский</option><option value="uz">O‘zbekcha</option></select>
@@ -196,7 +199,7 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
 <section class="page" id="p-privacy">
   <h2>Privacy policy</h2>
   <p class="lead">Last updated: 16 December 2026</p>
-  <div class="grid"><div class="card"><h3>What we collect</h3><p>This version of the website has no enquiry form and does not ask for your name, contact details, passport or medical records.</p></div><div class="card"><h3>What your browser stores</h3><p>Your chosen country, city and language, on your own device. You can clear them in your browser settings.</p></div><div class="card"><h3>Other services</h3><p>The website is hosted by Vercel, which processes technical data such as your IP address to deliver pages. Your browser requests exchange rates from open.er-api.com. Videos, when shown, load from YouTube. We use the country your connection comes from to show either the website for patients in India or the one for international patients. A preview link used by our team sets a cookie named bm_view.</p></div><div class="card"><h3>Before this changes</h3><p>If we begin accepting enquiries or medical records, we will update this policy and ask for your consent first, as required by India's Digital Personal Data Protection Act, 2023.</p></div></div>
+  <div class="grid"><div class="card"><h3>What we collect</h3><p>This version of the website has no enquiry form and does not ask for your name, contact details, passport or medical records.</p></div><div class="card"><h3>What your browser stores</h3><p>Your chosen country, city and language, on your own device. You can clear them in your browser settings.</p></div><div class="card"><h3>Other services</h3><p>The website is hosted by Vercel, which processes technical data such as your IP address to deliver pages. Your browser requests exchange rates from open.er-api.com. Videos, when shown, load from YouTube. We use the country your connection comes from to show either the website for patients in India or the one for international patients. If you use the button to switch between them, a cookie named bm_view remembers your choice for 30 days.</p></div><div class="card"><h3>Before this changes</h3><p>If we begin accepting enquiries or medical records, we will update this policy and ask for your consent first, as required by India's Digital Personal Data Protection Act, 2023.</p></div></div>
 </section>
 <section class="page" id="p-terms">
   <h2>Terms of use</h2>

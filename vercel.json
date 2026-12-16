@@ -21,18 +21,32 @@
       ]
     },
     {
-      "source": "/(.*)",
+      "source": "/",
       "has": [
         {
           "type": "query",
-          "key": "view",
-          "value": "all"
+          "key": "view"
         }
       ],
       "headers": [
         {
           "key": "Set-Cookie",
-          "value": "bm_view=all; Path=/; Max-Age=2592000; Secure; SameSite=Lax"
+          "value": "bm_view=out; Path=/; Max-Age=2592000; Secure; SameSite=Lax"
+        }
+      ]
+    },
+    {
+      "source": "/india",
+      "has": [
+        {
+          "type": "query",
+          "key": "view"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Set-Cookie",
+          "value": "bm_view=in; Path=/; Max-Age=2592000; Secure; SameSite=Lax"
         }
       ]
     }
@@ -55,6 +69,24 @@
         {
           "type": "cookie",
           "key": "bm_view"
+        }
+      ],
+      "destination": "/india",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "bm_view",
+          "value": "in"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "view"
         }
       ],
       "destination": "/india",
@@ -86,6 +118,24 @@
         {
           "type": "cookie",
           "key": "bm_view"
+        }
+      ],
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/india",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "bm_view",
+          "value": "out"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "view"
         }
       ],
       "destination": "/",

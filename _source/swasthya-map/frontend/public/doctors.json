@@ -1,0 +1,1209 @@
+{
+ "checked": "16 December 2026",
+ "hospitals": [
+  {
+   "ids": [
+    "aHOSP23P25272773"
+   ],
+   "name": "Apollo JBP Hospital, Jabalpur",
+   "city": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "phone": "+91 8031320388",
+   "book": "https://www.apollojbphospitals.com/patientcare/appointment",
+   "source": "https://www.apollojbphospitals.com/doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. K. Siva Sree",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Shreyas Reddy",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ankush Singh Kotwal",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Arun Iyer",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Rajesh Laxman Rao Sherke",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Ganesh Gorthi",
+     "dept": "Gastro Surgery, Minimal Access Surgery"
+    },
+    {
+     "name": "Dr. P. Karunakar Reddy",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Brigadier Kadloor Satyanand, SM",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Manisha Uddey",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. (Surg. Capt.) Jagan Nayakulu Hanumanthu",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Adam Teja",
+     "dept": "Orthopaedics & Spine, Robotic Joint Replacement"
+    },
+    {
+     "name": "Dr. Abhishek Jain",
+     "dept": "Emergency Medicine & Trauma Care"
+    },
+    {
+     "name": "Dr. Akanksha Choudhary",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Ambarish Joshi",
+     "dept": "Pulmonary Medicine (chest) & Critical Care"
+    },
+    {
+     "name": "Dr. Amit Vijay Ghatge",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Arunkumar Karthikayan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ashwini Samay Chavan",
+     "dept": "Dentistry, Root Canal"
+    },
+    {
+     "name": "Dr. Balaji K.",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Biswa Prakash Patri",
+     "dept": "Haematology (blood) & Haemato-Oncology, Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Deepa Ghodeshwar",
+     "dept": "Reproductive Medicine: IVF & Infertility"
+    },
+    {
+     "name": "Dr. Devashish Chhuttani",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Gaurav Kumar Malvi",
+     "dept": "Urology, Andrology, Uro-Oncology"
+    },
+    {
+     "name": "Dr. Gunjan Ghodeshwar",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Jayaram K",
+     "dept": "Gastroenterology & Hepatology (liver)"
+    },
+    {
+     "name": "Dr. Jitendra Singh Rathour",
+     "dept": "Neonatology (newborns)"
+    },
+    {
+     "name": "Dr. Milind H. Gaidhane",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Monika Tripathi",
+     "dept": "Obstetrics & Gynaecology, High-Risk Pregnancy"
+    },
+    {
+     "name": "Dr. Mrunali U. Nikhare",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Nagaraj Kandagal",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. P. Ravi Teja",
+     "dept": "General, Laparoscopic & Laser Surgery"
+    },
+    {
+     "name": "Dr. Partha Pratim Jana",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Payal Sharma",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Prabhat Kumar",
+     "dept": "Colorectal Surgery, Robotic & Laparoscopic"
+    },
+    {
+     "name": "Dr. Pranal Sahare",
+     "dept": "Urology, Robotic Uro Surgery, Uro-Oncology"
+    },
+    {
+     "name": "Dr. Qayoom Yousuf",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Rajavigneshwari N",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Rashi Gupta",
+     "dept": "Neonatology (newborns)"
+    },
+    {
+     "name": "Dr. Saad Shaikh",
+     "dept": "General, Laparoscopic, HPB & Robotic Surgery"
+    },
+    {
+     "name": "Dr. Samay Premsing Chavan",
+     "dept": "Dentistry, Root Canal"
+    },
+    {
+     "name": "Dr. Shirisha Kumari Jinka",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Shivangini Gupta",
+     "dept": "Paediatric Nephrology (children's kidney)"
+    },
+    {
+     "name": "Dr. Shobhit Kumar Tripathi",
+     "dept": "Paediatric Emergency (children)"
+    },
+    {
+     "name": "Dr. Sumit Sanjaykant Trivedi",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Surabhi Kaushik",
+     "dept": "Radiodiagnosis & Imaging"
+    },
+    {
+     "name": "Dr. Suresh Babu Vallepu",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Swagata Sarkar",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Vaidehee Milind Naik",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Vijayendra Reddy Chinta",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Virendra Bhad",
+     "dept": "Gastroenterology, Hepatology & Endoscopy"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23P123076"
+   ],
+   "name": "Shalby Hospital, Jabalpur",
+   "city": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "phone": "+91 9575801200",
+   "book": "https://www.shalby.org/book-an-appointment/",
+   "source": "https://www.shalby.org/hospitals/jabalpur-shalby/meet-our-experts/",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Ashish Tiwari",
+     "dept": "Interventional Cardiology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Ashish%20Tiwari&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Nitin Das",
+     "dept": "Cardiothoracic & Vascular Surgery",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Nitin%20Das&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Manish Tiwari",
+     "dept": "Gastroenterology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Manish%20Tiwari&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Snehal Sherekar",
+     "dept": "Neurosurgery",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Snehal%20Sherekar&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Charu Pathak",
+     "dept": "Obstetrics & Gynaecology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Charu%20Pathak&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Neeraj Baderia",
+     "dept": "General Medicine",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Neeraj%20Baderia&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Deepesh Agrawal",
+     "dept": "Plastic Surgery",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Deepesh%20Agrawal&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Sameer Singhai",
+     "dept": "General Surgery",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Sameer%20Singhai&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Vikas Sawla",
+     "dept": "Knee & Hip Replacement Surgery",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Vikas%20Sawla&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Malti Bhagat",
+     "dept": "Medical Oncology (cancer)",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Malti%20Bhagat&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Kushal Surana",
+     "dept": "Joint Replacement Surgery & Trauma",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Kushal%20Surana&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Ravi Shankar Sharma",
+     "dept": "Cardiology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Ravi%20Shankar%20Sharma&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Aman Agrahari Gupta",
+     "dept": "Orthopaedics, Joint Replacement, Arthroscopy & Trauma",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Aman%20Agrahari%20Gupta&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Bipin Agrawal",
+     "dept": "Critical Care Medicine",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Bipin%20Agrawal&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Surbhi Kapoor",
+     "dept": "Dental Surgery",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Surbhi%20Kapoor&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Anup Kumar Jain",
+     "dept": "Urology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Anup%20Kumar%20Jain&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Avani Agrawal",
+     "dept": "Obstetrics & Gynaecology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Avani%20Agrawal&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Seema G. Bisane",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Anshu Hotani",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Vijay Pratap Singh",
+     "dept": "Paediatrics (children)",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Vijay%20Pratap%20Singh&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Deepak Hingwe",
+     "dept": "Critical Care Medicine",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Deepak%20Hingwe&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Rahul Sahu",
+     "dept": "Anaesthesiology & Critical Care",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Rahul%20Sahu&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Sanjay Nema",
+     "dept": "General Medicine",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Sanjay%20Nema&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Diksha Asati",
+     "dept": "Paediatrics (children)",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Diksha%20Asati&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Rohit Pathania",
+     "dept": "Pulmonology (chest)",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Rohit%20Pathania&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Deepanshu Sahu",
+     "dept": "General, Laparoscopic & Laser Surgery",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Deepanshu%20Sahu&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Vishwanath Pratap Singh",
+     "dept": "Orthopaedic Surgery",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Vishwanath%20Pratap%20Singh&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Atul Dubey",
+     "dept": "Interventional Cardiology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Atul%20Dubey&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Prashant Jain",
+     "dept": "Surgical Oncology (cancer)",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Prashant%20Jain&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Ravi Kumar Saman",
+     "dept": "Radiology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Ravi%20Kumar%20Saman&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Anu Handa Dua",
+     "dept": "Obstetrics & Gynaecology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Anu%20Handa%20Dua&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Prabhat Sharma",
+     "dept": "Laboratory Services (Group Head)",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Prabhat%20Sharma&hos=%20Shalby%20Hospital%20Jabalpur"
+    },
+    {
+     "name": "Dr. Anurag Sahu",
+     "dept": "Urology",
+     "book": "https://www.shalby.org/book-an-appointment/?dr=Dr.%20Anurag%20Sahu&hos=%20Shalby%20Hospital%20Jabalpur"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15317"
+   ],
+   "name": "Jabalpur Hospital & Research Centre",
+   "city": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "phone": "0761-4026000",
+   "book": "",
+   "source": "https://jabalpurhospital.com/8DoctorList.html",
+   "note": "The hospital's list shows no date and may not be fully up to date.",
+   "doctors": [
+    {
+     "name": "Dr. Col. S.C. Diwan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pratibha Jain",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bharat Srivastava",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. D.S. Baharani",
+     "dept": "Cardiology; Medicine"
+    },
+    {
+     "name": "Dr. Umesh Agrawal",
+     "dept": "Cardiology; Critical Care (CCU)"
+    },
+    {
+     "name": "Dr. Nitin Das",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Rajen Rai",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Rajeev Dugal",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Reepmala",
+     "dept": "Critical Care (surgical ICU)"
+    },
+    {
+     "name": "Dr. Shekhar Shivhare",
+     "dept": "Critical Care (surgical ICU)"
+    },
+    {
+     "name": "Dr. Hemant Singh",
+     "dept": "Paediatrics & Neonatology (children, newborns)"
+    },
+    {
+     "name": "Dr. Samar Singh",
+     "dept": "Paediatrics & Neonatology (children, newborns)"
+    },
+    {
+     "name": "Dr. Neetu Yadav",
+     "dept": "Paediatrics & Neonatology (children, newborns)"
+    },
+    {
+     "name": "Dr. Nivedita Seehra",
+     "dept": "Paediatrics & Neonatology (children, newborns)"
+    },
+    {
+     "name": "Dr. Suneet Dubey",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Sandeep Jain",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Akhil Srivastava",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Anirudh Shukla",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Vikram Singh Chauhan",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Mukesh Khatri",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Digant Pathak",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Abhineet Jain",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kailash Mishra",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Rajesh Dhirawani",
+     "dept": "Maxillofacial, Oral & Dental Surgery"
+    },
+    {
+     "name": "Dr. Col. V.S. Kohli",
+     "dept": "Maxillofacial, Oral & Dental Surgery"
+    },
+    {
+     "name": "Dr. Parimal Swamy",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. G.S. Sandhu",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Saurabh Grover",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Anil Jain",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Rajeev Nayak",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Alok Agarwal",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Yatin Kher",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Janmeyjay Jamdar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Pragya Dhirawani",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sangeeta Srivastava",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Richa Baharani",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Archana Srivastava",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Priya Duggal",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Richa Dhirawani",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Preeti Jain",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ashish Gupta",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sunit Lokwani",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Abhay Srivastava",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ajay Seth",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jatin Dhirawani",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vipul Kalley",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Neha Ramsinghani Hotani",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Anoop Jain",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Laxmi Lokwani",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Namrata Seth",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Anisha Pal",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Gaurav Kocchar",
+     "dept": "Physiotherapy"
+    },
+    {
+     "name": "Dr. Manish Tiwari",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Narendra Khare",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shailja Bajpayee",
+     "dept": "Diet clinic"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15287"
+   ],
+   "name": "Marble City Hospital & Research Centre",
+   "city": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "phone": "0761-2450530",
+   "book": "",
+   "source": "https://marblecityhospital.co/find-a-doctor/",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Sanjay Nagraj",
+     "dept": "Orthopaedic Surgery",
+     "qual": "MS (Ortho)"
+    },
+    {
+     "name": "Dr. Bhagyashri Nagraj",
+     "dept": "Anaesthesia",
+     "qual": "MD (Anaesthesia)"
+    },
+    {
+     "name": "Dr. Deepak Shukla",
+     "dept": "Respiratory, TB & Chest",
+     "qual": "MBBS (as listed); Interventional Pulmonology course"
+    },
+    {
+     "name": "Dr. Dipanshu Sahu",
+     "dept": "General Surgery",
+     "qual": "MBBS, MS (General Surgery)"
+    },
+    {
+     "name": "Dr. Pratiksha Piplewar",
+     "dept": "Nephrology (kidney)",
+     "qual": "MBBS, MD (Medicine), DM Nephrology"
+    },
+    {
+     "name": "Dr. Sameer Harshey",
+     "dept": "ENT, Head & Neck Cancer",
+     "qual": "MBBS, MS (ENT)"
+    },
+    {
+     "name": "Dr. Nidhi Jain",
+     "dept": "Dietetics",
+     "qual": "MSc, PhD (Food & Nutrition)"
+    },
+    {
+     "name": "Dr. K.C. Chopra",
+     "dept": "Radiology",
+     "qual": "MBBS, DMRE"
+    },
+    {
+     "name": "Dr. Rajesh Kumar Kewat",
+     "dept": "General Medicine & Critical Care",
+     "qual": "MBBS, MD (General Medicine)"
+    },
+    {
+     "name": "Dr. Animesh Gupta",
+     "dept": "Cardiology",
+     "qual": "MBBS, MD (Medicine), DM Cardiology"
+    },
+    {
+     "name": "Dr. Amita Saxena",
+     "dept": "Cosmetology",
+     "qual": "MBBS, DGO, Diploma in Cosmetology"
+    },
+    {
+     "name": "Dr. Ashish Gulati",
+     "dept": "Dental",
+     "qual": "BDS, MDS"
+    },
+    {
+     "name": "Dr. Ashok Khanna",
+     "dept": "Medicine & Critical Care",
+     "qual": "MBBS, MD (Medicine)"
+    },
+    {
+     "name": "Dr. Arjit Kumar Saraf",
+     "dept": "Pathology",
+     "qual": "MBBS, MD (Pathology)"
+    },
+    {
+     "name": "Dr. Seema G. Bisane",
+     "dept": "Microbiology",
+     "qual": "MBBS, MD (Microbiology)"
+    },
+    {
+     "name": "Dr. G. Shrinivas Naidu",
+     "dept": "Paediatrics (children)",
+     "qual": "MBBS, DCH"
+    },
+    {
+     "name": "Dr. A.K. Verma",
+     "dept": "Radiology",
+     "qual": "MBBS, DMRD"
+    },
+    {
+     "name": "Dr. Atul Kumar Patel",
+     "dept": "General Surgery",
+     "qual": "MBBS, MS (General Surgery), FMAS, DMAS, FIAGES"
+    },
+    {
+     "name": "Dr. Akash Seth",
+     "dept": "Physiotherapy & Rehabilitation",
+     "qual": "BPT, MPT (Orthopedics)"
+    },
+    {
+     "name": "Dr. Rajesh Nandwani",
+     "dept": "Medicine & Critical Care",
+     "qual": "MBBS, MD (Medicine)"
+    },
+    {
+     "name": "Dr. Ambuj Kumar Soni",
+     "dept": "Medicine & Critical Care",
+     "qual": "MBBS, MD (Medicine)"
+    },
+    {
+     "name": "Dr. Sneha Khare",
+     "dept": "Ophthalmology (eye)",
+     "qual": "MBBS, MS (Ophthalmology)"
+    },
+    {
+     "name": "Dr. Zakir Hussain",
+     "dept": "Neurology",
+     "qual": "MBBS, MD (Medicine), DM Neurology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23P01404"
+   ],
+   "name": "Baderia Metroprime Multi Speciality Hospital",
+   "city": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "phone": "+91 9575300110",
+   "book": "https://www.baderiametroprime.com/appointment",
+   "source": "https://www.baderiametroprime.com/doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Mahesh Kumar Sharma",
+     "dept": "Gastroenterology",
+     "qual": "MBBS, MD (Internal Medicine), DM (Gastroenterology)"
+    },
+    {
+     "name": "Dr. Razia Siddiqui",
+     "dept": "Obstetrics & Gynaecology",
+     "qual": "MBBS, MD (Obstetrics and Gynecology)"
+    },
+    {
+     "name": "Dr. Shailendra Rajpoot",
+     "dept": "General Medicine",
+     "qual": "MD Medicine"
+    },
+    {
+     "name": "Dr. Sheetal Rajpoot",
+     "dept": "Department not stated on website",
+     "qual": "MS"
+    },
+    {
+     "name": "Dr. Manoj Jain",
+     "dept": "Department not stated on website",
+     "qual": "MD"
+    },
+    {
+     "name": "Dr. Ajay Seth",
+     "dept": "Department not stated on website",
+     "qual": "MS, MCh (as listed)"
+    },
+    {
+     "name": "Dr. Arvind Kumar Jain",
+     "dept": "Pulmonology (chest)",
+     "qual": "MD, DNB, IDCCM"
+    },
+    {
+     "name": "Dr. Jeetendar Paryani",
+     "dept": "Department not stated on website",
+     "qual": "MS, MCh"
+    },
+    {
+     "name": "Dr. Harsh Saxena",
+     "dept": "Neurosurgery",
+     "qual": "DNB (Neuro Surgery), MNAMS"
+    },
+    {
+     "name": "Dr. Sunil Gulati",
+     "dept": "General Medicine",
+     "qual": "MD (Medicine), FIACM"
+    },
+    {
+     "name": "Dr. Ankita Agrawal",
+     "dept": "Obstetrics & Gynaecology, Infertility, Laparoscopy",
+     "qual": "MBBS, DGO, FIRM"
+    },
+    {
+     "name": "Dr. Tarun Nagpal",
+     "dept": "Neurology",
+     "qual": "DM"
+    },
+    {
+     "name": "Dr. Rajesh K Patel",
+     "dept": "Urology",
+     "qual": "MS (General Surgery), DNB (Urology)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "d28"
+   ],
+   "name": "ASG Eye Hospital, Jabalpur",
+   "city": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "phone": "9251641186",
+   "book": "",
+   "source": "https://www.asgeyehospital.com/hospital/city/jabalpur/",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Asha Thakur",
+     "dept": "Ophthalmology (eye): Phaco & Glaucoma Surgery",
+     "qual": "MBBS, DOMS, FICO"
+    },
+    {
+     "name": "Dr. Aditya Suresh Dutt Sharma",
+     "dept": "Ophthalmology (eye): Oculoplasty & Cataract Surgery",
+     "qual": "MBBS, DNB"
+    },
+    {
+     "name": "Dr. Prerna Agrawal",
+     "dept": "Ophthalmology (eye): Phaco & Glaucoma Surgery",
+     "qual": "MBBS, DOMS, DNB, FICO, FAICO (Glaucoma)"
+    },
+    {
+     "name": "Dr. Ovaish",
+     "dept": "Ophthalmology (eye): Cataract, Refractive, Medical Retina",
+     "qual": "MBBS, MS, FPS, FMR"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23P01576",
+    "j2985"
+   ],
+   "name": "Infinity Heart Institute, Jabalpur",
+   "city": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "phone": "+91 70241 32323",
+   "book": "",
+   "source": "https://infinityhearthospital.com/about-us/",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Ankit Agrawal",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Reema Agrawal",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Hazari Lal Agrawal",
+     "dept": "Radiology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "n6"
+   ],
+   "name": "CARE Hospital, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "+91 40 6165 6565",
+   "book": "https://www.carehospitals.com/doctor-list/nagpur/care-super-specialty-hospital-nagpur",
+   "source": "https://www.carehospitals.com/doctor-list/nagpur/care-super-specialty-hospital-nagpur",
+   "note": "Phone is the hospital group's central number.",
+   "doctors": [
+    {
+     "name": "Dr. Akash Mahalle",
+     "dept": "Radiology",
+     "qual": "MBBS, MD (Radiology)"
+    },
+    {
+     "name": "Dr. Akshaya Patil",
+     "dept": "Lab Medicine (Pathology)",
+     "qual": "MBBS, DNB (Pathology)"
+    },
+    {
+     "name": "Dr. Alka Bhargava",
+     "dept": "Gynaecology (Woman & Child)",
+     "qual": "MBBS, MS"
+    },
+    {
+     "name": "Dr. Ankur Sanghvi",
+     "dept": "Neurosurgery",
+     "qual": "MBBS, MS, MCh (Neuro)"
+    },
+    {
+     "name": "Dr. Ashish N Badkhal",
+     "dept": "Cardio Vascular Thoracic (heart) Surgery",
+     "qual": "MBBS, MS, MCh"
+    },
+    {
+     "name": "Dr. Diti V Gandhasiri",
+     "dept": "Pulmonology (chest)",
+     "qual": "MBBS, MD, DNB"
+    },
+    {
+     "name": "Dr. Gurman Singh Bhasin",
+     "dept": "Dermatology (skin)",
+     "qual": "MBBS, MD"
+    },
+    {
+     "name": "Dr. Kamal P. Bhutada",
+     "dept": "Critical Care",
+     "qual": "MD, DNB, IDCCM, EDIC"
+    },
+    {
+     "name": "Dr. Mandar G Waghralkar",
+     "dept": "Neurology & Neuro Intervention",
+     "qual": "MBBS, MD, DM (Neurology)"
+    },
+    {
+     "name": "Dr. Neeta Kochar",
+     "dept": "General Medicine",
+     "qual": "MBBS, MD (Medicine)"
+    },
+    {
+     "name": "Dr. Neha V Bhargava",
+     "dept": "Gynaecological Oncology (cancer)",
+     "qual": "MS, DNB, Fellow (Gynae Oncology)"
+    },
+    {
+     "name": "Dr. Nitin Chopde",
+     "dept": "Anaesthesiology",
+     "qual": "MBBS, MD"
+    },
+    {
+     "name": "Dr. Parag Rameshrao Aradhey",
+     "dept": "Neurology",
+     "qual": "MBBS, DNB (Medicine), DNB (Neurology)"
+    },
+    {
+     "name": "Dr. Priyesh Dhoke",
+     "dept": "Spine Surgery, Orthopaedics",
+     "qual": "MBBS, MS (Orthopedics)"
+    },
+    {
+     "name": "Dr. Rita Bhargava",
+     "dept": "Dietetics & Nutrition",
+     "qual": "M.Sc, PhD (Nutrition)"
+    },
+    {
+     "name": "Dr. Rohan Kamalakar Umalkar",
+     "dept": "General Surgery",
+     "qual": "MBBS, MS"
+    },
+    {
+     "name": "Dr. Romil Rathi",
+     "dept": "Orthopaedics",
+     "qual": "MBBS, MS (Orthopedics)"
+    },
+    {
+     "name": "Dr. Sameer Paltewar",
+     "dept": "Neurosurgery & Spine",
+     "qual": "MBBS, MS, MCh (Neurosurgery)"
+    },
+    {
+     "name": "Dr. Sandeep Kharkar",
+     "dept": "General Medicine",
+     "qual": "MBBS, MD, PGCC (Rheumatology)"
+    },
+    {
+     "name": "Dr. Snehal Tularam Rangari",
+     "dept": "Cardiology (heart)",
+     "qual": "MBBS, MD, DNB"
+    },
+    {
+     "name": "Dr. Sohael Mohammed Khan",
+     "dept": "Spine Surgery, Orthopaedics",
+     "qual": "MBBS, MS (Orthopaedics)"
+    },
+    {
+     "name": "Dr. Soumya Agrawal",
+     "dept": "Radiology",
+     "qual": "MBBS, DNB"
+    },
+    {
+     "name": "Dr. Sudhir Tomey",
+     "dept": "Gastroenterology (Surgical)",
+     "qual": "MBBS, MS, MCh (G.I. Surgery)"
+    },
+    {
+     "name": "Dr. Suhas P. Tiple",
+     "dept": "Pulmonology (chest)",
+     "qual": "MBBS, TDD, DNB"
+    },
+    {
+     "name": "Dr. Taaeba Effat Syed",
+     "dept": "Critical Care",
+     "qual": "MBBS, FNB (Critical Care), EDIC"
+    },
+    {
+     "name": "Dr. Utkarsh Deshmukh",
+     "dept": "Nephrology (kidney)",
+     "qual": "MBBS, DNB, DNB (Nephrology)"
+    },
+    {
+     "name": "Dr. Vaibhav Agrawal",
+     "dept": "Critical Care & Internal Medicine",
+     "qual": "MBBS, MD"
+    },
+    {
+     "name": "Dr. Vaibhav Vinkare",
+     "dept": "Urology",
+     "qual": "MBBS, MS, MCh (Urology)"
+    },
+    {
+     "name": "Dr. Varun Bhargava",
+     "dept": "Cardiology (heart)",
+     "qual": "MD, PGIMER"
+    },
+    {
+     "name": "Dr. Vipul Seta",
+     "dept": "Cardiology (heart)",
+     "qual": "MBBS, MD, DNB (Cardiology)"
+    },
+    {
+     "name": "Dr. Vivek Ashok Chourasia",
+     "dept": "Physiotherapy & Rehabilitation",
+     "qual": "B.P.Th, M.Ph.T"
+    },
+    {
+     "name": "Dr. Vivek Lanje",
+     "dept": "Cardiovascular & Thoracic Surgery",
+     "qual": "MBBS, DNB, MCh"
+    },
+    {
+     "name": "Dr. Vrushabh Kumbhare",
+     "dept": "Orthopaedics",
+     "qual": "MBBS, MS (Orthopedics)"
+    },
+    {
+     "name": "Dr. Yagnesh Thakar",
+     "dept": "Lab Medicine",
+     "qual": "MBBS, MD (Microbiology)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "n7"
+   ],
+   "name": "Wockhardt Hospital, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712 6624100",
+   "book": "https://wockhardthospitals.com/book-an-appointment/",
+   "source": "https://www.wockhardthospitals.com/doctors/nagpur",
+   "note": "Main doctors. The hospital has more on its website.",
+   "doctors": [
+    {
+     "name": "Dr. Nitin Tiwari",
+     "dept": "Interventional Cardiology (heart)",
+     "qual": "DM, DNB (Cardiology)"
+    },
+    {
+     "name": "Dr. Chetan K Sharma",
+     "dept": "Critical Care",
+     "qual": "MBBS, MD, FNB (Critical Care)"
+    },
+    {
+     "name": "Dr. Suryashree Pandey",
+     "dept": "Nephrology, Kidney Transplant"
+    },
+    {
+     "name": "Dr. Ankur Jain",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Amit Ashok Bhatti",
+     "dept": "Interventional Neurology"
+    },
+    {
+     "name": "Dr. Piyush Marudwar",
+     "dept": "Gastroenterology, Liver Transplant"
+    },
+    {
+     "name": "Dr. Nitin Dhok",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Satish Lahoti",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Jayesh Timane",
+     "dept": "Critical Care, Internal Medicine",
+     "qual": "MBBS, DNB, EDIC"
+    },
+    {
+     "name": "Dr. Dinesh B Padole",
+     "dept": "Interventional Cardiology (heart)",
+     "qual": "MBBS, MD, DNB (Cardiology)"
+    },
+    {
+     "name": "Dr. Swarup Verma",
+     "dept": "Critical Care, Internal Medicine",
+     "qual": "MBBS, DNB"
+    },
+    {
+     "name": "Dr. Shrikant Jai",
+     "dept": "Urology",
+     "qual": "MBBS, MS, DNB (Urology)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "j3708"
+   ],
+   "name": "KIMS-Kingsway Hospitals, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "071267 89100",
+   "book": "https://www.kimshospitals.com/find-a-doctor",
+   "source": "https://kimshospitals.com/nagpur",
+   "note": "Main doctors. The hospital has more on its website.",
+   "doctors": [
+    {
+     "name": "Dr. Vimmi Goel",
+     "dept": "Non-Invasive Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Anuradha Deshmukh",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Tushar Bhure",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ashish Kamble",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Chandrashekharan Cham",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Deepak Goel",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Harshwardan Bora",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sumeet Baheti",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Shailendra Ganjewar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Samir Patil",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Kuldeep Sukhdeve",
+     "dept": "Paediatrics & Neonatology (children)"
+    },
+    {
+     "name": "Dr. Riya Ballikar",
+     "dept": "Haematology & Haemato-Oncology (blood)"
+    }
+   ]
+  }
+ ]
+}

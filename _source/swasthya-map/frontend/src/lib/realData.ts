@@ -1,0 +1,131 @@
+// Real hospital directory (data.gov.in + NHA PM-JAY empanelled list + OpenStreetMap), served as static files from /hdata.
+export interface Doctor { name: string; dept: string; qual?: string; book?: string }
+export interface DoctorList { ids: string[]; name: string; city: string; state: string; phone: string; book: string; source: string; note: string; doctors: Doctor[] }
+let doctorsPromise: Promise<{ checked: string; hospitals: DoctorList[] }> | null = null;
+export function loadDoctors() {
+  doctorsPromise ??= fetch(`${import.meta.env.BASE_URL}doctors.json`).then((res) => {
+    if (!res.ok) throw new Error("Could not load doctors");
+    return res.json();
+  });
+  doctorsPromise.catch(() => { doctorsPromise = null; });
+  return doctorsPromise;
+}
+
+export interface Row { dtext: string[]; docs: number; id: string; name: string; state: string; slug: string; district: string; pin: string; type: string; system: string; text: string; ayushman: boolean; cashless: boolean; cghs: boolean; depts: string[] }
+export interface Detail {
+  id: string; name: string; state: string; district?: string; pin?: string; address?: string; type?: string; care?: string; system?: string;
+  phone?: string; mobile?: string; emergency?: string; ambulance?: string; bloodbank?: string; tollfree?: string; helpline?: string;
+  email?: string; website?: string; ayushman?: boolean; ayushmanPhone?: string; cashless?: string[]; cghs?: { nabh?: string; officer?: string; officerPhone?: string; list?: string }; schemes?: string[]; ppn?: boolean; aka?: string[]; rohini?: string; departments?: string[]; source?: string; specialties?: string; facilities?: string; beds?: string; established?: string;
+}
+export interface Index { departments: string[]; pmjaySnapshot: string; states: { name: string; slug: string; count: number }[]; rows: Row[]; byId: Map<string, Row> }
+
+async function get(path: string) {
+  const res = await fetch(`${import.meta.env.BASE_URL}hdata/${path}`);
+  if (!res.ok) throw new Error(`Could not load ${path}`);
+  return res.json();
+}
+
+let indexPromise: Promise<Index> | null = null;
+export function loadIndex(): Promise<Index> {
+  indexPromise ??= Promise.all([get("index.json"), loadDoctors().catch(() => null)]).then(([raw, doc]: [any, Awaited<ReturnType<typeof loadDoctors>> | null]) => {
+    const docs = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.length] as const)) ?? []);
+    const dtext = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.map((d) => `${d.name} ${d.dept}`).join(" ").toLowerCase().split(/[^a-z]+/).filter(Boolean)] as const)) ?? []);
+    const rows: Row[] = raw.rows.map((r: any[]) => {
+      const s = raw.states[r[2]];
+      return { dtext: dtext.get(r[0]) ?? [], docs: docs.get(r[0]) ?? 0, id: r[0], name: r[1], state: s.name, slug: s.slug, district: r[3], pin: r[4], type: r[5], system: r[6],
+               ayushman: !!r[8], cashless: !!r[10], cghs: !!r[11], depts: (r[9] as number[]).map((i) => raw.departments[i]),
+               text: [r[1], s.name, r[3], r[4], r[6], r[7]].join(" ").toLowerCase() };
+    });
+    rows.sort((a, b) => a.name.localeCompare(b.name));
+    return { departments: raw.departments, pmjaySnapshot: raw.pmjaySnapshot, states: raw.states, rows, byId: new Map(rows.map((x) => [x.id, x])) };
+  });
+  indexPromise.catch(() => { indexPromise = null; });
+  return indexPromise;
+}
+
+const stateCache = new Map<string, Promise<Detail[]>>();
+export async function loadHospital(id: string): Promise<Detail | null> {
+  const row = (await loadIndex()).byId.get(id);
+  if (!row) return null;
+  if (!stateCache.has(row.slug)) stateCache.set(row.slug, get(`states/${row.slug}.json`));
+  return (await stateCache.get(row.slug)!).find((h) => h.id === id) ?? null;
+}
+
+const FERTILITY = ["ivf", "iui", "infertility", "fertility"];
+const SAME_WORDS: Record<string, string[]> = { ivf: FERTILITY, iui: FERTILITY, infertility: FERTILITY };
+
+export function search(ix: Index, f: { q?: string; state?: string; district?: string; type?: string; dept?: string; ayushman?: boolean; cashless?: boolean; cghs?: boolean }): Row[] {
+  // People type "Infinity Hospital" for "Infinity Heart Institute", so generic words are ignored when there is a more telling one.
+  const typed = (f.q || "").toLowerCase().split(/[\s,.&-]+/).filter(Boolean);
+  const telling = typed.filter((w) => !/^(hospitals?|hosp|the|and|in|of|dr|pvt|ltd|centre|center)$/.test(w));
+  const words = telling.length ? telling : typed;
+  const rows = ix.rows.filter((r) => (!f.state || r.state === f.state) && (!f.district || r.district === f.district) &&
+    (!f.type || r.type === f.type) && (!f.dept || r.depts.includes(f.dept)) && (!f.ayushman || r.ayushman) && (!f.cashless || r.cashless) && (!f.cghs || r.cghs) && words.every((w) => (SAME_WORDS[w] ?? [w]).some((v) => r.text.includes(v) || r.dtext.some((d) => d.startsWith(v)))));
+  if (!typed.length) return rows;
+  // Best match first: the words in the hospital's own name, then hospitals we know more about.
+  const phrase = typed.join(" ");
+  const score = (r: Row) => {
+    const name = r.name.toLowerCase().replace(/[\s,.&-]+/g, " ").trim();
+    const parts = name.split(" ");
+    let s = name === phrase ? 2000 : name.startsWith(phrase) ? 1000 : name.includes(phrase) ? 500 : 0;
+    for (const w of words) s += parts.includes(w) ? 120 : parts.some((p) => p.startsWith(w)) ? 90 : name.includes(w) ? 40 : 0;
+    return s + (r.docs ? 400 : 0) + (r.cghs ? 60 : 0) + (r.cashless ? 40 : 0) + (r.ayushman ? 30 : 0) + Math.min(r.depts.length, 10) * 3;
+  };
+  return rows.map((r) => [score(r), r] as const).sort((a, b) => b[0] - a[0]).map((x) => x[1]);
+}
+
+export function nearPin(ix: Index, pin: string) {
+  for (const [n, scope] of [[6, "same PIN code"], [3, "same postal sorting district"], [2, "same postal region"]] as const) {
+    const rows = ix.rows.filter((r) => r.pin && r.pin.startsWith(pin.slice(0, n)));
+    if (rows.length) return { rows, scope };
+  }
+  return { rows: [] as Row[], scope: "no match" };
+}
+
+export async function realChat(message: string): Promise<string> {
+  const ix = await loadIndex();
+  const t = message.toLowerCase();
+  let rows: Row[], title: string, intro = "";
+  const pin = t.match(/\b([1-9]\d{5})\b/);
+  let has: (name: string) => boolean, state: string | undefined, district: string | undefined;
+  if (pin) {
+    const n = nearPin(ix, pin[1]);
+    rows = n.rows; title = `Hospitals for PIN ${pin[1]} (${n.scope})`;
+  } else {
+    has = (name: string) => name.length > 2 && new RegExp(`\\b${name.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(t);
+    state = ix.states.find((s) => has(s.name))?.name;
+    district = [...new Set(ix.rows.map((r) => r.district))].sort((a, b) => b.length - a.length).find(has);
+    const type = /\b(govt|government)\b/.test(t) ? "Government" : /\bprivate\b/.test(t) ? "Private" : "";
+    const { findProblem, hospitalsFor } = await import("./problems");
+    const problem = findProblem(message);
+    if (problem) {
+      const r = hospitalsFor(ix, problem, state, district);
+      const list = r.special.length ? r.special : r.general;
+      const link = `/find?problem=${problem.id}${state ? `&state=${encodeURIComponent(state)}` : ""}${district ? `&district=${encodeURIComponent(district)}` : ""}`;
+      const out = [`### ${problem.label}`, ...(problem.urgent ? [`**${problem.urgent}**`, ""] : []),
+        `The doctor to look for: **${problem.doctor}**. This is not a diagnosis.`, ""];
+      if (!state && !district) out.push("Tell me your city too, for example *" + message.trim().slice(0, 40) + " in Jabalpur*, or choose your place:");
+      else if (!list.length) out.push(`I found nothing recorded for this in ${district || state}. Try a nearby big city.`);
+      else {
+        out.push(r.special.length ? `${r.special.length} hospitals in ${district || state} match:` : `${r.general.length} hospitals in ${district || state} have ${problem.general.join(" or ")}. Call and ask for the specialist:`, "");
+        for (const h of list.slice(0, 10)) out.push(`- [${h.name.replace(/[\[\]|]/g, " ")}](/hospitals/${h.id})${h.ayushman ? " (Ayushman listed)" : ""}`);
+      }
+      out.push("", `[See all choices and compare them](${link})`);
+      return out.join("\n");
+    }
+    const deptWords: [RegExp, string][] = [[/\burolog/, "Urology"], [/\b(eye|ophthal)/, "Eye (Ophthalmology)"], [/\bent\b/, "ENT"], [/\b(dental|dentist)/, "Dental & Oral surgery"],
+      [/\b(ortho|bone)/, "Orthopaedics"], [/\b(heart|cardi)/, "Cardiology"], [/\b(cancer|onco)/, "Cancer care"], [/\b(child|paediat|pediat)/, "Paediatrics"],
+      [/\bneuro/, "Neurosurgery"], [/\b(maternity|gyna?ec)/, "Obstetrics & Gynaecology"], [/\b(mental|psychiatr)/, "Mental health"]];
+    const dept = deptWords.find(([re]) => re.test(t))?.[1];
+    const topics = ["ayurved", "homeo", "kidney"].filter((w) => new RegExp(`\\b${w}`).test(t));
+    if (!state && !district && !topics.length && !dept) return "Please tell me a **district, state, PIN code** or type of hospital. For example: *eye hospitals in Jabalpur*.";
+    rows = search(ix, { state, district, type, dept }).filter((r) => topics.every((w) => r.text.includes(w)));
+    title = `Hospitals: ${[dept, ...topics, district || state || "All India", type].filter(Boolean).join(", ")}`;
+  }
+  if (!rows.length) return `### ${title}\n\nNo hospitals in our directory matched this.`;
+  const cell = (s: string) => s.replace(/[|\[\]]/g, " ") || "not listed";
+  const out = [`### ${title}`, `${rows.length} found${rows.length > 15 ? ", first 15 shown" : ""}. Sources: data.gov.in, the NHA Ayushman Bharat hospital list and OpenStreetMap.`, "",
+               "| Hospital | District | PIN |", "| --- | --- | --- |"];
+  for (const r of rows.slice(0, 15)) out.push(`| [${cell(r.name)}](/hospitals/${r.id}) | ${cell(r.district)} | ${cell(r.pin)} |`);
+  return out.join("\n");
+}

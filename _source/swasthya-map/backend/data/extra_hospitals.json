@@ -1,0 +1,14 @@
+{
+  "add": [
+    {"name": "Golden Heart Hospital", "state": "Madhya Pradesh", "district": "Jabalpur", "pin": "482002", "address": "1179/1, Opp. Keshav Kutti, Wright Town", "type": "Private", "mobile": "7047334733", "website": "https://www.goldenheart.org.in/", "departments": ["Cardiology", "Heart surgery"], "source": "hospital's own public listings"},
+    {"name": "Janki Raman Hospital and Critical Care Centre", "state": "Madhya Pradesh", "district": "Jabalpur", "address": "Gurudev Colony", "type": "Private", "source": "public business listing (Justdial)"},
+    {"name": "Best Super Speciality Hospital", "state": "Madhya Pradesh", "district": "Jabalpur", "pin": "482001", "address": "1352, Home Science College Road, near Ashish Hospital, Napier Town", "type": "Private", "phone": "0761-2421312", "source": "insurers' cashless network lists and a public directory"},
+    {"name": "Sudha Multispeciality Hospital", "state": "Madhya Pradesh", "district": "Jabalpur", "pin": "482002", "address": "837, Gole Bazar", "type": "Private", "source": "insurer's cashless network list (IFFCO-Tokio)"},
+    {"name": "Chhatrapati Superspeciality Hospital", "state": "Madhya Pradesh", "district": "Jabalpur", "pin": "482001", "address": "Wright Town", "type": "Private", "source": "insurer's cashless network list (SBI General)"},
+    {"name": "Shree Shubham Hospital and Research Centre", "state": "Madhya Pradesh", "district": "Jabalpur", "address": "Nagpur Road, Madan Mahal", "type": "Private", "source": "public business listing (Justdial)"},
+    {"name": "Health City Multispeciality Hospital (Sun Shine Medical Services)", "state": "Madhya Pradesh", "district": "Jabalpur", "type": "Private", "source": "insurer's cashless network list (IFFCO-Tokio)"}
+  ],
+  "update": [
+    {"match": {"name": "Jabalpur Hospital Research Centre", "state": "Madhya Pradesh", "district": "Jabalpur"}, "set": {"phone": "0761-4026000", "tollfree": "1800233450", "website": "https://jabalpurhospital.com", "source": "hospital's own website"}}
+  ]
+}
