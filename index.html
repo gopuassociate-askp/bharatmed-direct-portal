@@ -62,6 +62,7 @@
         <button type="button" onclick="switchPage('beyond-india')" data-nav="beyond-india" class="nav-btn px-3 py-2 rounded-lg text-purple-900 bg-purple-50 border border-purple-200 hover:bg-purple-100">Global-Only Tech (Not in India)</button>
         <button type="button" onclick="switchPage('rd-horizon')" data-nav="rd-horizon" class="nav-btn px-3 py-2 rounded-lg text-cyan-900 bg-cyan-50 border border-cyan-200 hover:bg-cyan-100">Global R&amp;D &amp; Future Tech</button>
         <button type="button" onclick="switchPage('dossier')" data-nav="dossier" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Case Dossier &amp; Upload</button>
+        <button type="button" onclick="switchPage('abroad')" data-nav="abroad" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Hospitals Abroad</button>
         <button type="button" onclick="switchPage('videos')" data-nav="videos" id="videosNavBtn" style="display:none" class="nav-btn px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Patient Videos</button>
         <button type="button" onclick="openStaffGate()" class="px-3 py-2 rounded-lg bg-amber-50 text-amber-900 border border-amber-300 hover:bg-amber-100 flex items-center gap-1">
           <span>+91 Team Console</span>
@@ -629,6 +630,24 @@
       <div id="rdPipelineGrid" class="grid md:grid-cols-2 gap-5"></div>
     </section>
 
+    <section id="page-abroad" class="page-section space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <div>
+          <h2 class="text-2xl font-extrabold text-slate-900">Hospitals Abroad</h2>
+          <p class="text-sm text-slate-600 mt-1">Leading hospitals in the countries our patients come from. Prices will be added when hospitals send their quotes.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <label class="text-xs font-bold text-slate-700">Country
+            <select id="abroadCountry" onchange="renderAbroad(true)" class="mt-1 w-full border border-slate-300 rounded-lg p-2 text-sm font-normal bg-white"></select></label>
+          <label class="text-xs font-bold text-slate-700">City
+            <select id="abroadCity" onchange="renderAbroad(false)" class="mt-1 w-full border border-slate-300 rounded-lg p-2 text-sm font-normal bg-white"></select></label>
+        </div>
+        <div id="abroadCount" class="text-xs text-slate-500"></div>
+        <div id="abroadGrid" class="grid md:grid-cols-2 gap-4"></div>
+        <p class="text-[11px] text-slate-500">Contact details were compiled in December 2026 from hospital websites, embassy lists and public directories, and can change. Please confirm with the hospital. Listing a hospital here does not mean it is a partner of or endorses BharatMed.</p>
+      </div>
+    </section>
+
     <section id="page-videos" class="page-section space-y-6">
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
         <h2 class="text-2xl font-extrabold text-slate-900">Patient Videos</h2>
@@ -1192,6 +1211,33 @@
       else delete cityCache[c.iso2];
     }
 
+    let abroadList = [];
+    function loadAbroad() {
+      fetch('/hospitals-abroad.json').then(r => r.ok ? r.json() : Promise.reject()).then(list => {
+        abroadList = list;
+        document.getElementById('abroadCountry').innerHTML = '<option value="">All countries</option>' + [...new Set(list.map(h => h.country))].map(c => `<option>${escHtml(c)}</option>`).join('');
+        renderAbroad(true);
+      }).catch(() => { document.getElementById('abroadCount').textContent = 'The list could not load. Please refresh the page.'; });
+    }
+
+    function renderAbroad(countryChanged) {
+      const country = document.getElementById('abroadCountry').value;
+      const citySel = document.getElementById('abroadCity');
+      const inCountry = abroadList.filter(h => !country || h.country === country);
+      if (countryChanged) citySel.innerHTML = '<option value="">All cities</option>' + [...new Set(inCountry.map(h => h.city))].map(c => `<option>${escHtml(c)}</option>`).join('');
+      const shown = inCountry.filter(h => !citySel.value || h.city === citySel.value);
+      document.getElementById('abroadCount').textContent = shown.length + (shown.length === 1 ? ' hospital' : ' hospitals');
+      document.getElementById('abroadGrid').innerHTML = shown.map(h => `<div class="rounded-xl border border-slate-200 p-4 space-y-1 text-sm">
+        <div class="font-bold text-slate-900">${escHtml(h.name)}</div>
+        <div class="text-xs text-slate-500">${escHtml(h.city)}, ${escHtml(h.country)} · ${escHtml(h.type)}</div>
+        <div>Postal / PIN code: <strong>${h.postal ? escHtml(h.postal) : 'not found'}</strong></div>
+        <div>Phone: <a class="text-blue-700 hover:underline" href="tel:${h.phone.replace(/[^+\d]/g, '')}">${escHtml(h.phone)}</a></div>
+        <div>Email: ${h.email ? `<a class="text-blue-700 hover:underline break-all" href="mailto:${escHtml(h.email)}">${escHtml(h.email)}</a>` : 'not found'}</div>
+        <div>Price: <span class="text-slate-500">${h.price ? escHtml(h.price) : 'awaiting hospital quote'}</span></div>
+        ${h.verified ? '' : '<div class="text-[11px] text-amber-700">From a directory or older list. Confirm before use.</div>'}
+      </div>`).join('');
+    }
+
     function loadVideos() {
       fetch('/videos.json').then(r => r.ok ? r.json() : []).then(list => {
         const ok = (Array.isArray(list) ? list : []).map(v => ({ title: v.title, id: (String(v.url).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [])[1] })).filter(v => v.id);
@@ -1668,6 +1714,7 @@
       onDossierCountryChange();
       renderPriorityCountries();
       loadVideos();
+      loadAbroad();
       renderBeyondIndiaCards();
       renderRdCards();
       document.getElementById('printCaseDate').textContent = 'Date: ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
