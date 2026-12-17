@@ -898,7 +898,8 @@
   },
   {
    "ids": [
-    "n6"
+    "n6",
+    "h17846"
    ],
    "name": "CARE Hospital, Nagpur",
    "city": "Nagpur",
@@ -4551,6 +4552,581 @@
     {
      "name": "Dr. Bhavya Bariar",
      "dept": "Pathology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h17842",
+    "n2"
+   ],
+   "name": "Arneja Heart and Multispeciality Hospital, Ramdaspeth, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712 6661800",
+   "book": "https://arnejaheartinstitute.com/make-an-appointment/",
+   "source": "https://arnejaheartinstitute.com/doctors/",
+   "note": "Doctors on the hospital's own doctor page.",
+   "doctors": [
+    {
+     "name": "Dr. Jaspal Arneja",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Puneet Jandial",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Vivek M. Mandurke",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Amar Amale",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Abhay Thakre",
+     "dept": "Non Invasive Cardiology"
+    },
+    {
+     "name": "Dr. Mohajit Arneja",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Abhishek Khobragade",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Bhushan Shende",
+     "dept": "Non Invasive Cardiology"
+    },
+    {
+     "name": "Dr. Abhishek Wadaskar",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Manish Chokhandre",
+     "dept": "Paediatric & Structural Cardiology"
+    },
+    {
+     "name": "Dr. Sameer Kalkotwar",
+     "dept": "Brain, Spine, Trauma"
+    },
+    {
+     "name": "Dr. Ravi Daswani",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Rahul Agrawal",
+     "dept": "Orthopaedics & Joint Replacement"
+    },
+    {
+     "name": "Dr. Harish Chaudhari",
+     "dept": "Internal Medicine & Critical Care"
+    },
+    {
+     "name": "Dr. Sanjiv Bais",
+     "dept": "Internal Medicine & Critical Care"
+    },
+    {
+     "name": "Dr. Gurbani Arneja",
+     "dept": "Gynaecology & High Risk Obstetrics"
+    },
+    {
+     "name": "Dr. Neeraj Prasad",
+     "dept": "Internal Medicine & Critical Care"
+    },
+    {
+     "name": "Dr. Indu Arneja",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Pankaj Pashine",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shishir Rawekar",
+     "dept": "Radiology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "n40",
+    "m67"
+   ],
+   "name": "NewEra Hospital, Lakadganj (Central Avenue), Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712 2988 888",
+   "book": "https://newerahospitals.com/lakadganj/book-an-appointment/",
+   "source": "https://newerahospitals.com/lakadganj/doctors/",
+   "note": "Doctors on the hospital's own doctor page for its Lakadganj branch.",
+   "doctors": [
+    {
+     "name": "Dr. Pratiksha Jaiswal",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Bhagyashri Gaikwad (Wankhade)",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ankit Panjwani",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sandipkumar Dhoot",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rahul Saxena",
+     "dept": "Liver Transplant"
+    },
+    {
+     "name": "Dr. Prajwal Mahatme",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Tushar Bahadure",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Ameya Deshpande",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Shabbir Raja",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Nitin Deote",
+     "dept": "Medicine and Critical Care"
+    },
+    {
+     "name": "Dr. Sagar Chopade",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Shashank Wanjari",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Archana Sancheti",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Archana Mishra",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Abhishek Golhar",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Zafer Satvilkar",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Praful Bhagat",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Pratik Raut",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sameet S. Umate",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Rohit B. Asrani",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ankush Wanjari",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Sahil Bansal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Neha Nakade",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Samir Thakare",
+     "dept": "ENT, Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Arushi Gupta",
+     "dept": "ENT, Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Harish Kela",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Bhavika Dungarwal",
+     "dept": "Physiotherapy"
+    },
+    {
+     "name": "Dr. Shreya Choudhari",
+     "dept": "Physiotherapy"
+    },
+    {
+     "name": "Dr. Shweta Bhutada",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sunil Pandey",
+     "dept": "GI and Minimal Access Surgery"
+    },
+    {
+     "name": "Dr. Jitesh Atram",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Sneha Vaswani",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sachin Dhomne",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Aman V. Zullurwar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Rishika Agrawal",
+     "dept": "Radiology and Fetal Medicine"
+    },
+    {
+     "name": "Dr. Aditya Atal",
+     "dept": "Neuro, Spine and Neuroendovascular Surgery"
+    },
+    {
+     "name": "Dr. Aniruddha Rode",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nidheesh Mishra",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nilesh Agrawal",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Piyush Nashikkar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sagar G. Daliya",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sanat Mishra",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shrikant Jai",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sunay Sudhir Wanmali",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Vishal Pishe",
+     "dept": "Neurosurgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "n44",
+    "i2595"
+   ],
+   "name": "Seven Star Hospital, Jagnade Square, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712 6699811",
+   "book": "https://sevenstarhospitals.com/",
+   "source": "https://sevenstarhospitals.com/consultants-team/",
+   "note": "Doctors on the hospital's own consultants page.",
+   "doctors": [
+    {
+     "name": "Dr. Prashant Rahate",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Zoeb Haider",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yogesh Bang",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sadashiv Bhole",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Rahul Saboo",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ravi Dashputra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Nikhil Malewar",
+     "dept": "Orthopaedics and Spine Surgery"
+    },
+    {
+     "name": "Dr. Ashish Kubde",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Vijayalaxmi Kothalkar",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Shantala Bhole",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Shailesh Kothalkar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Abhishek V Sahu",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mohan Nerkar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rajshree Kapkar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Vidya Dashaputre",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sandeep Anjankar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Pankhuri Agrawal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mettu Shriniwas Reddy",
+     "dept": "Liver Transplant"
+    },
+    {
+     "name": "Dr. Rajnikant Patcha V",
+     "dept": "Liver Transplant"
+    },
+    {
+     "name": "Dr. Joy Vergese",
+     "dept": "Liver Transplant"
+    },
+    {
+     "name": "Dr. Selvakumar Malleshwaram",
+     "dept": "Liver Transplant"
+    },
+    {
+     "name": "Dr. Satish Kumar Krishnan",
+     "dept": "Liver Transplant"
+    },
+    {
+     "name": "Dr. Gopi Krishnan",
+     "dept": "Liver Transplant"
+    },
+    {
+     "name": "Dr. A P Ellango",
+     "dept": "Liver Transplant"
+    },
+    {
+     "name": "Dr. Avinash Sharma",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Jitesh Jeswani",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Nikhil Dhope",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Utkarsha Ghavghave",
+     "dept": "Neurosurgery and Spine Surgery"
+    },
+    {
+     "name": "Dr. Bharat Vaswani",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Kalidas Parshuramkar",
+     "dept": "Infertility"
+    },
+    {
+     "name": "Dr. Nishad Dhakate",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Narendra Bande",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Piyush Shembekar",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Kailash Shikare",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Sheshrao Khekade",
+     "dept": "Physiotherapy"
+    },
+    {
+     "name": "Dr. Amit Mandalik",
+     "dept": "Physiotherapy"
+    },
+    {
+     "name": "Dr. Sachin Makade",
+     "dept": "Anaesthesiology and Pain Management"
+    },
+    {
+     "name": "Dr. Anant Atkar",
+     "dept": "Anaesthesiology and Pain Management"
+    },
+    {
+     "name": "Dr. Harshraj Bhendale",
+     "dept": "Anaesthesiology and Pain Management"
+    },
+    {
+     "name": "Dr. Indrajeet Agrawal",
+     "dept": "Anaesthesiology and Pain Management"
+    },
+    {
+     "name": "Dr. Satkar Pawar",
+     "dept": "Anaesthesiology and Pain Management"
+    },
+    {
+     "name": "Dr. Saurabh Agrawal",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Prateek Gandhi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Gaurav Mohabey",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Amol Kumar Patel",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Gaurav Padiya",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Pritam Dhande",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Swapnil Bhisikar",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Prachi Bhisikar",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Vinus Hasani",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Neha Rahate",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Anand Somkuwar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Apoorva Kshirsagar",
+     "dept": "Microbiology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h17957"
+   ],
+   "name": "Suretech Hospital and Research Centre, Dhantoli, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712 6636800",
+   "book": "https://shrcl.in/",
+   "source": "https://shrcl.in/doctors",
+   "note": "Names from the hospital's own doctor page. The site gives no department for each doctor and does not say whether they sit at Dhantoli or Jamtha.",
+   "doctors": [
+    {
+     "name": "Dr. Avinash Gandhare",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Dipak Deshmukh",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Mustafa Ali",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Vikas Wahane",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Ashish Badhkal",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Vivek Poflee",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Kshitij Gulhane",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Shwetali Deshmukh",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Satendra Warade",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Nirmal Jaiswal",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Raju Deshmukh",
+     "dept": "Consultant"
     }
    ]
   }

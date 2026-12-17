@@ -7,7 +7,7 @@ Doctor names come only from each hospital's own website: every department team p
 
 | Directory id | Hospital | Doctors | Date |
 |---|---|---|---|
-| n6 | CARE Hospital, Nagpur | 34 | 2026-12-17 |
+| n6 / h17846 | CARE Hospital, Nagpur | 34 | 2026-12-17 |
 | n7 | Wockhardt Hospital, Nagpur | 37 | 2026-12-17 |
 | j3708 | KIMS-Kingsway Hospitals, Nagpur | 80 | 2026-12-17 |
 | aHOSP27G118873 / on4534460691 | AIIMS Nagpur | 163 | 2026-12-17 |
@@ -17,6 +17,10 @@ Doctor names come only from each hospital's own website: every department team p
 | h17848 / ow758158865 | Central India Institute of Medical Sciences (CIIMS), Bajaj Nagar | 33 | 2026-12-17 |
 | aHOSP27G16709 | Indira Gandhi Government Medical College & Hospital (IGGMC, Mayo) | 92 | 2026-12-17 |
 | aHOSP27P79081 | HCG NCHRI Cancer Centre (HCG Cancer Hospital, Nagpur) | 20 | 2026-12-17 |
+| h17842 / n2 | Arneja Heart and Multispeciality Hospital, Ramdaspeth | 20 | 2026-12-17 |
+| n40 / m67 | NewEra Hospital, Lakadganj | 45 | 2026-12-17 |
+| n44 / i2595 | Seven Star Hospital, Jagnade Square | 53 | 2026-12-17 |
+| h17957 | Suretech Hospital and Research Centre, Dhantoli | 11 | 2026-12-17 |
 
 Notes: AIIMS lists faculty only (no residents). Max says 200+ doctors; its own page lists 93.
 GMC: teaching faculty from gmcnagpur.org department faculty pages. Not yet published on the site ("Content coming soon"): Cardiology, CVTS, Gastroenterology, Neurology, Urology, Rheumatology, Emergency Medicine, Dermatology, Anaesthesiology. Other super-speciality pages not yet checked: Nephrology, Neurosurgery, Medical Oncology, Endocrinology, Clinical Haematology, Paediatric Surgery, Plastic Surgery.
@@ -25,25 +29,35 @@ CIIMS: faculty-members page and doctor profiles on ciimsnagpur.com. Social servi
 IGGMC: teaching faculty from the clinical department pages on iggmc.edu.in (the older iggmc.org does not load). Pre-clinical departments and residents left out.
 HCG: the Nagpur hospital filter of the doctor list on hcghospitals.com (hcgoncology.com now redirects there).
 
-## Next: main hospitals still to do (in this order)
+Arneja: the doctors page on arnejaheartinstitute.com.
+NewEra: the Lakadganj branch doctor list on newerahospitals.com (the older newerahospitalnagpur.com shows a database error). The Ramdaspeth, Wardhaman Nagar and Mother & Child branches have their own lists there and are not matched to a directory entry yet.
+Seven Star: the consultants page on sevenstarhospitals.com. Nikhil Malewar and Utkarsha Ghavghave appear under two departments and are listed once.
+Suretech: the doctors page on shrcl.in gives names only, with no department and no unit (Dhantoli or Jamtha), so the Jamtha unit aHOSP27P79094 is not given the list.
+CARE: h17846 has the same address as n6 (3 Farmland, Panchsheel Square), so it now shows the same list.
+
+## Checked: no own website with a doctor list found
+
+Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and similar), which are not used as a source.
 
 | Directory id | Hospital | Note |
 |---|---|---|
-| h17979 | Orange City Hospital and Research Institute |  |
-| h17842 / n2 | Arneja Heart Institute |  |
-| h17936 / aHOSP27P26165316 | Lata Mangeshkar Hospital city and Katol branches | main hospital h17940 done |
-| h17884 | Meditrina Institute of Medical Sciences |  |
-| h17957 / aHOSP27P79094 | Suretech Hospital and Research Centre |  |
-| aHOSP27P121873 | Shalinitai Meghe Hospital and Research Center |  |
-| h17909 | Avanti Institute of Cardiology |  |
-| h17953 | Spandan Heart Institute |  |
-| n44 | Seven Star Hospital |  |
-| n40 | New ERA Hospital |  |
-| j3725 | Neuron Brain Spine and Critical Care Centre |  |
-| n17 / h18029 | Kunal Hospital |  |
-| h17806 | Getwell Hospital and Research Institute |  |
-| h17906 | Wockhardt Heart Hospital (check if same as n7) |  |
-| h17846 | Care Hospital (check if same as n6) |  |
+| h17979 | Orange City Hospital and Research Institute | no own doctor list found |
+| h17884 | Meditrina Institute of Medical Sciences | no own doctor list found |
+| aHOSP27P121873 | Shalinitai Meghe Hospital and Research Center | no own doctor list found |
+| h17909 | Avanti Institute of Cardiology | no own doctor list found |
+| h17953 | Spandan Heart Institute | no own doctor list found |
+| j3725 | Neuron Brain Spine and Critical Care Centre | no own doctor list found |
+| n17 / h18029 / s5321 | Kunal Hospital | own site kunalhospital.com names only its director, no doctor list |
+| h17806 | Getwell Hospital and Research Institute | no own doctor list found |
+| aHOSP27P79094 | Suretech Jamtha unit | site does not say which doctors work there |
+| h17936 / aHOSP27P26165316 | Lata Mangeshkar Hospital city and Katol branches | no separate list; main hospital h17940 done |
+
+## Next: main hospitals still to check
+
+| Directory id | Hospital | Note |
+|---|---|---|
+| h17906 | Wockhardt Heart Hospital, North Ambazari Road | likely the old name of n7; address differs slightly, not linked yet |
+| aHOSP27P79106 | National Cancer Institute, Jamtha | not checked yet |
 
 ## Left for later parts (750 smaller hospitals, clinics and health centres)
 
@@ -359,7 +373,6 @@ HCG: the Nagpur hospital filter of the doctor list on hcghospitals.com (hcgoncol
 | aHOSP27P209516 | Krishna Nursing Home | Private |
 | aHOSP27G26270224 | KT Nagar UPHC | Government |
 | h17877 | Kubde Children Hospital And Premature Baby Unit |  |
-| s5321 | Kunal Hospital |  |
 | h17830 | Kurvey Hospital |  |
 | on7628156076 | Laad Hospital |  |
 | h17935 | Laser Vision Centre |  |
@@ -657,7 +670,6 @@ HCG: the Nagpur hospital filter of the doctor list on hcghospitals.com (hcgoncol
 | on7226989681 | SDH, Kamptee |  |
 | h18032 | Sengupta Hospital And Research Institute | Private |
 | h17782 | Sevanjali Maternity Home |  |
-| i2595 | Sevenstar Hospital |  |
 | on3979328350 | Shambharkar Hospital |  |
 | h17897 | Shanta Spine Institute |  |
 | h18041 | Shantaram Ortho And Surgical Hospital |  |
