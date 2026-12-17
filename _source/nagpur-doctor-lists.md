@@ -64,8 +64,16 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | aHOSP27P79094 | Suretech Jamtha unit | site does not say which doctors work there |
 | h17936 / aHOSP27P26165316 | Lata Mangeshkar Hospital city and Katol branches | no separate list; main hospital h17940 done |
 | h17906 | Wockhardt Heart Hospital, North Ambazari Road | Wockhardt now lists one Nagpur hospital (n7, Shankar Nagar); the old Wockhardt Heart site named no doctors, so not linked |
+| h18022 / n48 / j3714 | Mahatme Eye Bank Eye Hospital | no own doctor list found (searched 2026-12-17) |
+| h17837 / h17949 | Shravan Hospital and Kidney Institute, and its dialysis unit | no own doctor list found (searched 2026-12-17) |
+| h17954 | Sparsh Urology and Kidney Hospital | no own doctor list found (searched 2026-12-17) |
+| aHOSP27P79075 | Swami Vivekanand Medical Mission Hospital, Khapri | no own doctor list found (searched 2026-12-17) |
+| aHOSP27P79036 / h17786 | Suraj Eye Institute | no own doctor list found (searched 2026-12-17) |
+| n39 / j3738 / aHOSP27P79297 | Rashtrasant Tukdoji Regional Cancer Hospital | no own doctor list found (searched 2026-12-17) |
+| m71 | Crescent Hospital and Heart Centre | no own doctor list found (searched 2026-12-17) |
+| n25 / j3713 / h17831 | Lotus Hospital and Research Centre | no own doctor list found (searched 2026-12-17) |
 
-## Left for later parts (736 smaller hospitals, clinics and health centres)
+## Left for later parts (720 smaller hospitals, clinics and health centres)
 
 | Directory id | Hospital | Type |
 |---|---|---|
@@ -188,7 +196,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | aHOSP27G25106540 | COMPOSITE HOSPITAL CRPF NAGPUR | Government |
 | aHOSP27G26163454 | Cotton Market UPHC | Government |
 | h17823 | Cph Centre Point Hospital and Medical Research Institute Pvt. Ltd. |  |
-| m71 | Crescent Hospital and Heart Centre |  |
 | h17916 | Crescent Nursing Home and Iccu |  |
 | n23 | Criticare Hospital & Research |  |
 | h18015 | Cure It Hospital Pvt.Ltd |  |
@@ -387,9 +394,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | aHOSP27P121539 | Life Line Multispeciality Hospital | Private |
 | i4740 | Life Springs Hospital |  |
 | h17990 | Littles Care Children Hospital |  |
-| j3713 | Lotus Hospital & Research Centre |  |
-| n25 | Lotus Hospital and Research Center and Maternity Home |  |
-| h17831 | Lotus Hospitaland Research Centre and Mat Home |  |
 | h17879 | Madhav Diagnostic Center |  |
 | aHOSP27P185963 | madhav netralaya eye institute and research centre | Private |
 | on7073438373 | Madhavbaug Ayurvedic Cardiac Rehabilitation Centre |  |
@@ -399,9 +403,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | h17938 | Mahajan Ortho and Surgical Hospital |  |
 | aHOSP27G121932 | Mahal Lakdipul UPHC | Government |
 | on3274091465 | Mahatma Eye Bank and Hospital |  |
-| h18022 | Mahatme Eye Bank Eye Hospital | Private |
-| n48 | Mahatme Hospital Lvt Ltd |  |
-| j3714 | Mahatme Hospital Pvt Ltd |  |
 | h17880 | Maher Maternity and Nursing Home |  |
 | aHOSP27P121696 | Mahure Multispeciality Hospital | Private |
 | h18023 | Mamta Hospital |  |
@@ -598,9 +599,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | h17798 | Rajan New Born Care Unit |  |
 | on7077739387 | Rajgire Hospital |  |
 | h17835 | Ram Netralaya |  |
-| j3738 | Rashtrasant Tukdoji Cancer Hospital & Research Centre |  |
-| n39 | Rashtrasant Tukdoji Regional Cancer Hospital & Research Centre |  |
-| aHOSP27P79297 | Rashtriya Sant Tukdoji Maharaj Cancer Hospital & Research Centre | Private |
 | h17892 | Rathi Children and Maternity Hospital |  |
 | h17945 | Rathi Hospital |  |
 | h17981 | Rathi Nursing Home |  |
@@ -682,8 +680,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | h17948 | Shiv Ganga Hospital and Critical Care Centre |  |
 | h17970 | Shivleela Maternity And Nursing Home |  |
 | j3748 | Shraman Multispeciality Hospital& Critical Care |  |
-| h17949 | Shravan Dialysis and Kidney Unit |  |
-| h17837 | Shravan Hospital and Kidney Institute |  |
 | n77 | Shree Balaji Multispecialty Dental Clinic |  |
 | on7628156083 | Shree Gurukrupa Hospital |  |
 | h18019 | Shree Hospitals and Critical Care Centre |  |
@@ -725,7 +721,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | h17952 | Sood Eye Hospital |  |
 | j3760 | Sood Eye Hospital For Advance Eye Care Pvt Ltd |  |
 | h17900 | Sparsh Clinics |  |
-| h17954 | Sparsh Urology And Kidney Hospital |  |
 | j3761 | Sreeprabha Orthopaedic & Accident Hospital |  |
 | h18011 | Sreeprabha Othopaedic And Trauma Hospital / Shreeprabha Ortho and Accident Hospital |  |
 | aHOSP27P26125980 | ST. JOSEPHS HOSPITAL YERLA | Private |
@@ -737,8 +732,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | on7629203246 | Super Hospital |  |
 | on7226796638 | Super speciality Hospital |  |
 | h17956 | Suprathet Hospital |  |
-| aHOSP27P79036 | SURAJ EYE INSTITUTE | Private |
-| h17786 | Suraj Eye Institute - Nagpur | Private |
 | on7631501054 | Sure care Multispeciality Hospital |  |
 | on3259678924 | Surelife Hospital |  |
 | h17901 | Surgicare Clinic |  |
@@ -747,7 +740,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | h17803 | Sushrut Netralaya and Research Center Pvt Ltd |  |
 | on10561643054 | Suyog Hospital |  |
 | aHOSP27P26110693 | SWAG. BHANUTAI GADKARI MEMORIAL DIAGNOSTIC CENTER | Private |
-| aHOSP27P79075 | SWAMI VIVEKANAND MEDICAL MISSION HOSPITAL | Private |
 | j3766 | Swami Vivekanand Multispeciality Hospital |  |
 | aHOSP27P26130098 | SWARAJYAM SUPERSPECIALITY AND CANCER HOSPITAL | Private |
 | aHOSP27P26113607 | SYNERGY MULTISPECIALITY HOSPITAL | Private |
