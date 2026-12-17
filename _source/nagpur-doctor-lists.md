@@ -21,6 +21,12 @@ Doctor names come only from each hospital's own website: every department team p
 | n40 / m67 | NewEra Hospital, Lakadganj | 45 | 2026-12-17 |
 | n44 / i2595 | Seven Star Hospital, Jagnade Square | 53 | 2026-12-17 |
 | h17957 | Suretech Hospital and Research Centre, Dhantoli | 11 | 2026-12-17 |
+| h17944 / j3734 | Platina Heart Hospital, Sitabuldi | 15 | 2026-12-17 |
+| n13 / h17885 | Midas Multispeciality Hospital, Ramdaspeth | 28 | 2026-12-17 |
+| aHOSP27P121537 | American Oncology Institute, Nagpur | 9 | 2026-12-17 |
+| n38 / h17875 / h17876 | KRIMS Hospitals, Ramdaspeth | 47 | 2026-12-17 |
+| j3771 | Viveka Super Speciality Hospital, Subhash Nagar | 9 | 2026-12-17 |
+| aHOSP27P79106 | National Cancer Institute, Jamtha | 55 | 2026-12-17 |
 
 Notes: AIIMS lists faculty only (no residents). Max says 200+ doctors; its own page lists 93.
 GMC: teaching faculty from gmcnagpur.org department faculty pages. Not yet published on the site ("Content coming soon"): Cardiology, CVTS, Gastroenterology, Neurology, Urology, Rheumatology, Emergency Medicine, Dermatology, Anaesthesiology. Other super-speciality pages not yet checked: Nephrology, Neurosurgery, Medical Oncology, Endocrinology, Clinical Haematology, Paediatric Surgery, Plastic Surgery.
@@ -34,6 +40,12 @@ NewEra: the Lakadganj branch doctor list on newerahospitals.com (the older newer
 Seven Star: the consultants page on sevenstarhospitals.com. Nikhil Malewar and Utkarsha Ghavghave appear under two departments and are listed once.
 Suretech: the doctors page on shrcl.in gives names only, with no department and no unit (Dhantoli or Jamtha), so the Jamtha unit aHOSP27P79094 is not given the list.
 CARE: h17846 has the same address as n6 (3 Farmland, Panchsheel Square), so it now shows the same list.
+Platina: the team page on platinahospital.com.
+Midas: the all-specialists page on midashospital.com. It shows one team for its units; h17885 (Midas Institute of Gastroenterology) is in the same building and shares the list. The Parsodi unit aHOSP27P26134544 is not given the list.
+AOI: the Nagpur doctor pages on americanoncology.com (medical, surgical, radiation, hemato-oncology and nuclear medicine).
+KRIMS: the team page on krimshospitals.com, which covers the Ramdaspeth and Manish Nagar units. h17875 and h17876 are at the same Central Bazar Road address.
+Viveka: the team page on vivekahospitals.com.
+NCI: the healthcare professional page on ncinagpur.in (the older healthcareprofessional.php address is a 404).
 
 ## Checked: no own website with a doctor list found
 
@@ -51,15 +63,9 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | h17806 | Getwell Hospital and Research Institute | no own doctor list found |
 | aHOSP27P79094 | Suretech Jamtha unit | site does not say which doctors work there |
 | h17936 / aHOSP27P26165316 | Lata Mangeshkar Hospital city and Katol branches | no separate list; main hospital h17940 done |
+| h17906 | Wockhardt Heart Hospital, North Ambazari Road | Wockhardt now lists one Nagpur hospital (n7, Shankar Nagar); the old Wockhardt Heart site named no doctors, so not linked |
 
-## Next: main hospitals still to check
-
-| Directory id | Hospital | Note |
-|---|---|---|
-| h17906 | Wockhardt Heart Hospital, North Ambazari Road | likely the old name of n7; address differs slightly, not linked yet |
-| aHOSP27P79106 | National Cancer Institute, Jamtha | not checked yet |
-
-## Left for later parts (750 smaller hospitals, clinics and health centres)
+## Left for later parts (736 smaller hospitals, clinics and health centres)
 
 | Directory id | Hospital | Type |
 |---|---|---|
@@ -82,7 +88,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | j3669 | Akshar Eye Institute + Laser Dental Clinic |  |
 | h17988 | Ambade Eye Hospital |  |
 | on7628156075 | Ambedkar Hospital |  |
-| aHOSP27P121537 | AMERICAN ONCOLOGY INSTITUTE | Private |
 | s5360 | AMEY NETRALYA |  |
 | h18024 | Anantwar Eye Hospital | Private |
 | j3672 | Aniket Nursing Home |  |
@@ -353,7 +358,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | n21 | Keshav Hospital (Unit of Laxmikeshav Research Center and Hospital Pvt Ltd) |  |
 | h17932 | Ketkar Nursing Home |  |
 | h17933 | Ketki Nursing Home And Urology Hospital |  |
-| h17875 | Ketki Research Institute Of Medical Sciences Ltd.(Krims Hospital) |  |
 | on3259633595 | Ketki Urological Hospital |  |
 | h17828 | Khalatkar Hospital |  |
 | aHOSP27G26170043 | Khamla UPHC | Government |
@@ -367,8 +371,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | n71 | Kolarkar Dental Clinic |  |
 | h17829 | Kothalkar Ent, Maternity and Surgical Nursing Home |  |
 | h17978 | Kothari Hospital |  |
-| h17876 | Krims Apollo Hospital |  |
-| n38 | Krims Hospitals |  |
 | h17773 | Kriplani Hospital |  |
 | aHOSP27P209516 | Krishna Nursing Home | Private |
 | aHOSP27G26270224 | KT Nagar UPHC | Government |
@@ -427,8 +429,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | j3720 | Metro Hospital |  |
 | aHOSP27G26280890 | MH ESI SOCIETY HOSPITAL | Government |
 | aHOSP27P26134544 | MIDAS HOSPITAL PARSODI NAGPUR | Private |
-| h17885 | Midas Institute Of Gastroenterology |  |
-| n13 | Midas Multispeciality Hospital Pvt Ltd |  |
 | aHOSP27P79089 | Mogre Balrugnalay and Dental Hospital | Private |
 | h17833 | Mogre Balrugnalaya and Premature Baby Unit |  |
 | on8805764599 | Mogre Children Hospital |  |
@@ -462,7 +462,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | on3259587452 | Narcaood Hospital |  |
 | aHOSP27G26286256 | NARENDRA NAGAR UPHC | Government |
 | on7631501052 | Narmada Ratan Taori Hospital |  |
-| aHOSP27P79106 | National Cancer Institute | Private |
 | i4534 | Navoday Hospital And Research Institute |  |
 | k1023 | Navoday Hospital And Research Intitute |  |
 | on7629203268 | Nectar Hospital |  |
@@ -561,8 +560,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | aHOSP27G26219679 | PHCHIWARABAZAR | Government |
 | j3733 | Phoenix Orthopedic Super Speciality Hospital |  |
 | h17962 | Pioneer Nursing Home |  |
-| h17944 | Platina Heart Hospital |  |
-| j3734 | Platina Heart Hospital (a Unit Of Platina Hospital Pvt Ltd) |  |
 | on7628156102 | Potdar Multispeciality Hospital |  |
 | h18037 | Prabhat Hospital |  |
 | aHOSP27P121490 | Prabhat hospital , Kamptee | Private |
@@ -790,7 +787,6 @@ Searches found only listing sites (Practo, Justdial, hexahealth, credihealth and
 | on7629203228 | VIMS Hospital |  |
 | on3274052433 | VINAYAK NETRALAYA |  |
 | s5842 | VISION 6 ADVANCED EYE CARE CLINIC |  |
-| j3771 | Viveka Super Speciality Hospital And Research Centre Pvt |  |
 | on3979329563 | Vivekananda Health Care and Yoga Centre |  |
 | h18013 | Vyas Hospital |  |
 | on7079665735 | Vyas Hospital, Gandhibagh |  |

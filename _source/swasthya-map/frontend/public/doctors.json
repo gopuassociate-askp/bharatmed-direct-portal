@@ -5129,6 +5129,746 @@
      "dept": "Consultant"
     }
    ]
+  },
+  {
+   "ids": [
+    "h17944",
+    "j3734"
+   ],
+   "name": "Platina Heart Hospital, Sitabuldi, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712 2566555",
+   "book": "https://platinahospital.com/",
+   "source": "https://platinahospital.com/about-us/team/",
+   "note": "Doctors on the hospital's own team page.",
+   "doctors": [
+    {
+     "name": "Dr. Pramod Mundra",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Rashmi Mundra",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Sumedh Ramteke",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Khushal Sharnagat",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sandeep Chaurasia",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Saurabh Varshney",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Sandeep Mahajan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Vinay Kulkarni",
+     "dept": "Cardiac Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shenaz Chimthanawala",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Daljeet Kaur",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Chetan Rathi",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Shrikant Bobde",
+     "dept": "Cardiac Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sandeep Khanzode",
+     "dept": "Paediatric Cardiac Surgery (children's heart)"
+    },
+    {
+     "name": "Dr. Rahul Saboo",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Pramod Ambatkar",
+     "dept": "Paediatric Cardiology (children's heart)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "n13",
+    "h17885"
+   ],
+   "name": "Midas Multispeciality Hospital, Ramdaspeth, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712 6916666",
+   "book": "https://www.midashospital.com/",
+   "source": "https://www.midashospital.com/Specialists/AllSpecialists",
+   "note": "Doctors on the hospital's own specialists page. The site shows one team for its units, so ask which unit the doctor sits at.",
+   "doctors": [
+    {
+     "name": "Dr. Shrikant Mukewar",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Saurabh Mukewar",
+     "dept": "Gastroenterology, Hepatology & Liver Transplant"
+    },
+    {
+     "name": "Dr. Bushan Baware",
+     "dept": "Gastroenterology, Hepatology & Endoscopy"
+    },
+    {
+     "name": "Dr. Monali Sahu",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Sharad Deshmukh",
+     "dept": "Physician & Diabetology"
+    },
+    {
+     "name": "Dr. Padmaja Motlag",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Rewati Deshmukh",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ashutosh Deshmukh",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Isha Ahluwalia",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ashish Badtkal",
+     "dept": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Chaitnya Deshmukh",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Gaurav Jannawar",
+     "dept": "General & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Priti Dhoke",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Salil Ganu",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Suhas Salpekar",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sunil Langewar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vivek Lanje",
+     "dept": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Mukesh Bang",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sanjay Yuwanati",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shubhankar Godbole",
+     "dept": "Gastroenterology (IBD)"
+    },
+    {
+     "name": "Dr. Prajakta Sathawane",
+     "dept": "Histopathology & Oncopathology"
+    },
+    {
+     "name": "Dr. Shubhangi Bansod",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Debashish Bala",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Swapnika Kayarkar",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Kaustubh Belapurkar",
+     "dept": "Hip & Knee Joint Replacement"
+    },
+    {
+     "name": "Dr. Amrit Kaur Gahra",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shuchi Singh",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Payal Patil",
+     "dept": "Neurology (brain and nerves)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP27P121537"
+   ],
+   "name": "American Oncology Institute, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "1800 208 2000",
+   "book": "https://www.americanoncology.com/",
+   "source": "https://www.americanoncology.com/our-doctors/nagpur/",
+   "note": "Doctors on AOI's own Nagpur doctor pages. The phone number is AOI's call centre, not a Nagpur desk.",
+   "doctors": [
+    {
+     "name": "Dr. Prasanna C Deshmukh",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Satyam Satyarth",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Parag Ingle",
+     "dept": "Surgical Oncology (cancer surgery)"
+    },
+    {
+     "name": "Dr. Ramakant Tayade",
+     "dept": "Surgical Oncology (cancer surgery)"
+    },
+    {
+     "name": "Dr. Shanu Jain",
+     "dept": "Radiation Oncology (radiotherapy)"
+    },
+    {
+     "name": "Dr. Chandani Hotwani",
+     "dept": "Radiation Oncology (radiotherapy)"
+    },
+    {
+     "name": "Dr. Manish Jagdishrao Mathankar",
+     "dept": "Radiation Oncology (radiotherapy)"
+    },
+    {
+     "name": "Dr. Kunal Chhattani",
+     "dept": "Hemato-Oncology & Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Rohit D Kakde",
+     "dept": "Nuclear Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "n38",
+    "h17875",
+    "h17876"
+   ],
+   "name": "KRIMS Hospitals, Ramdaspeth, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712 2451188",
+   "book": "https://krimshospitals.com/",
+   "source": "https://krimshospitals.com/our-team/",
+   "note": "Doctors on the hospital's own team page. The team covers both KRIMS units (Ramdaspeth and Manish Nagar), so ask which unit the doctor sits at.",
+   "doctors": [
+    {
+     "name": "Dr. Ashok Arbat",
+     "dept": "Pulmonology (chest and lungs)"
+    },
+    {
+     "name": "Dr. Parimal Deshpande",
+     "dept": "Pulmonology (chest and lungs)"
+    },
+    {
+     "name": "Dr. Swapnil Bakkamwar",
+     "dept": "Pulmonology (chest and lungs)"
+    },
+    {
+     "name": "Dr. Nikhil B. Lanjewar",
+     "dept": "Pulmonology (chest and lungs)"
+    },
+    {
+     "name": "Dr. Akshay Patil",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Vasant Dangra",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Vivek Lade",
+     "dept": "Physician"
+    },
+    {
+     "name": "Dr. Rahul Baghel",
+     "dept": "Physician & Intensivist"
+    },
+    {
+     "name": "Dr. Vaibhav Vinkare",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Akash Bande",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Umesh Shelke",
+     "dept": "Urology & Andrology"
+    },
+    {
+     "name": "Dr. Ajinkya Bandebuche",
+     "dept": "Orthopaedics & Sports Injury"
+    },
+    {
+     "name": "Dr. Satyajit Jagtap",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Satish Sonar",
+     "dept": "Sports Orthopaedics & Joint Replacement"
+    },
+    {
+     "name": "Dr. Abhijeet Fuladi",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Amit Hadole",
+     "dept": "Arthroscopy & Orthopaedics"
+    },
+    {
+     "name": "Dr. Meena Patil",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Dipti Shende Bawankar",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Mangesh Padamawar",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Hemant Chhajed",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Prasad Upganlawar",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Prasad Bansod",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Prateek Padole",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Amodh Chaurasia",
+     "dept": "Maxillofacial and Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Ambrish Shamkuwar",
+     "dept": "Surgical Gastroenterology"
+    },
+    {
+     "name": "Dr. Sachin Patil",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Amar Amale",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Abhay Thakre",
+     "dept": "Non-Invasive Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Utkarsh Deshmukh",
+     "dept": "Nephrology (kidney) & Transplant"
+    },
+    {
+     "name": "Dr. Sneha Lute",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Prasad Gurjar",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Makarand Randive",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Gopal Gurjar",
+     "dept": "Surgical Oncology (cancer surgery)"
+    },
+    {
+     "name": "Dr. Ketan Modak",
+     "dept": "Haematology, Haemato-Oncology & Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Akansha Salkar",
+     "dept": "Haematology & Haemato-Oncology"
+    },
+    {
+     "name": "Dr. Gaurav Agarwal",
+     "dept": "ENT, Head & Neck Cancer Surgery, Allergy"
+    },
+    {
+     "name": "Dr. Nihal Padole",
+     "dept": "ENT, Head & Neck Cancer Surgery"
+    },
+    {
+     "name": "Dr. Parikshit Sagdeo",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Nishant Kamble",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Pooja Jadhao",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Pawan Shahane",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Shrikant Anjaiah Perka",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Sachin Bhagat",
+     "dept": "Physiotherapy"
+    },
+    {
+     "name": "Dr. Sushil Rathi",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Sandeep Chude",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kavita Chakradhare",
+     "dept": "Paediatrics & Neonatology (children)"
+    },
+    {
+     "name": "Dr. Pooja Rathi",
+     "dept": "Dermatology (skin)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "j3771"
+   ],
+   "name": "Viveka Super Speciality Hospital, Subhash Nagar, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "7447441468",
+   "book": "https://www.vivekahospitals.com/",
+   "source": "https://www.vivekahospitals.com/our-team/",
+   "note": "Doctors on the hospital's own team page.",
+   "doctors": [
+    {
+     "name": "Dr. K. G. Jayaprasanna",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Prashant Jagtap",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Vinod Khandait",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Piyush Chaudalwar",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Vikram Alsi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mukund N. Thakur",
+     "dept": "Minimal Access Surgery"
+    },
+    {
+     "name": "Dr. Abhay Chaudhari",
+     "dept": "General & Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. S. J. Acharya",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Abhijit B. Deshmukh",
+     "dept": "Gastroenterology & Interventional Endoscopy"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP27P79106"
+   ],
+   "name": "National Cancer Institute, Jamtha, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "1800 233 0033",
+   "book": "https://ncinagpur.in/appointment_.php",
+   "source": "https://ncinagpur.in/healthcareprofessional_.php",
+   "note": "Doctors on the hospital's own healthcare professional page. Rehabilitation therapists and the dentist are listed there with the title Dr.",
+   "doctors": [
+    {
+     "name": "Dr. Anand Pathak",
+     "dept": "Medical Oncology (cancer), Medical Director"
+    },
+    {
+     "name": "Dr. Sameer Shrirangwar",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Murtaza Bohra",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ketan Modak",
+     "dept": "Haematology & Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Pankaj Dwivedi",
+     "dept": "Paediatric Oncology (children's cancer)"
+    },
+    {
+     "name": "Dr. Nitin Manwani",
+     "dept": "Paediatric Oncology, Paediatrics & Intensive Care"
+    },
+    {
+     "name": "Dr. Atul Kapse",
+     "dept": "Paediatric Oncology, Paediatric Intensive Care"
+    },
+    {
+     "name": "Dr. Gopal Gurjar",
+     "dept": "Surgical Oncology (cancer surgery)"
+    },
+    {
+     "name": "Dr. Tanushree Jain",
+     "dept": "Gynaecologic Oncology"
+    },
+    {
+     "name": "Dr. Abhishek Vaidya",
+     "dept": "Head & Neck Onco Surgery"
+    },
+    {
+     "name": "Dr. Pranam Sadawarte",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Suraj Agrawal",
+     "dept": "Surgical Oncology (cancer surgery)"
+    },
+    {
+     "name": "Dr. Sandesh Thete",
+     "dept": "Bone & Soft Tissue Onco Surgery"
+    },
+    {
+     "name": "Dr. P. Krishna Prasad",
+     "dept": "Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Sumit Gathe",
+     "dept": "Surgical Oncology (cancer surgery)"
+    },
+    {
+     "name": "Dr. Prachet Dakshinkar",
+     "dept": "Oral Oncology Surgery"
+    },
+    {
+     "name": "Dr. Karthik Prakash",
+     "dept": "Surgical Oncology (cancer surgery)"
+    },
+    {
+     "name": "Dr. Sunita Ghike",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Charulata Ranade",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Sameer Chandorkar",
+     "dept": "Radiation Oncology (radiotherapy)"
+    },
+    {
+     "name": "Dr. Sabheen Bushra",
+     "dept": "Radiation Oncology (radiotherapy)"
+    },
+    {
+     "name": "Dr. Arpit Gite",
+     "dept": "Radiation Oncology (radiotherapy)"
+    },
+    {
+     "name": "Dr. S. L. Juvekar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Narendra Ghike",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Amol Gulkari",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sanjana Wadhwani",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Manoj Ambhure",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Arvind Chavhan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Chaitali Bongulwar",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Rakesh Pandey",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Radhika Pagey",
+     "dept": "Laboratory Medicine (Pathology)"
+    },
+    {
+     "name": "Dr. Chaitanya Munshi",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Sonali Choudhari",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Jerestin Watchmaker",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Shweta Deulkar",
+     "dept": "Laboratory Medicine (Pathology)"
+    },
+    {
+     "name": "Dr. Ashish Bohra",
+     "dept": "Haematopathology"
+    },
+    {
+     "name": "Dr. Ankita Tamhane",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Vivek Bhargava",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sachin Jambhorkar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sarita Joglekar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Neha Gulkari",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jayesh Hadiya",
+     "dept": "Anaesthesia & Critical Care"
+    },
+    {
+     "name": "Dr. Anuja Jain",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Radhika Nair",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pradeep Mishra",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Girish Deshpande",
+     "dept": "Intensive Care & Internal Medicine"
+    },
+    {
+     "name": "Dr. Tushar Pande",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Amit Tiwari",
+     "dept": "Internal Medicine & Critical Care"
+    },
+    {
+     "name": "Dr. Pranay Bhawalkar",
+     "dept": "Anaesthesia & Critical Care"
+    },
+    {
+     "name": "Dr. Mukesh Kamble",
+     "dept": "Internal Medicine & Intensive Care"
+    },
+    {
+     "name": "Dr. Vishal Bhat",
+     "dept": "Anaesthesia & Critical Care"
+    },
+    {
+     "name": "Dr. Pradnya Pathak",
+     "dept": "Rehabilitation"
+    },
+    {
+     "name": "Dr. Manjusha Hinge",
+     "dept": "Rehabilitation"
+    },
+    {
+     "name": "Dr. Manjiri Charpe",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Abhijeet Faye",
+     "dept": "Psychiatry & Psycho-Oncology (visiting)"
+    }
+   ]
   }
  ]
 }
