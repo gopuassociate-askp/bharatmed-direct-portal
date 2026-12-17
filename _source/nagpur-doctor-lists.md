@@ -15,20 +15,22 @@ Doctor names come only from each hospital's own website: every department team p
 | aHOSP27G16710 / aHOSP27G16712 / ow958733124 | Government Medical College & Hospital (GMC), Nagpur | 133 | 2026-12-17 |
 | h17940 | NKP Salve Institute & Lata Mangeshkar Hospital, Digdoh Hills | 151 | 2026-12-17 |
 | h17848 / ow758158865 | Central India Institute of Medical Sciences (CIIMS), Bajaj Nagar | 33 | 2026-12-17 |
+| aHOSP27G16709 | Indira Gandhi Government Medical College & Hospital (IGGMC, Mayo) | 92 | 2026-12-17 |
+| aHOSP27P79081 | HCG NCHRI Cancer Centre (HCG Cancer Hospital, Nagpur) | 20 | 2026-12-17 |
 
 Notes: AIIMS lists faculty only (no residents). Max says 200+ doctors; its own page lists 93.
 GMC: teaching faculty from gmcnagpur.org department faculty pages. Not yet published on the site ("Content coming soon"): Cardiology, CVTS, Gastroenterology, Neurology, Urology, Rheumatology, Emergency Medicine, Dermatology, Anaesthesiology. Other super-speciality pages not yet checked: Nephrology, Neurosurgery, Medical Oncology, Endocrinology, Clinical Haematology, Paediatric Surgery, Plastic Surgery.
 NKP SIMS: clinical teaching faculty from the college's NMC faculty list (Feb 2026 PDF on nkpsims.edu.in). The city branch h17936 (Sitabuldi) and the Katol branch aHOSP27P26165316 are separate places and are not given this list.
 CIIMS: faculty-members page and doctor profiles on ciimsnagpur.com. Social service and PR staff left out. Swati Bawane and Swati Chavan are the same person on the site. "Dr. Ashish Sharma" (named in a Google summary) is not on the CIIMS site; the cardiology page names no doctors.
+IGGMC: teaching faculty from the clinical department pages on iggmc.edu.in (the older iggmc.org does not load). Pre-clinical departments and residents left out.
+HCG: the Nagpur hospital filter of the doctor list on hcghospitals.com (hcgoncology.com now redirects there).
 
 ## Next: main hospitals still to do (in this order)
 
 | Directory id | Hospital | Note |
 |---|---|---|
-| aHOSP27G16709 | Indira Gandhi Government Medical College (Mayo) |  |
 | h17979 | Orange City Hospital and Research Institute |  |
 | h17842 / n2 | Arneja Heart Institute |  |
-| aHOSP27P79081 | HCG NCHRI Cancer Centre |  |
 | h17936 / aHOSP27P26165316 | Lata Mangeshkar Hospital city and Katol branches | main hospital h17940 done |
 | h17884 | Meditrina Institute of Medical Sciences |  |
 | h17957 / aHOSP27P79094 | Suretech Hospital and Research Centre |  |
