@@ -1207,6 +1207,11 @@
     {
      "name": "Dr. Riya Ballikar",
      "dept": "Haematology & Haemato-Oncology (blood)"
+    },
+    {
+     "name": "Dr. Nishant Deshpande",
+     "dept": "Nephrology (kidney)",
+     "qual": "MBBS, MD, DNB (Nephrology)"
     }
    ]
   },

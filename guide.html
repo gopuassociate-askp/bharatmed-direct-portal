@@ -234,6 +234,31 @@ const ET={en:{title:"🧭 Find the best place for this patient",sub:"Answer a fe
 hi:{title:"🧭 इस मरीज़ के लिए सही जगह खोजें",sub:"कुछ सवालों के जवाब दें। हम दूरी के हिसाब से डॉक्टर दिखाएँगे।",open:"शुरू करें",town:"मरीज़ अभी कहाँ है? (शहर या क़स्बा)",now:"मरीज़ की हालत अभी कैसी है?",nowO:["चल-फिर और बात कर रहे हैं","कमज़ोर हैं, पर सफ़र कर सकते हैं","साँस फूल रही, सुस्ती, ख़ून, तेज़ दर्द, या पेशाब बहुत कम"],far:"मरीज़ को कितनी दूर ले जा सकते हैं?",farO:["100 किमी तक","250 किमी तक","500 किमी तक","भारत में कहीं भी"],age:"मरीज़ की उम्र",ageO:["बच्चा (16 से कम)","16 से 69","70 या ज़्यादा"],sugar:"क्या मरीज़ को शुगर है?",heart:"क्या दिल की कोई बीमारी है?",yn:["पता नहीं","नहीं","हाँ"],pay:"इलाज का पैसा कैसे देंगे?",payO:["ख़ुद","आयुष्मान कार्ड","बीमा या CGHS","मुफ़्त या बहुत सस्ता चाहिए"],go:"सबसे अच्छे विकल्प दिखाओ",stop:"दूर न ले जाएँ। मरीज़ को अभी सबसे पास की इमरजेंसी में ले जाएँ।",er:"सबसे पास का इमरजेंसी अस्पताल",amb:"पास की ICU एम्बुलेंस",call:"फ़ोन करें",noTown:"यह जगह नहीं मिली। नाम जाँच लें, या ज़िले का नाम लिखें।",wait:"देख रहे हैं…",km:"सड़क से लगभग {d} किमी",none:"इतनी दूरी में ऐसे डॉक्टर अभी हमारी सूची में नहीं हैं।",map:"नक्शे पर खोजें:",india:"भारत के जाने-माने अस्पताल",far2:"दूसरी राय या बड़े इलाज के लिए। जाने से पहले फ़ोन करें।",also:"ध्यान रखें",tSugar:"डॉक्टर को शुगर ज़रूर बताएँ, और शुगर की रिपोर्ट व दवाइयाँ साथ ले जाएँ।",tHeart:"ऐसा अस्पताल चुनें जिसमें हृदय रोग विभाग और ICU हो। ECG और इको की रिपोर्ट साथ लें।",t70:"70 या ज़्यादा उम्र: आयुष्मान वय वंदना कार्ड से ₹5 लाख तक मुफ़्त इलाज, आमदनी कुछ भी हो। beneficiary.nha.gov.in पर बनाएँ",tAy:"निकलने से पहले फ़ोन करके पूछें: क्या इस इलाज में आयुष्मान कार्ड चलेगा?",tIns:"भर्ती से पहले फ़ोन करके पूछें कि आपका बीमा या CGHS वहाँ कैशलेस है या नहीं।",tFree:"शुरुआत सरकारी मेडिकल कॉलेज अस्पताल या AIIMS से करें।",gov:"सरकारी अस्पताल",rank:"सूची दूरी के हिसाब से है। हम डॉक्टरों की रैंकिंग नहीं करते और यहाँ दिखने के लिए कोई पैसे नहीं देता।"}};
 Object.assign(ET.en,{sub:"A few questions a doctor would ask in this case. Then we show doctors by how far they are.",why:"Because you told us:",tell:"Tell the doctor this"});
 Object.assign(ET.hi,{sub:"इस तकलीफ़ में डॉक्टर जो पूछते, वही कुछ सवाल। फिर हम दूरी के हिसाब से डॉक्टर दिखाएँगे।",why:"क्योंकि आपने बताया:",tell:"डॉक्टर को यह बताएँ"});
+Object.assign(ET.en,{nowH:"🔴 If there is no time: go here",nowSub:"Go to the closest hospital that can take the patient. Do not wait for a famous doctor.",laterH:"🟢 If there is time: take the patient here",laterSub:"Nearest first. Call before you leave.",laterEm:"Only after a doctor has seen the patient and says it is safe to travel. Call before you leave.",askTown:"Type the patient's town to see doctors nearby and in bigger cities",showAll:"Show all options"});
+Object.assign(ET.hi,{nowH:"🔴 अगर समय नहीं है: यहाँ जाएँ",nowSub:"जो सबसे पास का अस्पताल मरीज़ को ले सके, वहाँ जाएँ। बड़े डॉक्टर के लिए न रुकें।",laterH:"🟢 अगर समय है: यहाँ ले जाएँ",laterSub:"सबसे पास वाले पहले। निकलने से पहले फ़ोन करें।",laterEm:"तभी, जब कोई डॉक्टर मरीज़ को देखकर कह दें कि सफ़र कर सकते हैं। निकलने से पहले फ़ोन करें।",askTown:"मरीज़ का शहर लिखें, ताकि पास के और बड़े शहरों के डॉक्टर दिखें",showAll:"सारे विकल्प दिखाओ"});
+const erLinks=(t,town)=>`<a class="act" href="tel:108">${esc(t.call)} 108</a>`+link(map('emergency hospital with ICU near '+(town||'me')),t.er)+link(map('ICU ambulance near '+(town||'me')),t.amb);
+function doctorRows(t,docs,here,max){
+  const near=Object.entries(docs).map(([c,rows])=>({c,rows,d:AT[c.toLowerCase()]?roadKm(here,AT[c.toLowerCase()]):1e9})).filter(x=>x.d<=max).sort((x,y)=>x.d-y.d);
+  return near.length?near.map(x=>`<p style="margin-top:18px"><b>📍 ${esc(x.c)}</b> · ${esc(x.d<15?'0–15 km':t.km.replace('{d}',x.d))}</p>${x.rows.slice(0,6).join('')}`).join(''):`<p style="margin-top:14px">${esc(t.none)}</p>`;
+}
+// Both answers at once: where to go if there is no time, and where to go if there is.
+async function bothWays(a,town,emergency){
+  const t=ET[L]||ET.en,[here,docs]=await Promise.all([town?locateTown(town):null,docsFor(a,false)]);
+  if(!here)return null;
+  return `<p style="margin-top:18px"><b>${esc(t.nowH)}</b><br><small>${esc(t.nowSub)}</small></p>${erLinks(t,town)}${await callList(a,here)}
+  <p style="margin-top:26px"><b>${esc(t.laterH)}</b><br><small>${esc(emergency?t.laterEm:t.laterSub)}</small></p>${doctorRows(t,docs,here,500)}${link(map(a.doctor_en+' hospital near '+town),t.map+' '+town)}`;
+}
+function emergencyOptions(a,city){
+  const t=ET[L]||ET.en,sec=document.createElement('section');sec.id='both';
+  sec.innerHTML=`<label><span>${esc(t.askTown)}</span><input type="text" id="bTown" maxlength="60" value="${esc(city)}"></label><button type="button" class="go" id="bGo">${esc(t.showAll)}</button><div id="bOut"></div>`;
+  let run=0;
+  const go=async()=>{const me=++run,o=sec.querySelector('#bOut'),town=sec.querySelector('#bTown').value.trim();if(!town)return;
+    o.innerHTML=`<p style="margin-top:14px">${esc(t.wait)}</p>`;
+    const h=await bothWays(a,town,true);if(me!=run)return;
+    o.innerHTML=h||`<p style="margin-top:14px">${esc(t.noTown)}</p>${erLinks(t,town)}`;$('acts')?.remove();actions()};
+  sec.querySelector('#bGo').onclick=go;
+  $('out').appendChild(sec);if(city)go();
+}
 const RINGS=[100,250,500,99999];
 const roadKm=(a,b)=>{const r=x=>x*Math.PI/180,h=Math.sin(r(b[0]-a[0])/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(r(b[1]-a[1])/2)**2;return Math.round(12742*Math.asin(Math.sqrt(h))*1.25/5)*5};
 async function locateTown(raw){
@@ -265,16 +290,17 @@ function finder(a,city){
   q('fGo').onclick=async()=>{
     const me=++run,o=q('fOut'),town=q('fTown').value.trim(),v=id=>+q(id).value;
     const said=[...sec.querySelectorAll('.fQ')].filter(s=>s.value!=='').map(s=>({q:qs[s.dataset.i].q,...qs[s.dataset.i].options[s.value]})),bad=said.filter(x=>x.danger);
-    if(v('fNow')==2||bad.length){o.innerHTML=`<div class="lv emergency" style="border-radius:14px;padding:14px;margin-top:14px"><b>${esc(t.stop)}</b>${bad.length?`<p>${esc(t.why)}</p><ul>${bad.map(x=>`<li>${esc(x.q)} <b>${esc(x.t)}</b></li>`).join('')}</ul>`:''}<a class="call" href="tel:108">${esc(t.call)} 108</a><a class="call" href="tel:112">${esc(t.call)} 112</a><a class="call" target="_blank" rel="noopener" href="${esc(map('emergency hospital with ICU near '+(town||'me')))}">${esc(t.er)}</a><a class="call" target="_blank" rel="noopener" href="${esc(map('ICU ambulance near '+(town||'me')))}">${esc(t.amb)}</a></div>`;$('acts')?.remove();actions();return}
+    if(v('fNow')==2||bad.length){o.innerHTML=`<div class="lv emergency" style="border-radius:14px;padding:14px;margin-top:14px"><b>${esc(t.stop)}</b>${bad.length?`<p>${esc(t.why)}</p><ul>${bad.map(x=>`<li>${esc(x.q)} <b>${esc(x.t)}</b></li>`).join('')}</ul>`:''}<a class="call" href="tel:108">${esc(t.call)} 108</a><a class="call" href="tel:112">${esc(t.call)} 112</a><a class="call" target="_blank" rel="noopener" href="${esc(map('emergency hospital with ICU near '+(town||'me')))}">${esc(t.er)}</a><a class="call" target="_blank" rel="noopener" href="${esc(map('ICU ambulance near '+(town||'me')))}">${esc(t.amb)}</a></div>`;$('acts')?.remove();actions();
+      const [at,dd]=await Promise.all([town?locateTown(town):null,docsFor(a,v('fAge')==0)]);
+      if(me!=run||!at)return;
+      const more=await callList(a,at);if(me!=run)return;
+      o.insertAdjacentHTML('beforeend',more+`<p style="margin-top:26px"><b>${esc(t.laterH)}</b><br><small>${esc(t.laterEm)}</small></p>`+doctorRows(t,dd,at,500));$('acts')?.remove();actions();return}
     o.innerHTML=`<p style="margin-top:14px">${esc(t.wait)}</p>`;
     const [here,docs]=await Promise.all([town?locateTown(town):null,docsFor(a,v('fAge')==0)]);
     if(me!=run)return;
     if(!here){o.innerHTML=`<p style="margin-top:14px">${esc(t.noTown)}</p>`;return}
-    const max=RINGS[v('fFar')],near=Object.entries(docs).map(([c,rows])=>({c,rows,d:AT[c.toLowerCase()]?roadKm(here,AT[c.toLowerCase()]):1e9})).filter(x=>x.d<=max).sort((x,y)=>x.d-y.d);
-    let h='';
-    for(const x of near)h+=`<p style="margin-top:18px"><b>📍 ${esc(x.c)}</b> · ${esc(x.d<15?'0–15 km':t.km.replace('{d}',x.d))}</p>${x.rows.slice(0,6).join('')}`;
-    if(!near.length)h+=`<p style="margin-top:14px">${esc(t.none)}</p>`;
-    h+=await callList(a,here);if(me!=run)return;
+    const calls=await callList(a,here);if(me!=run)return;
+    let h=`<p style="margin-top:18px"><b>${esc(t.nowH)}</b><br><small>${esc(t.nowSub)}</small></p>${erLinks(t,town)}${calls}<p style="margin-top:26px"><b>${esc(t.laterH)}</b><br><small>${esc(t.laterSub)}</small></p>`+doctorRows(t,docs,here,RINGS[v('fFar')]);
     h+=link(map(a.doctor_en+' hospital near '+town),t.map+' '+town);
     if(v('fPay')==3)h+=link(map('government medical college hospital OR district hospital near '+town),t.gov);
     if(v('fFar')>=2){const c=await centres(a.category,3);if(me!=run)return;if(c)h+=`<p style="margin-top:18px"><b>${esc(t.india)}</b><br><small>${esc(t.far2)}</small></p>${c}`}
@@ -309,7 +335,7 @@ async function show(a,city,country){
     if(a.level!='minor'){const c=await centres(a.category,a.level=='serious'?3:1);
       if(c)h+=sec(a.level=='serious'?t.better:t.opinion,c+`<p><small>${esc(t.confirm)}</small></p>`+(world?link('/?view=world#how',t.india):''))}
   }
-  $('out').innerHTML=h;if(!world&&a.level!='emergency'){await cityPicker(a);finder(a,city)}actions();$('out').scrollIntoView({behavior:'smooth'});
+  $('out').innerHTML=h;if(!world){if(a.level=='emergency')emergencyOptions(a,city);else{await cityPicker(a);finder(a,city)}}actions();$('out').scrollIntoView({behavior:'smooth'});
 }
 $('f').onsubmit=async e=>{
   e.preventDefault();if(rec)stopMic();const t=S[L],m=$('msg'),btn=e.target.querySelector('button.go');
