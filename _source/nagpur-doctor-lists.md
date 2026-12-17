@@ -12,19 +12,22 @@ Doctor names come only from each hospital's own website: every department team p
 | j3708 | KIMS-Kingsway Hospitals, Nagpur | 80 | 2026-12-17 |
 | aHOSP27G118873 / on4534460691 | AIIMS Nagpur | 163 | 2026-12-17 |
 | s5961 | Max Super Speciality Hospital, Nagpur (earlier Alexis) | 93 | 2026-12-17 |
+| aHOSP27G16710 / aHOSP27G16712 / ow958733124 | Government Medical College & Hospital (GMC), Nagpur | 133 | 2026-12-17 |
+| h17940 | NKP Salve Institute & Lata Mangeshkar Hospital, Digdoh Hills | 151 | 2026-12-17 |
 
 Notes: AIIMS lists faculty only (no residents). Max says 200+ doctors; its own page lists 93.
+GMC: teaching faculty from gmcnagpur.org department faculty pages. Not yet published on the site ("Content coming soon"): Cardiology, CVTS, Gastroenterology, Neurology, Urology, Rheumatology, Emergency Medicine, Dermatology, Anaesthesiology. Other super-speciality pages not yet checked: Nephrology, Neurosurgery, Medical Oncology, Endocrinology, Clinical Haematology, Paediatric Surgery, Plastic Surgery.
+NKP SIMS: clinical teaching faculty from the college's NMC faculty list (Feb 2026 PDF on nkpsims.edu.in). The city branch h17936 (Sitabuldi) and the Katol branch aHOSP27P26165316 are separate places and are not given this list.
 
 ## Next: main hospitals still to do (in this order)
 
 | Directory id | Hospital | Note |
 |---|---|---|
-| aHOSP27G16710 / aHOSP27G16712 | Government Medical College and Super Speciality Hospital | site gmcnagpur.org shows its lists only in a browser; needs the browser step |
 | aHOSP27G16709 | Indira Gandhi Government Medical College (Mayo) |  |
 | h17979 | Orange City Hospital and Research Institute |  |
 | h17842 / n2 | Arneja Heart Institute |  |
 | aHOSP27P79081 | HCG NCHRI Cancer Centre |  |
-| h17936 / h17940 / aHOSP27P26165316 | Lata Mangeshkar Hospital (NKP Salve Institute) |  |
+| h17936 / aHOSP27P26165316 | Lata Mangeshkar Hospital city and Katol branches | main hospital h17940 done |
 | h17884 | Meditrina Institute of Medical Sciences |  |
 | h17957 / aHOSP27P79094 | Suretech Hospital and Research Centre |  |
 | aHOSP27P121873 | Shalinitai Meghe Hospital and Research Center |  |
