@@ -8,6 +8,7 @@ import { PROBLEMS } from "../lib/problems";
 import { CityBox, LocateButton } from "../components/Place";
 import { MORE_DEPTS } from "../lib/realData";
 import { loadDoctors, loadHospital, loadIndex, nearPin, search, type Detail, type Doctor, type Index, type Row } from "../lib/realData";
+import { wordMatches } from "../lib/nameMatch";
 
 const useIndex = () => useQuery({ queryKey: ["real-index"], queryFn: loadIndex, staleTime: Infinity });
 export const Loading = ({ error }: { error: boolean }) => (
@@ -301,7 +302,7 @@ function matchDoctors<T extends Doctor & { hospital?: string }>(list: T[], q: st
   const words = t.split(/[\s,.&-]+/).filter((w) => w && !/^(dr|doctors?|in|at|of|hospital)$/.test(w));
   return list.filter((d) => {
     const tokens = `${d.name} ${d.dept} ${d.qual || ""} ${d.hospital || ""}`.toLowerCase().split(/[^a-z0-9]+/);
-    return words.every((w) => tokens.some((t) => t.startsWith(w)));
+    return words.every((w) => wordMatches(w, tokens, d.name));
   });
 }
 

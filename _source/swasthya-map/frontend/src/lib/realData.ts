@@ -1,4 +1,5 @@
 // Real hospital directory (data.gov.in + NHA PM-JAY empanelled list + OpenStreetMap), served as static files from /hdata.
+import { foldName } from "./nameMatch";
 export interface Doctor { name: string; dept: string; qual?: string; book?: string }
 export interface DoctorList { ids: string[]; name: string; city: string; state: string; phone: string; book: string; source: string; note: string; doctors: Doctor[] }
 let doctorsPromise: Promise<{ checked: string; hospitals: DoctorList[] }> | null = null;
@@ -11,7 +12,7 @@ export function loadDoctors() {
   return doctorsPromise;
 }
 
-export interface Row { dtext: string[]; docs: number; id: string; name: string; state: string; slug: string; district: string; pin: string; type: string; system: string; text: string; ayushman: boolean; cashless: boolean; cghs: boolean; depts: string[] }
+export interface Row { dtext: string[]; dnames: string; docs: number; id: string; name: string; state: string; slug: string; district: string; pin: string; type: string; system: string; text: string; ayushman: boolean; cashless: boolean; cghs: boolean; depts: string[] }
 export interface Detail {
   id: string; name: string; state: string; district?: string; pin?: string; address?: string; type?: string; care?: string; system?: string;
   phone?: string; mobile?: string; emergency?: string; ambulance?: string; bloodbank?: string; tollfree?: string; helpline?: string;
@@ -44,18 +45,19 @@ let indexPromise: Promise<Index> | null = null;
 export function loadIndex(): Promise<Index> {
   indexPromise ??= Promise.all([get("index.json"), loadDoctors().catch(() => null)]).then(([raw, doc]: [any, Awaited<ReturnType<typeof loadDoctors>> | null]) => {
     const docs = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.length] as const)) ?? []);
+    const dnames = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.map((d) => foldName(d.name.replace(/^dr\.?\s*/i, ""))).join("|")] as const)) ?? []);
     const dtext = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.map((d) => `${d.name} ${d.dept}`).join(" ").toLowerCase().split(/[^a-z]+/).filter(Boolean)] as const)) ?? []);
     const rows: Row[] = raw.rows.filter((r: any[]) => !HIDE.has(r[0])).map((r0: any[]) => {
       const fx = FIX[r0[0]], r = [...r0];
       if (fx) { r[1] = fx.name ?? r[1]; r[5] = fx.type ?? r[5]; r[6] = fx.system ?? r[6]; }
       const s = raw.states[r[2]];
-      return { dtext: dtext.get(r[0]) ?? [], docs: docs.get(r[0]) ?? 0, id: r[0], name: r[1], state: s.name, slug: s.slug, district: r[3], pin: r[4], type: r[5], system: r[6],
+      return { dtext: dtext.get(r[0]) ?? [], dnames: dnames.get(r[0]) ?? "", docs: docs.get(r[0]) ?? 0, id: r[0], name: r[1], state: s.name, slug: s.slug, district: r[3], pin: r[4], type: r[5], system: r[6],
                ayushman: !!r[8], cashless: !!r[10], cghs: !!r[11], depts: (r[9] as number[]).map((i) => raw.departments[i]).filter((d: string) => !deptFix(r[1], r[3])?.includes(d)),
                text: [r[1], s.name, r[3], r[4], r[6], r[7]].join(" ").toLowerCase() };
     });
     for (const x of EXTRA) {
       const s = raw.states.find((v: { name: string }) => v.name === x.state);
-      rows.push({ dtext: [], docs: 0, id: x.id, name: x.name, state: x.state, slug: s.slug, district: x.district!, pin: x.pin!, type: x.type!, system: x.system!, ayushman: false, cashless: false, cghs: false, depts: [], text: [x.name, x.state, x.district, x.pin, x.system].join(" ").toLowerCase() });
+      rows.push({ dtext: [], dnames: "", docs: 0, id: x.id, name: x.name, state: x.state, slug: s.slug, district: x.district!, pin: x.pin!, type: x.type!, system: x.system!, ayushman: false, cashless: false, cghs: false, depts: [], text: [x.name, x.state, x.district, x.pin, x.system].join(" ").toLowerCase() });
     }
     rows.sort((a, b) => a.name.localeCompare(b.name));
     return { departments: raw.departments, pmjaySnapshot: raw.pmjaySnapshot, states: raw.states, rows, byId: new Map(rows.map((x) => [x.id, x])) };
@@ -96,7 +98,7 @@ export function search(ix: Index, f: { q?: string; state?: string; district?: st
   const telling = typed.filter((w) => !/^(hospitals?|hosp|the|and|in|of|dr|pvt|ltd|centre|center)$/.test(w));
   const words = telling.length ? telling : typed;
   const rows = ix.rows.filter((r) => (!f.state || r.state === f.state) && (!f.district || r.district === f.district) &&
-    (!f.type || r.type === f.type) && (!f.dept || (MORE_DEPTS[f.dept] ? matchesMore(r, f.dept) : r.depts.includes(f.dept))) && (!f.ayushman || r.ayushman) && (!f.cashless || r.cashless) && (!f.cghs || r.cghs) && words.every((w) => (SAME_WORDS[w] ?? [w]).some((v) => r.text.includes(v) || r.dtext.some((d) => d.startsWith(v)))));
+    (!f.type || r.type === f.type) && (!f.dept || (MORE_DEPTS[f.dept] ? matchesMore(r, f.dept) : r.depts.includes(f.dept))) && (!f.ayushman || r.ayushman) && (!f.cashless || r.cashless) && (!f.cghs || r.cghs) && words.every((w) => (SAME_WORDS[w] ?? [w]).some((v) => r.text.includes(v) || r.dtext.some((d) => d.startsWith(v))) || (w.length >= 4 && r.dnames.includes(foldName(w)))));
   if (!typed.length) return rows;
   // Best match first: the words in the hospital's own name, then hospitals we know more about.
   const phrase = typed.join(" ");
