@@ -102,7 +102,7 @@ async function ours(match){
   if(!list||!names)return'';
   const keys=(match||[]).map(s=>String(s).toLowerCase()).filter(s=>s.length>2),rows=[];
   for(const [id,docs] of Object.entries(list))for(const d of docs)
-    if(keys.some(k=>String(d.speciality||'').toLowerCase().includes(k)))
+    if(keys.some(k=>new RegExp('(^|[^a-z])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(String(d.speciality||'').toLowerCase())))
       rows.push(`<div class="row"><b>Dr. ${esc(String(d.name).replace(/^dr\.?\s*/i,''))}</b> · ${esc(d.speciality)}<small>${esc(names[id]||'')}${d.timing?' · '+esc(d.timing):''}</small></div>`);
   return rows.slice(0,6).join('');
 }
