@@ -431,9 +431,11 @@ function ContactCard({ h }: { h: Detail }) {
         {dial && dial.length >= 6 && <a className={btn} href={`tel:${dial}`}>Call</a>}
         {h.email && <a className={btn} href={`mailto:${h.email.split(/[,; ]/)[0]}`}>Email</a>}
         <a className={btn} target="_blank" rel="noreferrer" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${h.name}, ${place}`)}`}>Directions</a>
+        <a data-testid="see-doctors" className={`${btn} !bg-teal-700 !text-white`} target="_blank" rel="noreferrer" href={`https://www.google.com/search?q=${encodeURIComponent([h.name, h.district, h.state, "doctors list"].filter(Boolean).join(" "))}`}>🩺 See doctors here</a>
         {govt && <a className={btn} target="_blank" rel="noreferrer" href="https://ors.gov.in">Government OPD booking (ORS)</a>}
         {h.website && <a className={btn} target="_blank" rel="noreferrer" href={h.website}>Website / appointment</a>}
       </div>
+      <p className="text-xs text-slate-600">“See doctors here” opens a Google search for this hospital's doctors. Call the hospital to confirm the doctor and timing.</p>
       {govt && <p className="text-xs text-slate-600">ORS covers only the government hospitals that have joined it.</p>}
     </div>
   );
