@@ -1,5 +1,5 @@
 // Pages backed by the real government hospital directory (GitHub Pages build).
-import { useDeferredValue, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { ExternalLink } from "lucide-react";
@@ -59,6 +59,19 @@ export function Card({ r }: { r: Row }) {
   );
 }
 
+function GuideBanner() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => { fetch("/api/guide").then((r) => r.json()).then((d) => setReady(!!d.ready)).catch(() => {}); }, []);
+  if (!ready) return null;
+  return (
+    <a href="/guide" data-testid="guide-link" className="flex items-center gap-3 rounded-2xl bg-white text-slate-900 p-4 shadow">
+      <span className="text-3xl" aria-hidden>📄</span>
+      <span className="min-w-0 flex-1"><b className="block">Where should I go?</b><span className="text-sm text-slate-600">Upload your report or write your problem. We tell you which doctor, how soon and where. Free.</span></span>
+      <span aria-hidden>→</span>
+    </a>
+  );
+}
+
 export function RealHomePage() {
   const nav = useNavigate();
   const [q, setQ] = useState("");
@@ -70,6 +83,7 @@ export function RealHomePage() {
       <section className="bg-gradient-to-br from-[#7c2d12] via-[#9a3412] to-[#c2410c] text-teal-50 py-14 px-4">
         <div className="max-w-5xl mx-auto space-y-6">
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">Find the right hospital and doctor</h1>
+          <GuideBanner />
           <p className="text-teal-100">Tell us your problem. {ix ? ix.rows.length.toLocaleString("en-IN") : "1 lakh+"} hospitals across India.</p>
           <form className="bg-white rounded-2xl p-2 flex gap-2" onSubmit={(e) => { e.preventDefault(); nav(`/find?q=${encodeURIComponent(problem)}`); }}>
             <input aria-label="Your problem" value={problem} onChange={(e) => setProblem(e.target.value)} placeholder="What is your problem? e.g. pain in stomach" className="min-w-0 flex-1 px-3 py-3 text-slate-900 text-base outline-none" />

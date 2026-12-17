@@ -81,6 +81,7 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
     <a href="#hospitals">Hospitals</a>
     <a href="#how">How It Works</a>
     <a href="#help">Get Help</a>
+    <a href="/guide?from=world" id="guideLink" hidden>Where should I go?</a>
     <a href="/join?from=world">List your hospital</a>
   </nav>
 </div></header>
@@ -202,7 +203,7 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
 <section class="page" id="p-privacy">
   <h2>Privacy policy</h2>
   <p class="lead">Last updated: 16 December 2026</p>
-  <div class="grid"><div class="card"><h3>What we collect</h3><p>This version of the website has no enquiry form and does not ask for your name, contact details, passport or medical records.</p></div><div class="card"><h3>What your browser stores</h3><p>Your chosen country, city and language, on your own device. You can clear them in your browser settings.</p></div><div class="card"><h3>Other services</h3><p>The website is hosted by Vercel, which processes technical data such as your IP address to deliver pages. Your browser requests exchange rates from open.er-api.com. Videos, when shown, load from YouTube. We use the country your connection comes from to show either the website for patients in India or the one for international patients. If you use the button to switch between them, a cookie named bm_view remembers your choice for 30 days.</p></div><div class="card"><h3>Before this changes</h3><p>If we begin accepting enquiries or medical records, we will update this policy and ask for your consent first, as required by India's Digital Personal Data Protection Act, 2023.</p></div></div>
+  <div class="grid"><div class="card"><h3>What we collect</h3><p>We do not ask for your name, contact details or passport. If you choose to use "Where should I go?", what you write or upload is sent with your consent to an AI service (Anthropic) to prepare the answer. We do not save it.</p></div><div class="card"><h3>What your browser stores</h3><p>Your chosen country, city and language, on your own device. You can clear them in your browser settings.</p></div><div class="card"><h3>Other services</h3><p>The website is hosted by Vercel, which processes technical data such as your IP address to deliver pages. Your browser requests exchange rates from open.er-api.com. Videos, when shown, load from YouTube. We use the country your connection comes from to show either the website for patients in India or the one for international patients. If you use the button to switch between them, a cookie named bm_view remembers your choice for 30 days.</p></div><div class="card"><h3>Before this changes</h3><p>If we begin accepting enquiries or medical records, we will update this policy and ask for your consent first, as required by India's Digital Personal Data Protection Act, 2023.</p></div></div>
 </section>
 <section class="page" id="p-terms">
   <h2>Terms of use</h2>
@@ -214,7 +215,7 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
 <footer><div class="wrap">
   <div class="flinks"><a href="#fees">What we charge</a><a href="#visa">Medical visa</a><a href="#travel">Travel and stay</a><a href="#family">For your family</a><a href="#problems">If something goes wrong</a><a href="#faq">Common questions</a><a href="#about">About us</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms of use</a><a href="/join?from=world">Doctors and hospitals: list yourself free</a><a href="/listed">Listed doctors and hospitals</a></div>
   <p><strong>Medical disclaimer.</strong> This website gives general information. It is not medical advice, and BharatMed Direct is not a hospital. Decisions about treatment should be made with a qualified doctor.</p>
-  <p><strong>Your privacy.</strong> This website does not currently ask for or collect your name, passport or medical records. The country and city you choose are remembered in your own browser. To show prices in your currency, your browser requests exchange rates from open.er-api.com.</p>
+  <p><strong>Your privacy.</strong> This website does not ask for your name or passport. A report you upload to "Where should I go?" is sent to an AI service to prepare your answer and is not saved by us. The country and city you choose are remembered in your own browser. To show prices in your currency, your browser requests exchange rates from open.er-api.com.</p>
   <p>City names from the <a target="_blank" rel="noopener" href="https://github.com/dr5hn/countries-states-cities-database">Countries States Cities Database</a> (ODbL 1.0).</p>
 </div></footer>
 
@@ -335,5 +336,6 @@ fetch('/videos.json').then(r=>r.ok?r.json():[]).then(list=>{
   $('videosBox').hidden=false;
 }).catch(()=>{});
 </script>
+<script>fetch('/api/guide').then(r=>r.json()).then(d=>{if(d.ready)document.getElementById('guideLink').hidden=false}).catch(()=>{});</script>
 </body>
 </html>

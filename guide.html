@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Where should I go? — BharatMed Direct Foundation</title>
+<style>
+:root{--brand:#9a3412;--accent:#c2410c;--soft:#fff7ed;--line:#fed7aa;--ink:#1d2b26;--mut:#5c6760}
+body.world{--brand:#0f4c3f;--accent:#0f4c3f;--soft:#f8f3e7;--line:#e8dfcc}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;background:var(--brand)}
+header a{color:#fff;text-decoration:none;font-weight:650;padding:8px 0}
+main{max-width:720px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.2}
+.lead{color:var(--mut);margin-top:8px}
+.box{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:18px}
+label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+label:first-child{margin-top:0}
+textarea,select,input[type=text]{width:100%;margin-top:6px;padding:12px;border:1px solid #c7d0dc;border-radius:10px;background:#fff;font:inherit;font-size:16px;color:var(--ink)}
+input[type=file]{width:100%;margin-top:6px;font-size:15px}
+#lang{width:auto;margin:0;padding:8px}
+.ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px}
+.ok input{width:22px;height:22px;flex:none}
+button.go{width:100%;margin-top:16px;padding:14px;border:0;border-radius:11px;background:var(--accent);color:#fff;font-size:17px;font-weight:650}
+button.go:disabled{opacity:.5}
+.msg{margin-top:14px;font-size:15px}
+.note{font-size:13px;color:var(--mut);margin-top:18px}
+#out>section{border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
+#out h2{font-size:19px;line-height:1.3}
+#out p{margin-top:6px}
+#out ul{margin-top:8px;padding-inline-start:20px;display:grid;gap:6px}
+.lv{color:#fff;border:0!important}
+.emergency{background:#b91c1c}.serious{background:#c2410c}.chronic{background:#1d4ed8}.minor{background:#15803d}
+.call{display:block;text-align:center;margin-top:12px;padding:13px;border-radius:11px;background:#fff;color:#b91c1c;font-weight:700;font-size:19px;text-decoration:none}
+.act{display:block;margin-top:10px;padding:12px;border-radius:11px;background:var(--soft);color:var(--brand);font-weight:600;text-decoration:none}
+.row{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:15px}
+.row small{display:block;color:var(--mut)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><a id="back" href="/india?view=india">← BharatMed</a>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="ru">Русский</option><option value="uz">O‘zbekcha</option></select></header>
+<main>
+<h1 data-t="h1"></h1>
+<p class="lead" data-t="lead"></p>
+<p class="msg" id="off" hidden data-t="off"></p>
+<form class="box" id="f" hidden>
+  <label><span data-t="problem"></span><textarea id="text" rows="3" maxlength="2000"></textarea></label>
+  <label><span data-t="file"></span><input type="file" id="file" accept="image/jpeg,image/png,image/webp,application/pdf"></label>
+  <label id="countryBox" hidden><span data-t="country"></span><select id="country"></select></label>
+  <label><span data-t="city"></span><input type="text" id="city" maxlength="60"></label>
+  <label class="ok"><input type="checkbox" id="consent"><span data-t="consent"></span></label>
+  <button class="go" data-t="go"></button>
+  <p class="msg" id="msg" role="status"></p>
+</form>
+<div id="out" aria-live="polite"></div>
+<p class="note" data-t="disc"></p>
+</main>
+<script>
+const S={
+en:{h1:"Where should I go?",lead:"Write your problem, or upload your report or prescription. We tell you which doctor to see, how soon, and where. Free.",off:"This service is opening soon. Please come back shortly.",problem:"What is the problem?",file:"Report or prescription (photo or PDF, optional)",country:"Your country",city:"Your city or town",consent:"I agree that what I write or upload is sent to an AI service (Anthropic, outside India) to prepare this answer. BharatMed does not save it. I will cover my name and phone number on the report if I can.",go:"Show me",wait:"Reading… this takes about 10 to 20 seconds",need:"Please write the problem or choose a file.",agree:"Please tick the box to continue.",big:"This file is too big. Please send a photo of the main page.",err:"Sorry, this did not work. Please try again in a minute. If it is urgent, see a doctor now.",notmed:"This does not look like a health problem or a medical paper. Please write the problem or upload a report.",blur:"We could not read this clearly. Please take the photo again in good light.",emergency:"This may be an emergency. Go now.",serious:"Serious, but you have time to choose well",chronic:"Long-term: a good doctor near home",minor:"A doctor near you is enough",call:"Call",local:"Call your local emergency number or go to the nearest emergency department.",nearer:"Nearest emergency department",see:"Whom to see",ask:"Ask the doctor",near:"Near you",map:"Find on the map",ours:"Doctors on our list in Bhopal",confirm:"Please call the hospital to confirm before you go.",home:"Hospitals in your country",better:"Well-known centres in India",opinion:"For a second opinion",india:"Plan treatment in India",site:"Search all hospitals on our website",disc:"This is guidance on where to go. It is not a diagnosis or medical advice, and AI can be wrong. A doctor who examines you decides. No hospital pays to appear here. In an emergency do not wait for this website."},
+hi:{h1:"मुझे कहाँ जाना चाहिए?",lead:"अपनी तकलीफ़ लिखें, या रिपोर्ट या पर्चा डालें। हम बताएँगे किस डॉक्टर को, कितनी जल्दी और कहाँ दिखाएँ। मुफ़्त।",off:"यह सेवा जल्द शुरू हो रही है। थोड़ी देर बाद आएँ।",problem:"क्या तकलीफ़ है?",file:"रिपोर्ट या पर्चा (फ़ोटो या PDF, ज़रूरी नहीं)",country:"आपका देश",city:"आपका शहर या क़स्बा",consent:"मैं सहमत हूँ कि मैं जो लिखूँ या डालूँ, वह उत्तर बनाने के लिए एक AI सेवा (Anthropic, भारत से बाहर) को भेजा जाए। BharatMed इसे सेव नहीं करता। हो सके तो मैं रिपोर्ट पर अपना नाम और फ़ोन नंबर ढक दूँगा।",go:"बताइए",wait:"पढ़ रहे हैं… 10 से 20 सेकंड लगेंगे",need:"तकलीफ़ लिखें या फ़ाइल चुनें।",agree:"आगे बढ़ने के लिए बॉक्स पर टिक करें।",big:"फ़ाइल बहुत बड़ी है। मुख्य पन्ने की फ़ोटो भेजें।",err:"माफ़ करें, अभी नहीं हो पाया। एक मिनट बाद फिर करें। जल्दी की बात हो तो अभी डॉक्टर को दिखाएँ।",notmed:"यह बीमारी या इलाज का काग़ज़ नहीं लगता। तकलीफ़ लिखें या रिपोर्ट डालें।",blur:"साफ़ पढ़ा नहीं गया। अच्छी रोशनी में फ़ोटो दोबारा लें।",emergency:"यह इमरजेंसी हो सकती है। अभी जाइए।",serious:"गंभीर है, पर अच्छा अस्पताल चुनने का समय है",chronic:"लंबी बीमारी: घर के पास अच्छा डॉक्टर",minor:"पास का डॉक्टर काफ़ी है",call:"फ़ोन करें",local:"अपने यहाँ का इमरजेंसी नंबर मिलाएँ या सबसे पास की इमरजेंसी में जाएँ।",nearer:"सबसे पास की इमरजेंसी",see:"किसको दिखाएँ",ask:"डॉक्टर से पूछें",near:"आपके पास",map:"नक्शे पर देखें",ours:"भोपाल में हमारी सूची के डॉक्टर",confirm:"जाने से पहले अस्पताल में फ़ोन करके पक्का कर लें।",home:"आपके देश के अस्पताल",better:"भारत के जाने-माने अस्पताल",opinion:"दूसरी राय के लिए",india:"भारत में इलाज की योजना",site:"हमारी वेबसाइट पर सभी अस्पताल खोजें",disc:"यह कहाँ जाएँ इसका सुझाव है। यह जाँच या डॉक्टरी सलाह नहीं है, और AI ग़लत हो सकता है। फ़ैसला वही डॉक्टर करेगा जो आपको देखेगा। यहाँ दिखने के लिए कोई अस्पताल पैसे नहीं देता। इमरजेंसी में इस वेबसाइट का इंतज़ार न करें।"},
+ar:{h1:"إلى أين أذهب؟",lead:"اكتب مشكلتك أو ارفع تقريرك أو وصفتك الطبية. نخبرك أي طبيب تراجع، ومتى، وأين. مجاناً.",off:"ستفتح هذه الخدمة قريباً. عد بعد قليل.",problem:"ما المشكلة؟",file:"تقرير أو وصفة (صورة أو PDF، اختياري)",country:"بلدك",city:"مدينتك",consent:"أوافق على إرسال ما أكتبه أو أرفعه إلى خدمة ذكاء اصطناعي (Anthropic، خارج الهند) لإعداد هذه الإجابة. لا تحفظه BharatMed. سأخفي اسمي ورقم هاتفي في التقرير إن استطعت.",go:"أرشدني",wait:"جارٍ القراءة… من 10 إلى 20 ثانية",need:"اكتب المشكلة أو اختر ملفاً.",agree:"يرجى وضع علامة في المربع للمتابعة.",big:"الملف كبير جداً. أرسل صورة للصفحة الرئيسية.",err:"عذراً، لم ينجح الأمر. حاول بعد دقيقة. إن كان الأمر عاجلاً راجع طبيباً الآن.",notmed:"لا يبدو هذا مشكلة صحية أو ورقة طبية. اكتب المشكلة أو ارفع تقريراً.",blur:"لم نستطع قراءته بوضوح. أعد التصوير في إضاءة جيدة.",emergency:"قد تكون حالة طارئة. اذهب الآن.",serious:"حالة جدية، لكن لديك وقت لتختار جيداً",chronic:"حالة مزمنة: طبيب جيد قريب من بيتك",minor:"يكفي طبيب قريب منك",call:"اتصل",local:"اتصل برقم الطوارئ في بلدك أو اذهب إلى أقرب قسم طوارئ.",nearer:"أقرب قسم طوارئ",see:"من تراجع",ask:"اسأل الطبيب",near:"بالقرب منك",map:"ابحث على الخريطة",ours:"أطباء في قائمتنا في بوبال",confirm:"اتصل بالمستشفى للتأكد قبل الذهاب.",home:"مستشفيات في بلدك",better:"مراكز معروفة في الهند",opinion:"لرأي طبي ثانٍ",india:"خطط للعلاج في الهند",site:"ابحث في كل المستشفيات على موقعنا",disc:"هذا إرشاد إلى أين تذهب. ليس تشخيصاً ولا نصيحة طبية، وقد يخطئ الذكاء الاصطناعي. القرار للطبيب الذي يفحصك. لا يدفع أي مستشفى ليظهر هنا. في الطوارئ لا تنتظر هذا الموقع."},
+bn:{h1:"আমি কোথায় যাব?",lead:"আপনার সমস্যা লিখুন, বা রিপোর্ট বা প্রেসক্রিপশন আপলোড করুন। আমরা বলব কোন ডাক্তার, কত তাড়াতাড়ি এবং কোথায়। বিনামূল্যে।",off:"এই সেবা শীঘ্রই চালু হচ্ছে। একটু পরে আসুন।",problem:"সমস্যা কী?",file:"রিপোর্ট বা প্রেসক্রিপশন (ছবি বা PDF, ঐচ্ছিক)",country:"আপনার দেশ",city:"আপনার শহর",consent:"আমি সম্মত যে আমি যা লিখি বা আপলোড করি তা এই উত্তর তৈরির জন্য একটি AI সেবায় (Anthropic, ভারতের বাইরে) পাঠানো হবে। BharatMed এটি সংরক্ষণ করে না। পারলে আমি রিপোর্টে আমার নাম ও ফোন নম্বর ঢেকে দেব।",go:"দেখান",wait:"পড়া হচ্ছে… ১০ থেকে ২০ সেকেন্ড লাগবে",need:"সমস্যা লিখুন বা ফাইল বেছে নিন।",agree:"এগোতে বাক্সে টিক দিন।",big:"ফাইলটি খুব বড়। মূল পাতার ছবি পাঠান।",err:"দুঃখিত, হয়নি। এক মিনিট পরে আবার চেষ্টা করুন। জরুরি হলে এখনই ডাক্তার দেখান।",notmed:"এটি স্বাস্থ্য সমস্যা বা চিকিৎসার কাগজ মনে হচ্ছে না। সমস্যা লিখুন বা রিপোর্ট দিন।",blur:"স্পষ্ট পড়া যায়নি। ভালো আলোয় আবার ছবি তুলুন।",emergency:"এটি জরুরি অবস্থা হতে পারে। এখনই যান।",serious:"গুরুতর, তবে ভালো করে বেছে নেওয়ার সময় আছে",chronic:"দীর্ঘমেয়াদি: বাড়ির কাছে ভালো ডাক্তার",minor:"কাছের ডাক্তারই যথেষ্ট",call:"কল করুন",local:"আপনার দেশের জরুরি নম্বরে কল করুন বা নিকটতম জরুরি বিভাগে যান।",nearer:"নিকটতম জরুরি বিভাগ",see:"কাকে দেখাবেন",ask:"ডাক্তারকে জিজ্ঞেস করুন",near:"আপনার কাছে",map:"ম্যাপে দেখুন",ours:"ভোপালে আমাদের তালিকার ডাক্তার",confirm:"যাওয়ার আগে হাসপাতালে ফোন করে নিশ্চিত হন।",home:"আপনার দেশের হাসপাতাল",better:"ভারতের পরিচিত হাসপাতাল",opinion:"দ্বিতীয় মতামতের জন্য",india:"ভারতে চিকিৎসার পরিকল্পনা",site:"আমাদের ওয়েবসাইটে সব হাসপাতাল খুঁজুন",disc:"এটি কোথায় যাবেন তার পরামর্শ। এটি রোগনির্ণয় বা চিকিৎসা পরামর্শ নয়, এবং AI ভুল করতে পারে। যে ডাক্তার আপনাকে দেখবেন তিনিই সিদ্ধান্ত নেবেন। এখানে দেখানোর জন্য কোনো হাসপাতাল টাকা দেয় না। জরুরি অবস্থায় এই ওয়েবসাইটের জন্য অপেক্ষা করবেন না।"},
+ru:{h1:"Куда мне обратиться?",lead:"Опишите проблему или загрузите заключение или рецепт. Мы подскажем, к какому врачу, как скоро и куда идти. Бесплатно.",off:"Сервис скоро откроется. Зайдите немного позже.",problem:"Что вас беспокоит?",file:"Заключение или рецепт (фото или PDF, необязательно)",country:"Ваша страна",city:"Ваш город",consent:"Я согласен, что написанное или загруженное мной будет отправлено в ИИ-сервис (Anthropic, за пределами Индии) для подготовки ответа. BharatMed это не сохраняет. По возможности я закрою своё имя и телефон на документе.",go:"Показать",wait:"Читаем… это займёт 10–20 секунд",need:"Опишите проблему или выберите файл.",agree:"Поставьте галочку, чтобы продолжить.",big:"Файл слишком большой. Пришлите фото главной страницы.",err:"Извините, не получилось. Попробуйте через минуту. Если срочно, идите к врачу сейчас.",notmed:"Это не похоже на проблему со здоровьем или медицинский документ. Опишите проблему или загрузите заключение.",blur:"Не удалось прочитать. Сфотографируйте ещё раз при хорошем свете.",emergency:"Это может быть неотложный случай. Идите сейчас.",serious:"Серьёзно, но есть время выбрать хорошо",chronic:"Длительное состояние: хороший врач рядом с домом",minor:"Достаточно врача рядом с вами",call:"Позвонить",local:"Звоните по местному номеру экстренной помощи или поезжайте в ближайшее приёмное отделение.",nearer:"Ближайшая экстренная помощь",see:"К кому обратиться",ask:"Спросите врача",near:"Рядом с вами",map:"Найти на карте",ours:"Врачи из нашего списка в Бхопале",confirm:"Перед поездкой позвоните в больницу и уточните.",home:"Больницы в вашей стране",better:"Известные центры в Индии",opinion:"Для второго мнения",india:"Спланировать лечение в Индии",site:"Искать все больницы на нашем сайте",disc:"Это подсказка, куда обратиться. Это не диагноз и не медицинская консультация, ИИ может ошибаться. Решает врач, который вас осмотрит. Ни одна больница не платит за показ здесь. В экстренном случае не ждите этот сайт."},
+uz:{h1:"Qayerga murojaat qilay?",lead:"Muammoingizni yozing yoki tahlil yoxud retseptni yuklang. Qaysi shifokorga, qanchalik tez va qayerga borishni aytamiz. Bepul.",off:"Bu xizmat tez orada ochiladi. Birozdan keyin qayting.",problem:"Sizni nima bezovta qilyapti?",file:"Tahlil yoki retsept (rasm yoki PDF, ixtiyoriy)",country:"Davlatingiz",city:"Shahringiz",consent:"Yozgan yoki yuklaganim javob tayyorlash uchun sun’iy intellekt xizmatiga (Anthropic, Hindistondan tashqarida) yuborilishiga roziman. BharatMed buni saqlamaydi. Imkon bo‘lsa, hujjatdagi ismim va telefon raqamimni yopaman.",go:"Ko‘rsating",wait:"O‘qilmoqda… 10–20 soniya",need:"Muammoni yozing yoki fayl tanlang.",agree:"Davom etish uchun katakchani belgilang.",big:"Fayl juda katta. Asosiy sahifaning rasmini yuboring.",err:"Kechirasiz, ishlamadi. Bir daqiqadan so‘ng urinib ko‘ring. Shoshilinch bo‘lsa, hozir shifokorga boring.",notmed:"Bu sog‘liq muammosi yoki tibbiy hujjatga o‘xshamaydi. Muammoni yozing yoki tahlil yuklang.",blur:"Aniq o‘qiy olmadik. Yaxshi yorug‘likda qayta suratga oling.",emergency:"Bu shoshilinch holat bo‘lishi mumkin. Hozir boring.",serious:"Jiddiy, lekin yaxshi tanlashga vaqt bor",chronic:"Uzoq muddatli: uyga yaqin yaxshi shifokor",minor:"Yaqin atrofdagi shifokor yetarli",call:"Qo‘ng‘iroq",local:"Mahalliy tez yordam raqamiga qo‘ng‘iroq qiling yoki eng yaqin qabul bo‘limiga boring.",nearer:"Eng yaqin tez yordam",see:"Kimga ko‘rinish kerak",ask:"Shifokordan so‘rang",near:"Yaqiningizda",map:"Xaritadan topish",ours:"Bhopaldagi ro‘yxatimizdagi shifokorlar",confirm:"Borishdan oldin shifoxonaga qo‘ng‘iroq qilib aniqlang.",home:"Davlatingizdagi shifoxonalar",better:"Hindistondagi taniqli markazlar",opinion:"Ikkinchi fikr uchun",india:"Hindistonda davolanishni rejalash",site:"Saytimizda barcha shifoxonalarni qidirish",disc:"Bu qayerga borish bo‘yicha yo‘l-yo‘riq. Tashxis yoki tibbiy maslahat emas, sun’iy intellekt xato qilishi mumkin. Sizni ko‘rgan shifokor hal qiladi. Bu yerda ko‘rinish uchun hech bir shifoxona pul to‘lamaydi. Shoshilinch holatda bu saytni kutmang."}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const get=k=>{try{return localStorage.getItem(k)||''}catch(e){return''}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const world=new URLSearchParams(location.search).get('from')=='world';
+let L=new URLSearchParams(location.search).get('lang')||get(world?'lang':'guide-lang')||(world?'en':'hi');
+if(!S[L])L='en';
+function paint(){const t=S[L];document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';document.title=t.h1+' — BharatMed';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);$('lang').value=L}
+paint();
+$('lang').onchange=e=>{L=e.target.value;set(world?'lang':'guide-lang',L);paint();$('out').textContent='';$('msg').textContent=''};
+if(world){document.body.classList.add('world');$('back').href='/?view=world';$('countryBox').hidden=false;
+  fetch('/countries.json').then(r=>r.json()).then(a=>{$('country').innerHTML='<option value=""></option>'+a.map(c=>`<option>${esc(c.name)}</option>`).join('')})}
+fetch('/api/guide').then(r=>r.json()).then(d=>{$(d.ready?'f':'off').hidden=false}).catch(()=>{$('off').hidden=false});
+const b64=blob=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result.split(',')[1]);r.onerror=no;r.readAsDataURL(blob)});
+async function prep(file){
+  if(file.type=='application/pdf'){if(file.size>3e6)throw'big';return{type:file.type,data:await b64(file)}}
+  const bm=await createImageBitmap(file),k=Math.min(1,1600/Math.max(bm.width,bm.height)),c=document.createElement('canvas');
+  c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);
+  const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0,c.width,c.height);
+  const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.82));
+  if(blob.size>3e6)throw'big';return{type:'image/jpeg',data:await b64(blob)};
+}
+const map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const link=(href,label)=>`<a class="act" href="${esc(href)}"${href.startsWith('http')?' target="_blank" rel="noopener"':''}>${esc(label)}</a>`;
+const json=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
+async function centres(cat,n){
+  const all=(await json('/hospitals-india.json')||[]).filter(h=>!h.status&&h.specialties.includes(cat));
+  const out=[];
+  for(const t of ['Government Apex','Charitable Trust','JCI / NABH Private']){const h=all.find(h=>h.type==t);if(h)out.push(h)}
+  for(const h of all){if(out.length>=n)break;if(!out.includes(h))out.push(h)}
+  return out.slice(0,n).map(h=>`<div class="row"><b>${esc(h.name)}</b><small>${esc(h.city)} · ${esc(h.type)}</small></div>`).join('');
+}
+async function ours(match){
+  const [list,names]=await Promise.all([json('/api/found-doctors/bhopal.json'),json('/guide-bhopal.json')]);
+  if(!list||!names)return'';
+  const keys=(match||[]).map(s=>String(s).toLowerCase()).filter(s=>s.length>2),rows=[];
+  for(const [id,docs] of Object.entries(list))for(const d of docs)
+    if(keys.some(k=>String(d.speciality||'').toLowerCase().includes(k)))
+      rows.push(`<div class="row"><b>Dr. ${esc(String(d.name).replace(/^dr\.?\s*/i,''))}</b> · ${esc(d.speciality)}<small>${esc(names[id]||'')}${d.timing?' · '+esc(d.timing):''}</small></div>`);
+  return rows.slice(0,6).join('');
+}
+async function show(a,city,country){
+  const t=S[L],sec=(h,body)=>`<section><h2>${esc(h)}</h2>${body}</section>`;
+  if(!a.medical){$('msg').textContent=t.notmed;return}
+  if(!a.readable){$('msg').textContent=t.blur;return}
+  const place=[city,country||(world?'':'India')].filter(Boolean).join(', ');
+  let h=`<section class="lv ${esc(a.level)}"><h2>${esc(t[a.level])}</h2><p>${esc(a.problem)}</p><p>${esc(a.next)}</p>`;
+  if(a.level=='emergency')h+=(world?`<p><b>${esc(t.local)}</b></p>`:`<a class="call" href="tel:108">${esc(t.call)} 108</a><a class="call" href="tel:112">${esc(t.call)} 112</a>`)+`<a class="call" target="_blank" rel="noopener" href="${esc(map('emergency hospital near '+(place||'me')))}">${esc(t.nearer)}</a></section>`;
+  else{
+    h+='</section>';
+    h+=sec(t.see,`<p><b>${esc(a.doctor)}</b></p><h2 style="margin-top:14px">${esc(t.ask)}</h2><ul>${(a.ask||[]).map(q=>`<li>${esc(q)}</li>`).join('')}</ul>`);
+    let near=link(map(a.doctor_en+' near '+(place||'me')),t.map);
+    if(!world){
+      if(!city||/bhopal|भोपाल/i.test(city)){const d=await ours(a.match);if(d)near+=`<p style="margin-top:14px"><b>${esc(t.ours)}</b></p>${d}<p><small>${esc(t.confirm)}</small></p>`}
+      near+=link('/india?view=india#/hospitals'+(city?'?q='+encodeURIComponent(city):''),t.site);
+    }
+    h+=sec(t.near,near);
+    if(world&&country){const home=(await json('/hospitals-abroad.json')||[]).filter(x=>x.country==country);
+      if(home.length)h+=sec(t.home,home.map(x=>`<div class="row"><b>${esc(x.name)}</b><small>${esc(x.city)}${x.phone?' · <span dir="ltr">'+esc(x.phone)+'</span>':''}</small></div>`).join(''))}
+    if(a.level!='minor'){const c=await centres(a.category,a.level=='serious'?3:1);
+      if(c)h+=sec(a.level=='serious'?t.better:t.opinion,c+`<p><small>${esc(t.confirm)}</small></p>`+(world?link('/?view=world#how',t.india):''))}
+  }
+  $('out').innerHTML=h;$('out').scrollIntoView({behavior:'smooth'});
+}
+$('f').onsubmit=async e=>{
+  e.preventDefault();const t=S[L],m=$('msg'),btn=e.target.querySelector('button');
+  $('out').textContent='';
+  const file=$('file').files[0],text=$('text').value.trim();
+  if(!file&&!text){m.textContent=t.need;return}
+  if(!$('consent').checked){m.textContent=t.agree;return}
+  btn.disabled=true;m.textContent=t.wait;
+  try{
+    const body={text,lang:L,consent:true};
+    if(file)body.file=await prep(file);
+    const r=await fetch('/api/guide',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
+    if(!r.ok)throw'err';
+    const a=await r.json();m.textContent='';
+    await show(a,$('city').value.trim(),world?$('country').value:'');
+  }catch(x){m.textContent=x=='big'?t.big:t.err}
+  btn.disabled=false;
+};
+</script>
+</body>
+</html>
