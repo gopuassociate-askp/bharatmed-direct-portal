@@ -1,0 +1,256 @@
+{
+ "version": "2026-12-17",
+ "reviewed_by": "",
+ "problems": [
+  {
+   "id": "bp",
+   "name": "High blood pressure",
+   "hi": "बीपी",
+   "wait": "reading about 140-160/90-100, feels fine",
+   "today": "reading 180/120 or more but feels fine; in pregnancy any reading 140/90 or more",
+   "emergency": "high reading with chest pain, severe headache, face drooping, arm weakness, trouble speaking or seeing; pregnancy with 160/110, headache or fits",
+   "reports": "BP log, creatinine, potassium, ECG",
+   "needs": "heart,emergency"
+  },
+  {
+   "id": "heart",
+   "name": "Heart problem",
+   "hi": "दिल की तकलीफ़",
+   "wait": "tires more than before",
+   "today": "new breathlessness on walking, swelling of both feet increasing",
+   "emergency": "chest pain or pressure, especially with sweating or breathlessness; breathless at rest; fainting",
+   "reports": "ECG, echo, troponin if done",
+   "needs": "heart,icu,emergency"
+  },
+  {
+   "id": "diabetes",
+   "name": "Diabetes",
+   "hi": "शुगर",
+   "wait": "more thirst and urination",
+   "today": "wound on the foot, sugar above 300 but alert",
+   "emergency": "vomiting or drowsiness with high sugar, fast breathing; low sugar with confusion or not waking; black toe with fever",
+   "reports": "fasting sugar, HbA1c, creatinine, urine ketones",
+   "needs": "emergency,icu"
+  },
+  {
+   "id": "kidney",
+   "name": "Kidney disease",
+   "hi": "किडनी",
+   "wait": "known mild disease, feels well",
+   "today": "more swelling, new poor appetite, rising creatinine",
+   "emergency": "very little or no urine, repeated vomiting with a bad kidney report, breathless, drowsy, potassium 6 or more",
+   "reports": "creatinine, eGFR, urea, potassium, ultrasound",
+   "needs": "kidney,dialysis,icu"
+  },
+  {
+   "id": "stroke",
+   "name": "Stroke or paralysis",
+   "hi": "लकवा",
+   "wait": "old stroke, stable, needs rehab",
+   "today": "none: new symptoms are never for later",
+   "emergency": "face drooping, arm or leg weakness, speech or vision loss, even if it went away",
+   "reports": "CT or MRI, time the symptom began, BP, sugar",
+   "needs": "brain,icu,emergency"
+  },
+  {
+   "id": "headache",
+   "name": "Headache",
+   "hi": "सिरदर्द",
+   "wait": "usual mild headache",
+   "today": "new headache persisting days, or getting worse",
+   "emergency": "worst ever sudden headache, with fever and stiff neck, weakness, fits, or after head injury",
+   "reports": "BP, any scan",
+   "needs": "brain,emergency"
+  },
+  {
+   "id": "fever",
+   "name": "Fever",
+   "hi": "बुखार",
+   "wait": "fever 1-2 days, eating and alert",
+   "today": "fever over 3 days, or in an elderly or diabetic person",
+   "emergency": "drowsy, stiff neck, breathless, bleeding, fits; any fever in a baby under 3 months",
+   "reports": "CBC with platelets, malaria, dengue test",
+   "needs": "icu,emergency"
+  },
+  {
+   "id": "cough",
+   "name": "Cough, asthma, COPD, TB",
+   "hi": "खाँसी, दमा",
+   "wait": "cough under 2 weeks",
+   "today": "cough over 2 weeks (TB test), weight loss, more inhaler use",
+   "emergency": "cannot speak a full sentence, blue lips, coughing much blood, oxygen below 92",
+   "reports": "chest X-ray, sputum test, oxygen reading",
+   "needs": "lungs,icu,emergency"
+  },
+  {
+   "id": "sleep-apnea",
+   "name": "Sleep apnea",
+   "hi": "स्लीप एपनिया",
+   "wait": "loud snoring",
+   "today": "dozes off while driving (no driving until seen)",
+   "emergency": "confused, very hard to wake, breathless while awake",
+   "reports": "sleep study, BP, weight",
+   "needs": "lungs"
+  },
+  {
+   "id": "stomach",
+   "name": "Stomach pain",
+   "hi": "पेट दर्द",
+   "wait": "mild gas or acidity",
+   "today": "pain lasting over a day, jaundice",
+   "emergency": "severe constant pain, hard belly, vomiting blood, black stool; upper pain with sweating in an older person; pain in early pregnancy",
+   "reports": "ultrasound, CBC, liver tests, ECG if older",
+   "needs": "stomach,emergency"
+  },
+  {
+   "id": "diarrhoea",
+   "name": "Vomiting or loose motions",
+   "hi": "उल्टी-दस्त",
+   "wait": "a day, drinking well",
+   "today": "over 2 days, or elderly, or blood in stool",
+   "emergency": "no urine for 8-12 hours, sunken eyes, drowsy, cannot keep water down, vomiting blood",
+   "reports": "electrolytes, creatinine",
+   "needs": "stomach,emergency"
+  },
+  {
+   "id": "liver",
+   "name": "Jaundice or liver disease",
+   "hi": "पीलिया",
+   "wait": "fatty liver on a scan, feels well",
+   "today": "yellow eyes, dark urine",
+   "emergency": "confusion, vomiting blood, belly filling fast with fever, jaundice in pregnancy",
+   "reports": "liver tests, INR, hepatitis tests, ultrasound",
+   "needs": "stomach,icu"
+  },
+  {
+   "id": "stone",
+   "name": "Stone or urine problem",
+   "hi": "पथरी, पेशाब",
+   "wait": "known small stone, no pain",
+   "today": "burning urine, blood in urine",
+   "emergency": "fever with flank pain, cannot pass urine at all",
+   "reports": "urine test, ultrasound, creatinine",
+   "needs": "urine,emergency"
+  },
+  {
+   "id": "varicose",
+   "name": "Varicose veins or leg swelling",
+   "hi": "वेरिकोज़ वेन, पैर में सूजन",
+   "wait": "swelling by evening, both legs, mild",
+   "today": "one leg swollen, red or hot (possible clot): same-day doctor or emergency",
+   "emergency": "leg swelling with breathlessness or chest pain; vein bleeding heavily; leg cold and pale",
+   "reports": "venous Doppler, D-dimer",
+   "needs": "heart,emergency"
+  },
+  {
+   "id": "joints",
+   "name": "Joint pain or arthritis",
+   "hi": "जोड़ों का दर्द",
+   "wait": "knee pain on stairs for months",
+   "today": "joint swelling lasting days",
+   "emergency": "one hot red joint with fever; cannot bear weight after a fall",
+   "reports": "X-ray, uric acid, ESR",
+   "needs": "bones"
+  },
+  {
+   "id": "back",
+   "name": "Back or neck pain",
+   "hi": "कमर दर्द",
+   "wait": "pain after work, eases with rest",
+   "today": "pain down the leg for weeks",
+   "emergency": "loss of bladder or bowel control, leg weakness, after a serious fall",
+   "reports": "X-ray or MRI",
+   "needs": "bones,brain"
+  },
+  {
+   "id": "injury",
+   "name": "Injury, fracture, burn",
+   "hi": "चोट, जलना",
+   "wait": "small cut or sprain",
+   "today": "deep cut, painful swelling, animal bite (rabies shot the same day)",
+   "emergency": "bone visible, heavy bleeding, head injury with vomiting or drowsiness, large or face burn, snake bite",
+   "reports": "X-ray or CT",
+   "needs": "bones,brain,icu,emergency"
+  },
+  {
+   "id": "pregnancy",
+   "name": "Pregnancy problem",
+   "hi": "गर्भावस्था",
+   "wait": "routine check-up",
+   "today": "mild swelling, burning urine, persistent vomiting",
+   "emergency": "bleeding, severe headache or blurred vision, fits, baby moving less, waters broken early, severe pain",
+   "reports": "ultrasound, BP, haemoglobin, urine protein",
+   "needs": "women,icu,emergency"
+  },
+  {
+   "id": "periods",
+   "name": "Periods or women's problem",
+   "hi": "माहवारी",
+   "wait": "irregular periods",
+   "today": "heavy periods for months, bleeding after menopause, breast lump (see within days)",
+   "emergency": "soaking a pad an hour, fainting, pain with possible pregnancy",
+   "reports": "haemoglobin, ultrasound, pregnancy test",
+   "needs": "women,emergency"
+  },
+  {
+   "id": "cancer",
+   "name": "Lump or possible cancer",
+   "hi": "गाँठ, कैंसर",
+   "wait": "old unchanged small lump checked before",
+   "today": "new or growing lump, unexplained weight loss, non-healing mouth ulcer over 2 weeks: see within days",
+   "emergency": "on treatment with fever; heavy bleeding; cannot swallow or breathe",
+   "reports": "biopsy, scans, CBC",
+   "needs": "cancer"
+  },
+  {
+   "id": "thyroid",
+   "name": "Thyroid",
+   "hi": "थायराइड",
+   "wait": "weight change, tiredness",
+   "today": "fast pulse with weight loss, growing neck swelling",
+   "emergency": "very fast or irregular pulse with fever or confusion; neck swelling blocking breathing",
+   "reports": "TSH, T3, T4, ultrasound",
+   "needs": "emergency"
+  },
+  {
+   "id": "anaemia",
+   "name": "Weakness or low blood",
+   "hi": "कमज़ोरी, ख़ून की कमी",
+   "wait": "tired for weeks",
+   "today": "haemoglobin 7-9, breathless on stairs",
+   "emergency": "haemoglobin below 7, fainting, black stool, breathless at rest, chest pain",
+   "reports": "CBC, iron, B12, potassium if kidney or heart patient",
+   "needs": "icu,emergency"
+  },
+  {
+   "id": "eye",
+   "name": "Eye problem",
+   "hi": "आँख",
+   "wait": "gradual blur, itching",
+   "today": "red painful eye, many new floaters",
+   "emergency": "sudden loss of vision, chemical in the eye, injury to the eye",
+   "reports": "eye exam, sugar, BP",
+   "needs": "emergency"
+  },
+  {
+   "id": "child",
+   "name": "Sick child",
+   "hi": "बच्चा बीमार",
+   "wait": "cold, playing and feeding",
+   "today": "fever over 2 days, feeding less",
+   "emergency": "fast or difficult breathing, fits, very drowsy, no urine, any fever under 3 months, swallowed poison",
+   "reports": "CBC, weight, vaccination card",
+   "needs": "children,icu,emergency"
+  },
+  {
+   "id": "mind",
+   "name": "Sleep, stress, depression",
+   "hi": "तनाव, नींद, उदासी",
+   "wait": "poor sleep, worry",
+   "today": "low mood for over 2 weeks, not working or eating (Tele MANAS 14416, free)",
+   "emergency": "talk of ending life or self-harm, sudden severe confusion, seeing or hearing things with danger to self or others (Tele MANAS 14416 or 112, do not leave them alone)",
+   "reports": "thyroid, B12, list of medicines",
+   "needs": "brain,emergency"
+  }
+ ]
+}

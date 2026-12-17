@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Doctor's review · Danger signs · BharatMed</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#fff7ed;color:#1f2937;margin:0;line-height:1.55}
+main{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:23px;line-height:1.3;color:#7c2d12}
+.p{background:#fff;border:1px solid #fed7aa;border-radius:14px;padding:14px;margin-top:14px;break-inside:avoid}
+.p h2{font-size:18px;margin:0 0 8px}
+.r{border-radius:10px;padding:8px 10px;margin-top:6px;font-size:15px}
+.r b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.w{background:#ecfdf5}.t{background:#fef3c7}.e{background:#fee2e2}.i{background:#f3f4f6}
+</style></head><body><main>
+<h1>Respected Doctor, will you check these for us?</h1>
+<p>BharatMed is a free website that tells a family which kind of doctor to see and how soon. It does not diagnose or suggest medicines. For the 25 commonest complaints it uses the lines below to decide what to ask and when to say "go to emergency now".</p>
+<p>Please read mainly the <b>red</b> boxes. Is any danger sign missing? Is anything in green or yellow that should be red? A voice note or a marked screenshot is enough. Your name will appear as reviewer only with your written consent.</p>
+<p lang="hi">आदरणीय डॉक्टर साहब, कृपया ख़ास तौर पर <b>लाल</b> खाने देख दें: कोई ख़तरे का लक्षण छूटा तो नहीं? कोई बात हरे या पीले में है जो लाल में होनी चाहिए?</p>
+<p id="v"></p><div id="list">Loading…</div>
+<script>
+const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('/india/danger.json').then(r=>r.json()).then(d=>{
+  document.getElementById('v').textContent='Draft of '+d.version+' · '+d.problems.length+' problems · not yet reviewed by a doctor';
+  document.getElementById('list').innerHTML=d.problems.map((p,i)=>`<div class="p"><h2>${i+1}. ${e(p.name)} · <span lang="hi">${e(p.hi)}</span></h2><div class="r w"><b>Can wait some days</b>${e(p.wait)}</div><div class="r t"><b>See a doctor today</b>${e(p.today)}</div><div class="r e"><b>Emergency now</b>${e(p.emergency)}</div><div class="r i"><b>Reports to ask for</b>${e(p.reports)}</div></div>`).join('');
+}).catch(()=>{document.getElementById('list').textContent='Could not load. Please reload the page.'});
+</script></main></body></html>

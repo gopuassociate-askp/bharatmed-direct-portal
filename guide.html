@@ -217,8 +217,15 @@ async function known(a,city){
 const PICKT={en:["Who should we see, in which city?","Type a city","Show","No doctor of this kind is on our list for this city yet. See the map."],hi:["किस शहर में, किसको दिखाएँ?","शहर का नाम लिखें","दिखाओ","इस शहर में ऐसे डॉक्टर अभी हमारी सूची में नहीं हैं। नक्शे पर देखें।"],bn:["কোন শহরে হাসপাতাল দেখবেন?","শহরের নাম লিখুন","দেখান","এই শহরে এমন ডাক্তার এখনও আমাদের তালিকায় নেই। ম্যাপে দেখুন।"],ar:["في أي مدينة تريد المستشفيات؟","اكتب المدينة","اعرض","لا يوجد بعد طبيب من هذا النوع في قائمتنا لهذه المدينة. انظر الخريطة."],ru:["В каком городе показать больницы?","Введите город","Показать","В нашем списке пока нет таких врачей в этом городе. Посмотрите на карте."],uz:["Qaysi shahardagi shifoxonalar kerak?","Shaharni yozing","Ko‘rsatish","Bu shaharda bunday shifokor hali ro‘yxatimizda yo‘q. Xaritaga qarang."]};
 const CITY_HI={"जबलपुर":"jabalpur","भोपाल":"bhopal","इंदौर":"indore","इन्दौर":"indore","नागपुर":"nagpur","नरसिंहपुर":"narsinghpur","पुणे":"pune","ग्वालियर":"gwalior"};
 const FAC={kidney:['nephrolog',{en:'Kidney doctor',hi:'किडनी के डॉक्टर'}],dialysis:['dialysis',{en:'Dialysis',hi:'डायलिसिस'}],heart:['cardio',{en:'Heart doctor',hi:'दिल के डॉक्टर'}],brain:['neuro',{en:'Brain and nerves',hi:'दिमाग़ और नस'}],icu:['critical',{en:'ICU',hi:'ICU'}],emergency:['emergency',{en:'24-hour emergency',hi:'24 घंटे इमरजेंसी'}],cancer:['oncolog',{en:'Cancer',hi:'कैंसर'}],bones:['orthop',{en:'Bones and joints',hi:'हड्डी और जोड़'}],urine:['urolog',{en:'Stone and urine',hi:'पथरी और पेशाब'}],stomach:['gastro',{en:'Stomach and liver',hi:'पेट और लिवर'}],lungs:['pulmo',{en:'Chest and lungs',hi:'छाती और फेफड़े'}],women:['gyna',{en:'Women',hi:'महिला रोग'}],children:['diatric',{en:'Children',hi:'बच्चे'}],transplant:['transplant',{en:'Transplant',hi:'ट्रांसप्लांट'}]};
-const CT={en:{need:"What does the patient need? Tap all that apply.",nth:["Our first suggestion: call here first","Second suggestion","Third suggestion"],more:"Also in this city",has:"Listed there",ask:"Not on our list. Ask on the phone",gov:"Government",pv:"Private",call:"📞 Call",find:"🔎 Find the phone number",src:"Where this comes from",basis:"The order depends on one thing: how many of the needs you tapped each hospital lists. It is not a rating of the hospital or its doctors. Call before you travel. The choice is yours.",docs:"Doctors for this problem",opinion:"💬 Our honest suggestion"},
-hi:{need:"मरीज़ को क्या-क्या चाहिए? जो लगे, सब दबाएँ।",nth:["हमारा पहला सुझाव: पहले यहाँ फ़ोन करें","दूसरा सुझाव","तीसरा सुझाव"],more:"इस शहर में और",has:"वहाँ मौजूद है",ask:"हमारी सूची में नहीं। फ़ोन पर पूछें",gov:"सरकारी",pv:"निजी",call:"📞 फ़ोन करें",find:"🔎 फ़ोन नंबर खोजें",src:"यह जानकारी कहाँ से",basis:"क्रम सिर्फ़ एक बात पर है: आपकी दबाई ज़रूरतों में से कितनी उस अस्पताल में लिखी हैं। यह अस्पताल या डॉक्टर की रेटिंग नहीं है। जाने से पहले फ़ोन करें। फ़ैसला आपका।",docs:"इस तकलीफ़ के डॉक्टर",opinion:"💬 हमारी खुली राय"}};
+const CT={en:{need:"What does the patient need? Tap all that apply.",grade:{A:"Match A · has everything this patient needs, as per our list",B:"Match B · has the main thing. Confirm the rest on the phone",C:"Match C · may do for first treatment, may have to refer onward",D:"Match D · we do not know enough. Call before going"},has:"Listed there",ask:"Not on our list. Ask on the phone",gov:"Government",pv:"Private",call:"📞 Call",find:"🔎 Find the phone number",src:"Where this comes from",basis:"A, B, C and D grade how well our list for that hospital matches what you tapped. They do not grade the hospital or its doctors: the same hospital can be A for one patient and D for another. Call before you travel. The choice is yours.",docs:"Doctors for this problem",opinion:"💬 Our honest suggestion",dk:"Don't know",dkNote:"You answered \"don't know\" to some questions. That is fine. Ask someone who is with the patient, or tell the doctor, and if you are unsure how serious it is, get the patient seen today."},
+hi:{need:"मरीज़ को क्या-क्या चाहिए? जो लगे, सब दबाएँ।",grade:{A:"मेल A · इस मरीज़ को जो चाहिए, हमारी सूची में सब है",B:"मेल B · मुख्य चीज़ है। बाक़ी फ़ोन पर पक्का करें",C:"मेल C · पहले इलाज के लिए हो सकता है, आगे भेजना पड़ सकता है",D:"मेल D · हमें पूरा पता नहीं। जाने से पहले फ़ोन करें"},has:"वहाँ मौजूद है",ask:"हमारी सूची में नहीं। फ़ोन पर पूछें",gov:"सरकारी",pv:"निजी",call:"📞 फ़ोन करें",find:"🔎 फ़ोन नंबर खोजें",src:"यह जानकारी कहाँ से",basis:"A, B, C, D सिर्फ़ यह बताते हैं कि आपकी दबाई ज़रूरतों से उस अस्पताल की हमारी सूची कितनी मिलती है। यह अस्पताल या डॉक्टर की रेटिंग नहीं है: वही अस्पताल एक मरीज़ के लिए A और दूसरे के लिए D हो सकता है। जाने से पहले फ़ोन करें। फ़ैसला आपका।",docs:"इस तकलीफ़ के डॉक्टर",opinion:"💬 हमारी खुली राय",dk:"पता नहीं",dkNote:"कुछ सवालों पर आपने \"पता नहीं\" कहा। कोई बात नहीं। जो मरीज़ के पास है उनसे पूछ लें या डॉक्टर को बताएँ, और अगर समझ न आए कि कितना गंभीर है तो आज ही दिखा दें।"}};
+function gradeOf(h,need){
+  const n=[...need];if(!n.length||!h.has.size)return 'D';
+  if(n.every(f=>h.has.has(f)))return 'A';
+  const main=n.find(f=>f!='icu'&&f!='emergency')||n[0];
+  if(h.has.has(main))return 'B';
+  return h.has.has('emergency')||h.has.has('icu')||n.some(f=>h.has.has(f))?'C':'D';
+}
 async function cityData(city,a){
   const [d,c]=await Promise.all([json('/india/doctors.json'),json('/india/city-hospitals.json')]),k=String(city).toLowerCase().trim();
   const out=new Map(),keys=(a.match||[]).map(x=>String(x).toLowerCase()).filter(x=>x.length>3);
@@ -246,12 +253,12 @@ async function cityPicker(a){
   let cur=null,run=0;
   const paint=async()=>{
     const me=++run,o=sec.querySelector('#cityOut'),{raw,c}=cur,hs=await cityData(c,a);if(me!=run)return;
-    const show=hs.map(h=>({...h,n:[...need].filter(f=>h.has.has(f)).length})).filter(h=>h.n||h.docs.length).sort((x,y)=>y.n-x.n||y.docs.length-x.docs.length||x.name.localeCompare(y.name));
+    const show=hs.map(h=>({...h,n:[...need].filter(f=>h.has.has(f)).length})).map(h=>({...h,g:gradeOf(h,need)})).sort((x,y)=>x.g.localeCompare(y.g)||y.n-x.n||y.docs.length-x.docs.length||x.name.localeCompare(y.name));
     let h=`<p style="margin-top:16px"><b>${esc(raw)}</b></p>`;
     if(hs.length){
       h+=`<p><small>${esc(t.need)}</small></p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">${Object.keys(FAC).map(f=>`<button type="button" data-f="${f}" aria-pressed="${need.has(f)}" style="font:inherit;font-size:14px;padding:7px 11px;border-radius:999px;cursor:pointer;border:1px solid var(--line);${need.has(f)?'background:#9a3412;color:#fff':'background:#fff'}">${esc(lab(f))}</button>`).join('')}</div>`;
       h+=show.map((x,i)=>{const yes=[...need].filter(f=>x.has.has(f)),no=[...need].filter(f=>!x.has.has(f));
-        return `<div class="hosp" style="margin-top:14px;border:${i?'1px solid var(--line)':'2px solid #9a3412'};border-radius:14px;padding:14px;background:#fff"><small>${esc(i<3?t.nth[i]:t.more)}</small><p style="margin-top:4px"><b>${esc(x.name)}</b> <small>· ${esc(x.gov?t.gov:t.pv)}</small></p>`
+        return `<div class="hosp" style="margin-top:14px;border:${x.g=='A'?'2px solid #9a3412':'1px solid var(--line)'};border-radius:14px;padding:14px;background:#fff"><small><b style="color:#9a3412">${esc(t.grade[x.g])}</b></small><p style="margin-top:4px"><b>${esc(x.name)}</b> <small>· ${esc(x.gov?t.gov:t.pv)}</small></p>`
          +(yes.length?`<p><small><b>${esc(t.has)}:</b> ${yes.map(f=>'✅ '+esc(lab(f))).join(' &nbsp;')}</small></p>`:'')
          +(no.length?`<p><small><b>${esc(t.ask)}:</b> ${no.map(f=>'❓ '+esc(lab(f))).join(' &nbsp;')}</small></p>`:'')
          +(x.docs.length?`<p style="margin-top:8px"><small><b>${esc(t.docs)}</b></small></p>`+x.docs.slice(0,4).map(q=>`<div class="row"><b>${esc(q.name)}</b> · ${esc(q.dept)}${bookBox(q.name,q.dept,x.name,c,x.phone,x.book)}</div>`).join(''):'')
@@ -264,7 +271,8 @@ async function cityPicker(a){
     o.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{const f=b.dataset.f;need.has(f)?need.delete(f):need.add(f);paint()});
     $('acts')?.remove();actions()};
   const go=name=>{const raw=String(name).trim();if(!raw)return;cur={raw,c:CITY_HI[raw]||raw};paint()};
-  const cities=[...new Set((d?d.hospitals:[]).map(h=>h.city))].sort((x,y)=>(y=='Jabalpur')-(x=='Jabalpur')||x.localeCompare(y)).slice(0,8);
+  const cd=await json('/india/city-hospitals.json');
+  const cities=[...new Set([...(d?d.hospitals:[]).map(h=>h.city),...Object.keys(cd?cd.cities:{})])].sort((x,y)=>(y=='Jabalpur')-(x=='Jabalpur')||x.localeCompare(y));
   if(a.bigger_city&&!cities.includes(a.bigger_city))cities.unshift(a.bigger_city);
   for(const c of cities){const b=document.createElement('button');b.type='button';b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600';b.textContent=c;b.onclick=()=>go(c);sec.querySelector('#chips').appendChild(b)}
   sec.querySelector('#cityGo').onclick=()=>go(sec.querySelector('#city2').value);
@@ -279,16 +287,16 @@ Object.assign(ET.en,{sub:"A few questions a doctor would ask in this case. Then 
 Object.assign(ET.hi,{sub:"इस तकलीफ़ में डॉक्टर जो पूछते, वही कुछ सवाल। फिर हम दूरी के हिसाब से डॉक्टर दिखाएँगे।",why:"क्योंकि आपने बताया:",tell:"डॉक्टर को यह बताएँ"});
 Object.assign(ET.en,{nowH:"🔴 If there is no time: go here",nowSub:"Go to the closest hospital that can take the patient. Do not wait for a famous doctor.",laterH:"🟢 If there is time: take the patient here",laterSub:"Nearest first. Call before you leave.",laterEm:"Only after a doctor has seen the patient and says it is safe to travel. Call before you leave.",askTown:"Type the patient's town to see doctors nearby and in bigger cities",showAll:"Show all options"});
 Object.assign(ET.hi,{nowH:"🔴 अगर समय नहीं है: यहाँ जाएँ",nowSub:"जो सबसे पास का अस्पताल मरीज़ को ले सके, वहाँ जाएँ। बड़े डॉक्टर के लिए न रुकें।",laterH:"🟢 अगर समय है: यहाँ ले जाएँ",laterSub:"सबसे पास वाले पहले। निकलने से पहले फ़ोन करें।",laterEm:"तभी, जब कोई डॉक्टर मरीज़ को देखकर कह दें कि सफ़र कर सकते हैं। निकलने से पहले फ़ोन करें।",askTown:"मरीज़ का शहर लिखें, ताकि पास के और बड़े शहरों के डॉक्टर दिखें",showAll:"सारे विकल्प दिखाओ"});
-Object.assign(ET.en,{stop:"This answer can be a sign of an emergency. Our first option is the nearest emergency hospital.",
- dis:"These are options, not advice. We rate them by how urgent it seems, distance and the doctors on our list. You, your family and your doctor decide. BharatMed does not choose for you and takes no responsibility for the treatment or its result.",
- nth:["First option","Second option","Third option"],rate:"Our rating for this situation",why:"Because you told us:",good:"For",risk:"Against",hrs:"roughly {h} hours on the road",
+Object.assign(ET.en,{stop:"This answer can be a sign of an emergency. Option A is the nearest emergency hospital.",
+ dis:"These are options, not advice. We order them by how urgent it seems, distance and the doctors on our list. You, your family and your doctor decide. BharatMed does not choose for you and takes no responsibility for the treatment or its result.",
+ nth:["Option A","Option B","Option C"],rate:"Our rating for this situation",why:"Because you told us:",good:"For",risk:"Against",hrs:"roughly {h} hours on the road",
  oNow:"If there is no time: nearest emergency",oNowG:"Least time lost.",oNowR:"It may not have this specialist or the machines needed, and may send the patient onward.",
  oNear:"If there is time: {c}",oNearG:"Nearest city where we have this kind of specialist.",
  oFar:"A bigger choice farther away",oFarG:"More specialists, or a second opinion.",oFarR:"A long journey is hard on a sick patient. Call first and ask about a bed.",
  emR:"Travelling while very unwell can be dangerous. Ask a doctor who has seen the patient whether they can travel.",nearR:"Call first to check that the doctor is sitting that day.",checked:"Doctor list last checked: {d}"});
-Object.assign(ET.hi,{stop:"यह जवाब इमरजेंसी का संकेत हो सकता है। हमारा पहला विकल्प है सबसे पास का इमरजेंसी अस्पताल।",
- dis:"ये विकल्प हैं, सलाह नहीं। हम इन्हें हालत, दूरी और हमारी सूची के डॉक्टरों के आधार पर रेटिंग देते हैं। फ़ैसला आप, आपका परिवार और आपके डॉक्टर करेंगे। BharatMed आपकी जगह नहीं चुनता, और इलाज या उसके नतीजे की ज़िम्मेदारी नहीं लेता।",
- nth:["पहला विकल्प","दूसरा विकल्प","तीसरा विकल्प"],rate:"इस हालत के लिए हमारी रेटिंग",good:"फ़ायदा",risk:"ख़तरा",hrs:"रास्ते में लगभग {h} घंटे",
+Object.assign(ET.hi,{stop:"यह जवाब इमरजेंसी का संकेत हो सकता है। विकल्प A है सबसे पास का इमरजेंसी अस्पताल।",
+ dis:"ये विकल्प हैं, सलाह नहीं। हम इन्हें हालत, दूरी और हमारी सूची के डॉक्टरों के आधार पर क्रम में रखते हैं। फ़ैसला आप, आपका परिवार और आपके डॉक्टर करेंगे। BharatMed आपकी जगह नहीं चुनता, और इलाज या उसके नतीजे की ज़िम्मेदारी नहीं लेता।",
+ nth:["विकल्प A","विकल्प B","विकल्प C"],rate:"इस हालत के लिए हमारी रेटिंग",good:"फ़ायदा",risk:"ख़तरा",hrs:"रास्ते में लगभग {h} घंटे",
  oNow:"अगर समय नहीं है: सबसे पास की इमरजेंसी",oNowG:"सबसे कम समय लगेगा।",oNowR:"हो सकता है वहाँ यह विशेषज्ञ या ज़रूरी मशीनें न हों, और वे आगे भेज दें।",
  oNear:"अगर समय है: {c}",oNearG:"सबसे पास का शहर, जहाँ ऐसे विशेषज्ञ हमारी सूची में हैं।",
  oFar:"दूर, पर ज़्यादा बड़े विकल्प",oFarG:"ज़्यादा विशेषज्ञ, या दूसरी राय।",oFarR:"लंबा सफ़र बीमार मरीज़ पर भारी पड़ता है। पहले फ़ोन करके बेड पूछें।",
@@ -306,7 +314,7 @@ async function optionsHtml(a,town,here,docs,max,emergency){
   const far=rest.length&&{title:t.oFar,good:t.oFarG,risk:(emergency?t.emR+' ':'')+t.oFarR,body:rest.map(city).join('')};
   const list=(emergency?[now,near,far]:[near,far,now]).filter(Boolean);
   return `<p style="margin-top:18px"><small>${esc(t.dis)}</small></p>`+(g?'':`<p>${esc(t.none)}</p>`)
-   +list.map((o,i)=>`<div class="opt" style="margin-top:16px;border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff"><small>${esc(t.nth[i])} · ${esc(t.rate)}: <span style="color:#b45309;letter-spacing:2px">${'★'.repeat(3-i)}${'☆'.repeat(i)}</span></small><p style="margin-top:6px"><b>${esc(o.title)}</b></p><p><small><b>${esc(t.good)}:</b> ${esc(o.good)}<br><b>${esc(t.risk)}:</b> ${esc(o.risk)}</small></p>${o.body}</div>`).join('')
+   +list.map((o,i)=>`<div class="opt" style="margin-top:16px;border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff"><small><b style="color:#9a3412;font-size:16px">${esc(t.nth[i])}</b></small><p style="margin-top:6px"><b>${esc(o.title)}</b></p><p><small><b>${esc(t.good)}:</b> ${esc(o.good)}<br><b>${esc(t.risk)}:</b> ${esc(o.risk)}</small></p>${o.body}</div>`).join('')
    +link(map(a.doctor_en+' hospital near '+town),t.map+' '+town)+(d&&d.checked?`<p><small>${esc(t.checked.replace('{d}',d.checked))}</small></p>`:'');
 }
 async function bothWays(a,town,emergency){
@@ -344,7 +352,7 @@ function finder(a,city){
   const t=ET[L]||ET.en,sec=document.createElement('section');sec.id='finder';sec.style.background='var(--soft)';
   const sel=(id,label,opts,def)=>`<label><span>${esc(label)}</span><select id="${id}">${opts.map((o,i)=>`<option value="${i}"${i==def?' selected':''}>${esc(o)}</option>`).join('')}</select></label>`;
   const qs=(Array.isArray(a.questions)?a.questions:[]).filter(x=>x&&typeof x.q=='string'&&Array.isArray(x.options)&&x.options.length>1).slice(0,6);
-  const ai=qs.map((x,i)=>`<label><span>${esc(x.q)}</span><select class="fQ" data-i="${i}"><option value="">${esc(t.yn[0])}</option>${x.options.slice(0,5).map((o,j)=>`<option value="${j}">${esc(o.t)}</option>`).join('')}</select></label>`).join('');
+  const ai=qs.map((x,i)=>`<label><span>${esc(x.q)}</span><select class="fQ" data-i="${i}"><option value="">${esc(t.yn[0])}</option>${x.options.slice(0,5).map((o,j)=>`<option value="${j}">${esc(o.t)}</option>`).join('')}<option value="x">${esc((CT[L]||CT.en).dk)}</option></select></label>`).join('');
   sec.innerHTML=`<h2>${esc(t.title)}</h2><p>${esc(t.sub)}</p><button type="button" class="go" id="fOpen">${esc(t.open)}</button>
   <div id="fForm" hidden><label><span>${esc(t.town)}</span><input type="text" id="fTown" maxlength="60" value="${esc(city)}"></label>
   ${ai}${sel('fNow',t.now,t.nowO,0)}${sel('fFar',t.far,t.farO,1)}${sel('fAge',t.age,t.ageO,1)}${sel('fSugar',t.sugar,t.yn,0)}${sel('fHeart',t.heart,t.yn,0)}${sel('fPay',t.pay,t.payO,0)}
@@ -354,7 +362,9 @@ function finder(a,city){
   let run=0;
   q('fGo').onclick=async()=>{
     const me=++run,o=q('fOut'),town=q('fTown').value.trim(),v=id=>+q(id).value;
-    const said=[...sec.querySelectorAll('.fQ')].filter(s=>s.value!=='').map(s=>({q:qs[s.dataset.i].q,...qs[s.dataset.i].options[s.value]})),bad=said.filter(x=>x.danger);
+    const said=[...sec.querySelectorAll('.fQ')].filter(s=>s.value!==''&&s.value!='x').map(s=>({q:qs[s.dataset.i].q,...qs[s.dataset.i].options[s.value]})),bad=said.filter(x=>x.danger);
+    sec.querySelector('#fDk')?.remove();
+    if(sec.querySelector('.fQ')&&[...sec.querySelectorAll('.fQ')].some(s=>s.value=='x'))o.insertAdjacentHTML('beforebegin',`<p id="fDk" style="margin-top:14px;background:#fef3c7;border-radius:12px;padding:12px">${esc((CT[L]||CT.en).dkNote)}</p>`);
     if(v('fNow')==2||bad.length){o.innerHTML=`<div class="lv emergency" style="border-radius:14px;padding:14px;margin-top:14px"><b>${esc(t.stop)}</b>${bad.length?`<p>${esc(t.why)}</p><ul>${bad.map(x=>`<li>${esc(x.q)} <b>${esc(x.t)}</b></li>`).join('')}</ul>`:''}<a class="call" href="tel:108">${esc(t.call)} 108</a><a class="call" href="tel:112">${esc(t.call)} 112</a><a class="call" target="_blank" rel="noopener" href="${esc(map('emergency hospital with ICU near '+(town||'me')))}">${esc(t.er)}</a><a class="call" target="_blank" rel="noopener" href="${esc(map('ICU ambulance near '+(town||'me')))}">${esc(t.amb)}</a></div>`;$('acts')?.remove();actions();
       const [at,dd]=await Promise.all([town?locateTown(town):null,docsFor(a,v('fAge')==0)]);
       if(me!=run||!at)return;
