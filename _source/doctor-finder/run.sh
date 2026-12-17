@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# 20-hospital test. Writes only inside /opt/doctor-finder and runs in a temporary container that removes itself.
+set -e
+BASE=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/9e78cf7c376e781b801f4b1eaecdeb0f35eb4f29/_source/doctor-finder
+mkdir -p /opt/doctor-finder
+curl -fsSL "$BASE/test.mjs" -o /opt/doctor-finder/test.mjs
+curl -fsSL "$BASE/hospitals.json" -o /opt/doctor-finder/hospitals.json
+echo
+echo "Paste your SERPER key and press Enter (nothing will show while you paste):"
+read -rs SERPER_KEY
+echo "Got it. Now paste your GEMINI key and press Enter:"
+read -rs GEMINI_KEY
+echo "Got it."
+export SERPER_KEY="$(printf %s "$SERPER_KEY" | tr -d '[:space:]')" GEMINI_KEY="$(printf %s "$GEMINI_KEY" | tr -d '[:space:]')"
+docker run --rm --name doctor-finder-test --memory 512m --cpus 1 -e SERPER_KEY -e GEMINI_KEY -v /opt/doctor-finder:/work node:22-alpine node /work/test.mjs
