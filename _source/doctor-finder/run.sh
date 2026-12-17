@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 20-hospital test. Writes only inside /opt/doctor-finder and runs in a temporary container that removes itself.
 set -e
-BASE=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/d9a325a897e56584b58c59dae013e838f670ce62/_source/doctor-finder
+BASE=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/04ee59951a549c01271b26594e1709f4ce42c005/_source/doctor-finder
 mkdir -p /opt/doctor-finder
 curl -fsSL "$BASE/test.mjs" -o /opt/doctor-finder/test.mjs
 curl -fsSL "$BASE/hospitals.json" -o /opt/doctor-finder/hospitals.json
