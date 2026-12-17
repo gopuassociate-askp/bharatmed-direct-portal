@@ -3900,6 +3900,183 @@
      "dept": "Respiratory Medicine"
     }
    ]
+  },
+  {
+   "ids": [
+    "h17848",
+    "ow758158865"
+   ],
+   "name": "Central India Institute of Medical Sciences (CIIMS), Bajaj Nagar, Nagpur",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "phone": "0712-6687777",
+   "book": "https://ciimsnagpur.com/book-appointment/",
+   "source": "https://ciimsnagpur.com/faculty-members/",
+   "note": "From the faculty list and doctor profiles on the hospital's own website. Call the hospital to confirm the doctor's OPD day and time.",
+   "doctors": [
+    {
+     "name": "Dr. Lokendra Singh",
+     "dept": "Neurosurgery",
+     "qual": "Sr. Consultant Neurosurgeon & Dy. Director"
+    },
+    {
+     "name": "Dr. Pankaj Sarda",
+     "dept": "Neurosurgery",
+     "qual": "M.S., M.Ch. (Neurosurgery)"
+    },
+    {
+     "name": "Dr. Vishal Dabare",
+     "dept": "Neurosurgery",
+     "qual": "M.S., M.Ch. (Neurosurgery)"
+    },
+    {
+     "name": "Dr. Kartik Manoj Multani",
+     "dept": "Neurosurgery",
+     "qual": "MBBS, DNB (Neurosurgery); Associate Consultant"
+    },
+    {
+     "name": "Dr. Nitin H. Chandak",
+     "dept": "Neurology (brain and nerves)",
+     "qual": "Consultant Neurologist"
+    },
+    {
+     "name": "Dr. Dinesh Kabra",
+     "dept": "Neurology (brain and nerves)",
+     "qual": "M.D. (Medicine), DM (Neurology)"
+    },
+    {
+     "name": "Dr. Neeraj Baheti",
+     "dept": "Neurology (brain and nerves), Epilepsy"
+    },
+    {
+     "name": "Dr. Suvarn Gupta",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. V. S. Agrawal",
+     "dept": "Internal Medicine & Diabetes",
+     "qual": "M.B.B.S., M.D. (Medicine)"
+    },
+    {
+     "name": "Dr. Sameer Bhisikar",
+     "dept": "Internal Medicine & Diabetes",
+     "qual": "M.B.B.S., DNB (Medicine)"
+    },
+    {
+     "name": "Dr. Sanjeevanee Kelkar",
+     "dept": "General Surgery, Endoscopy & Breast Surgery",
+     "qual": "M.B.B.S., M.S. (General Surgery)"
+    },
+    {
+     "name": "Dr. Raj Kanthawar",
+     "dept": "General Surgery, Endoscopy & Breast Surgery",
+     "qual": "M.S. (General Surgery)"
+    },
+    {
+     "name": "Dr. Subhangi Muley",
+     "dept": "Anaesthesiology & Critical Care",
+     "qual": "MD (Anesthesiology)"
+    },
+    {
+     "name": "Dr. Avanti Choudhari",
+     "dept": "Anaesthesiology & Critical Care",
+     "qual": "MBBS, MD (Anesthesiology)"
+    },
+    {
+     "name": "Dr. Pooja Kohat",
+     "dept": "Anaesthesiology & Critical Care",
+     "qual": "MD (Anaesthesia)"
+    },
+    {
+     "name": "Dr. Shirish Deshpande",
+     "dept": "Radiology & CT Scan",
+     "qual": "M.B.B.S., DMRD"
+    },
+    {
+     "name": "Dr. Deepa Taori",
+     "dept": "Radiology",
+     "qual": "M.B.B.S., DMRD"
+    },
+    {
+     "name": "Dr. Rachit Rajkumar Khandelwal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hemant Thakur",
+     "dept": "Radiology",
+     "qual": "MBBS, MD (Radiodiagnosis)"
+    },
+    {
+     "name": "Dr. Shrikaant Kothekar",
+     "dept": "Vascular & Interventional Radiology",
+     "qual": "M.D. (Radiology)"
+    },
+    {
+     "name": "Dr. Sachin Dhomne",
+     "dept": "Vascular & Interventional Radiology",
+     "qual": "M.D., D.N.B."
+    },
+    {
+     "name": "Dr. Ragini Tushar Patil",
+     "dept": "Psychiatry",
+     "qual": "MBBS, MD (Psychiatry)"
+    },
+    {
+     "name": "Ms. Sayali Kulkarni",
+     "dept": "Clinical Psychology",
+     "qual": "M.A. (Psychology)"
+    },
+    {
+     "name": "Dr. Swati Bawane Chavan",
+     "dept": "Pathology",
+     "qual": "MBBS, MD (Pathology)"
+    },
+    {
+     "name": "Dr. Nitin Rathi",
+     "dept": "Pathology",
+     "qual": "M.D. (Pathology)"
+    },
+    {
+     "name": "Dr. Shrikant Vyawahare",
+     "dept": "Pathology (Histopathology)",
+     "qual": "MBBS, MD (Pathology); Senior Consultant"
+    },
+    {
+     "name": "Dr. Sunay Wanmali",
+     "dept": "Microbiology",
+     "qual": "M.D. (Microbiology)"
+    },
+    {
+     "name": "Dr. Divya Mehta",
+     "dept": "Physiotherapy & Rehabilitation",
+     "qual": "M.P.Th. (Musculoskeletal Sciences)"
+    },
+    {
+     "name": "Dr. Snehal Ramteke",
+     "dept": "Physiotherapy & Rehabilitation",
+     "qual": "B.P.Th."
+    },
+    {
+     "name": "Dr. Manoj Babhre",
+     "dept": "Physiotherapy & Rehabilitation",
+     "qual": "B.P.Th."
+    },
+    {
+     "name": "Dr. Durgesh Singh Lodhi",
+     "dept": "Physiotherapy & Rehabilitation",
+     "qual": "B.P.Th."
+    },
+    {
+     "name": "Dr. Ramnivasa Shah",
+     "dept": "Physiotherapy & Rehabilitation",
+     "qual": "B.P.Th."
+    },
+    {
+     "name": "Dr. Sudeep Kothari",
+     "dept": "Physiotherapy & Rehabilitation",
+     "qual": "B.P.Th."
+    }
+   ]
   }
  ]
 }
