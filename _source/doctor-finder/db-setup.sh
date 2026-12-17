@@ -2,7 +2,7 @@
 # Creates the doctor database from the results already on the server, and makes the "doctor" command save into it.
 set -e
 D=/opt/doctor-finder
-BASE=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/81039e958a7a5c3d6767498a2a017d709e70f8f8/_source/doctor-finder
+BASE=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/0ded5768a50b555ffeed4ad39f37dbeb9d694deb/_source/doctor-finder
 if [ -e /usr/local/bin/doctor ] && ! grep -q doctor-finder-test /usr/local/bin/doctor; then echo "A different command called 'doctor' already exists. Nothing changed. Please tell Claude."; exit 1; fi
 mkdir -p "$D"
 if [ ! -f "$D/keys.env" ]; then
