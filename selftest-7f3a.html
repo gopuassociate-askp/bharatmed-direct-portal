@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><pre id="o">working</pre>
+<script>(async()=>{const c=document.createElement('canvas');c.width=900;c.height=500;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,900,500);x.fillStyle='#000';x.font='34px sans-serif';
+['SAMPLE REPORT (test only)','Ultrasound abdomen','Finding: multiple gallstones, largest 14 mm','Gall bladder wall normal','Advice: surgical opinion'].forEach((t,i)=>x.fillText(t,40,80+i*80));
+const t0=Date.now();try{const r=await fetch('/api/guide',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({lang:'en',consent:true,file:{type:'image/jpeg',data:c.toDataURL('image/jpeg',.82).split(',')[1]}})});
+o.textContent='status '+r.status+' in '+(Date.now()-t0)/1000+'s\n'+await r.text()}catch(e){o.textContent='error '+e}})()</script>
