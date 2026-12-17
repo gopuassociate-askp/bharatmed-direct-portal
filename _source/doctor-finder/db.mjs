@@ -1,4 +1,5 @@
-// Puts every search result file into the doctor database. Safe to run again: nothing is duplicated, and admin decisions are never changed.
+// Puts every search result file into the doctor database and sorts new entries automatically. Safe to run again: nothing is duplicated, and entries already rejected or hidden stay that way.
+// approved = matched to one of our hospitals; held = hospital name is ambiguous; unlisted = hospital is not in our list yet.
 import fs from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 const dir = process.env.DF_DIR || '/work';
@@ -33,6 +34,7 @@ for (const f of fs.readdirSync(dir).filter(f => /^reverse-results.*\.json$/.test
   }
   db.exec('COMMIT'); files++;
 }
+db.exec(`UPDATE sitting SET status = CASE match WHEN 'ours' THEN 'approved' WHEN 'unsure' THEN 'held' ELSE 'unlisted' END WHERE status = 'pending'`);
 fs.mkdirSync(`${dir}/backups`, { recursive: true });
 const b = `${dir}/backups/doctors-${new Date().toISOString().slice(0, 10)}.db`;
 fs.rmSync(b, { force: true });
@@ -43,5 +45,12 @@ console.log(`\n======== YOUR DOCTOR DATABASE ========`);
 console.log(`Result files read: ${files}`);
 console.log(`Doctor names saved: ${n('SELECT count(DISTINCT name) n FROM sitting')}`);
 console.log(`Matched to our hospitals: ${n("SELECT count(DISTINCT name) n FROM sitting WHERE match='ours'")} doctors in ${n("SELECT count(DISTINCT hospital_id) n FROM sitting WHERE match='ours'")} hospitals`);
-console.log(`Waiting for your approval: ${n("SELECT count(*) n FROM sitting WHERE status='pending'")} entries`);
+const c = s => n(`SELECT count(*) n FROM sitting WHERE status='${s}'`);
+const two = n("SELECT count(*) n FROM sitting s WHERE status='approved' AND (SELECT count(DISTINCT site) FROM source WHERE sitting_id = s.id) > 1");
+console.log(`Approved automatically: ${c('approved')} entries`);
+console.log(`   seen on two or more websites (Confirmed): ${two}`);
+console.log(`   seen on one website (Please call to confirm): ${c('approved') - two}`);
+console.log(`Kept aside, hospital name not clear: ${c('held')}`);
+console.log(`Kept aside, hospital not in our list yet: ${c('unlisted')}`);
+console.log(`Waiting for your approval: ${c('pending')}`);
 console.log(`Backup made: yes`);
