@@ -56,6 +56,7 @@ button.go:disabled{opacity:.5}
 <p class="lead" data-t="lead"></p>
 <p class="msg" id="off" hidden data-t="off"></p>
 <form class="box" id="f" hidden>
+  <label id="cityBox"><span id="cityL" data-t="city"></span><small id="cityH" hidden></small><input type="text" id="city" maxlength="60"></label>
   <label><span data-t="problem"></span><textarea id="text" rows="3" maxlength="2000"></textarea></label>
   <div id="micBox" hidden><button type="button" class="mic" id="mic"><span aria-hidden="true" id="micIcon">🎤</span><span id="micText"></span></button><span class="hint" id="micHint" role="status"></span></div>
   <label><span data-t="file"></span></label>
@@ -64,7 +65,6 @@ button.go:disabled{opacity:.5}
   <p class="got" id="got" role="status"></p>
   <label><span>Answer in / उत्तर की भाषा</span><select id="ans" class="notranslate"></select></label>
   <label id="countryBox" hidden><span data-t="country"></span><select id="country"></select></label>
-  <label><span data-t="city"></span><input type="text" id="city" maxlength="60"></label>
   <label class="ok"><input type="checkbox" id="consent"><span data-t="consent"></span></label>
   <button class="go" data-t="go"></button>
   <p class="msg" id="msg" role="status"></p>
@@ -117,7 +117,10 @@ function micPaint(){$('micText').textContent=S[L][rec?'micOn':'mic'];$('micIcon'
 let chosen=null;
 for(const id of ['cam','file'])$(id).onchange=e=>{const f=e.target.files[0];if(f){chosen=f;$('got').textContent='✓ '+S[L].got+': '+f.name}e.target.value=''};
 try{const q=sessionStorage.getItem('guide-text');if(q){$('text').value=q.slice(0,2000);sessionStorage.removeItem('guide-text')}
-  const p=JSON.parse(sessionStorage.getItem('place')||'null');if(!world&&p&&(p.district||p.state))$('city').value=p.district||p.state}catch(e){}
+}catch(e){}
+const WHERE={en:["Where does the patient live?","For yourself or for someone dear, just tell us the patient's town or village. We will search from there.","e.g. Narsinghpur, Gadarwara, Sagar"],hi:["मरीज़ कहाँ रहते हैं?","अपने लिए हो या किसी अपने के लिए, बस मरीज़ का शहर या गाँव बता दीजिए। हम वहीं से खोजेंगे।","जैसे: नरसिंहपुर, गाडरवारा, सागर"]};
+function paintWhere(){if(world)return;const x=WHERE[L]||WHERE.en;$('cityL').textContent=x[0];$('cityL').removeAttribute('data-t');$('cityH').textContent=x[1];$('cityH').hidden=false;$('cityH').style.cssText='display:block;font-weight:400;margin:2px 0 6px';$('city').placeholder=x[2]}
+setTimeout(paintWhere,0);$('lang').addEventListener('change',()=>setTimeout(paintWhere,0));
 function stopMic(){const s=rec;rec=null;micPaint();if(!s)return;clearTimeout(s.dog);try{s.r.abort()}catch(x){}}
 if(SR){$('micBox').hidden=false;micPaint();
   $('mic').onclick=()=>{
@@ -211,21 +214,61 @@ async function known(a,city){
       rows.push(`<div class="row"><b>${esc(x.name)}</b> · ${esc(x.dept)}<small>${esc(h.name)}, ${esc(h.city)}</small>${bookBox(x.name,x.dept,h.name,h.city,h.phone,h.book)}</div>`);
   return rows.slice(0,8).join('');
 }
-const PICKT={en:["Show hospitals in which city?","Type a city","Show","No doctor of this kind is on our list for this city yet. See the map."],hi:["किस शहर में अस्पताल देखना है?","शहर का नाम लिखें","दिखाओ","इस शहर में ऐसे डॉक्टर अभी हमारी सूची में नहीं हैं। नक्शे पर देखें।"],bn:["কোন শহরে হাসপাতাল দেখবেন?","শহরের নাম লিখুন","দেখান","এই শহরে এমন ডাক্তার এখনও আমাদের তালিকায় নেই। ম্যাপে দেখুন।"],ar:["في أي مدينة تريد المستشفيات؟","اكتب المدينة","اعرض","لا يوجد بعد طبيب من هذا النوع في قائمتنا لهذه المدينة. انظر الخريطة."],ru:["В каком городе показать больницы?","Введите город","Показать","В нашем списке пока нет таких врачей в этом городе. Посмотрите на карте."],uz:["Qaysi shahardagi shifoxonalar kerak?","Shaharni yozing","Ko‘rsatish","Bu shaharda bunday shifokor hali ro‘yxatimizda yo‘q. Xaritaga qarang."]};
+const PICKT={en:["Who should we see, in which city?","Type a city","Show","No doctor of this kind is on our list for this city yet. See the map."],hi:["किस शहर में, किसको दिखाएँ?","शहर का नाम लिखें","दिखाओ","इस शहर में ऐसे डॉक्टर अभी हमारी सूची में नहीं हैं। नक्शे पर देखें।"],bn:["কোন শহরে হাসপাতাল দেখবেন?","শহরের নাম লিখুন","দেখান","এই শহরে এমন ডাক্তার এখনও আমাদের তালিকায় নেই। ম্যাপে দেখুন।"],ar:["في أي مدينة تريد المستشفيات؟","اكتب المدينة","اعرض","لا يوجد بعد طبيب من هذا النوع في قائمتنا لهذه المدينة. انظر الخريطة."],ru:["В каком городе показать больницы?","Введите город","Показать","В нашем списке пока нет таких врачей в этом городе. Посмотрите на карте."],uz:["Qaysi shahardagi shifoxonalar kerak?","Shaharni yozing","Ko‘rsatish","Bu shaharda bunday shifokor hali ro‘yxatimizda yo‘q. Xaritaga qarang."]};
 const CITY_HI={"जबलपुर":"jabalpur","भोपाल":"bhopal","इंदौर":"indore","इन्दौर":"indore","नागपुर":"nagpur","नरसिंहपुर":"narsinghpur","पुणे":"pune","ग्वालियर":"gwalior"};
+const FAC={kidney:['nephrolog',{en:'Kidney doctor',hi:'किडनी के डॉक्टर'}],dialysis:['dialysis',{en:'Dialysis',hi:'डायलिसिस'}],heart:['cardio',{en:'Heart doctor',hi:'दिल के डॉक्टर'}],brain:['neuro',{en:'Brain and nerves',hi:'दिमाग़ और नस'}],icu:['critical',{en:'ICU',hi:'ICU'}],emergency:['emergency',{en:'24-hour emergency',hi:'24 घंटे इमरजेंसी'}],cancer:['oncolog',{en:'Cancer',hi:'कैंसर'}],bones:['orthop',{en:'Bones and joints',hi:'हड्डी और जोड़'}],urine:['urolog',{en:'Stone and urine',hi:'पथरी और पेशाब'}],stomach:['gastro',{en:'Stomach and liver',hi:'पेट और लिवर'}],lungs:['pulmo',{en:'Chest and lungs',hi:'छाती और फेफड़े'}],women:['gyna',{en:'Women',hi:'महिला रोग'}],children:['diatric',{en:'Children',hi:'बच्चे'}],transplant:['transplant',{en:'Transplant',hi:'ट्रांसप्लांट'}]};
+const CT={en:{need:"What does the patient need? Tap all that apply.",nth:["Our first suggestion: call here first","Second suggestion","Third suggestion"],more:"Also in this city",has:"Listed there",ask:"Not on our list. Ask on the phone",gov:"Government",pv:"Private",call:"📞 Call",find:"🔎 Find the phone number",src:"Where this comes from",basis:"The order depends on one thing: how many of the needs you tapped each hospital lists. It is not a rating of the hospital or its doctors. Call before you travel. The choice is yours.",docs:"Doctors for this problem",opinion:"💬 Our honest suggestion"},
+hi:{need:"मरीज़ को क्या-क्या चाहिए? जो लगे, सब दबाएँ।",nth:["हमारा पहला सुझाव: पहले यहाँ फ़ोन करें","दूसरा सुझाव","तीसरा सुझाव"],more:"इस शहर में और",has:"वहाँ मौजूद है",ask:"हमारी सूची में नहीं। फ़ोन पर पूछें",gov:"सरकारी",pv:"निजी",call:"📞 फ़ोन करें",find:"🔎 फ़ोन नंबर खोजें",src:"यह जानकारी कहाँ से",basis:"क्रम सिर्फ़ एक बात पर है: आपकी दबाई ज़रूरतों में से कितनी उस अस्पताल में लिखी हैं। यह अस्पताल या डॉक्टर की रेटिंग नहीं है। जाने से पहले फ़ोन करें। फ़ैसला आपका।",docs:"इस तकलीफ़ के डॉक्टर",opinion:"💬 हमारी खुली राय"}};
+async function cityData(city,a){
+  const [d,c]=await Promise.all([json('/india/doctors.json'),json('/india/city-hospitals.json')]),k=String(city).toLowerCase().trim();
+  const out=new Map(),keys=(a.match||[]).map(x=>String(x).toLowerCase()).filter(x=>x.length>3);
+  const hit=t=>keys.some(y=>new RegExp('(^|[^a-z])'+y.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(String(t).toLowerCase()));
+  for(const h of (d?d.hospitals:[]))if(h.city.toLowerCase()==k){
+    const depts=h.doctors.map(x=>x.dept.toLowerCase()).join(' | ');
+    out.set(h.name,{name:h.name,phone:h.phone,book:h.book,source:h.source,gov:0,has:new Set(Object.keys(FAC).filter(f=>f=='children'?/(^|[^a-z])pa?ediatric/.test(depts):f=='cancer'?/(medical|surgical|radiation) oncolog|(^|\| )oncology/.test(depts):depts.includes(FAC[f][0]))),docs:h.doctors.filter(x=>hit(x.dept)&&(!/pa?ediatric|child/i.test(x.dept)||keys.some(y=>/diatr|child/.test(y))))});
+  }
+  const list=c&&Object.entries(c.cities).find(([n])=>n.toLowerCase()==k);
+  for(const x of (list?list[1]:[])){
+    const e=out.get(x.merge)||{name:x.name,has:new Set(),docs:[],book:x.book};
+    x.has.forEach(f=>e.has.add(f));e.name=x.name;e.gov=x.gov;e.phone=x.phone||e.phone;e.source=x.source;out.set(x.merge||x.name,e);
+  }
+  return [...out.values()];
+}
+function needsOf(a){
+  const n=new Set((Array.isArray(a.needs)?a.needs:[]).filter(f=>FAC[f]));
+  for(const [f,v] of Object.entries(FAC))if((a.match||[]).some(m=>String(m).length>3&&(v[0].startsWith(String(m).toLowerCase())||String(m).toLowerCase().startsWith(v[0]))))n.add(f);
+  return n;
+}
 async function cityPicker(a){
-  const u=PICKT[L]||PICKT.en,d=await json('/india/doctors.json');
+  const u=PICKT[L]||PICKT.en,t=CT[L]||CT.en,lab=f=>FAC[f][1][L]||FAC[f][1].en,d=await json('/india/doctors.json'),need=needsOf(a);
   const sec=document.createElement('section');sec.id='cityPick';
   sec.innerHTML=`<h2>${esc(u[0])}</h2><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px" id="chips"></div><div style="display:flex;gap:8px;margin-top:10px"><input type="text" id="city2" maxlength="60" style="margin:0" placeholder="${esc(u[1])}"><button type="button" class="act" id="cityGo" style="margin:0;border:0;font:inherit;font-weight:600">${esc(u[2])}</button></div><div id="cityOut"></div>`;
-  const go=async name=>{const raw=String(name).trim();if(!raw)return;const c=CITY_HI[raw]||raw;
-    const k=await known({match:a.match},c),o=sec.querySelector('#cityOut');
-    o.innerHTML=`<p style="margin-top:14px"><b>${esc(raw)}</b></p>`+(k?k+`<p><small>${esc(S[L].confirm)}</small></p>`:`<p>${esc(u[3])}</p>`)+link(map(a.doctor_en+' hospital in '+c),S[L].map+': '+raw);
+  let cur=null,run=0;
+  const paint=async()=>{
+    const me=++run,o=sec.querySelector('#cityOut'),{raw,c}=cur,hs=await cityData(c,a);if(me!=run)return;
+    const show=hs.map(h=>({...h,n:[...need].filter(f=>h.has.has(f)).length})).filter(h=>h.n||h.docs.length).sort((x,y)=>y.n-x.n||y.docs.length-x.docs.length||x.name.localeCompare(y.name));
+    let h=`<p style="margin-top:16px"><b>${esc(raw)}</b></p>`;
+    if(hs.length){
+      h+=`<p><small>${esc(t.need)}</small></p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">${Object.keys(FAC).map(f=>`<button type="button" data-f="${f}" aria-pressed="${need.has(f)}" style="font:inherit;font-size:14px;padding:7px 11px;border-radius:999px;cursor:pointer;border:1px solid var(--line);${need.has(f)?'background:#9a3412;color:#fff':'background:#fff'}">${esc(lab(f))}</button>`).join('')}</div>`;
+      h+=show.map((x,i)=>{const yes=[...need].filter(f=>x.has.has(f)),no=[...need].filter(f=>!x.has.has(f));
+        return `<div class="hosp" style="margin-top:14px;border:${i?'1px solid var(--line)':'2px solid #9a3412'};border-radius:14px;padding:14px;background:#fff"><small>${esc(i<3?t.nth[i]:t.more)}</small><p style="margin-top:4px"><b>${esc(x.name)}</b> <small>· ${esc(x.gov?t.gov:t.pv)}</small></p>`
+         +(yes.length?`<p><small><b>${esc(t.has)}:</b> ${yes.map(f=>'✅ '+esc(lab(f))).join(' &nbsp;')}</small></p>`:'')
+         +(no.length?`<p><small><b>${esc(t.ask)}:</b> ${no.map(f=>'❓ '+esc(lab(f))).join(' &nbsp;')}</small></p>`:'')
+         +(x.docs.length?`<p style="margin-top:8px"><small><b>${esc(t.docs)}</b></small></p>`+x.docs.slice(0,4).map(q=>`<div class="row"><b>${esc(q.name)}</b> · ${esc(q.dept)}${bookBox(q.name,q.dept,x.name,c,x.phone,x.book)}</div>`).join(''):'')
+         +(x.phone?link('tel:'+x.phone.replace(/[^+\d]/g,''),t.call+' · '+x.phone):link(map(x.name+' phone number'),t.find))
+         +(/^https:\/\//.test(x.source||'')?`<p style="margin-top:6px"><small><a href="${esc(x.source)}" target="_blank" rel="noopener">${esc(t.src)}</a></small></p>`:'')+`</div>`}).join('');
+      if(show.length)h+=`<p><small>${esc(t.basis)}</small></p>`;
+    }
+    if(!show.length)h+=`<p>${esc(u[3])}</p>`;
+    o.innerHTML=h+link(map(a.doctor_en+' hospital in '+c),S[L].map+': '+raw);
+    o.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{const f=b.dataset.f;need.has(f)?need.delete(f):need.add(f);paint()});
     $('acts')?.remove();actions()};
-  const cities=[...new Set((d?d.hospitals:[]).map(h=>h.city))].sort((x,y)=>(y=='Jabalpur')-(x=='Jabalpur')||(y=='Bhopal')-(x=='Bhopal')||x.localeCompare(y)).slice(0,8);
+  const go=name=>{const raw=String(name).trim();if(!raw)return;cur={raw,c:CITY_HI[raw]||raw};paint()};
+  const cities=[...new Set((d?d.hospitals:[]).map(h=>h.city))].sort((x,y)=>(y=='Jabalpur')-(x=='Jabalpur')||x.localeCompare(y)).slice(0,8);
   if(a.bigger_city&&!cities.includes(a.bigger_city))cities.unshift(a.bigger_city);
   for(const c of cities){const b=document.createElement('button');b.type='button';b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600';b.textContent=c;b.onclick=()=>go(c);sec.querySelector('#chips').appendChild(b)}
   sec.querySelector('#cityGo').onclick=()=>go(sec.querySelector('#city2').value);
-  const first=$('out').children[1];first?first.after(sec):$('out').appendChild(sec);
+  const after=$('opinion')||$('out').children[1];after?after.after(sec):$('out').appendChild(sec);
 }
 // ---- Find the best place for this patient: a few questions, then doctors by distance
 const AT={jabalpur:[23.18,79.94],bhopal:[23.26,77.41],nagpur:[21.15,79.09],indore:[22.72,75.86]};
@@ -355,7 +398,9 @@ async function show(a,city,country){
     if(a.level!='minor'){const c=await centres(a.category,a.level=='serious'?3:1);
       if(c)h+=sec(a.level=='serious'?t.better:t.opinion,c+`<p><small>${esc(t.confirm)}</small></p>`+(world?link('/?view=world#how',t.india):''))}
   }
-  $('out').innerHTML=h;if(!world){if(a.level=='emergency')emergencyOptions(a,city);else{await cityPicker(a);finder(a,city)}}actions();$('out').scrollIntoView({behavior:'smooth'});
+  $('out').innerHTML=h;
+  if(typeof a.opinion=='string'&&a.opinion.trim()){const o=document.createElement('section');o.id='opinion';o.style.cssText='border:2px solid #9a3412';o.innerHTML=`<h2>${esc((CT[L]||CT.en).opinion)}</h2>`+a.opinion.trim().split(/\n+/).map(x=>`<p>${esc(x)}</p>`).join('');const f0=$('out').firstElementChild;f0?f0.after(o):$('out').appendChild(o)}
+  if(!world){if(a.level=='emergency'){emergencyOptions(a,city);await cityPicker(a);$('out').appendChild($('cityPick'))}else{await cityPicker(a);finder(a,city)}}actions();$('out').scrollIntoView({behavior:'smooth'});
 }
 $('f').onsubmit=async e=>{
   e.preventDefault();if(rec)stopMic();const t=S[L],m=$('msg'),btn=e.target.querySelector('button.go');
@@ -370,6 +415,7 @@ $('f').onsubmit=async e=>{
     const r=await fetch('/api/guide',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
     if(!r.ok)throw'err';
     const a=await r.json();m.textContent='';
+    if(!$('city').value.trim()&&typeof a.town=='string'&&a.town.trim())$('city').value=a.town.trim().slice(0,60);
     await show(a,$('city').value.trim(),world?$('country').value:'');
   }catch(x){m.textContent=x=='big'?t.big:t.err}
   btn.disabled=false;
