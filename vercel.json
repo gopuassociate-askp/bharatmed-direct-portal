@@ -2,6 +2,12 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/api/found-doctors/bhopal.json",
+      "destination": "http://189.72.180.193:8787/bhopal.json"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

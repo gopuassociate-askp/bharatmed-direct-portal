@@ -290,6 +290,7 @@ function RealDetail({ id }: { id: string }) {
         </div>
         {h.id.startsWith("o") && <p data-testid="osm-note" className="text-sm bg-amber-50 border border-amber-200 text-amber-900 rounded-lg p-3"><strong>Added from OpenStreetMap, a map made by volunteers.</strong> It is not on a government list we hold and we have not verified it. Check that the hospital is open before you go. {h.id[1] && <a className="underline font-semibold" target="_blank" rel="noreferrer" href={`https://www.openstreetmap.org/${{ n: "node", w: "way", r: "relation" }[h.id[1] as "n" | "w" | "r"]}/${h.id.slice(2)}`}>See it on the map</a>}</p>}
         <ContactCard h={h} />
+        {h.state === "Madhya Pradesh" && h.district === "Bhopal" && <FoundDoctors id={h.id} />}
         {h.cghs && <div data-testid="cghs-note" className="text-sm bg-violet-50 border border-violet-200 text-violet-900 rounded-lg p-3 space-y-1"><p><strong>CGHS empanelled hospital ({h.cghs.list || "Delhi NCR list, adopted June 2026"}).</strong>{h.cghs.nabh ? ` ${h.cghs.nabh}, as listed.` : ""}</p>{(h.cghs.officer || h.cghs.officerPhone) && <p>CGHS nodal officer: {h.cghs.officer} {h.cghs.officerPhone && <a className="underline font-semibold" href={`tel:${h.cghs.officerPhone}`}>{h.cghs.officerPhone}</a>}</p>}<p className="text-xs">{h.cghs.list ? "Details are as of the date of the list." : "Read from a scanned government list, so a digit may be wrong."} Empanelment changes; confirm on cghs.mohfw.gov.in.</p></div>}
         {h.schemes?.map((t) => <p key={t} data-testid="scheme-note" className="text-sm bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-lg p-3"><strong>{t}.</strong> Check with the hospital that you are covered and that the recognition has been renewed.</p>)}
         {h.cashless && <p data-testid="cashless-note" className="text-sm bg-sky-50 border border-sky-200 text-sky-900 rounded-lg p-3"><strong>Was on the cashless hospital list of: {h.cashless.join("; ")}.</strong> Lists change, so confirm with your insurer before admission.{h.ppn ? " Marked as a PPN hospital (agreed package rates) in the Oriental Insurance list of July 2023: ask the hospital for the PPN rate for your treatment." : ""}{h.rohini ? ` ROHINI ID: ${h.rohini}` : ""}</p>}
@@ -410,6 +411,39 @@ export function RealPincodePage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{near.rows.slice(0, 60).map((r) => <Card key={r.id} r={r} />)}</div>
         </div>
       )}
+    </div>
+  );
+}
+
+// Doctors found by our server's search and cross-check. Shows nothing if the server cannot be reached.
+type Found = { name: string; speciality: string; qualification: string; timing: string; confirmed: boolean; checked: string };
+function FoundDoctors({ id }: { id: string }) {
+  const { data } = useQuery({
+    queryKey: ["found-doctors", "bhopal"],
+    queryFn: async (): Promise<Record<string, Found[]>> => {
+      const res = await fetch("/api/found-doctors/bhopal.json", { signal: AbortSignal.timeout(10000) });
+      if (!res.ok) throw new Error(String(res.status));
+      return res.json();
+    },
+    staleTime: 600000,
+    retry: false,
+  });
+  const list = data?.[id];
+  if (!Array.isArray(list) || !list.length) return null;
+  return (
+    <div data-testid="found-doctors" className="bg-white border border-slate-200 rounded-xl p-4 space-y-3 text-sm">
+      <h3 className="font-bold text-base">Doctors at this hospital</h3>
+      <ul className="divide-y divide-slate-100">
+        {list.map((d, i) => (
+          <li key={i} className="py-2 space-y-1">
+            <p className="font-semibold">Dr. {d.name}</p>
+            {(d.speciality || d.qualification) && <p className="text-slate-600">{[d.speciality, d.qualification].filter(Boolean).join(" · ")}</p>}
+            {d.timing && <p className="text-slate-600">Timing: {d.timing}</p>}
+            <span className={`inline-block text-xs font-semibold px-2 py-0.5 rounded-full ${d.confirmed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-900"}`}>{d.confirmed ? "Confirmed on more than one website" : "Please call to confirm"}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="text-xs text-slate-500">Collected from public websites and checked automatically. It can be out of date, so call the hospital before you go.</p>
     </div>
   );
 }
