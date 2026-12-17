@@ -155,6 +155,16 @@ async function ours(match){
       rows.push(`<div class="row"><b>Dr. ${esc(String(d.name).replace(/^dr\.?\s*/i,''))}</b> · ${esc(d.speciality)}<small>${esc(names[id]||'')}${d.timing?' · '+esc(d.timing):''}</small></div>`);
   return rows.slice(0,6).join('');
 }
+const UX={en:["Copy","Copied","Send on WhatsApp","Edit my question"],hi:["कॉपी करें","कॉपी हो गया","WhatsApp पर भेजें","सवाल बदलें"],ar:["نسخ","تم النسخ","أرسل عبر واتساب","عدّل سؤالي"],bn:["কপি করুন","কপি হয়েছে","WhatsApp-এ পাঠান","প্রশ্ন বদলান"],ru:["Копировать","Скопировано","Отправить в WhatsApp","Изменить вопрос"],uz:["Nusxalash","Nusxalandi","WhatsApp orqali yuborish","Savolni o‘zgartirish"]};
+function actions(){
+  const u=UX[L]||UX.en,words=[...$('out').querySelectorAll('section')].map(x=>x.innerText.trim()).join('\n\n')+'\n\n'+location.origin+'/guide',bar=document.createElement('div');
+  bar.id='acts';bar.style.cssText='display:grid;gap:8px;margin-top:14px';
+  const mk=(id,icon,label,fn)=>{const b=document.createElement('button');b.type='button';b.id=id;b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600;text-align:center;cursor:pointer';b.textContent=icon+' '+label;b.onclick=()=>fn(b);bar.appendChild(b)};
+  mk('copyAns','📋',u[0],async b=>{try{await navigator.clipboard.writeText(words);b.textContent='✓ '+u[1];setTimeout(()=>b.textContent='📋 '+u[0],2000)}catch(x){}});
+  mk('waAns','💬',u[2],()=>window.open('https://wa.me/?text='+encodeURIComponent(words.slice(0,3500)),'_blank','noopener'));
+  mk('editQ','✏️',u[3],()=>{$('f').scrollIntoView({behavior:'smooth'});$('text').focus({preventScroll:true})});
+  $('out').appendChild(bar);
+}
 async function show(a,city,country){
   const t=S[L],sec=(h,body)=>`<section><h2>${esc(h)}</h2>${body}</section>`;
   if(!a.medical){$('msg').textContent=t.notmed;return}
@@ -176,10 +186,10 @@ async function show(a,city,country){
     if(a.level!='minor'){const c=await centres(a.category,a.level=='serious'?3:1);
       if(c)h+=sec(a.level=='serious'?t.better:t.opinion,c+`<p><small>${esc(t.confirm)}</small></p>`+(world?link('/?view=world#how',t.india):''))}
   }
-  $('out').innerHTML=h;$('out').scrollIntoView({behavior:'smooth'});
+  $('out').innerHTML=h;actions();$('out').scrollIntoView({behavior:'smooth'});
 }
 $('f').onsubmit=async e=>{
-  e.preventDefault();if(rec){rec.stop();rec=null;micPaint()}const t=S[L],m=$('msg'),btn=e.target.querySelector('button');
+  e.preventDefault();if(rec){rec.stop();rec=null;micPaint()}const t=S[L],m=$('msg'),btn=e.target.querySelector('button.go');
   $('out').textContent='';
   const file=chosen,text=$('text').value.trim();
   if(!file&&!text){m.textContent=t.need;return}
