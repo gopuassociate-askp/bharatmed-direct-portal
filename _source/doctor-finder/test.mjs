@@ -4,7 +4,8 @@ import dns from 'node:dns/promises';
 const E = process.env, dir = new URL('.', import.meta.url);
 const SERPER = E.SERPER_URL || 'https://google.serper.dev/search';
 const GEMINI = E.GEMINI_URL || 'https://generativelanguage.googleapis.com/v1beta';
-const MODEL = E.GEMINI_MODEL || 'gemini-flash-latest';
+let MODEL = '';
+const MODELS = E.GEMINI_MODEL ? [E.GEMINI_MODEL] : ['gemini-flash-lite-latest', 'gemini-flash-latest'];
 const PAUSE = +(E.PAUSE_MS ?? 7000);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const SKIP = /(^|\.)(practo|justdial|lybrate|sehat|credihealth|facebook|instagram|youtube|linkedin|google|indiamart|sulekha|askapollo|medindia|magicbricks|wikipedia|drlogy|quickerala|hexahealth|clinicspots|vaidam|bajajfinservhealth|1mg|policybazaar|twitter|x|yappe|asklaila|indiacom)\./i;
@@ -38,9 +39,9 @@ function doctorLinks(p) {
   out.delete(p.url);
   return [...out].slice(0, 2);
 }
-async function ask(prompt) {
+async function ask(prompt, wait = 90000) {
   for (let tries = 0; ; tries++) {
-    const r = await fetch(`${GEMINI}/models/${MODEL}:generateContent`, { method: 'POST', signal: AbortSignal.timeout(60000),
+    const r = await fetch(`${GEMINI}/models/${MODEL}:generateContent`, { method: 'POST', signal: AbortSignal.timeout(wait),
       headers: { 'x-goog-api-key': E.GEMINI_KEY, 'Content-Type': 'application/json' },
       body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }) });
     if ((r.status === 429 || r.status === 503) && tries < 3) { await sleep(PAUSE ? 25000 : 10); continue; }
@@ -78,7 +79,17 @@ async function one(h) {
 
 console.log('Checking your two keys...');
 try { await search('hospital Bhopal'); console.log('  Serper key: OK'); } catch (e) { console.log('  Serper key: NOT WORKING (' + e.message + ')'); process.exit(1); }
-try { await ask('Reply with the JSON {"ok":true}'); console.log('  Gemini key: OK'); } catch (e) { console.log('  Gemini key: NOT WORKING (' + e.message + ')'); process.exit(1); }
+try {
+  const r = await fetch(`${GEMINI}/models?pageSize=1`, { headers: { 'x-goog-api-key': E.GEMINI_KEY }, signal: AbortSignal.timeout(20000) });
+  if (!r.ok) { console.log(`  Gemini key: NOT WORKING (Google said ${r.status}: ${(await r.text()).replace(/\s+/g, ' ').slice(0, 250)})`); process.exit(1); }
+  console.log('  Google is reachable and accepts the key');
+} catch (e) { console.log('  This server cannot reach Google AI (' + (e.cause?.code || e.message) + ')'); process.exit(1); }
+for (const m of MODELS) {
+  MODEL = m; const t0 = Date.now();
+  try { await ask('Reply with the JSON {"ok":true}', 45000); console.log(`  Gemini key: OK (${m}, ${Math.round((Date.now() - t0) / 1000)}s)`); break; }
+  catch (e) { console.log(`  ${m}: ${e.message}`); MODEL = ''; }
+}
+if (!MODEL) { console.log('  Gemini key: NOT WORKING (no model answered)'); process.exit(1); }
 const list = JSON.parse(fs.readFileSync(new URL('hospitals.json', dir))), results = [];
 console.log(`\nTesting ${list.length} Bhopal hospitals. This takes a few minutes. Leave this window open.\n`);
 for (const [i, h] of list.entries()) {
