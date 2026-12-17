@@ -399,7 +399,7 @@ async function show(a,city,country){
       if(c)h+=sec(a.level=='serious'?t.better:t.opinion,c+`<p><small>${esc(t.confirm)}</small></p>`+(world?link('/?view=world#how',t.india):''))}
   }
   $('out').innerHTML=h;
-  if(typeof a.opinion=='string'&&a.opinion.trim()){const o=document.createElement('section');o.id='opinion';o.style.cssText='border:2px solid #9a3412';o.innerHTML=`<h2>${esc((CT[L]||CT.en).opinion)}</h2>`+a.opinion.trim().split(/\n+/).map(x=>`<p>${esc(x)}</p>`).join('');const f0=$('out').firstElementChild;f0?f0.after(o):$('out').appendChild(o)}
+  if(typeof a.opinion=='string'&&a.opinion.trim()){const o=document.createElement('section');o.id='opinion';o.style.cssText='border:2px solid #9a3412';o.innerHTML=`<h2>${esc((CT[L]||CT.en).opinion)}</h2>`+a.opinion.trim().replace(/\\+"/g,'"').split(/\n+/).map(x=>`<p>${esc(x)}</p>`).join('');const f0=$('out').firstElementChild;f0?f0.after(o):$('out').appendChild(o)}
   if(!world){if(a.level=='emergency'){emergencyOptions(a,city);await cityPicker(a);$('out').appendChild($('cityPick'))}else{await cityPicker(a);finder(a,city)}}actions();$('out').scrollIntoView({behavior:'smooth'});
 }
 $('f').onsubmit=async e=>{
