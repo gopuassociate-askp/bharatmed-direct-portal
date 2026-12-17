@@ -28,6 +28,11 @@ button.go:disabled{opacity:.5}
 .mic.live{background:#b91c1c;border-color:#b91c1c;color:#fff}
 .hint{display:block;margin-top:6px;font-size:12px;color:var(--mut)}
 .msg{margin-top:14px;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.pick{position:relative;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:84px;margin:0!important;padding:10px;border:2px solid var(--accent);border-radius:14px;background:#fff;color:var(--accent);text-align:center;font-size:15px!important;cursor:pointer}
+.pick span:first-child{font-size:26px}
+.pick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.got{margin-top:8px;font-size:14px;font-weight:600;color:#15803d;overflow-wrap:anywhere}
 .note{font-size:13px;color:var(--mut);margin-top:18px}
 #out>section{border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
 #out h2{font-size:19px;line-height:1.3}
@@ -52,7 +57,10 @@ button.go:disabled{opacity:.5}
 <form class="box" id="f" hidden>
   <label><span data-t="problem"></span><textarea id="text" rows="3" maxlength="2000"></textarea></label>
   <div id="micBox" hidden><button type="button" class="mic" id="mic"><span aria-hidden="true" id="micIcon">🎤</span><span id="micText"></span></button><span class="hint" id="micHint" role="status"></span></div>
-  <label><span data-t="file"></span><input type="file" id="file" accept="image/jpeg,image/png,image/webp,application/pdf"></label>
+  <label><span data-t="file"></span></label>
+  <div class="two"><label class="pick"><span aria-hidden="true">📷</span><span data-t="cam"></span><input type="file" id="cam" accept="image/*" capture="environment"></label>
+  <label class="pick"><span aria-hidden="true">📎</span><span data-t="pick"></span><input type="file" id="file" accept="image/*,application/pdf"></label></div>
+  <p class="got" id="got" role="status"></p>
   <label id="countryBox" hidden><span data-t="country"></span><select id="country"></select></label>
   <label><span data-t="city"></span><input type="text" id="city" maxlength="60"></label>
   <label class="ok"><input type="checkbox" id="consent"><span data-t="consent"></span></label>
@@ -72,6 +80,8 @@ ru:{h1:"Куда мне обратиться?",lead:"Опишите пробле
 uz:{h1:"Qayerga murojaat qilay?",lead:"Muammoingizni yozing yoki tahlil yoxud retseptni yuklang. Qaysi shifokorga, qanchalik tez va qayerga borishni aytamiz. Bepul.",off:"Bu xizmat tez orada ochiladi. Birozdan keyin qayting.",problem:"Sizni nima bezovta qilyapti?",file:"Tahlil yoki retsept (rasm yoki PDF, ixtiyoriy)",country:"Davlatingiz",city:"Shahringiz",consent:"Yozgan yoki yuklaganim javob tayyorlash uchun sun’iy intellekt xizmatiga (Anthropic, Hindistondan tashqarida) yuborilishiga roziman. BharatMed buni saqlamaydi. Imkon bo‘lsa, hujjatdagi ismim va telefon raqamimni yopaman.",go:"Ko‘rsating",wait:"O‘qilmoqda… 10–20 soniya",need:"Muammoni yozing yoki fayl tanlang.",agree:"Davom etish uchun katakchani belgilang.",big:"Fayl juda katta. Asosiy sahifaning rasmini yuboring.",err:"Kechirasiz, ishlamadi. Bir daqiqadan so‘ng urinib ko‘ring. Shoshilinch bo‘lsa, hozir shifokorga boring.",notmed:"Bu sog‘liq muammosi yoki tibbiy hujjatga o‘xshamaydi. Muammoni yozing yoki tahlil yuklang.",blur:"Aniq o‘qiy olmadik. Yaxshi yorug‘likda qayta suratga oling.",emergency:"Bu shoshilinch holat bo‘lishi mumkin. Hozir boring.",serious:"Jiddiy, lekin yaxshi tanlashga vaqt bor",chronic:"Uzoq muddatli: uyga yaqin yaxshi shifokor",minor:"Yaqin atrofdagi shifokor yetarli",call:"Qo‘ng‘iroq",local:"Mahalliy tez yordam raqamiga qo‘ng‘iroq qiling yoki eng yaqin qabul bo‘limiga boring.",nearer:"Eng yaqin tez yordam",see:"Kimga ko‘rinish kerak",ask:"Shifokordan so‘rang",near:"Yaqiningizda",map:"Xaritadan topish",ours:"Bhopaldagi ro‘yxatimizdagi shifokorlar",confirm:"Borishdan oldin shifoxonaga qo‘ng‘iroq qilib aniqlang.",home:"Davlatingizdagi shifoxonalar",better:"Hindistondagi taniqli markazlar",opinion:"Ikkinchi fikr uchun",india:"Hindistonda davolanishni rejalash",site:"Saytimizda barcha shifoxonalarni qidirish",disc:"Bu qayerga borish bo‘yicha yo‘l-yo‘riq. Tashxis yoki tibbiy maslahat emas, sun’iy intellekt xato qilishi mumkin. Sizni ko‘rgan shifokor hal qiladi. Bu yerda ko‘rinish uchun hech bir shifoxona pul to‘lamaydi. Shoshilinch holatda bu saytni kutmang."}};
 const MIC={"en": {"mic": "Press and speak", "micOn": "Listening… press to stop", "micNote": "Your phone or browser (Google or Apple) turns your voice into text. Check it above, then press Show me.", "micErr": "We could not hear you. Allow the microphone, or write instead."}, "hi": {"mic": "दबाएँ और बोलें", "micOn": "सुन रहे हैं… रोकने के लिए दबाएँ", "micNote": "आपका फ़ोन या ब्राउज़र (Google या Apple) आवाज़ को लिखावट में बदलता है। ऊपर देख लें, फिर बताइए दबाएँ।", "micErr": "आवाज़ नहीं आई। माइक की इजाज़त दें, या लिख दें।"}, "ar": {"mic": "اضغط وتكلم", "micOn": "نستمع… اضغط للإيقاف", "micNote": "هاتفك أو متصفحك (Google أو Apple) يحوّل صوتك إلى نص. راجعه في الأعلى ثم اضغط أرشدني.", "micErr": "لم نسمعك. اسمح باستخدام الميكروفون أو اكتب بدلاً من ذلك."}, "bn": {"mic": "চাপুন আর বলুন", "micOn": "শুনছি… থামাতে চাপুন", "micNote": "আপনার ফোন বা ব্রাউজার (Google বা Apple) আপনার কথা লেখায় বদলে দেয়। উপরে দেখে নিন, তারপর দেখান চাপুন।", "micErr": "শোনা যায়নি। মাইক্রোফোনের অনুমতি দিন, বা লিখে দিন।"}, "ru": {"mic": "Нажмите и говорите", "micOn": "Слушаем… нажмите, чтобы остановить", "micNote": "Телефон или браузер (Google или Apple) превращает голос в текст. Проверьте текст выше и нажмите «Показать».", "micErr": "Мы вас не услышали. Разрешите микрофон или напишите текстом."}, "uz": {"mic": "Bosing va gapiring", "micOn": "Tinglayapmiz… to‘xtatish uchun bosing", "micNote": "Telefon yoki brauzer (Google yoki Apple) ovozingizni matnga aylantiradi. Yuqorida tekshiring, keyin Ko‘rsating tugmasini bosing.", "micErr": "Ovoz eshitilmadi. Mikrofonga ruxsat bering yoki yozib yuboring."}};
 for(const k in MIC)Object.assign(S[k],MIC[k]);
+const MORE={"en": {"cam": "Take a photo", "pick": "Choose photo or PDF", "got": "Attached", "micBlocked": "The microphone is blocked. Allow it for this site in your browser settings, then press again.", "micNo": "This browser cannot listen. Open the site in Chrome, or press the 🎤 on your phone’s keyboard."}, "hi": {"cam": "फ़ोटो खींचें", "pick": "फ़ोटो या PDF चुनें", "got": "लग गई", "micBlocked": "माइक बंद है। ब्राउज़र की सेटिंग में इस साइट को माइक की इजाज़त दें, फिर दबाएँ।", "micNo": "इस ब्राउज़र में सुनना नहीं चलता। साइट Chrome में खोलें, या फ़ोन के कीबोर्ड पर 🎤 दबाएँ।"}, "ar": {"cam": "التقط صورة", "pick": "اختر صورة أو PDF", "got": "تم الإرفاق", "micBlocked": "الميكروفون محظور. اسمح به لهذا الموقع من إعدادات المتصفح ثم اضغط مجدداً.", "micNo": "هذا المتصفح لا يستطيع الاستماع. افتح الموقع في Chrome أو اضغط 🎤 في لوحة مفاتيح هاتفك."}, "bn": {"cam": "ছবি তুলুন", "pick": "ছবি বা PDF বেছে নিন", "got": "যুক্ত হয়েছে", "micBlocked": "মাইক্রোফোন বন্ধ আছে। ব্রাউজার সেটিংসে এই সাইটকে অনুমতি দিন, তারপর আবার চাপুন।", "micNo": "এই ব্রাউজারে শোনা যায় না। সাইটটি Chrome-এ খুলুন, বা ফোনের কিবোর্ডের 🎤 চাপুন।"}, "ru": {"cam": "Сделать фото", "pick": "Выбрать фото или PDF", "got": "Прикреплено", "micBlocked": "Микрофон заблокирован. Разрешите его для этого сайта в настройках браузера и нажмите снова.", "micNo": "Этот браузер не умеет слушать. Откройте сайт в Chrome или нажмите 🎤 на клавиатуре телефона."}, "uz": {"cam": "Suratga oling", "pick": "Rasm yoki PDF tanlang", "got": "Biriktirildi", "micBlocked": "Mikrofon bloklangan. Brauzer sozlamalarida bu saytga ruxsat bering va qayta bosing.", "micNo": "Bu brauzer eshita olmaydi. Saytni Chrome’da oching yoki telefon klaviaturasidagi 🎤 ni bosing."}};
+for(const k in MORE)Object.assign(S[k],MORE[k]);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const get=k=>{try{return localStorage.getItem(k)||''}catch(e){return''}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
@@ -84,13 +94,17 @@ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const VOICE={en:'en-IN',hi:'hi-IN',ar:'ar-SA',bn:'bn-BD',ru:'ru-RU',uz:'uz-UZ'};
 let rec=null;
 function micPaint(){$('micText').textContent=S[L][rec?'micOn':'mic'];$('micIcon').textContent=rec?'⏹':'🎤';$('mic').classList.toggle('live',!!rec)}
+let chosen=null;
+for(const id of ['cam','file'])$(id).onchange=e=>{const f=e.target.files[0];if(f){chosen=f;$('got').textContent='✓ '+S[L].got+': '+f.name}e.target.value=''};
+try{const q=sessionStorage.getItem('guide-text');if(q){$('text').value=q.slice(0,2000);sessionStorage.removeItem('guide-text')}
+  const p=JSON.parse(sessionStorage.getItem('place')||'null');if(!world&&p&&(p.district||p.state))$('city').value=p.district||p.state}catch(e){}
 if(SR){$('micBox').hidden=false;micPaint();
   $('mic').onclick=()=>{
     if(rec){rec.stop();return}
     const r=new SR(),before=$('text').value.trim();let heard='';
-    r.lang=VOICE[L];r.continuous=true;r.interimResults=true;
+    r.lang=VOICE[L];r.continuous=!/Android/i.test(navigator.userAgent);r.interimResults=true;
     r.onresult=e=>{if(rec!==r)return;heard=Array.from(e.results).map(x=>x[0].transcript.trim()).join(' ');$('text').value=[before,heard].filter(Boolean).join(' ').slice(0,2000)};
-    r.onerror=e=>{if(e.error!='aborted')$('micHint').textContent=S[L].micErr};
+    r.onerror=e=>{if(e.error=='aborted')return;const k=e.error=='not-allowed'?'micBlocked':['service-not-allowed','network','language-not-supported'].includes(e.error)?'micNo':'micErr';$('micHint').textContent=S[L][k]};
     r.onend=()=>{if(rec===r){rec=null;micPaint();if(heard)$('micHint').textContent=S[L].micNote}};
     $('micHint').textContent='';rec=r;micPaint();
     try{r.start()}catch(x){rec=null;micPaint();$('micHint').textContent=S[L].micErr}
@@ -154,7 +168,7 @@ async function show(a,city,country){
 $('f').onsubmit=async e=>{
   e.preventDefault();if(rec){rec.stop();rec=null;micPaint()}const t=S[L],m=$('msg'),btn=e.target.querySelector('button');
   $('out').textContent='';
-  const file=$('file').files[0],text=$('text').value.trim();
+  const file=chosen,text=$('text').value.trim();
   if(!file&&!text){m.textContent=t.need;return}
   if(!$('consent').checked){m.textContent=t.agree;return}
   btn.disabled=true;m.textContent=t.wait;

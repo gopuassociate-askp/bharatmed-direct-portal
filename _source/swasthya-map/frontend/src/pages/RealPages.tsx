@@ -85,14 +85,27 @@ export function RealHomePage() {
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">Find the right hospital and doctor</h1>
           <GuideBanner />
           <p className="text-teal-100">Tell us your problem. {ix ? ix.rows.length.toLocaleString("en-IN") : "1 lakh+"} hospitals across India.</p>
-          <form className="bg-white rounded-2xl p-2 flex gap-2" onSubmit={(e) => { e.preventDefault(); nav(`/find?q=${encodeURIComponent(problem)}`); }}>
+          <form className="bg-white rounded-2xl p-2 flex gap-2" onSubmit={async (e) => {
+            e.preventDefault();
+            const ready = await fetch("/api/guide").then((r) => r.json()).then((d) => !!d.ready).catch(() => false);
+            if (ready) {
+              // Kept in the tab, not the address, because it is health information.
+              try { sessionStorage.setItem("guide-text", problem); location.href = "/guide"; return; } catch { /* storage blocked */ }
+            }
+            nav(`/find?q=${encodeURIComponent(problem)}`);
+          }}>
             <input aria-label="Your problem" value={problem} onChange={(e) => setProblem(e.target.value)} placeholder="What is your problem? e.g. pain in stomach" className="min-w-0 flex-1 px-3 py-3 text-slate-900 text-base outline-none" />
             <button className="px-5 rounded-xl bg-teal-600 text-white font-semibold text-sm">Find a doctor</button>
           </form>
           <Suggest q={problem} />
           <p className="text-xs text-teal-200">Or search by hospital name or PIN code:</p>
           <div className="grid sm:grid-cols-3 gap-3 bg-white/10 p-3 rounded-2xl">
-            <form className="sm:col-span-2 flex bg-white rounded-xl overflow-hidden" onSubmit={(e) => { e.preventDefault(); nav(`/hospitals?q=${encodeURIComponent(q)}`); }}>
+            <form className="sm:col-span-2 flex bg-white rounded-xl overflow-hidden" onSubmit={(e) => {
+              e.preventDefault();
+              const t = q.trim().toLowerCase();
+              const hits = ix && t.length >= 3 ? ix.states.flatMap((s) => districts(ix, s.name).filter((d) => d.toLowerCase() === t).map((d) => ({ state: s.name, district: d }))) : [];
+              nav(hits.length === 1 ? `/hospitals?${new URLSearchParams(hits[0])}` : `/hospitals?q=${encodeURIComponent(q)}`);
+            }}>
               <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Hospital name, district, e.g. eye Jabalpur" className="min-w-0 flex-1 px-4 py-3 text-slate-900 text-sm outline-none" />
               <button className="px-5 bg-teal-600 text-white font-semibold text-sm">Search</button>
             </form>
@@ -139,11 +152,20 @@ export function RealHospitalsPage() {
   if (!ix) return <Loading error={isError} />;
   const f = { q: sp.get("q") || sp.get("specialty") || "", state: sp.get("state") || "", district: sp.get("district") || "", type: sp.get("type") || "", dept: sp.get("dept") || "", ayushman: sp.get("ayushman") === "1", cashless: sp.get("cashless") === "1", cghs: sp.get("cghs") === "1" };
   const rows = search(ix, f);
+  // Someone who types a district name should not have to choose its state as well.
+  const pickDistrict = (val: string) => {
+    const t = val.trim().toLowerCase();
+    if (t.length < 3) return null;
+    const found = ix.states.flatMap((s) => districts(ix, s.name).filter((d) => d.toLowerCase() === t).map((d) => ({ state: s.name, district: d })));
+    return found.length === 1 ? found[0] : null;
+  };
   const update = (key: string, val: string) => {
     const next = new URLSearchParams(sp);
     if (key === "q") next.delete("specialty");
     if (val) next.set(key, val); else next.delete(key);
     if (key === "state") next.delete("district");
+    const hit = key === "q" && !f.state ? pickDistrict(val) : null;
+    if (hit) { next.delete("q"); next.set("state", hit.state); next.set("district", hit.district); }
     setSp(next, { replace: true });
     setLimit(30);
   };
