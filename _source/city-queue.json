@@ -1,4 +1,52 @@
-{"how":"Do the first cities in todo, move each finished city to done with the date. metro = the cities the owner asked for first.",
-"done":[{"city":"Nagpur","on":"2026-12-17"}],
-"todo":["Jabalpur","Bhopal","Indore","Mumbai","Delhi","Chennai","Bengaluru","Hyderabad","Kolkata","Pune","Ahmedabad","Lucknow","Jaipur","Chandigarh","Raipur","Varanasi","Patna","Bhubaneswar","Guwahati","Surat","Vadodara","Visakhapatnam","Kochi","Coimbatore","Madurai","Vellore","Puducherry"],
-"notes":[]}
+{
+ "how": "Do the first cities in todo, move each finished city to done with the date. metro = the cities the owner asked for first.",
+ "done": [
+  {
+   "city": "Nagpur",
+   "on": "2026-12-17"
+  },
+  {
+   "city": "Jabalpur",
+   "on": "2026-12-17"
+  },
+  {
+   "city": "Bhopal",
+   "on": "2026-12-17"
+  },
+  {
+   "city": "Indore",
+   "on": "2026-12-17"
+  }
+ ],
+ "todo": [
+  "Mumbai",
+  "Delhi",
+  "Chennai",
+  "Bengaluru",
+  "Hyderabad",
+  "Kolkata",
+  "Pune",
+  "Ahmedabad",
+  "Lucknow",
+  "Jaipur",
+  "Chandigarh",
+  "Raipur",
+  "Varanasi",
+  "Patna",
+  "Bhubaneswar",
+  "Guwahati",
+  "Surat",
+  "Vadodara",
+  "Visakhapatnam",
+  "Kochi",
+  "Coimbatore",
+  "Madurai",
+  "Vellore",
+  "Puducherry"
+ ],
+ "notes": [
+  "Jabalpur: NSCB departments from a non-official college page; Metro Hospital numbers conflict between listings; Marble City listings show different phones.",
+  "Bhopal: AIIMS Bhopal and Hamidia phones left empty (only third-party, conflicting numbers); their facility lists come from third-party pages.",
+  "Indore: MY phone is the MGM Medical College number; Bombay Hospital source page may not be the official site; CHL and Medanta facility lists are partial; Choithram departments partly from a listing site."
+ ]
+}

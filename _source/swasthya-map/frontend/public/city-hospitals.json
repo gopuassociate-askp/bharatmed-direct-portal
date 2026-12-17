@@ -1,8 +1,305 @@
-{"checked":"17 December 2026","cities":{"Nagpur":[
- {"name":"AIIMS Nagpur","merge":"","gov":1,"phone":"","has":["kidney","dialysis","transplant","heart","brain","icu","emergency"],"source":"https://aiimsnagpur.edu.in/about-us","book":"https://aiimsnagpur.edu.in"},
- {"name":"Government Medical College and Super Speciality Hospital, Nagpur","merge":"","gov":1,"phone":"0712-2744671","has":["kidney","heart","brain"],"source":"https://gmcnagpur.org/super-speciality-hospital"},
- {"name":"Max Super Speciality Hospital, Nagpur (earlier Alexis)","merge":"","gov":0,"phone":"+91 9268880303","has":["kidney","dialysis","transplant","heart","brain","cancer","icu"],"source":"https://www.maxhealthcare.in/international/en/hospital/max-super-speciality-hospital-nagpur"},
- {"name":"CARE Hospital, Nagpur","merge":"CARE Hospital, Nagpur","gov":0,"phone":"+91 9423623456","has":["kidney","dialysis","transplant","heart","brain","icu","emergency"],"source":"https://www.carehospitals.com/service-and-facility/care-super-specialty-hospital-nagpur"},
- {"name":"KIMS-Kingsway Hospitals, Nagpur","merge":"KIMS-Kingsway Hospitals, Nagpur","gov":0,"phone":"071267 89100","has":["kidney","heart","brain","icu","emergency","cancer"],"source":"https://kimshospitals.com/nagpur/specialties"},
- {"name":"Wockhardt Hospital, Nagpur","merge":"Wockhardt Hospital, Nagpur","gov":0,"phone":"0712 6624100","has":[],"source":"https://www.wockhardthospitals.com/doctors/nagpur"}
-]}}
+{
+ "checked": "17 December 2026",
+ "cities": {
+  "Nagpur": [
+   {
+    "name": "AIIMS Nagpur",
+    "merge": "",
+    "gov": 1,
+    "phone": "",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://aiimsnagpur.edu.in/about-us",
+    "book": "https://aiimsnagpur.edu.in"
+   },
+   {
+    "name": "Government Medical College and Super Speciality Hospital, Nagpur",
+    "merge": "",
+    "gov": 1,
+    "phone": "0712-2744671",
+    "has": [
+     "kidney",
+     "heart",
+     "brain"
+    ],
+    "source": "https://gmcnagpur.org/super-speciality-hospital"
+   },
+   {
+    "name": "Max Super Speciality Hospital, Nagpur (earlier Alexis)",
+    "merge": "",
+    "gov": 0,
+    "phone": "+91 9268880303",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "cancer",
+     "icu"
+    ],
+    "source": "https://www.maxhealthcare.in/international/en/hospital/max-super-speciality-hospital-nagpur"
+   },
+   {
+    "name": "CARE Hospital, Nagpur",
+    "merge": "CARE Hospital, Nagpur",
+    "gov": 0,
+    "phone": "+91 9423623456",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://www.carehospitals.com/service-and-facility/care-super-specialty-hospital-nagpur"
+   },
+   {
+    "name": "KIMS-Kingsway Hospitals, Nagpur",
+    "merge": "KIMS-Kingsway Hospitals, Nagpur",
+    "gov": 0,
+    "phone": "071267 89100",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "icu",
+     "emergency",
+     "cancer"
+    ],
+    "source": "https://kimshospitals.com/nagpur/specialties"
+   },
+   {
+    "name": "Wockhardt Hospital, Nagpur",
+    "merge": "Wockhardt Hospital, Nagpur",
+    "gov": 0,
+    "phone": "0712 6624100",
+    "has": [],
+    "source": "https://www.wockhardthospitals.com/doctors/nagpur"
+   }
+  ],
+  "Jabalpur": [
+   {
+    "name": "Netaji Subhash Chandra Bose Medical College Hospital, Jabalpur",
+    "merge": "",
+    "gov": 1,
+    "phone": "0761-2673644",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "urine"
+    ],
+    "source": "https://future-mbbs.com/blog/universities/netaji-subhash-chandra-bose-medical-college/"
+   },
+   {
+    "name": "Apollo JBP Hospital, Jabalpur",
+    "merge": "Apollo JBP Hospital, Jabalpur",
+    "gov": 0,
+    "phone": "7247777181",
+    "has": [
+     "heart",
+     "brain",
+     "children",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://apollojbphospitals.com/service/critical-care-hospital-in-jabalpur/"
+   },
+   {
+    "name": "Jabalpur Hospital & Research Centre",
+    "merge": "Jabalpur Hospital & Research Centre",
+    "gov": 0,
+    "phone": "0761-4026000",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "icu",
+     "emergency",
+     "cancer",
+     "bones",
+     "urine",
+     "stomach",
+     "lungs",
+     "women",
+     "children"
+    ],
+    "source": "https://jabalpurhospital.com/"
+   },
+   {
+    "name": "Marble City Hospital & Research Centre",
+    "merge": "Marble City Hospital & Research Centre",
+    "gov": 0,
+    "phone": "0761-2450530",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "cancer",
+     "stomach",
+     "women"
+    ],
+    "source": "https://www.bajajfinservhealth.in/hospitals/jabalpur/marblecity-hospital-jabalpur"
+   }
+  ],
+  "Bhopal": [
+   {
+    "name": "AIIMS Bhopal",
+    "merge": "",
+    "gov": 1,
+    "phone": "",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "emergency",
+     "cancer",
+     "bones",
+     "urine",
+     "women",
+     "children"
+    ],
+    "source": "https://searchdoc.in/aiims-bhopal-doctor-list-2026"
+   },
+   {
+    "name": "Hamidia Hospital (Gandhi Medical College), Bhopal",
+    "merge": "",
+    "gov": 1,
+    "phone": "",
+    "has": [
+     "heart",
+     "brain",
+     "bones",
+     "women",
+     "children",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://hospitals-info.in/hamidia-hospital-bhopal-contact-number/"
+   },
+   {
+    "name": "Bhopal Memorial Hospital & Research Centre (BMHRC)",
+    "merge": "",
+    "gov": 1,
+    "phone": "0755-2742212",
+    "has": [
+     "kidney",
+     "dialysis",
+     "heart",
+     "icu",
+     "emergency",
+     "urine",
+     "stomach",
+     "lungs"
+    ],
+    "source": "https://bmhrc.ac.in/content/2561_1_Services.aspx"
+   },
+   {
+    "name": "Bansal Hospital, Bhopal",
+    "merge": "",
+    "gov": 0,
+    "phone": "0755-4086000",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "icu",
+     "emergency",
+     "stomach",
+     "cancer",
+     "urine",
+     "bones",
+     "women"
+    ],
+    "source": "https://bansalhospital.com/contactus.php"
+   }
+  ],
+  "Indore": [
+   {
+    "name": "MY Hospital and Super Speciality Hospital (MGM Medical College), Indore",
+    "merge": "",
+    "gov": 1,
+    "phone": "0731-2527383",
+    "has": [
+     "dialysis",
+     "icu",
+     "cancer",
+     "women",
+     "lungs"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Maharaja_Yeshwantrao_Hospital"
+   },
+   {
+    "name": "Bombay Hospital, Indore",
+    "merge": "Bombay Hospital, Indore",
+    "gov": 0,
+    "phone": "0731-4771111",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "cancer",
+     "bones",
+     "urine",
+     "stomach",
+     "women",
+     "children",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://bombayhospitalindore.digitalamigos.in/"
+   },
+   {
+    "name": "CARE CHL Hospital, Indore",
+    "merge": "CARE CHL Hospital, Indore",
+    "gov": 0,
+    "phone": "0731 4774444",
+    "has": [
+     "heart",
+     "icu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/CHL_Indore"
+   },
+   {
+    "name": "Medanta Super Speciality Hospital, Indore",
+    "merge": "Medanta Super Speciality Hospital, Indore",
+    "gov": 0,
+    "phone": "+91 8800001068",
+    "has": [
+     "heart",
+     "cancer"
+    ],
+    "source": "https://www.medanta.org/contact-us"
+   },
+   {
+    "name": "Choithram Hospital & Research Centre, Indore",
+    "merge": "",
+    "gov": 0,
+    "phone": "0731-4206750",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "cancer",
+     "bones",
+     "stomach",
+     "women",
+     "emergency"
+    ],
+    "source": "https://choithramhospital.com/patient-resources/international-patients/"
+   }
+  ]
+ }
+}
