@@ -1,6 +1,6 @@
 // Pages backed by the real government hospital directory (GitHub Pages build).
 import { useDeferredValue, useMemo, useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { ExternalLink } from "lucide-react";
 import { useCompareIds } from "../lib/compare";
@@ -228,6 +228,7 @@ function matchDoctors<T extends Doctor & { hospital?: string }>(list: T[], q: st
 
 function HospitalDoctors({ id }: { id: string }) {
   const [q, setQ] = useState("");
+  const found = useFound(id);
   const { data } = useQuery({ queryKey: ["doctors"], queryFn: loadDoctors, staleTime: Infinity });
   const g = data?.hospitals.find((x) => x.ids.includes(id));
   const rows = g ? matchDoctors(g.doctors, q) : [];
@@ -242,6 +243,7 @@ function HospitalDoctors({ id }: { id: string }) {
           <p className="text-xs text-slate-500"><a href={g.source} target="_blank" rel="noreferrer" className="underline">Source: the hospital's doctor page</a> · <a href="https://www.nmc.org.in/information-desk/indian-medical-register/" target="_blank" rel="noreferrer" className="underline">Check a doctor's registration (NMC)</a></p>
         </>
       ) : (
+        found.length ? <p className="text-sm text-slate-500">See “Doctors at this hospital” above.</p> :
         <p className="text-sm text-slate-500">We have not added this hospital's doctors yet. We are adding them hospital by hospital, starting with Jabalpur. <Link to="/doctors" className="text-teal-700 underline font-semibold">See the doctors added so far</Link></p>
       )}
     </section>
@@ -290,7 +292,8 @@ function RealDetail({ id }: { id: string }) {
         </div>
         {h.id.startsWith("o") && <p data-testid="osm-note" className="text-sm bg-amber-50 border border-amber-200 text-amber-900 rounded-lg p-3"><strong>Added from OpenStreetMap, a map made by volunteers.</strong> It is not on a government list we hold and we have not verified it. Check that the hospital is open before you go. {h.id[1] && <a className="underline font-semibold" target="_blank" rel="noreferrer" href={`https://www.openstreetmap.org/${{ n: "node", w: "way", r: "relation" }[h.id[1] as "n" | "w" | "r"]}/${h.id.slice(2)}`}>See it on the map</a>}</p>}
         <ContactCard h={h} />
-        {h.state === "Madhya Pradesh" && h.district === "Bhopal" && <FoundDoctors id={h.id} />}
+        <FoundDoctors id={h.id} />
+        <UploadBoard key={h.id} h={h} />
         {h.cghs && <div data-testid="cghs-note" className="text-sm bg-violet-50 border border-violet-200 text-violet-900 rounded-lg p-3 space-y-1"><p><strong>CGHS empanelled hospital ({h.cghs.list || "Delhi NCR list, adopted June 2026"}).</strong>{h.cghs.nabh ? ` ${h.cghs.nabh}, as listed.` : ""}</p>{(h.cghs.officer || h.cghs.officerPhone) && <p>CGHS nodal officer: {h.cghs.officer} {h.cghs.officerPhone && <a className="underline font-semibold" href={`tel:${h.cghs.officerPhone}`}>{h.cghs.officerPhone}</a>}</p>}<p className="text-xs">{h.cghs.list ? "Details are as of the date of the list." : "Read from a scanned government list, so a digit may be wrong."} Empanelment changes; confirm on cghs.mohfw.gov.in.</p></div>}
         {h.schemes?.map((t) => <p key={t} data-testid="scheme-note" className="text-sm bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-lg p-3"><strong>{t}.</strong> Check with the hospital that you are covered and that the recognition has been renewed.</p>)}
         {h.cashless && <p data-testid="cashless-note" className="text-sm bg-sky-50 border border-sky-200 text-sky-900 rounded-lg p-3"><strong>Was on the cashless hospital list of: {h.cashless.join("; ")}.</strong> Lists change, so confirm with your insurer before admission.{h.ppn ? " Marked as a PPN hospital (agreed package rates) in the Oriental Insurance list of July 2023: ask the hospital for the PPN rate for your treatment." : ""}{h.rohini ? ` ROHINI ID: ${h.rohini}` : ""}</p>}
@@ -415,21 +418,37 @@ export function RealPincodePage() {
   );
 }
 
-// Doctors found by our server's search and cross-check. Shows nothing if the server cannot be reached.
-type Found = { name: string; speciality: string; qualification: string; timing: string; confirmed: boolean; checked: string };
+// Doctors from our server: found by search and cross-checked, or read from an uploaded photo of the hospital's board.
+type Found = { name: string; speciality: string; qualification: string; timing: string; days?: string; confirmed?: boolean; from?: "team" | "visitor"; date?: string };
+const fetchFound = (file: string) => async (): Promise<Record<string, Found[]>> => {
+  const res = await fetch(`/api/found-doctors/${file}.json`, { signal: AbortSignal.timeout(10000) });
+  if (!res.ok) throw new Error(String(res.status));
+  return res.json();
+};
+function useFound(id: string): Found[] {
+  const opts = (file: string) => ({ queryKey: ["found-doctors", file], queryFn: fetchFound(file), staleTime: 600000, retry: false });
+  const { data: searched } = useQuery(opts("bhopal"));
+  const { data: photos } = useQuery(opts("photos"));
+  return useMemo(() => {
+    const key = (n: string) => n.toLowerCase().replace(/[^a-z]+/g, "");
+    const out = new Map<string, Found>();
+    const a = searched?.[id], b = photos?.[id];
+    for (const d of Array.isArray(a) ? a : []) out.set(key(d.name), d);
+    for (const d of Array.isArray(b) ? b : []) {
+      const old = out.get(key(d.name));
+      out.set(key(d.name), { ...d, speciality: d.speciality || old?.speciality || "", qualification: d.qualification || old?.qualification || "", confirmed: old?.confirmed });
+    }
+    return [...out.values()];
+  }, [searched, photos, id]);
+}
+const badge = (d: Found) =>
+  d.from === "team" ? ["Added by our team", "bg-emerald-100 text-emerald-800"]
+  : d.from ? [`From a visitor's photo (${d.date}). Please call to confirm`, "bg-sky-100 text-sky-900"]
+  : d.confirmed ? ["Confirmed on more than one website", "bg-emerald-100 text-emerald-800"]
+  : ["Please call to confirm", "bg-amber-100 text-amber-900"];
 function FoundDoctors({ id }: { id: string }) {
-  const { data } = useQuery({
-    queryKey: ["found-doctors", "bhopal"],
-    queryFn: async (): Promise<Record<string, Found[]>> => {
-      const res = await fetch("/api/found-doctors/bhopal.json", { signal: AbortSignal.timeout(10000) });
-      if (!res.ok) throw new Error(String(res.status));
-      return res.json();
-    },
-    staleTime: 600000,
-    retry: false,
-  });
-  const list = data?.[id];
-  if (!Array.isArray(list) || !list.length) return null;
+  const list = useFound(id);
+  if (!list.length) return null;
   return (
     <div data-testid="found-doctors" className="bg-white border border-slate-200 rounded-xl p-4 space-y-3 text-sm">
       <h3 className="font-bold text-base">Doctors at this hospital</h3>
@@ -438,12 +457,68 @@ function FoundDoctors({ id }: { id: string }) {
           <li key={i} className="py-2 space-y-1">
             <p className="font-semibold">Dr. {d.name}</p>
             {(d.speciality || d.qualification) && <p className="text-slate-600">{[d.speciality, d.qualification].filter(Boolean).join(" · ")}</p>}
+            {d.days && <p className="text-slate-600">Days: {d.days}</p>}
             {d.timing && <p className="text-slate-600">Timing: {d.timing}</p>}
-            <span className={`inline-block text-xs font-semibold px-2 py-0.5 rounded-full ${d.confirmed ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-900"}`}>{d.confirmed ? "Confirmed on more than one website" : "Please call to confirm"}</span>
+            <span className={`inline-block text-xs font-semibold px-2 py-0.5 rounded-full ${badge(d)[1]}`}>{badge(d)[0]}</span>
           </li>
         ))}
       </ul>
-      <p className="text-xs text-slate-500">Collected from public websites and checked automatically. It can be out of date, so call the hospital before you go.</p>
+      <p className="text-xs text-slate-500">Collected from public websites and from photos of hospital boards, and checked automatically. It can be out of date, so call the hospital before you go.</p>
+    </div>
+  );
+}
+
+// Makes a phone photo small enough to send quickly. This also drops the location data stored in the photo.
+async function shrink(file: File): Promise<string> {
+  const bmp = await createImageBitmap(file);
+  const k = Math.min(1, 1800 / Math.max(bmp.width, bmp.height));
+  const c = document.createElement("canvas");
+  c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+  c.getContext("2d")!.drawImage(bmp, 0, 0, c.width, c.height);
+  return c.toDataURL("image/jpeg", 0.82).split(",")[1];
+}
+function UploadBoard({ h }: { h: Detail }) {
+  const client = useQueryClient();
+  const [lines, setLines] = useState<string[]>([]);
+  const [busy, setBusy] = useState(false);
+  const [password, setPassword] = useState(() => { try { return localStorage.getItem("owner-password") || ""; } catch { return ""; } });
+  const send = async (files: File[]) => {
+    setBusy(true);
+    setLines([]);
+    for (const [i, f] of files.entries()) {
+      const head = files.length > 1 ? `Photo ${i + 1}: ` : "";
+      let msg: string;
+      try {
+        const res = await fetch("/api/found-doctors/upload", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: h.id, name: h.name, address: [h.address, h.district, h.state].filter(Boolean).join(", "), image: await shrink(f), password: password || undefined }),
+        });
+        msg = (await res.json()).message || "Could not send. Please try again.";
+        if (res.ok && password) try { localStorage.setItem("owner-password", password); } catch { /* private mode */ }
+      } catch {
+        msg = "Could not send this photo. Check your internet and try again.";
+      }
+      setLines((l) => [...l, head + msg]);
+    }
+    setBusy(false);
+    client.invalidateQueries({ queryKey: ["found-doctors", "photos"] });
+  };
+  return (
+    <div data-testid="upload-board" className="bg-sky-50 border border-sky-200 rounded-xl p-4 space-y-3 text-sm text-sky-950">
+      <p><strong>Help other patients.</strong> Are you at this hospital? Take a photo of the board with the doctors' names, days and timings. We read it and add the doctors here.</p>
+      <label className={`inline-flex items-center px-3 py-2 rounded-lg font-semibold text-white ${busy ? "bg-slate-400" : "bg-sky-700 cursor-pointer"}`}>
+        {busy ? "Checking your photo..." : "📷 Upload the doctors' board"}
+        <input type="file" accept="image/*" multiple className="hidden" disabled={busy} onChange={(e) => { const f = [...(e.target.files || [])]; e.target.value = ""; if (f.length) void send(f); }} />
+      </label>
+      {lines.map((t, i) => <p key={i} data-testid="upload-message" className="font-semibold">{t}</p>)}
+      <p className="text-xs">Only the board, please. No patients, reports or prescriptions. The photo itself is not saved.</p>
+      <details className="text-xs">
+        <summary className="cursor-pointer">Website team</summary>
+        <label className="block pt-2 space-y-1"><span>Owner password</span>
+          <input type="password" value={password} onChange={(e) => { setPassword(e.target.value); if (!e.target.value) try { localStorage.removeItem("owner-password"); } catch { /* private mode */ } }} className={`${box} w-full`} />
+        </label>
+      </details>
     </div>
   );
 }

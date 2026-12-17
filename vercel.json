@@ -4,6 +4,14 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/api/found-doctors/photos.json",
+      "destination": "http://189.72.180.193:8787/photos.json"
+    },
+    {
+      "source": "/api/found-doctors/upload",
+      "destination": "http://189.72.180.193:8787/upload"
+    },
+    {
       "source": "/api/found-doctors/bhopal.json",
       "destination": "http://189.72.180.193:8787/bhopal.json"
     }
