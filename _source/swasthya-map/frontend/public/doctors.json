@@ -1,5 +1,5 @@
 {
- "checked": "16 December 2026",
+ "checked": "17 December 2026",
  "hospitals": [
   {
    "ids": [
@@ -1207,6 +1207,105 @@
     {
      "name": "Dr. Riya Ballikar",
      "dept": "Haematology & Haemato-Oncology (blood)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15044",
+    "h15050",
+    "h15243",
+    "i1747"
+   ],
+   "name": "CARE CHL Hospital, Indore",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "phone": "0731 4774444",
+   "book": "",
+   "source": "https://www.carehospitals.com/indore/doctor-list",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Arpit Neema",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Arvind Singh Raghuwanshi",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Ashish Mishra",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Rajeev Khare",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Puneet Goyal",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Ashish Bagdi",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sachin Adhikari",
+     "dept": "Neurosurgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15242",
+    "j2933"
+   ],
+   "name": "Bombay Hospital, Indore",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "phone": "0731-4771111",
+   "book": "",
+   "source": "https://bombayhospitalindore.com/services/medical/nephrology",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Rajesh Bharani",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Omprakash Rathi",
+     "dept": "Nephrology (kidney)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23P122607",
+    "i1832"
+   ],
+   "name": "Medanta Super Speciality Hospital, Indore",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "phone": "+91 8800001068",
+   "book": "https://care.medanta.org/landing",
+   "source": "https://www.medanta.org/doctor-listing/doctors-in-indore",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Jay Singh Arora",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Varun Kataria",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. C.S. Agarwal",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Alkesh Jain",
+     "dept": "Cardiology (heart)"
     }
    ]
   }
