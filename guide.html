@@ -377,7 +377,7 @@ function finder(a,city){
 async function show(a,city,country){
   const t=S[L],sec=(h,body)=>`<section><h2>${esc(h)}</h2>${body}</section>`;
   if(!a.medical){$('msg').textContent=t.notmed;return}
-  if(!a.readable){$('msg').textContent=t.blur;return}
+  if(a.readable===false&&chosen){$('msg').textContent=t.blur;return}
   const place=[city,country||(world?'':'India')].filter(Boolean).join(', ');
   let h=`<section class="lv ${esc(a.level)}"><h2>${esc(t[a.level])}</h2><p>${esc(a.problem)}</p><p>${esc(a.next)}</p>`;
   if(a.level=='emergency')h+=(world?`<p><b>${esc(t.local)}</b></p>`:`<a class="call" href="tel:108">${esc(t.call)} 108</a><a class="call" href="tel:112">${esc(t.call)} 112</a>`)+`<a class="call" target="_blank" rel="noopener" href="${esc(map('emergency hospital near '+(place||'me')))}">${esc(t.nearer)}</a></section>`;
