@@ -203,6 +203,56 @@ async function cityPicker(a){
   sec.querySelector('#cityGo').onclick=()=>go(sec.querySelector('#city2').value);
   const first=$('out').children[1];first?first.after(sec):$('out').appendChild(sec);
 }
+// ---- Find the best place for this patient: a few questions, then doctors by distance
+const AT={jabalpur:[23.18,79.94],bhopal:[23.26,77.41],nagpur:[21.15,79.09]};
+const ET={en:{title:"🧭 Find the best place for this patient",sub:"Answer a few questions. We show doctors by how far they are.",open:"Start",town:"Where is the patient now? (town or city)",now:"How is the patient right now?",nowO:["Walking and talking","Weak, but can travel","Breathless, drowsy, bleeding, severe pain, or very little urine"],far:"How far can you take the patient?",farO:["Up to 100 km","Up to 250 km","Up to 500 km","Anywhere in India"],age:"Patient's age",ageO:["Child (under 16)","16 to 69","70 or older"],sugar:"Does the patient have sugar (diabetes)?",heart:"Any heart problem?",yn:["Don't know","No","Yes"],pay:"How will you pay?",payO:["Ourselves","Ayushman card","Insurance or CGHS","We need free or very low cost"],go:"Show the best options",stop:"Do not travel far. Take the patient to the nearest emergency now.",er:"Nearest emergency hospital",amb:"ICU ambulance near me",call:"Call",noTown:"We could not find this place. Please check the spelling, or type the district.",wait:"Looking…",km:"about {d} km by road",none:"No doctor of this kind on our list within this distance yet.",map:"Search the map in",india:"Well-known centres in India",far2:"For a second opinion or major treatment. Call before travelling.",also:"Keep in mind",tSugar:"Tell the doctor about the sugar, and carry the sugar reports and medicines.",tHeart:"Choose a hospital that has cardiology and an ICU. Carry the ECG and echo reports.",t70:"Aged 70 or more: the Ayushman Vay Vandana card gives ₹5 lakh free cover, whatever the income. Make it at beneficiary.nha.gov.in",tAy:"Before you leave, call and ask: do you take the Ayushman card for this treatment?",tIns:"Before admission, call and ask if your insurance or CGHS is cashless there.",tFree:"Start with a government medical college hospital or AIIMS.",gov:"Government hospitals",rank:"Listed by distance. We do not rank doctors and nobody pays to appear."},
+hi:{title:"🧭 इस मरीज़ के लिए सही जगह खोजें",sub:"कुछ सवालों के जवाब दें। हम दूरी के हिसाब से डॉक्टर दिखाएँगे।",open:"शुरू करें",town:"मरीज़ अभी कहाँ है? (शहर या क़स्बा)",now:"मरीज़ की हालत अभी कैसी है?",nowO:["चल-फिर और बात कर रहे हैं","कमज़ोर हैं, पर सफ़र कर सकते हैं","साँस फूल रही, सुस्ती, ख़ून, तेज़ दर्द, या पेशाब बहुत कम"],far:"मरीज़ को कितनी दूर ले जा सकते हैं?",farO:["100 किमी तक","250 किमी तक","500 किमी तक","भारत में कहीं भी"],age:"मरीज़ की उम्र",ageO:["बच्चा (16 से कम)","16 से 69","70 या ज़्यादा"],sugar:"क्या मरीज़ को शुगर है?",heart:"क्या दिल की कोई बीमारी है?",yn:["पता नहीं","नहीं","हाँ"],pay:"इलाज का पैसा कैसे देंगे?",payO:["ख़ुद","आयुष्मान कार्ड","बीमा या CGHS","मुफ़्त या बहुत सस्ता चाहिए"],go:"सबसे अच्छे विकल्प दिखाओ",stop:"दूर न ले जाएँ। मरीज़ को अभी सबसे पास की इमरजेंसी में ले जाएँ।",er:"सबसे पास का इमरजेंसी अस्पताल",amb:"पास की ICU एम्बुलेंस",call:"फ़ोन करें",noTown:"यह जगह नहीं मिली। नाम जाँच लें, या ज़िले का नाम लिखें।",wait:"देख रहे हैं…",km:"सड़क से लगभग {d} किमी",none:"इतनी दूरी में ऐसे डॉक्टर अभी हमारी सूची में नहीं हैं।",map:"नक्शे पर खोजें:",india:"भारत के जाने-माने अस्पताल",far2:"दूसरी राय या बड़े इलाज के लिए। जाने से पहले फ़ोन करें।",also:"ध्यान रखें",tSugar:"डॉक्टर को शुगर ज़रूर बताएँ, और शुगर की रिपोर्ट व दवाइयाँ साथ ले जाएँ।",tHeart:"ऐसा अस्पताल चुनें जिसमें हृदय रोग विभाग और ICU हो। ECG और इको की रिपोर्ट साथ लें।",t70:"70 या ज़्यादा उम्र: आयुष्मान वय वंदना कार्ड से ₹5 लाख तक मुफ़्त इलाज, आमदनी कुछ भी हो। beneficiary.nha.gov.in पर बनाएँ",tAy:"निकलने से पहले फ़ोन करके पूछें: क्या इस इलाज में आयुष्मान कार्ड चलेगा?",tIns:"भर्ती से पहले फ़ोन करके पूछें कि आपका बीमा या CGHS वहाँ कैशलेस है या नहीं।",tFree:"शुरुआत सरकारी मेडिकल कॉलेज अस्पताल या AIIMS से करें।",gov:"सरकारी अस्पताल",rank:"सूची दूरी के हिसाब से है। हम डॉक्टरों की रैंकिंग नहीं करते और यहाँ दिखने के लिए कोई पैसे नहीं देता।"}};
+const RINGS=[100,250,500,99999];
+const roadKm=(a,b)=>{const r=x=>x*Math.PI/180,h=Math.sin(r(b[0]-a[0])/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(r(b[1]-a[1])/2)**2;return Math.round(12742*Math.asin(Math.sqrt(h))*1.25/5)*5};
+async function locateTown(raw){
+  const n=(CITY_HI[raw]||raw).toLowerCase().trim();if(AT[n])return AT[n];
+  const d=await json('https://geocoding-api.open-meteo.com/v1/search?count=5&countryCode=IN&name='+encodeURIComponent(n));
+  const x=d&&d.results&&d.results[0];return x?[x.latitude,x.longitude]:null;
+}
+async function docsFor(a,child){
+  const keys=(a.match||[]).map(s=>String(s).toLowerCase()).filter(s=>s.length>3),out={};
+  const hit=t=>keys.some(k=>new RegExp('(^|[^a-z])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(String(t||'').toLowerCase()));
+  const add=(city,name,dept,place,phone)=>{if(!hit(dept)||(!child&&/pa?ediatric|child/i.test(dept)))return;(out[city]||=[]).push(`<div class="row"><b>${esc(/^dr/i.test(name)?name:'Dr. '+name)}</b> · ${esc(dept)}<small>${esc(place)}${phone?' · <a dir="ltr" href="tel:'+esc(phone.replace(/[^+\d]/g,''))+'">'+esc(phone)+'</a>':''}</small></div>`)};
+  const [d,list,names]=await Promise.all([json('/india/doctors.json'),json('/api/found-doctors/bhopal.json'),json('/guide-bhopal.json')]);
+  for(const h of (d?d.hospitals:[]))for(const x of h.doctors)add(h.city,x.name,x.dept,h.name,h.phone);
+  if(list&&names)for(const [id,docs] of Object.entries(list))for(const x of docs)add('Bhopal',String(x.name),x.speciality,names[id]||'','');
+  return out;
+}
+function finder(a,city){
+  const t=ET[L]||ET.en,sec=document.createElement('section');sec.id='finder';sec.style.background='var(--soft)';
+  const sel=(id,label,opts,def)=>`<label><span>${esc(label)}</span><select id="${id}">${opts.map((o,i)=>`<option value="${i}"${i==def?' selected':''}>${esc(o)}</option>`).join('')}</select></label>`;
+  sec.innerHTML=`<h2>${esc(t.title)}</h2><p>${esc(t.sub)}</p><button type="button" class="go" id="fOpen">${esc(t.open)}</button>
+  <div id="fForm" hidden><label><span>${esc(t.town)}</span><input type="text" id="fTown" maxlength="60" value="${esc(city)}"></label>
+  ${sel('fNow',t.now,t.nowO,0)}${sel('fFar',t.far,t.farO,1)}${sel('fAge',t.age,t.ageO,1)}${sel('fSugar',t.sugar,t.yn,0)}${sel('fHeart',t.heart,t.yn,0)}${sel('fPay',t.pay,t.payO,0)}
+  <button type="button" class="go" id="fGo">${esc(t.go)}</button></div><div id="fOut"></div>`;
+  const q=id=>sec.querySelector('#'+id);
+  q('fOpen').onclick=()=>{q('fOpen').hidden=true;q('fForm').hidden=false};
+  let run=0;
+  q('fGo').onclick=async()=>{
+    const me=++run,o=q('fOut'),town=q('fTown').value.trim(),v=id=>+q(id).value;
+    if(v('fNow')==2){o.innerHTML=`<div class="lv emergency" style="border-radius:14px;padding:14px;margin-top:14px"><b>${esc(t.stop)}</b><a class="call" href="tel:108">${esc(t.call)} 108</a><a class="call" href="tel:112">${esc(t.call)} 112</a><a class="call" target="_blank" rel="noopener" href="${esc(map('emergency hospital with ICU near '+(town||'me')))}">${esc(t.er)}</a><a class="call" target="_blank" rel="noopener" href="${esc(map('ICU ambulance near '+(town||'me')))}">${esc(t.amb)}</a></div>`;$('acts')?.remove();actions();return}
+    o.innerHTML=`<p style="margin-top:14px">${esc(t.wait)}</p>`;
+    const [here,docs]=await Promise.all([town?locateTown(town):null,docsFor(a,v('fAge')==0)]);
+    if(me!=run)return;
+    if(!here){o.innerHTML=`<p style="margin-top:14px">${esc(t.noTown)}</p>`;return}
+    const max=RINGS[v('fFar')],near=Object.entries(docs).map(([c,rows])=>({c,rows,d:AT[c.toLowerCase()]?roadKm(here,AT[c.toLowerCase()]):1e9})).filter(x=>x.d<=max).sort((x,y)=>x.d-y.d);
+    let h='';
+    for(const x of near)h+=`<p style="margin-top:18px"><b>📍 ${esc(x.c)}</b> · ${esc(x.d<15?'0–15 km':t.km.replace('{d}',x.d))}</p>${x.rows.slice(0,6).join('')}`;
+    if(!near.length)h+=`<p style="margin-top:14px">${esc(t.none)}</p>`;
+    h+=link(map(a.doctor_en+' hospital near '+town),t.map+' '+town);
+    if(v('fPay')==3)h+=link(map('government medical college hospital OR district hospital near '+town),t.gov);
+    if(v('fFar')>=2){const c=await centres(a.category,3);if(me!=run)return;if(c)h+=`<p style="margin-top:18px"><b>${esc(t.india)}</b><br><small>${esc(t.far2)}</small></p>${c}`}
+    const tips=[v('fSugar')==2&&t.tSugar,v('fHeart')==2&&t.tHeart,v('fAge')==2&&t.t70,v('fPay')==1&&t.tAy,v('fPay')==2&&t.tIns,v('fPay')==3&&t.tFree].filter(Boolean);
+    if(tips.length)h+=`<p style="margin-top:18px"><b>${esc(t.also)}</b></p><ul>${tips.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+    o.innerHTML=h+`<p><small>${esc(t.rank)}</small></p>`;$('acts')?.remove();actions();
+  };
+  const first=$('out').children[1];first?first.after(sec):$('out').appendChild(sec);
+}
 async function show(a,city,country){
   const t=S[L],sec=(h,body)=>`<section><h2>${esc(h)}</h2>${body}</section>`;
   if(!a.medical){$('msg').textContent=t.notmed;return}
@@ -227,7 +277,7 @@ async function show(a,city,country){
     if(a.level!='minor'){const c=await centres(a.category,a.level=='serious'?3:1);
       if(c)h+=sec(a.level=='serious'?t.better:t.opinion,c+`<p><small>${esc(t.confirm)}</small></p>`+(world?link('/?view=world#how',t.india):''))}
   }
-  $('out').innerHTML=h;if(!world&&a.level!='emergency')await cityPicker(a);actions();$('out').scrollIntoView({behavior:'smooth'});
+  $('out').innerHTML=h;if(!world&&a.level!='emergency'){await cityPicker(a);finder(a,city)}actions();$('out').scrollIntoView({behavior:'smooth'});
 }
 $('f').onsubmit=async e=>{
   e.preventDefault();if(rec)stopMic();const t=S[L],m=$('msg'),btn=e.target.querySelector('button.go');
