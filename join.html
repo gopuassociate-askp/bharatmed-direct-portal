@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>List your hospital or yourself, free</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:#f8fafc;color:#0f172a;line-height:1.5}
+header{background:#312e81;color:#fff;padding:14px 16px;display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}header a{color:#fff;font-size:14px}
+header b{font-size:17px}.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}h1{font-size:26px;line-height:1.25;margin:8px 0 6px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px;margin-top:16px}
+label{display:block;font-size:14px;font-weight:600;margin-top:14px}input[type=text],input[type=tel],input[type=url],input[type=search],input[type=password],textarea,select{width:100%;margin-top:6px;padding:11px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;font-weight:400;background:#fff}
+button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:600;background:#4338ca;color:#fff;cursor:pointer;text-decoration:none}button:disabled{background:#94a3b8}
+.muted{color:#475569;font-size:13px}.note{background:#fffbeb;border:1px solid #fde68a;color:#713f12;border-radius:12px;padding:14px;font-size:13px;margin-top:16px}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px}.ok{background:#d1fae5;color:#065f46}.self{background:#fef3c7;color:#78350f}
+#msg{margin-top:14px;font-weight:600}[hidden]{display:none!important}</style></head><body>
+<header><b>BharatMed Direct · Swasthya Map</b><span><a href="/india?view=in">India</a> &nbsp;·&nbsp; <a href="/?view=world">International</a></span></header>
+<div class="wrap">
+<h1>Are you a doctor or a hospital? Let patients find you.</h1>
+<p>You are warmly invited to add your details to our directory, in India or in any other country. It is free. It takes two minutes.</p>
+<p lang="hi">आप डॉक्टर हैं या अस्पताल? अपनी जानकारी निःशुल्क जोड़िए, ताकि मरीज़ आप तक पहुँच सकें।</p>
+<form class="card" id="f">
+<label>I am adding
+<select id="kind"><option value="doctor">A doctor</option><option value="hospital">A hospital or clinic</option></select></label>
+<label><span id="l-name">Doctor's name</span> *<input type="text" name="name" required maxlength="120"></label>
+<div id="doc">
+<label>Speciality<input type="text" name="speciality" maxlength="160" placeholder="e.g. Orthopaedics"></label>
+<label>Qualification<input type="text" name="qualification" maxlength="160" placeholder="e.g. MBBS, MS (Ortho)"></label>
+<label>Medical council registration number *<input type="text" name="registration" id="reg" required maxlength="80" placeholder="e.g. MP-12345"></label>
+<label>Hospital or clinic where you sit<input type="text" name="place" maxlength="160"></label>
+</div>
+<div id="hos" hidden>
+<label>Departments or services<input type="text" id="services" maxlength="160" placeholder="e.g. Cardiology, ICU, Dialysis"></label>
+</div>
+<label>Address<input type="text" name="address" maxlength="300"></label>
+<label>City or town *<input type="text" name="city" required maxlength="80"></label>
+<label>State or region<input type="text" name="state" maxlength="80"></label>
+<label>Country *<input type="text" name="country" required maxlength="80" value="India"></label>
+<label>Days<input type="text" name="days" maxlength="120" placeholder="e.g. Monday to Saturday"></label>
+<label>Timing<input type="text" name="timing" maxlength="120" placeholder="e.g. 10 am to 2 pm"></label>
+<label>Phone for patients<input type="tel" name="phone" maxlength="20"></label>
+<label>Website<input type="url" name="website" maxlength="300" placeholder="https://"></label>
+<label>Anything patients should know<textarea name="about" rows="3" maxlength="600"></textarea></label>
+<label style="font-weight:400;display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="agree" required style="margin-top:5px"><span>I am this doctor, or I am authorised by this hospital. The details are true, I agree to them being shown publicly, and I accept the disclaimer below.</span></label>
+<p><button id="go">Add my listing, free</button></p>
+<div id="msg" role="status"></div>
+</form>
+<div class="note"><strong>Disclaimer</strong>
+<ol>
+<li>This is a free information directory. A listing is not a recommendation, endorsement or ranking by us.</li>
+<li>Details are supplied by the person submitting them, who alone is responsible for their truth and for following the law and the rules of their medical council, including rules on advertising by doctors.</li>
+<li>No claims of cure or guaranteed results are allowed.</li>
+<li>Listings are screened automatically. "Found online" means only that a public web search shows the same name and place. It is not a check of the licence, registration or skill. Patients should verify these themselves.</li>
+<li>A phone number or website may be held back until we can match it with public information.</li>
+<li>We may refuse, edit or remove any listing at any time, including on a complaint.</li>
+<li>We do not provide medical advice and are not a party to any consultation, treatment or payment between a patient and a listed doctor or hospital.</li>
+</ol></div>
+<p><a href="/listed">See doctors and hospitals already listed →</a></p>
+</div>
+<script>
+const $=id=>document.getElementById(id), f=$('f');
+$('kind').onchange=()=>{const h=$('kind').value=='hospital';$('doc').hidden=h;$('hos').hidden=!h;$('reg').required=!h;$('l-name').textContent=h?'Name of the hospital or clinic':"Doctor's name"};
+const q=new URLSearchParams(location.search);
+if(q.get('place')) f.place.value=q.get('place');
+if(q.get('city')) f.city.value=q.get('city');
+if(q.get('state')) f.state.value=q.get('state');
+if(q.get('from')=='world') f.country.value='';
+f.onsubmit=async e=>{e.preventDefault();$('go').disabled=true;$('msg').textContent='Checking your details, this takes a few seconds...';
+  const d=Object.fromEntries(new FormData(f));d.kind=$('kind').value;d.agree=$('agree').checked;
+  if(d.kind=='hospital'){d.speciality=$('services').value;d.qualification=d.registration=d.place=''}
+  try{const r=await fetch('/api/found-doctors/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+    const j=await r.json();$('msg').textContent=j.message||'Could not send. Please try again.';if(j.added){f.reset();$('kind').onchange()}
+  }catch(x){$('msg').textContent='Could not send. Check your internet and try again.'}
+  $('go').disabled=false};
+</script></body></html>

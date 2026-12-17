@@ -4,6 +4,18 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/api/found-doctors/listed.json",
+      "destination": "http://189.72.180.193:8787/listed.json"
+    },
+    {
+      "source": "/api/found-doctors/join",
+      "destination": "http://189.72.180.193:8787/join"
+    },
+    {
+      "source": "/api/found-doctors/remove",
+      "destination": "http://189.72.180.193:8787/remove"
+    },
+    {
       "source": "/api/found-doctors/photos.json",
       "destination": "http://189.72.180.193:8787/photos.json"
     },

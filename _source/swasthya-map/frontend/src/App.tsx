@@ -137,6 +137,8 @@ export default function App() {
             <Link to="/guidelines" className="hover:text-white">Medical & Emergency Guidelines</Link>
             <Link to="/privacy" className="hover:text-white">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-white">Terms of Use</Link>
+            <a href="/join" data-testid="join-link" className="text-teal-400 font-semibold hover:underline">Doctors & hospitals: list yourself free</a>
+            <a href="/listed" className="hover:text-white">Listed doctors & hospitals</a>
             <a href="https://ors.gov.in" target="_blank" rel="noreferrer" className="text-teal-400 hover:underline">ORS Govt Portal</a>
             <a href="https://esanjeevani.mohfw.gov.in" target="_blank" rel="noreferrer" className="text-teal-400 hover:underline">eSanjeevani</a>
           </div>
