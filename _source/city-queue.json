@@ -1,0 +1,4 @@
+{"how":"Do the first cities in todo, move each finished city to done with the date. metro = the cities the owner asked for first.",
+"done":[{"city":"Nagpur","on":"2026-12-17"}],
+"todo":["Jabalpur","Bhopal","Indore","Mumbai","Delhi","Chennai","Bengaluru","Hyderabad","Kolkata","Pune","Ahmedabad","Lucknow","Jaipur","Chandigarh","Raipur","Varanasi","Patna","Bhubaneswar","Guwahati","Surat","Vadodara","Visakhapatnam","Kochi","Coimbatore","Madurai","Vellore","Puducherry"],
+"notes":[]}

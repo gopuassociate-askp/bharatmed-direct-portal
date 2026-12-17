@@ -98,6 +98,8 @@ module.exports = async (req, res) => {
     if (!r.ok) { console.error('guide upstream', r.status); return res.status(502).json({ error: 'ai' }); }
     const out = ((await r.json()).content || []).find(x => x.type === 'tool_use');
     if (!out || !out.input || !out.input.level) return res.status(502).json({ error: 'ai' });
+    // "medicine" alone would also match Reproductive, Emergency or Critical Care Medicine
+    if (Array.isArray(out.input.match)) out.input.match = [...new Set(out.input.match.flatMap(k => /^(general( physician| medicine)?|medicine?|medicin|physician|internal( medicine)?)$/i.test(String(k).trim()) ? ['general medicine', 'internal medicine'] : [k]))];
     if (!b.file) out.input.readable = true; // nothing to read: never ask for a clearer photo
     return res.status(200).json(out.input);
   } catch (e) { console.error('guide failed', e.name); return res.status(502).json({ error: 'ai' }); }

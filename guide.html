@@ -352,7 +352,7 @@ function finder(a,city){
   const t=ET[L]||ET.en,sec=document.createElement('section');sec.id='finder';sec.style.background='var(--soft)';
   const sel=(id,label,opts,def)=>`<label><span>${esc(label)}</span><select id="${id}">${opts.map((o,i)=>`<option value="${i}"${i==def?' selected':''}>${esc(o)}</option>`).join('')}</select></label>`;
   const qs=(Array.isArray(a.questions)?a.questions:[]).filter(x=>x&&typeof x.q=='string'&&Array.isArray(x.options)&&x.options.length>1).slice(0,6);
-  const ai=qs.map((x,i)=>`<label><span>${esc(x.q)}</span><select class="fQ" data-i="${i}"><option value="">${esc(t.yn[0])}</option>${x.options.slice(0,5).map((o,j)=>`<option value="${j}">${esc(o.t)}</option>`).join('')}<option value="x">${esc((CT[L]||CT.en).dk)}</option></select></label>`).join('');
+  const ai=qs.map((x,i)=>`<label><span>${esc(x.q)}</span><select class="fQ" data-i="${i}"><option value="">${esc(L=='hi'?'चुनें':'Choose')}</option>${x.options.slice(0,5).map((o,j)=>`<option value="${j}">${esc(o.t)}</option>`).join('')}<option value="x">${esc((CT[L]||CT.en).dk)}</option></select></label>`).join('');
   sec.innerHTML=`<h2>${esc(t.title)}</h2><p>${esc(t.sub)}</p><button type="button" class="go" id="fOpen">${esc(t.open)}</button>
   <div id="fForm" hidden><label><span>${esc(t.town)}</span><input type="text" id="fTown" maxlength="60" value="${esc(city)}"></label>
   ${ai}${sel('fNow',t.now,t.nowO,0)}${sel('fFar',t.far,t.farO,1)}${sel('fAge',t.age,t.ageO,1)}${sel('fSugar',t.sugar,t.yn,0)}${sel('fHeart',t.heart,t.yn,0)}${sel('fPay',t.pay,t.payO,0)}
