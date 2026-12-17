@@ -39,11 +39,32 @@ Doctor names come only from each hospital's own website (or its group's official
 | Delhi | Manipal Dwarka | c90, j1114, s1716 | 157 | partial; 82 without department |
 | Delhi | Safdarjung (VMMC) | aHOSP37G19512, on7138534318 | 457 | clinical faculty; some departments only in PDFs |
 
+## Done (part 3, 17 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Bengaluru | Narayana Health City, Bommasandra | h12599, h12801, s3641, j2166, aHOSP29P87415, h12598, i4718 | 105 | partial |
+| Bengaluru | Manipal, Old Airport Road | h12805, j2141 | 256 | mostly; 69 without department |
+| Bengaluru | Fortis, Bannerghatta Road | h12463, h12470, h12806, j2103 | 132 | yes |
+| Bengaluru | Apollo, Bannerghatta Road | h12460, h12800, j2033 | 34 | very partial (list loads by script) |
+| Bengaluru | Aster CMI, Hebbal | aHOSP29G87419, j2038 | 113 | partial |
+| Bengaluru | St. John's Medical College Hospital | h12766, h12768 | 166 | 15 of 34 pages |
+| Chennai | Sri Ramachandra, Porur | h24183, h23737, h24772, aHOSP33P18898, on7257421544 | 442 | site now says 310; some may have left |
+| Chennai | Apollo Main, Greams Road | h24179, h24213, h24218, aHOSP33P18966 | 154 | partial (from Apollo 24/7 page) |
+| Chennai | MIOT International | h24177, h24852, aHOSP33P18932, on364650995 | 10 | very partial (site refused pages) |
+| Chennai | SIMS, Vadapalani | aHOSP33P19042 | 120 | partial |
+| Hyderabad | Apollo, Jubilee Hills | h26673, aHOSP36P133270 | 134 | partial |
+| Hyderabad | KIMS, Secunderabad | h26197, h26675, j6639 | 152 | 23 main specialities |
+| Hyderabad | Yashoda, Somajiguda | h26677, aHOSP36P133340 | 97 | partial |
+| Hyderabad | AIG, Gachibowli | i6005, j6038, s1185, or11902466 | 79 | partial; cardiology missing |
+| Hyderabad | CARE, Banjara Hills | h26120 | 48 | partial |
+
+Not done: Continental Hyderabad (list shows no doctors without a browser), Rajiv Gandhi Govt General Hospital Chennai (site could not be read).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
 - Delhi: complete Apollo, Max Saket, Manipal Dwarka; Medanta Gurugram, Fortis Memorial Gurugram, Max Patparganj, RML, LNJP.
-- Bengaluru and Hyderabad: not started.
-- Chennai: Apollo Greams Road, MIOT, Sri Ramachandra (list collected, not yet matched), SIMS Vadapalani.
+- Bengaluru, Chennai, Hyderabad: fill partial lists with a browser later (Apollo, MIOT, Manipal, AIG, CARE).
 - Kolkata: Medica Mukundapur, SSKM, Manipal Salt Lake.
 - Chandigarh, Lucknow, Pune: not started.
