@@ -105,6 +105,10 @@ export function RealHomePage() {
         <div className="max-w-5xl mx-auto space-y-6">
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">Find the right hospital and doctor</h1>
           <GuideBanner />
+          <Link to="/urgent" data-testid="urgent-card" className="flex items-center gap-3 rounded-2xl bg-red-700 border-2 border-red-300 p-4 text-left text-white">
+            <span className="text-2xl" aria-hidden="true">🩸</span>
+            <span><b className="block">Blood and critical care</b><span className="text-sm text-red-100">Blood banks, donors, urgent medicines, oxygen and equipment in your city.</span></span>
+          </Link>
           <a href="/join" data-testid="join-card" className="flex items-center gap-3 rounded-2xl bg-white border-2 border-teal-600 p-4 text-left text-slate-900">
             <span className="text-2xl" aria-hidden="true">🩺</span>
             <span><b className="block">Are you a doctor or a hospital?</b><span className="text-sm text-slate-600">Add your name, departments, days and timings yourself. Free.</span></span>

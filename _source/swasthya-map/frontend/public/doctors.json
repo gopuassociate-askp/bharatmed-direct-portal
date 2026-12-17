@@ -764,6 +764,11 @@
    "note": "",
    "doctors": [
     {
+     "name": "Dr. Vishal Wadhera",
+     "dept": "Nephrology (kidney)",
+     "qual": "MBBS, MD (Medicine), DNB (Nephrology)"
+    },
+    {
      "name": "Dr. Mahesh Kumar Sharma",
      "dept": "Gastroenterology",
      "qual": "MBBS, MD (Internal Medicine), DM (Gastroenterology)"

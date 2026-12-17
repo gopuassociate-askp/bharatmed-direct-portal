@@ -1,3 +1,4 @@
+import UrgentPage from "./pages/UrgentPage";
 import { Routes, Route, Link, useLocation } from "react-router-dom";
 import { Building2, Stethoscope, IndianRupee, Scale, MapPin, Bot, FileHeart, HeartHandshake, Microscope, Menu, X } from "lucide-react";
 import { useState } from "react";
@@ -110,6 +111,7 @@ export default function App() {
           <Route path="/treatments" element={STATIC ? <TreatmentsInfoPage /> : <TreatmentsPage />} />
           <Route path="/doctors" element={STATIC ? <RealDoctorsPage /> : <DoctorsPage />} />
           <Route path="/ivf" element={<IvfPage />} />
+          <Route path="/urgent" element={<UrgentPage />} />
           <Route path="/cost-finder" element={STATIC ? <CostInfoPage /> : <CostFinderPage />} />
           <Route path="/compare" element={STATIC ? <ChooseComparePage /> : <ComparePage />} />
           <Route path="/pincode" element={STATIC ? <RealPincodePage /> : <PincodePage />} />

@@ -7,7 +7,7 @@ header b{font-size:17px}.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48
 label{display:block;font-size:14px;font-weight:600;margin-top:14px}input[type=text],input[type=tel],input[type=url],input[type=search],input[type=password],textarea,select{width:100%;margin-top:6px;padding:11px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;font-weight:400;background:#fff}
 button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:600;background:#4338ca;color:#fff;cursor:pointer;text-decoration:none}button:disabled{background:#94a3b8}
 .muted{color:#475569;font-size:13px}.note{background:#fffbeb;border:1px solid #fde68a;color:#713f12;border-radius:12px;padding:14px;font-size:13px;margin-top:16px}
-.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px}.ok{background:#d1fae5;color:#065f46}.self{background:#fef3c7;color:#78350f}
+.tab{background:#fff;color:#312e81;border:2px solid #c7d2fe;min-height:72px}.tab.on{background:#4338ca;color:#fff;border-color:#4338ca}.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px}.ok{background:#d1fae5;color:#065f46}.self{background:#fef3c7;color:#78350f}
 #msg{margin-top:14px;font-weight:600}[hidden]{display:none!important}</style></head><body>
 <header><b>BharatMed Direct · Swasthya Map</b><span><a href="/india?view=in">India</a> &nbsp;·&nbsp; <a href="/?view=world">International</a></span></header>
 <div class="wrap">
@@ -15,8 +15,9 @@ button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;f
 <p>You are warmly invited to add your details to our directory, in India or in any other country. It is free. It takes two minutes.</p>
 <p lang="hi">आप डॉक्टर हैं या अस्पताल? अपनी जानकारी निःशुल्क जोड़िए, ताकि मरीज़ आप तक पहुँच सकें।</p>
 <form class="card" id="f">
-<label>I am adding
-<select id="kind"><option value="doctor">A doctor</option><option value="hospital">A hospital or clinic</option></select></label>
+<b style="display:block;margin-bottom:8px">Who are you adding? / आप किसे जोड़ रहे हैं?</b>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button type="button" class="tab" data-kind="doctor">🩺 Doctor<br>डॉक्टर</button><button type="button" class="tab" data-kind="hospital">🏥 Hospital or clinic<br>अस्पताल या क्लिनिक</button></div>
+<select id="kind" hidden><option value="doctor">A doctor</option><option value="hospital">A hospital or clinic</option></select>
 <label><span id="l-name">Doctor's name</span> *<input type="text" name="name" required maxlength="120"></label>
 <div id="doc">
 <label>Speciality<input type="text" name="speciality" maxlength="160" placeholder="e.g. Orthopaedics"></label>
@@ -25,7 +26,11 @@ button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;f
 <label>Hospital or clinic where you sit<input type="text" name="place" maxlength="160"></label>
 </div>
 <div id="hos" hidden>
-<label>Departments or services<input type="text" id="services" maxlength="160" placeholder="e.g. Cardiology, ICU, Dialysis"></label>
+<label>Specialities covered<input type="text" id="services" maxlength="160" placeholder="e.g. Cardiology, Nephrology, Urology, Orthopaedics"></label>
+<label>Your doctors, with speciality<textarea id="h-doctors" rows="3" maxlength="330" placeholder="e.g. Dr. A Sharma - Urology; Dr. B Jain - ENT"></textarea></label>
+<label>Number of beds<input type="text" id="h-beds" maxlength="20" placeholder="e.g. 100"></label>
+<b style="display:block;margin-top:14px;font-size:14px">Facilities you have</b>
+<div id="h-fac" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px"></div>
 </div>
 <label>Address<input type="text" name="address" maxlength="300"></label>
 <label>City or town *<input type="text" name="city" required maxlength="80"></label>
@@ -54,15 +59,23 @@ button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;f
 </div>
 <script>
 const $=id=>document.getElementById(id), f=$('f');
-$('kind').onchange=()=>{const h=$('kind').value=='hospital';$('doc').hidden=h;$('hos').hidden=!h;$('reg').required=!h;$('l-name').textContent=h?'Name of the hospital or clinic':"Doctor's name"};
+$('kind').onchange=()=>{const h=$('kind').value=='hospital';$('doc').hidden=h;$('hos').hidden=!h;$('reg').required=!h;$('l-name').textContent=h?'Name of the hospital or clinic':"Doctor's name";tabs()};
+for(const n of ['24-hour emergency','ICU','NICU','Dialysis','Blood bank','Ambulance','Pharmacy','Lab','CT / MRI','Ayushman','Cashless insurance']){const l=document.createElement('label');l.style.cssText='margin:0;font-weight:400;display:flex;gap:6px;align-items:center;border:1px solid #cbd5e1;border-radius:999px;padding:8px 12px';l.innerHTML='<input type="checkbox"> ';l.firstChild.value=n;l.append(n);$('h-fac').append(l)}
+const tabs=()=>document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.kind==$('kind').value));
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{$('kind').value=b.dataset.kind;$('kind').onchange()});
 const q=new URLSearchParams(location.search);
+if(q.get('kind')=='hospital')$('kind').value='hospital';
 if(q.get('place')) f.place.value=q.get('place');
 if(q.get('city')) f.city.value=q.get('city');
 if(q.get('state')) f.state.value=q.get('state');
 if(q.get('from')=='world') f.country.value='';
+$('kind').onchange();
 f.onsubmit=async e=>{e.preventDefault();$('go').disabled=true;$('msg').textContent='Checking your details, this takes a few seconds...';
   const d=Object.fromEntries(new FormData(f));d.kind=$('kind').value;d.agree=$('agree').checked;
-  if(d.kind=='hospital'){d.speciality=$('services').value;d.qualification=d.registration=d.place=''}
+  if(d.kind=='hospital'){d.speciality=$('services').value;d.qualification=d.registration=d.place='';
+    const fac=[...document.querySelectorAll('#h-fac input:checked')].map(x=>x.value);
+    d.about=[$('h-beds').value&&'Beds: '+$('h-beds').value,fac.length&&'Facilities: '+fac.join(', '),$('h-doctors').value&&'Doctors: '+$('h-doctors').value,d.about].filter(Boolean).join('. ');
+    if(d.about.length>600){$('msg').textContent='This is a little too long. Please shorten the doctors list or the note.';$('go').disabled=false;return}}
   try{const r=await fetch('/api/found-doctors/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
     const j=await r.json();$('msg').textContent=j.message||'Could not send. Please try again.';if(j.added){f.reset();$('kind').onchange()}
   }catch(x){$('msg').textContent='Could not send. Check your internet and try again.'}

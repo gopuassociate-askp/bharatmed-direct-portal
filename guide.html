@@ -62,14 +62,14 @@ button.go:disabled{opacity:.5}
   <div class="two"><label class="pick"><span aria-hidden="true">📷</span><span data-t="cam"></span><input type="file" id="cam" accept="image/*" capture="environment"></label>
   <label class="pick"><span aria-hidden="true">📎</span><span data-t="pick"></span><input type="file" id="file" accept="image/*,application/pdf"></label></div>
   <p class="got" id="got" role="status"></p>
-  <label><span>Answer in / उत्तर की भाषा</span><select id="ans"><option value="">—</option><option value="te">Telugu</option><option value="mr">Marathi</option><option value="ta">Tamil</option><option value="ur">Urdu</option><option value="gu">Gujarati</option><option value="kn">Kannada</option><option value="or">Odia</option><option value="ml">Malayalam</option><option value="pa">Punjabi</option><option value="as">Assamese</option><option value="ne">Nepali</option><option value="fr">French</option><option value="sw">Swahili</option><option value="so">Somali</option><option value="am">Amharic</option><option value="ha">Hausa</option><option value="yo">Yoruba</option><option value="tr">Turkish</option><option value="fa">Persian</option><option value="ps">Pashto</option><option value="kk">Kazakh</option><option value="ky">Kyrgyz</option><option value="tg">Tajik</option><option value="tk">Turkmen</option><option value="si">Sinhala</option><option value="dv">Dhivehi</option><option value="my">Burmese</option><option value="id">Indonesian</option><option value="ms">Malay</option><option value="th">Thai</option><option value="vi">Vietnamese</option><option value="zh-CN">Chinese</option><option value="es">Spanish</option><option value="pt">Portuguese</option><option value="de">German</option></select></label>
+  <label><span>Answer in / उत्तर की भाषा</span><select id="ans" class="notranslate"></select></label>
   <label id="countryBox" hidden><span data-t="country"></span><select id="country"></select></label>
   <label><span data-t="city"></span><input type="text" id="city" maxlength="60"></label>
   <label class="ok"><input type="checkbox" id="consent"><span data-t="consent"></span></label>
   <button class="go" data-t="go"></button>
   <p class="msg" id="msg" role="status"></p>
 </form>
-<div id="out" aria-live="polite"></div>
+<div id="out" class="notranslate" aria-live="polite"></div>
 <p class="note" data-t="disc"></p>
 </main>
 <script>
@@ -91,9 +91,17 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const get=k=>{try{return localStorage.getItem(k)||''}catch(e){return''}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const world=new URLSearchParams(location.search).get('from')=='world';
 let L=new URLSearchParams(location.search).get('lang')||get(world?'lang':'guide-lang')||(world?'en':'hi');
+const OWN=['en','hi','bn','ar','ru','uz'];
+const LIST=world?[["en", "English"], ["ar", "العربية"], ["bn", "বাংলা"], ["ru", "Русский"], ["uz", "O‘zbekcha"], ["fr", "Français"], ["sw", "Kiswahili"], ["so", "Soomaali"], ["am", "አማርኛ"], ["ha", "Hausa"], ["yo", "Yorùbá"], ["ig", "Igbo"], ["tr", "Türkçe"], ["fa", "فارسی"], ["ps", "پښتو"], ["ku", "Kurdî"], ["kk", "Қазақша"], ["ky", "Кыргызча"], ["tg", "Тоҷикӣ"], ["tk", "Türkmençe"], ["ne", "नेपाली"], ["si", "සිංහල"], ["dv", "ދިވެހި"], ["my", "မြန်မာ"], ["ur", "اردو"], ["hi", "हिन्दी"], ["id", "Bahasa Indonesia"], ["ms", "Bahasa Melayu"], ["th", "ไทย"], ["vi", "Tiếng Việt"], ["zh-CN", "中文"], ["ja", "日本語"], ["ko", "한국어"], ["es", "Español"], ["pt", "Português"], ["de", "Deutsch"], ["it", "Italiano"], ["uk", "Українська"], ["mn", "Монгол"], ["ti", "ትግርኛ"], ["rw", "Kinyarwanda"], ["lg", "Luganda"], ["ny", "Chichewa"], ["sn", "chiShona"], ["zu", "isiZulu"], ["mg", "Malagasy"]]:[["en", "English"], ["hi", "हिन्दी"], ["bn", "বাংলা"], ["te", "తెలుగు"], ["mr", "मराठी"], ["ta", "தமிழ்"], ["ur", "اردو"], ["gu", "ગુજરાતી"], ["kn", "ಕನ್ನಡ"], ["or", "ଓଡ଼ିଆ"], ["ml", "മലയാളം"], ["pa", "ਪੰਜਾਬੀ"], ["as", "অসমীয়া"], ["mai", "मैथिली"], ["sat", "ᱥᱟᱱᱛᱟᱲᱤ"], ["ks", "کٲشُر"], ["ne", "नेपाली"], ["gom", "कोंकणी"], ["sd", "سنڌي"], ["doi", "डोगरी"], ["mni-Mtei", "ꯃꯩꯇꯩꯂꯣꯟ"], ["brx", "बड़ो"], ["sa", "संस्कृतम्"]];
+const GT=decodeURIComponent((document.cookie.match(/(?:^|;\s*)googtrans=\/en\/([^;]+)/)||[])[1]||'');
+let PICK=LIST.some(x=>x[0]==GT)?GT:L;
+if(!LIST.some(x=>x[0]==PICK))PICK=world?'en':'hi';
+L=OWN.includes(PICK)?PICK:'en';
+for(const id of ['lang','ans']){const e=document.getElementById(id);e.textContent='';e.classList.add('notranslate');for(const [c,n] of LIST)e.add(new Option(n,c))}
+if(GT&&PICK==GT&&!OWN.includes(GT)){window.googleTranslateElementInit=()=>new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'gt');const d=document.createElement('div');d.id='gt';d.style.display='none';document.body.appendChild(d);const sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';document.body.appendChild(sc)}
 if(!S[L])L='en';
-function paint(){const t=S[L];document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';document.title=t.h1+' — BharatMed';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);$('lang').value=L}
-paint();
+function paint(){const t=S[L];document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';document.title=t.h1+' — BharatMed';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);$('lang').value=PICK}
+paint();$('ans').value=PICK;
 const android=/Android/i.test(navigator.userAgent);
 $('inappGo').href=android?'intent://'+location.host+location.pathname+location.search+'#Intent;scheme=https;package=com.android.chrome;end':location.href;
 $('inappGo').hidden=!android;
@@ -110,20 +118,26 @@ let chosen=null;
 for(const id of ['cam','file'])$(id).onchange=e=>{const f=e.target.files[0];if(f){chosen=f;$('got').textContent='✓ '+S[L].got+': '+f.name}e.target.value=''};
 try{const q=sessionStorage.getItem('guide-text');if(q){$('text').value=q.slice(0,2000);sessionStorage.removeItem('guide-text')}
   const p=JSON.parse(sessionStorage.getItem('place')||'null');if(!world&&p&&(p.district||p.state))$('city').value=p.district||p.state}catch(e){}
+function stopMic(){const s=rec;rec=null;micPaint();if(!s)return;clearTimeout(s.dog);try{s.r.abort()}catch(x){}}
 if(SR){$('micBox').hidden=false;micPaint();
   $('mic').onclick=()=>{
-    if(rec){const old=rec;rec=null;micPaint();try{old.abort()}catch(x){}$('micHint').textContent=$('text').value.trim()?S[L].micNote:S[L].micStuck;return}
-    const r=new SR(),before=$('text').value.trim();let heard='';
-    r.lang=VOICE[L];r.continuous=!/Android/i.test(navigator.userAgent);r.interimResults=true;
-    let dog=setTimeout(()=>{if(rec!==r)return;rec=null;micPaint();try{r.abort()}catch(x){}$('micHint').textContent=S[L].micStuck},9000);
-    r.onresult=e=>{if(rec!==r)return;clearTimeout(dog);heard=Array.from(e.results).map(x=>x[0].transcript.trim()).join(' ');$('text').value=[before,heard].filter(Boolean).join(' ').slice(0,2000)};
-    r.onerror=e=>{clearTimeout(dog);if(e.error=='aborted')return;if(rec===r){rec=null;micPaint()}if(['not-allowed','service-not-allowed'].includes(e.error))showInapp(true);const k=e.error=='not-allowed'?'micBlocked':['service-not-allowed','network','language-not-supported'].includes(e.error)?'micNo':'micErr';$('micHint').textContent=S[L][k]};
-    r.onend=()=>{clearTimeout(dog);if(rec===r){rec=null;micPaint();if(heard)$('micHint').textContent=S[L].micNote}};
-    $('micHint').textContent='';rec=r;micPaint();
-    try{r.start()}catch(x){rec=null;micPaint();$('micHint').textContent=S[L].micErr}
+    if(rec){stopMic();$('micHint').textContent=$('text').value.trim()?S[L].micNote:S[L].micStuck;return}
+    const s={done:$('text').value.trim(),any:false,r:null,dog:0};
+    const arm=ms=>{clearTimeout(s.dog);s.dog=setTimeout(()=>{if(rec!==s)return;stopMic();$('micHint').textContent=s.any?S[L].micNote:S[L].micStuck},ms)};
+    const run=()=>{
+      const r=new SR();s.r=r;let heard='';
+      r.lang=VOICE[L];r.continuous=!/Android/i.test(navigator.userAgent);r.interimResults=true;
+      r.onresult=e=>{if(rec!==s||s.r!==r)return;s.any=true;arm(25000);heard=Array.from(e.results).map(x=>x[0].transcript.trim()).join(' ');$('text').value=[s.done,heard].filter(Boolean).join(' ').slice(0,2000)};
+      r.onerror=e=>{if(rec!==s||e.error=='aborted'||e.error=='no-speech')return;stopMic();if(['not-allowed','service-not-allowed'].includes(e.error))showInapp(true);const k=e.error=='not-allowed'?'micBlocked':['service-not-allowed','network','language-not-supported'].includes(e.error)?'micNo':'micErr';$('micHint').textContent=S[L][k]};
+      r.onend=()=>{if(rec!==s||s.r!==r)return;s.done=$('text').value.trim();setTimeout(()=>{if(rec===s)run()},150)};
+      try{r.start()}catch(x){stopMic();$('micHint').textContent=S[L].micErr}
+    };
+    $('micHint').textContent='';rec=s;micPaint();arm(9000);run();
   };
 }
-$('lang').onchange=e=>{if(rec)rec.abort();rec=null;L=e.target.value;set(world?'lang':'guide-lang',L);paint();micPaint();$('micHint').textContent='';$('out').textContent='';$('msg').textContent=''};
+$('lang').onchange=e=>{const v=e.target.value,was=GT&&!OWN.includes(GT);if(rec)stopMic();set(world?'lang':'guide-lang',OWN.includes(v)?v:'en');
+  if(!OWN.includes(v)||was){document.cookie=OWN.includes(v)?'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/':'googtrans=/en/'+v+'; path=/';const u=new URL(location);u.searchParams.delete('lang');history.replaceState(null,'',u);location.reload();return}
+  PICK=L=v;paint();$('ans').value=v;micPaint();$('micHint').textContent='';$('out').textContent='';$('msg').textContent=''};
 if(world){document.body.classList.add('world');$('back').href='/?view=world';$('countryBox').hidden=false;
   fetch('/countries.json').then(r=>r.json()).then(a=>{$('country').innerHTML='<option value=""></option>'+a.map(c=>`<option>${esc(c.name)}</option>`).join('')})}
 fetch('/api/guide').then(r=>r.json()).then(d=>{$(d.ready?'f':'off').hidden=false}).catch(()=>{$('off').hidden=false});
@@ -165,6 +179,30 @@ function actions(){
   mk('editQ','✏️',u[3],()=>{$('f').scrollIntoView({behavior:'smooth'});$('text').focus({preventScroll:true})});
   $('out').appendChild(bar);
 }
+async function known(a,city){
+  const d=await json('/india/doctors.json');if(!d)return'';
+  const keys=(a.match||[]).map(s=>String(s).toLowerCase()).filter(s=>s.length>3),towns=[city,a.bigger_city].filter(Boolean).map(s=>String(s).toLowerCase().trim()),rows=[];
+  for(const h of d.hospitals)if(towns.includes(h.city.toLowerCase()))for(const x of h.doctors)
+    if(keys.some(k=>new RegExp('(^|[^a-z])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(x.dept.toLowerCase())))
+      rows.push(`<div class="row"><b>${esc(x.name)}</b> · ${esc(x.dept)}<small>${esc(h.name)}, ${esc(h.city)}${h.phone?' · <a dir="ltr" href="tel:'+esc(h.phone.replace(/[^+\d]/g,''))+'">'+esc(h.phone)+'</a>':''}</small></div>`);
+  return rows.slice(0,8).join('');
+}
+const PICKT={en:["Show hospitals in which city?","Type a city","Show","No doctor of this kind is on our list for this city yet. See the map."],hi:["किस शहर में अस्पताल देखना है?","शहर का नाम लिखें","दिखाओ","इस शहर में ऐसे डॉक्टर अभी हमारी सूची में नहीं हैं। नक्शे पर देखें।"],bn:["কোন শহরে হাসপাতাল দেখবেন?","শহরের নাম লিখুন","দেখান","এই শহরে এমন ডাক্তার এখনও আমাদের তালিকায় নেই। ম্যাপে দেখুন।"],ar:["في أي مدينة تريد المستشفيات؟","اكتب المدينة","اعرض","لا يوجد بعد طبيب من هذا النوع في قائمتنا لهذه المدينة. انظر الخريطة."],ru:["В каком городе показать больницы?","Введите город","Показать","В нашем списке пока нет таких врачей в этом городе. Посмотрите на карте."],uz:["Qaysi shahardagi shifoxonalar kerak?","Shaharni yozing","Ko‘rsatish","Bu shaharda bunday shifokor hali ro‘yxatimizda yo‘q. Xaritaga qarang."]};
+const CITY_HI={"जबलपुर":"jabalpur","भोपाल":"bhopal","इंदौर":"indore","इन्दौर":"indore","नागपुर":"nagpur","नरसिंहपुर":"narsinghpur","पुणे":"pune","ग्वालियर":"gwalior"};
+async function cityPicker(a){
+  const u=PICKT[L]||PICKT.en,d=await json('/india/doctors.json');
+  const sec=document.createElement('section');sec.id='cityPick';
+  sec.innerHTML=`<h2>${esc(u[0])}</h2><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px" id="chips"></div><div style="display:flex;gap:8px;margin-top:10px"><input type="text" id="city2" maxlength="60" style="margin:0" placeholder="${esc(u[1])}"><button type="button" class="act" id="cityGo" style="margin:0;border:0;font:inherit;font-weight:600">${esc(u[2])}</button></div><div id="cityOut"></div>`;
+  const go=async name=>{const raw=String(name).trim();if(!raw)return;const c=CITY_HI[raw]||raw;
+    const k=await known({match:a.match},c),o=sec.querySelector('#cityOut');
+    o.innerHTML=`<p style="margin-top:14px"><b>${esc(raw)}</b></p>`+(k?k+`<p><small>${esc(S[L].confirm)}</small></p>`:`<p>${esc(u[3])}</p>`)+link(map(a.doctor_en+' hospital in '+c),S[L].map+': '+raw);
+    $('acts')?.remove();actions()};
+  const cities=[...new Set((d?d.hospitals:[]).map(h=>h.city))].sort((x,y)=>(y=='Jabalpur')-(x=='Jabalpur')||(y=='Bhopal')-(x=='Bhopal')||x.localeCompare(y)).slice(0,8);
+  if(a.bigger_city&&!cities.includes(a.bigger_city))cities.unshift(a.bigger_city);
+  for(const c of cities){const b=document.createElement('button');b.type='button';b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600';b.textContent=c;b.onclick=()=>go(c);sec.querySelector('#chips').appendChild(b)}
+  sec.querySelector('#cityGo').onclick=()=>go(sec.querySelector('#city2').value);
+  const first=$('out').children[1];first?first.after(sec):$('out').appendChild(sec);
+}
 async function show(a,city,country){
   const t=S[L],sec=(h,body)=>`<section><h2>${esc(h)}</h2>${body}</section>`;
   if(!a.medical){$('msg').textContent=t.notmed;return}
@@ -177,7 +215,10 @@ async function show(a,city,country){
     h+=sec(t.see,`<p><b>${esc(a.doctor)}</b></p><h2 style="margin-top:14px">${esc(t.ask)}</h2><ul>${(a.ask||[]).map(q=>`<li>${esc(q)}</li>`).join('')}</ul>`);
     let near=link(map(a.doctor_en+' near '+(place||'me')),t.map);
     if(!world){
-      if(!city||/bhopal|भोपाल/i.test(city)){const d=await ours(a.match);if(d)near+=`<p style="margin-top:14px"><b>${esc(t.ours)}</b></p>${d}<p><small>${esc(t.confirm)}</small></p>`}
+      const k=await known(a,city);
+      if(a.bigger_city)near+=link(map(a.doctor_en+' in '+a.bigger_city),t.map+': '+a.bigger_city);
+      if(k)near+=k+`<p><small>${esc(t.confirm)}</small></p>`;
+      if(/bhopal|भोपाल/i.test(city)){const d=await ours(a.match);if(d)near+=`<p style="margin-top:14px"><b>${esc(t.ours)}</b></p>${d}<p><small>${esc(t.confirm)}</small></p>`}
       near+=link('/india?view=india#/hospitals'+(city?'?q='+encodeURIComponent(city):''),t.site);
     }
     h+=sec(t.near,near);
@@ -186,17 +227,17 @@ async function show(a,city,country){
     if(a.level!='minor'){const c=await centres(a.category,a.level=='serious'?3:1);
       if(c)h+=sec(a.level=='serious'?t.better:t.opinion,c+`<p><small>${esc(t.confirm)}</small></p>`+(world?link('/?view=world#how',t.india):''))}
   }
-  $('out').innerHTML=h;actions();$('out').scrollIntoView({behavior:'smooth'});
+  $('out').innerHTML=h;if(!world&&a.level!='emergency')await cityPicker(a);actions();$('out').scrollIntoView({behavior:'smooth'});
 }
 $('f').onsubmit=async e=>{
-  e.preventDefault();if(rec){rec.stop();rec=null;micPaint()}const t=S[L],m=$('msg'),btn=e.target.querySelector('button.go');
+  e.preventDefault();if(rec)stopMic();const t=S[L],m=$('msg'),btn=e.target.querySelector('button.go');
   $('out').textContent='';
   const file=chosen,text=$('text').value.trim();
   if(!file&&!text){m.textContent=t.need;return}
   if(!$('consent').checked){m.textContent=t.agree;return}
   btn.disabled=true;m.textContent=t.wait;
   try{
-    const body={text,lang:$('ans').value||L,consent:true};
+    const body={text,lang:$('ans').value||L,city:$('city').value.trim(),consent:true};
     if(file)body.file=await prep(file);
     const r=await fetch('/api/guide',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
     if(!r.ok)throw'err';
