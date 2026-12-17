@@ -2,7 +2,7 @@
 // and returns urgency + speciality. Nothing is stored or logged here.
 const MODEL = process.env.GUIDE_MODEL || 'claude-haiku-5-5';
 const CATS = ['Urology & Robotic Renal', 'Cardiac & Pediatric Heart', 'Oncology & BMT', 'Neuro & Spine', 'Organ Transplants', 'Gastroenterology & Hepatobiliary', 'Orthopedics & Joint Implants', 'IVF & Fertility', 'Specialized Implants', 'Bariatric & Metabolic', 'Integrative Ayurveda & Rehab', 'Other'];
-const LANGS = { en: 'English', hi: 'Hindi', ar: 'Arabic', bn: 'Bangla', ru: 'Russian', uz: 'Uzbek (Latin script)' };
+const LANGS = { en: 'English', hi: 'Hindi', ar: 'Arabic', bn: 'Bangla', ru: 'Russian', uz: 'Uzbek (Latin script)', 'te': 'Telugu', 'mr': 'Marathi', 'ta': 'Tamil', 'ur': 'Urdu', 'gu': 'Gujarati', 'kn': 'Kannada', 'or': 'Odia', 'ml': 'Malayalam', 'pa': 'Punjabi', 'as': 'Assamese', 'ne': 'Nepali', 'fr': 'French', 'sw': 'Swahili', 'so': 'Somali', 'am': 'Amharic', 'ha': 'Hausa', 'yo': 'Yoruba', 'tr': 'Turkish', 'fa': 'Persian', 'ps': 'Pashto', 'kk': 'Kazakh', 'ky': 'Kyrgyz', 'tg': 'Tajik', 'tk': 'Turkmen', 'si': 'Sinhala', 'dv': 'Dhivehi', 'my': 'Burmese', 'id': 'Indonesian', 'ms': 'Malay', 'th': 'Thai', 'vi': 'Vietnamese', 'zh-CN': 'Chinese', 'es': 'Spanish', 'pt': 'Portuguese', 'de': 'German' };
 const FILES = { 'image/jpeg': 'image', 'image/png': 'image', 'image/webp': 'image', 'application/pdf': 'document' };
 const hits = new Map();
 function limited(ip) {

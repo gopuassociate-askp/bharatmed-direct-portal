@@ -73,7 +73,7 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
 <a class="switch" href="/india?view=india"><span aria-hidden="true">🇮🇳</span><span>I live in India. Open the Indian site</span><span class="arrow" aria-hidden="true">→</span></a>
 <header><div class="wrap bar">
   <a class="logo" href="#home"><b>BM</b><span style="line-height:1.15">BharatMed Direct Foundation</span></a>
-  <select id="lang" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="ru">Русский</option><option value="uz">O‘zbekcha</option></select>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="ru">Русский</option><option value="uz">O‘zbekcha</option><optgroup label="More languages (Google Translate)"><option value="g:fr">Français</option><option value="g:sw">Kiswahili</option><option value="g:so">Soomaali</option><option value="g:am">አማርኛ</option><option value="g:ha">Hausa</option><option value="g:yo">Yorùbá</option><option value="g:ig">Igbo</option><option value="g:tr">Türkçe</option><option value="g:fa">فارسی</option><option value="g:ps">پښتو</option><option value="g:ku">Kurdî</option><option value="g:kk">Қазақша</option><option value="g:ky">Кыргызча</option><option value="g:tg">Тоҷикӣ</option><option value="g:tk">Türkmençe</option><option value="g:ne">नेपाली</option><option value="g:si">සිංහල</option><option value="g:dv">ދިވެހި</option><option value="g:my">မြန်မာ</option><option value="g:ur">اردو</option><option value="g:hi">हिन्दी</option><option value="g:id">Bahasa Indonesia</option><option value="g:ms">Bahasa Melayu</option><option value="g:th">ไทย</option><option value="g:vi">Tiếng Việt</option><option value="g:zh-CN">中文</option><option value="g:ja">日本語</option><option value="g:ko">한국어</option><option value="g:es">Español</option><option value="g:pt">Português</option><option value="g:de">Deutsch</option><option value="g:it">Italiano</option><option value="g:uk">Українська</option><option value="g:mn">Монгол</option><option value="g:ti">ትግርኛ</option><option value="g:rw">Kinyarwanda</option><option value="g:lg">Luganda</option><option value="g:ny">Chichewa</option><option value="g:sn">chiShona</option><option value="g:zu">isiZulu</option><option value="g:mg">Malagasy</option></optgroup></select>
   <button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
   <nav id="nav">
     <a href="#home">Home</a>
@@ -92,6 +92,11 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
     <div>
       <h1>Medical treatment in India, explained before you travel</h1>
       <p class="lead">See which hospitals treat your condition, what treatment roughly costs, and what the journey involves. So that you and your family can decide calmly.</p>
+      <form id="problemForm" class="box" hidden style="margin-top:18px">
+        <h3>What is your health problem?</h3>
+        <label><span>Write it in your own words, in any language</span><input id="problemText" maxlength="500" style="width:100%"></label>
+        <button class="btn" style="border:0;cursor:pointer;margin-top:10px">Where should I go?</button>
+      </form>
     </div>
     <div class="box">
       <h3>Where are you from?</h3>
@@ -231,7 +236,10 @@ const CN=(iso,name)=>{try{return RN&&iso?RN.of(iso):name}catch(e){return name}};
 const CNn=name=>CN((countries.find(c=>c.name==name)||{}).iso,name);
 const opts=(all,items,lab=T)=>`<option value="">${T(all)}</option>`+items.map(x=>`<option value="${esc(x)}">${esc(lab(x))}</option>`).join('');
 $('lang').value=L;
-$('lang').onchange=e=>{store.set('lang',e.target.value);const u=new URL(location);u.searchParams.delete('lang');location.replace(u);if(u.href==location.href)location.reload()};
+const GT=(document.cookie.match(/(?:^|;\s*)googtrans=\/en\/([^;]+)/)||[])[1];
+if(GT){L='en';$('lang').value='g:'+decodeURIComponent(GT);window.googleTranslateElementInit=()=>new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'gt');const d=document.createElement('div');d.id='gt';d.style.display='none';document.body.appendChild(d);const sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';document.body.appendChild(sc)}
+$('lang').onchange=e=>{const v=e.target.value;if(v.startsWith('g:')){store.set('lang','en');document.cookie='googtrans=/en/'+v.slice(2)+'; path=/';const u=new URL(location);u.searchParams.delete('lang');location.replace(u);if(u.href==location.href)location.reload();return}
+document.cookie='googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';store.set('lang',e.target.value);const u=new URL(location);u.searchParams.delete('lang');location.replace(u);if(u.href==location.href)location.reload()};
 const ready=L=='en'?Promise.resolve():fetch(`/i18n/${L}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;try{RN=new Intl.DisplayNames([L],{type:'region'})}catch(e){}
   document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';
@@ -336,6 +344,7 @@ fetch('/videos.json').then(r=>r.ok?r.json():[]).then(list=>{
   $('videosBox').hidden=false;
 }).catch(()=>{});
 </script>
-<script>fetch('/api/guide').then(r=>r.json()).then(d=>{if(d.ready)document.getElementById('guideLink').hidden=false}).catch(()=>{});</script>
+<script>fetch('/api/guide').then(r=>r.json()).then(d=>{if(d.ready){document.getElementById('guideLink').hidden=false;document.getElementById('problemForm').hidden=false}}).catch(()=>{});
+document.getElementById('problemForm').onsubmit=e=>{e.preventDefault();try{sessionStorage.setItem('guide-text',document.getElementById('problemText').value)}catch(x){}location.href='/guide?from=world'};</script>
 </body>
 </html>

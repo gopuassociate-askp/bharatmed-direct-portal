@@ -1,3 +1,4 @@
+import { CityBox, LocateButton } from "../components/Place";
 // Problem-first search, comparison, and the information pages of the public (GitHub Pages) site.
 import { useState, type ReactNode } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -69,6 +70,10 @@ export function FindPage() {
 
           <section className="space-y-3">
             <h2 className="text-2xl font-bold">2. Where do you want treatment?</h2>
+            <div className="grid sm:grid-cols-2 gap-3 max-w-2xl items-end">
+              <CityBox ix={ix} onPick={(x) => go({ problem: p.id, ...x })} />
+              <LocateButton ix={ix} onPick={(x) => go({ problem: p.id, ...x })} />
+            </div>
             <div className="grid sm:grid-cols-2 gap-3 max-w-2xl">
               <select aria-label="State" value={state} onChange={(e) => go({ problem: p.id, state: e.target.value })} className={box}>
                 <option value="">Choose a state</option>
@@ -279,7 +284,7 @@ type Rate = [code: string, name: string, kind: string, x: number[], y: number[],
 const X_CITIES = ["Ahmedabad", "Bengaluru", "Chennai", "Delhi", "Hyderabad", "Kolkata", "Mumbai", "Pune"];
 const Y_CITIES = ("Agra,Ajmer,Aligarh,Allahabad,Amravati,Amritsar,Asansol,Aurangabad,Bareilly,Belgaum,Bhavnagar,Bhiwandi,Bhopal,Bhubaneswar,Bikaner,Bokaro,Chandigarh,Coimbatore,Cuttack,Dehradun,Dhanbad,Durg-Bhilai,Durgapur,Erode,Faridabad,Firozabad,Ghaziabad,Gorakhpur,Gulbarga,Guntur,Gurgaon,Guwahati,Gwalior,Hubli-Dharwad,Indore,Jabalpur,Jaipur,Jalandhar,Jammu,Jamnagar,Jamshedpur,Jhansi,Jodhpur,Kannur,Kanpur,Kochi,Kolhapur,Kollam,Kota,Kozhikode,Lucknow,Ludhiana,Madurai,Malappuram,Malegaon,Mangalore,Meerut,Moradabad,Mysore,Nagpur,Nanded-Waghala,Nashik,Nellore,Noida,Patna,Puducherry,Raipur,Rajkot,Ranchi,Raurkela,Saharanpur,Salem,Sangli,Siliguri,Solapur,Srinagar,Surat,Thiruvananthapuram,Thrissur,Tiruchirappalli,Tiruppur,Ujjain,Vadodara,Varanasi,Vasai-Virar,Vijayawada,Visakhapatnam,Warangal").split(",");
 const OTHER = "Any other city or town", NE = "North-East, J&K or Ladakh (other towns)";
-const POPULAR: [string, string][] = [["Doctor's fee (OPD)", "CN001"], ["Normal delivery", "OG002"], ["Caesarean", "OG004"], ["Cataract (phaco)", "OP100"], ["Knee replacement", "OR089"], ["Heart bypass", "CV013"], ["Angioplasty", "CP001"], ["Angiography", "CI016"], ["Appendix", "AG045"], ["Gall bladder (laparoscopic)", "AG094"], ["Hernia", "AG025"], ["Kidney stone (PCNL)", "NU128"], ["Dialysis, one session", "NU122"], ["Uterus removal", "OG026"], ["MRI brain", "RI089"], ["Sonography, abdomen", "RI020"], ["Blood count (CBC)", "LB012"]];
+const POPULAR: [string, string][] = [["Doctor's fee (OPD)", "CN001"], ["Normal delivery", "OG002"], ["Caesarean", "OG004"], ["Cataract (phaco)", "OP100"], ["Knee replacement", "OR089"], ["Heart bypass", "CV013"], ["Angioplasty", "CP001"], ["Angiography", "CI016"], ["Appendix", "AG045"], ["Gall bladder (laparoscopic)", "AG094"], ["Hernia", "AG025"], ["Kidney stone (PCNL)", "NU128"], ["Dialysis, one session", "NU122"], ["Uterus removal", "OG026"], ["MRI brain", "RI089"], ["Sonography, abdomen", "RI020"], ["Blood count (CBC)", "LB012"], ["Blood group test", "LB036"], ["Colonoscopy", "MG002"], ["Endoscopy", "MG001"], ["Kidney stone (laser)", "NU163"], ["Kidney stone (ESWL)", "NU155"], ["Piles operation", "GS018"], ["Hip replacement", "OR087"], ["CT scan head", "RI062"], ["ECG", "CI001"], ["Echo (heart)", "RI001"], ["X-ray chest", "RI034"], ["Thyroid test", "LB160"], ["Sugar, 3 months (HbA1c)", "LB122"], ["Liver test (LFT)", "LB124"], ["Kidney test (KFT)", "LB123"], ["Cholesterol (lipid)", "LB125"], ["Mammography", "RI060"]];
 // Everyday words, mapped to the wording used in the CGHS list.
 const ALIASES: [RegExp, string][] = [
   [/bypass|बाइपास/i, "bypass"], [/motiyabind|cataract|मोतियाबिंद/i, "cataract"], [/pathri|kidney stone|पथरी/i, "nephrolith|ureteroscop|lithotripsy|cystolith|renal calcul"],
@@ -334,7 +339,7 @@ export function CostInfoPage() {
         <h1 className="text-3xl font-bold">Cost of treatment: government rates</h1>
         <p className="text-sm text-slate-600">Official CGHS rates, in force from 13 October 2025. {data && `${n(data.length)} treatments and tests.`}</p>
       </div>
-      <Link to="/ivf" data-testid="ivf-link" className={`block rounded-xl p-4 text-sm font-semibold border ${/ivf|iui|icsi|test ?tube|fertil/i.test(q) ? "bg-teal-700 text-white border-teal-700" : "bg-white text-teal-800 border-slate-200 hover:border-teal-500"}`}>Looking for IVF or IUI? See centres and their prices in Jabalpur, Pune and Gujarat →</Link>
+      <Link to="/ivf" data-testid="ivf-link" className={`block rounded-xl p-4 text-sm font-semibold border ${/ivf|iui|icsi|test ?tube|fertil/i.test(q) ? "bg-teal-700 text-white border-teal-700" : "bg-white text-teal-800 border-slate-200 hover:border-teal-500"}`}>Looking for IVF or IUI? See published prices, and fertility centres in your city →</Link>
       {isError && <p className="text-sm text-rose-700">Could not load the rates. Check your internet connection and refresh.</p>}
       <div className="grid sm:grid-cols-3 gap-3">
         <input aria-label="Treatment or test" value={q} onChange={(e) => { setQ(e.target.value); setCode(""); setLimit(30); }} placeholder="Treatment or test, e.g. knee replacement, pathri" className={`${box} sm:col-span-2`} />
@@ -380,6 +385,24 @@ export function CostInfoPage() {
         </ul>
         <p className="text-xs text-slate-500">Source: Ministry of Health and Family Welfare, CGHS office memorandum dated 3 October 2025, Annexure I. The list of Tier 2 cities is indicative. Confirm at {ext("https://cghs.mohfw.gov.in", "cghs.mohfw.gov.in")}.</p>
       </Panel>
+      <Panel title="Blood: what a blood bank may charge">
+        <p>Blood is not for sale in India. A blood bank may charge only for testing and processing, and there is an upper limit, per unit:</p>
+        <table className="w-full text-sm"><thead><tr className="text-left"><th className="py-1">One unit (bag)</th><th>Government blood bank</th><th>Private blood bank</th></tr></thead>
+          <tbody><tr className="border-t"><td className="py-1">Whole blood</td><td>₹1,100</td><td>₹1,550</td></tr><tr className="border-t"><td className="py-1">Packed red cells</td><td>₹1,100</td><td>₹1,550</td></tr></tbody></table>
+        <ul className="list-disc pl-5 space-y-2">
+          <li>Plasma and platelets have lower limits. Platelets taken from a single donor by machine cost much more.</li>
+          <li><strong>Before a delivery or an operation</strong>, ask the doctor whether blood may be needed, know your blood group, and keep a relative or friend ready to donate.</li>
+          <li>Blood is often free in government hospitals for pregnant women, thalassaemia and haemophilia patients and poor patients. Ask.</li>
+          <li>Ask for a printed, itemised receipt. Find blood banks and stock at {ext("https://eraktkosh.mohfw.gov.in", "e-RaktKosh (Government of India)")}.</li>
+        </ul>
+        <p className="text-xs text-slate-500">Source: National Blood Transfusion Council ceilings, and the Drugs Controller General's advisory of December 2023. A state can fix lower rates.</p>
+      </Panel>
+      <Panel title="Health insurance companies in India">
+        <p><strong>Government companies:</strong> New India Assurance, National Insurance, Oriental Insurance, United India Insurance.</p>
+        <p><strong>Companies that do only health insurance:</strong> Star Health, Care Health, Niva Bupa, Aditya Birla Health, ManipalCigna, Narayana Health Insurance, Galaxy Health, Prudential HCL Health.</p>
+        <p><strong>Private general insurers that also sell health insurance:</strong> Acko, Bajaj General, Cholamandalam MS, Generali Central, Go Digit, HDFC ERGO, ICICI Lombard, IFFCO Tokio, IndusInd (earlier Reliance) General, Liberty, Magma, Navi, Raheja QBE, Royal Sundaram, SBI General, Shriram, Tata AIG, Universal Sompo, Zuno, Zurich Kotak.</p>
+        <p>Names change and companies merge. Check that a company is registered at {ext("https://irdai.gov.in", "irdai.gov.in")}. If a claim is wrongly refused, complain free at {ext("https://bimabharosa.irdai.gov.in", "Bima Bharosa")}. We do not sell insurance and no company has paid to be named.</p>
+      </Panel>
       <PpnPanel />
     </div>
   );
@@ -408,6 +431,29 @@ const FREE_PLACES: { name: string; place: string; for: string; cost: string; url
   { name: "Goa Medical College: IVF and IUI centre", place: "Bambolim, Goa", for: "IVF, IUI, infertility", cost: "Government. Free IVF and IUI for eligible couples living in Goa. Couples from other states should check eligibility first.", url: "https://gmc.goa.gov.in" },
 ];
 
+const AIIMS = ["New Delhi", "Bhopal", "Bhubaneswar", "Jodhpur", "Patna", "Raipur", "Rishikesh", "Nagpur", "Mangalagiri (Andhra Pradesh)", "Kalyani (West Bengal)", "Gorakhpur", "Raebareli", "Bathinda", "Bibinagar (Telangana)", "Deoghar", "Bilaspur (Himachal Pradesh)", "Guwahati", "Rajkot", "Vijaypur (Jammu)", "Madurai", "Awantipora (Kashmir)"];
+
+function GovtNearYou() {
+  const { data: ix } = useIndex();
+  const [place, setPlace] = useState<{ state: string; district: string } | null>(() => { try { const p = JSON.parse(sessionStorage.getItem("place") || "null"); return p?.district ? p : null; } catch { return null; } });
+  if (!ix) return null;
+  const rows = place ? ix.rows.filter((r) => r.state === place.state && r.district === place.district && r.type !== "Private" && (r.type === "Government" || /medical college|district hospital|civil hospital|\baiims\b|\b(govt|government)\b|\besic?\b/i.test(r.name))) : [];
+  const trust = place ? ix.rows.filter((r) => r.state === place.state && r.district === place.district && /trust|charitable|mission|sewa|seva|red cross/i.test(r.name)) : [];
+  const rank = (name: string) => (/medical college|aiims/i.test(name) ? 0 : /district|civil/i.test(name) ? 1 : 2);
+  const list = (title: string, items: typeof rows) => items.length > 0 && (
+    <div className="space-y-2"><h3 className="font-bold">{title} ({items.length})</h3>
+      <ul className="grid sm:grid-cols-2 gap-2">{[...items].sort((a, b) => rank(a.name) - rank(b.name)).slice(0, 30).map((r) => <li key={r.id}><Link className="block bg-white border border-slate-200 rounded-xl p-3 text-sm hover:border-teal-500" to={`/hospitals/${r.id}`}>{r.name}</Link></li>)}</ul></div>);
+  return (
+    <section data-testid="govt-near" className="space-y-4 bg-teal-50 border border-teal-200 rounded-2xl p-5">
+      <h2 className="text-2xl font-bold">Government and trust hospitals in {place ? place.district : "your city"}</h2>
+      <div className="grid sm:grid-cols-2 gap-3 items-end"><CityBox ix={ix} onPick={setPlace} /><LocateButton ix={ix} onPick={setPlace} /></div>
+      {place && list("Government hospitals", rows)}
+      {place && list("Trust, mission and charitable hospitals (by name; ask them what is free)", trust)}
+      {place && !rows.length && !trust.length && <p className="text-sm">We have none marked for this district yet. Go to the district hospital.</p>}
+    </section>
+  );
+}
+
 export function FreeCarePage() {
   return (
     <div className="max-w-5xl mx-auto px-4 py-8 space-y-7">
@@ -423,6 +469,12 @@ export function FreeCarePage() {
           <li><strong>A private hospital</strong>, only after you have seen its rate list and compared it with the <Link className="text-teal-700 underline" to="/cost-finder">government rate</Link>.</li>
         </ol>
       </Panel>
+      <GovtNearYou />
+      <section className="space-y-3">
+        <h2 className="text-2xl font-bold">AIIMS across India</h2>
+        <p className="text-sm text-slate-600">Central government hospitals with nominal charges. Some newer ones have only some departments running, so call before you travel. Appointments at many of them: {ext("https://ors.gov.in", "ors.gov.in")}</p>
+        <div className="flex flex-wrap gap-2">{AIIMS.map((c) => <Link key={c} data-testid="aiims" to={`/hospitals?q=${encodeURIComponent("aiims " + c.split(" (")[0])}`} className="text-sm px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-teal-500">AIIMS {c}</Link>)}</div>
+      </section>
       <section className="space-y-3">
         <h2 className="text-2xl font-bold">Hospitals known for free or low-cost treatment</h2>
         <div className="grid sm:grid-cols-2 gap-4">

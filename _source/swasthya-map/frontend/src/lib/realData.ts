@@ -19,6 +19,21 @@ export interface Detail {
 }
 export interface Index { departments: string[]; pmjaySnapshot: string; states: { name: string; slug: string; count: number }[]; rows: Row[]; byId: Map<string, Row> }
 
+// Corrections made by hand, kept here so that they survive a rebuild of the source data.
+const HIDE = new Set(["ow804204808", "aHOSP29P211456"]); // "#salesforceSSE" and a test entry
+const FIX: Record<string, Partial<{ name: string; type: string; system: string; address: string; depts: string[] }>> = {
+  on7113000469: { name: "Government Autonomous Ayurved College and Hospital, Jabalpur", type: "Government", system: "Ayurveda", address: "Geeta Dham Road, Gwarighat, Jabalpur 482008" },
+};
+const DEPT_FIX: [RegExp, string, string[]][] = [[/^Bombay Hospital and Research Cent(er|re)$/i, "Jabalpur", ["ENT"]]]; // departments to remove: owner says it has no ENT
+const deptFix = (name: string, district?: string) => DEPT_FIX.find(([re, d]) => re.test(name) && d === district)?.[2];
+
+// Hospitals missing from the source data, added by hand from an official list.
+const NCH = "National Commission for Homoeopathy, list of colleges (nch.org.in)";
+const EXTRA: Detail[] = [
+  { id: "x-jbp-anushree-homoeo", name: "Anushree Homoeopathic Medical College and Hospital, Jabalpur", state: "Madhya Pradesh", district: "Jabalpur", pin: "482002", address: "112, near Samdariya Green City, Kashodhan Nagar, Madhotal, Jabalpur 482002", type: "Private", system: "Homeopathy", source: NCH },
+  { id: "x-jbp-mg-homoeo", name: "Mahatma Gandhi Homoeopathic Medical College and Hospital, Jabalpur", state: "Madhya Pradesh", district: "Jabalpur", pin: "482001", address: "Neemkheda, Gour Tiraha, Mandla Road, opposite Marble Rock School, Jabalpur 482001", phone: "0761-4218091", website: "https://mghmcjabalpur.org", type: "Private", system: "Homeopathy", source: NCH },
+];
+
 async function get(path: string) {
   const res = await fetch(`${import.meta.env.BASE_URL}hdata/${path}`);
   if (!res.ok) throw new Error(`Could not load ${path}`);
@@ -30,12 +45,18 @@ export function loadIndex(): Promise<Index> {
   indexPromise ??= Promise.all([get("index.json"), loadDoctors().catch(() => null)]).then(([raw, doc]: [any, Awaited<ReturnType<typeof loadDoctors>> | null]) => {
     const docs = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.length] as const)) ?? []);
     const dtext = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.map((d) => `${d.name} ${d.dept}`).join(" ").toLowerCase().split(/[^a-z]+/).filter(Boolean)] as const)) ?? []);
-    const rows: Row[] = raw.rows.map((r: any[]) => {
+    const rows: Row[] = raw.rows.filter((r: any[]) => !HIDE.has(r[0])).map((r0: any[]) => {
+      const fx = FIX[r0[0]], r = [...r0];
+      if (fx) { r[1] = fx.name ?? r[1]; r[5] = fx.type ?? r[5]; r[6] = fx.system ?? r[6]; }
       const s = raw.states[r[2]];
       return { dtext: dtext.get(r[0]) ?? [], docs: docs.get(r[0]) ?? 0, id: r[0], name: r[1], state: s.name, slug: s.slug, district: r[3], pin: r[4], type: r[5], system: r[6],
-               ayushman: !!r[8], cashless: !!r[10], cghs: !!r[11], depts: (r[9] as number[]).map((i) => raw.departments[i]),
+               ayushman: !!r[8], cashless: !!r[10], cghs: !!r[11], depts: (r[9] as number[]).map((i) => raw.departments[i]).filter((d: string) => !deptFix(r[1], r[3])?.includes(d)),
                text: [r[1], s.name, r[3], r[4], r[6], r[7]].join(" ").toLowerCase() };
     });
+    for (const x of EXTRA) {
+      const s = raw.states.find((v: { name: string }) => v.name === x.state);
+      rows.push({ dtext: [], docs: 0, id: x.id, name: x.name, state: x.state, slug: s.slug, district: x.district!, pin: x.pin!, type: x.type!, system: x.system!, ayushman: false, cashless: false, cghs: false, depts: [], text: [x.name, x.state, x.district, x.pin, x.system].join(" ").toLowerCase() });
+    }
     rows.sort((a, b) => a.name.localeCompare(b.name));
     return { departments: raw.departments, pmjaySnapshot: raw.pmjaySnapshot, states: raw.states, rows, byId: new Map(rows.map((x) => [x.id, x])) };
   });
@@ -47,12 +68,27 @@ const stateCache = new Map<string, Promise<Detail[]>>();
 export async function loadHospital(id: string): Promise<Detail | null> {
   const row = (await loadIndex()).byId.get(id);
   if (!row) return null;
+  const extra = EXTRA.find((x) => x.id === id);
+  if (extra) return extra;
   if (!stateCache.has(row.slug)) stateCache.set(row.slug, get(`states/${row.slug}.json`));
-  return (await stateCache.get(row.slug)!).find((h) => h.id === id) ?? null;
+  const found = (await stateCache.get(row.slug)!).find((h) => h.id === id);
+  if (!found) return null;
+  const { depts: _d, ...fx } = FIX[id] ?? {};
+  const fixed = deptFix(row.name, row.district);
+  return { ...found, ...fx, ...(fixed ? { departments: ((found as any).departments ?? []).filter((d: string) => !fixed.includes(d)) } : {}) };
 }
 
 const FERTILITY = ["ivf", "iui", "infertility", "fertility"];
-const SAME_WORDS: Record<string, string[]> = { ivf: FERTILITY, iui: FERTILITY, infertility: FERTILITY };
+const SAME_WORDS: Record<string, string[]> = { ivf: FERTILITY, iui: FERTILITY, infertility: FERTILITY, ayurveda: ["ayurved"], ayurvedic: ["ayurved"], ayurvedik: ["ayurved"], homeopathy: ["homeo", "homoeo"], homeopathic: ["homeo", "homoeo"] };
+
+/** Specialities the official department list does not record. They are found by hospital name and by the doctor lists we have. */
+export const MORE_DEPTS: Record<string, string[]> = {
+  "Kidney (Nephrology) & Dialysis": ["kidney", "nephro", "dialysis"], "Stomach & Liver (Gastro)": ["gastro", "liver", "hepat", "digestive"], "Chest & Lungs": ["chest", "pulmo", "lung", "respirat"],
+  "Brain & Nerves (Neurology)": ["neuro"], "Skin": ["skin", "dermat"], "Diabetes & Thyroid": ["diabet", "endocrin", "thyroid"], "Joints & Arthritis (Rheumatology)": ["rheumat", "arthritis"],
+  "IVF & Fertility": FERTILITY, "Physiotherapy & Rehab": ["physio", "rehab"], "Blood disorders": ["haemato", "hemato", "thalass"], "Vascular surgery": ["vascular"],
+  "Ayurveda": ["ayurved"], "Homeopathy": ["homeo", "homoeo"], "Unani": ["unani"], "Naturopathy & Yoga": ["naturopath", "yoga"],
+};
+export const matchesMore = (r: Row, key: string) => MORE_DEPTS[key].some((v) => r.text.includes(v) || r.name.toLowerCase().includes(v) || r.dtext.some((d) => d.startsWith(v)));
 
 export function search(ix: Index, f: { q?: string; state?: string; district?: string; type?: string; dept?: string; ayushman?: boolean; cashless?: boolean; cghs?: boolean }): Row[] {
   // People type "Infinity Hospital" for "Infinity Heart Institute", so generic words are ignored when there is a more telling one.
@@ -60,7 +96,7 @@ export function search(ix: Index, f: { q?: string; state?: string; district?: st
   const telling = typed.filter((w) => !/^(hospitals?|hosp|the|and|in|of|dr|pvt|ltd|centre|center)$/.test(w));
   const words = telling.length ? telling : typed;
   const rows = ix.rows.filter((r) => (!f.state || r.state === f.state) && (!f.district || r.district === f.district) &&
-    (!f.type || r.type === f.type) && (!f.dept || r.depts.includes(f.dept)) && (!f.ayushman || r.ayushman) && (!f.cashless || r.cashless) && (!f.cghs || r.cghs) && words.every((w) => (SAME_WORDS[w] ?? [w]).some((v) => r.text.includes(v) || r.dtext.some((d) => d.startsWith(v)))));
+    (!f.type || r.type === f.type) && (!f.dept || (MORE_DEPTS[f.dept] ? matchesMore(r, f.dept) : r.depts.includes(f.dept))) && (!f.ayushman || r.ayushman) && (!f.cashless || r.cashless) && (!f.cghs || r.cghs) && words.every((w) => (SAME_WORDS[w] ?? [w]).some((v) => r.text.includes(v) || r.dtext.some((d) => d.startsWith(v)))));
   if (!typed.length) return rows;
   // Best match first: the words in the hospital's own name, then hospitals we know more about.
   const phrase = typed.join(" ");

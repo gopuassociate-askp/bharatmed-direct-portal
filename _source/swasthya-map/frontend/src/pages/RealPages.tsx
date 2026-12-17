@@ -4,6 +4,9 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { ExternalLink } from "lucide-react";
 import { useCompareIds } from "../lib/compare";
+import { PROBLEMS } from "../lib/problems";
+import { CityBox, LocateButton } from "../components/Place";
+import { MORE_DEPTS } from "../lib/realData";
 import { loadDoctors, loadHospital, loadIndex, nearPin, search, type Detail, type Doctor, type Index, type Row } from "../lib/realData";
 
 const useIndex = () => useQuery({ queryKey: ["real-index"], queryFn: loadIndex, staleTime: Infinity });
@@ -31,6 +34,22 @@ export function Suggest({ q }: { q: string }) {
   );
 }
 
+const DEPT_WORDS: Record<string, RegExp> = {
+  "Cancer care": /onco|cancer/i, "Cardiology": /cardio|heart/i, "Dental & Oral surgery": /dent|oral/i, "ENT": /\bENT\b|otolaryng|ear,? nose/i, "Eye (Ophthalmology)": /ophthal|\beye/i,
+  "General Medicine": /general medicine|physician|internal med/i, "General Surgery": /general surg|laparoscop/i, "Heart surgery": /cardiac surg|cardiothoracic|CTVS/i, "Neurosurgery": /neurosurg|neuro surg/i,
+  "Obstetrics & Gynaecology": /obstet|gyna?e/i, "Orthopaedics": /ortho/i, "Paediatrics": /pa?ediatric/i, "Urology": /\burolog/i, "Mental health": /psychiatr/i, "Plastic surgery & Burns": /plastic|burn/i,
+};
+function DeptDoctors({ id }: { id: string }) {
+  const [sp] = useSearchParams();
+  const { data } = useQuery({ queryKey: ["named-doctors"], queryFn: loadDoctors, staleTime: Infinity });
+  const dept = sp.get("dept") || PROBLEMS.find((p) => p.id === sp.get("problem"))?.dept || "";
+  const re = DEPT_WORDS[dept];
+  if (!re || !data) return null;
+  const docs = data.hospitals.filter((h) => h.ids.includes(id)).flatMap((h) => h.doctors).filter((d) => re.test(d.dept));
+  if (!docs.length) return <p className="text-xs text-slate-500">{dept}: doctor's name not added yet. Call the hospital to confirm.</p>;
+  return <div data-testid="dept-doctors" className="text-xs bg-emerald-50 text-emerald-900 rounded-lg p-2"><b>{dept} doctors here:</b> {docs.slice(0, 5).map((d) => d.name).join(", ")}</div>;
+}
+
 export function Card({ r }: { r: Row }) {
   const { ids, toggle } = useCompareIds();
   const on = ids.includes(r.id);
@@ -48,6 +67,7 @@ export function Card({ r }: { r: Row }) {
         <p className="text-xs text-slate-500">{[r.district, r.state].filter(Boolean).join(", ")}{r.pin && ` — ${r.pin}`}</p>
         {r.depts.length > 0 && <p className="text-[11px] text-slate-600">{r.depts.slice(0, 4).join(" · ")}{r.depts.length > 4 && ` · +${r.depts.length - 4} more`}</p>}
         {r.system && <p className="text-[11px] text-slate-600">{r.system}</p>}
+        <DeptDoctors id={r.id} />
       </div>
       <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
         <Link to={`/hospitals/${r.id}`} className="text-xs font-semibold text-teal-700 hover:underline">View details →</Link>
@@ -77,6 +97,7 @@ export function RealHomePage() {
   const [q, setQ] = useState("");
   const [pin, setPin] = useState("");
   const [problem, setProblem] = useState("");
+  const [bs, setBs] = useState(""), [bd, setBd] = useState("");
   const { data: ix } = useIndex();
   return (
     <div>
@@ -84,6 +105,10 @@ export function RealHomePage() {
         <div className="max-w-5xl mx-auto space-y-6">
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">Find the right hospital and doctor</h1>
           <GuideBanner />
+          <a href="/join" data-testid="join-card" className="flex items-center gap-3 rounded-2xl bg-white border-2 border-teal-600 p-4 text-left text-slate-900">
+            <span className="text-2xl" aria-hidden="true">🩺</span>
+            <span><b className="block">Are you a doctor or a hospital?</b><span className="text-sm text-slate-600">Add your name, departments, days and timings yourself. Free.</span></span>
+          </a>
           <p className="text-teal-100">Tell us your problem. {ix ? ix.rows.length.toLocaleString("en-IN") : "1 lakh+"} hospitals across India.</p>
           <form className="bg-white rounded-2xl p-2 flex gap-2" onSubmit={async (e) => {
             e.preventDefault();
@@ -128,12 +153,26 @@ export function RealHomePage() {
       </section>
       <section className="max-w-7xl mx-auto px-4 py-10 space-y-5">
         <h2 className="text-2xl font-bold">Browse by state</h2>
+        {ix && <div className="bg-white border border-slate-200 rounded-2xl p-4 space-y-3">
+          <div className="grid sm:grid-cols-3 gap-3">
+            <select aria-label="Choose state" value={bs} onChange={(e) => { setBs(e.target.value); setBd(""); }} className={box}>
+              <option value="">Choose a state</option>
+              {ix.states.map((s) => <option key={s.slug}>{s.name}</option>)}
+            </select>
+            <select aria-label="Choose city" value={bd} disabled={!bs} onChange={(e) => setBd(e.target.value)} className={box}>
+              <option value="">{bs ? "Choose your city / district" : "Choose a state first"}</option>
+              {bs && districts(ix, bs).map((d) => <option key={d}>{d}</option>)}
+            </select>
+            <button disabled={!bs} onClick={() => nav(`/hospitals?${new URLSearchParams(bd ? { state: bs, district: bd } : { state: bs })}`)} className="rounded-xl bg-teal-600 disabled:opacity-40 text-white font-semibold text-sm py-3">Search</button>
+          </div>
+          <LocateButton ix={ix} />
+        </div>}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
           {ix?.states.map((s) => (
-            <Link key={s.slug} to={`/hospitals?state=${encodeURIComponent(s.name)}`} className="bg-white border border-slate-200 rounded-xl p-3 hover:border-teal-500">
+            <button key={s.slug} onClick={(e) => { setBs(s.name); setBd(""); e.currentTarget.closest("section")?.scrollIntoView({ behavior: "smooth" }); }} className="text-left bg-white border border-slate-200 rounded-xl p-3 hover:border-teal-500">
               <div className="font-semibold text-sm">{s.name}</div>
               <div className="text-xs text-teal-700">{s.count.toLocaleString("en-IN")} {s.count === 1 ? "hospital" : "hospitals"}</div>
-            </Link>
+            </button>
           ))}
         </div>
       </section>
@@ -391,10 +430,15 @@ export function RealDoctorsPage() {
         <h2 className="text-2xl font-bold">{f.state ? `Hospitals in ${f.district || f.state}` : "Or find hospitals by department, anywhere in India"}</h2>
         <p className="text-sm text-slate-600 max-w-2xl">Choose what you need and where. You will see the hospitals that have that department. For hospitals whose doctors we have not added yet, call the hospital for the doctor's name and timing.</p>
       </div>
+      <div className="grid sm:grid-cols-2 gap-3 items-end">
+        <CityBox ix={ix} onPick={(p) => { setSp(f.dept ? { ...p, dept: f.dept } : p, { replace: true }); setLimit(30); }} />
+        <LocateButton ix={ix} onPick={(p) => { setSp(f.dept ? { ...p, dept: f.dept } : p, { replace: true }); setLimit(30); }} />
+      </div>
       <div className="grid sm:grid-cols-3 gap-3 bg-white p-4 rounded-xl border border-slate-200">
         <select aria-label="Department" value={f.dept} onChange={(e) => update("dept", e.target.value)} className={box}>
           <option value="">All departments</option>
           {ix.departments.map((d) => <option key={d}>{d}</option>)}
+          <optgroup label="More specialities">{Object.keys(MORE_DEPTS).map((d) => <option key={d}>{d}</option>)}</optgroup>
         </select>
         <select aria-label="State" value={f.state} onChange={(e) => update("state", e.target.value)} className={box}>
           <option value="">Choose a state</option>

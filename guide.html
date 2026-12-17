@@ -51,6 +51,7 @@ button.go:disabled{opacity:.5}
 <header><a id="back" href="/india?view=india">← BharatMed</a>
 <select id="lang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="ru">Русский</option><option value="uz">O‘zbekcha</option></select></header>
 <main>
+<div id="inapp" hidden style="background:#fef3c7;border:1px solid #f59e0b;border-radius:12px;padding:12px;margin-bottom:16px;font-size:15px"><b>Camera, files or mic may not work here.</b> You have opened this inside another app. Open it in Chrome.<br>कैमरा, फ़ाइल या माइक यहाँ शायद न चलें। इसे Chrome में खोलें।<a class="act" id="inappGo" style="background:#9a3412;color:#fff;text-align:center">Open in Chrome / Chrome में खोलें</a><button type="button" class="act" id="inappCopy" style="width:100%;border:1px solid #9a3412;background:#fff;font:inherit;font-weight:600">Copy link / लिंक कॉपी करें</button><span class="hint" id="inappMsg" role="status"></span></div>
 <h1 data-t="h1"></h1>
 <p class="lead" data-t="lead"></p>
 <p class="msg" id="off" hidden data-t="off"></p>
@@ -61,6 +62,7 @@ button.go:disabled{opacity:.5}
   <div class="two"><label class="pick"><span aria-hidden="true">📷</span><span data-t="cam"></span><input type="file" id="cam" accept="image/*" capture="environment"></label>
   <label class="pick"><span aria-hidden="true">📎</span><span data-t="pick"></span><input type="file" id="file" accept="image/*,application/pdf"></label></div>
   <p class="got" id="got" role="status"></p>
+  <label><span>Answer in / उत्तर की भाषा</span><select id="ans"><option value="">—</option><option value="te">Telugu</option><option value="mr">Marathi</option><option value="ta">Tamil</option><option value="ur">Urdu</option><option value="gu">Gujarati</option><option value="kn">Kannada</option><option value="or">Odia</option><option value="ml">Malayalam</option><option value="pa">Punjabi</option><option value="as">Assamese</option><option value="ne">Nepali</option><option value="fr">French</option><option value="sw">Swahili</option><option value="so">Somali</option><option value="am">Amharic</option><option value="ha">Hausa</option><option value="yo">Yoruba</option><option value="tr">Turkish</option><option value="fa">Persian</option><option value="ps">Pashto</option><option value="kk">Kazakh</option><option value="ky">Kyrgyz</option><option value="tg">Tajik</option><option value="tk">Turkmen</option><option value="si">Sinhala</option><option value="dv">Dhivehi</option><option value="my">Burmese</option><option value="id">Indonesian</option><option value="ms">Malay</option><option value="th">Thai</option><option value="vi">Vietnamese</option><option value="zh-CN">Chinese</option><option value="es">Spanish</option><option value="pt">Portuguese</option><option value="de">German</option></select></label>
   <label id="countryBox" hidden><span data-t="country"></span><select id="country"></select></label>
   <label><span data-t="city"></span><input type="text" id="city" maxlength="60"></label>
   <label class="ok"><input type="checkbox" id="consent"><span data-t="consent"></span></label>
@@ -81,6 +83,8 @@ uz:{h1:"Qayerga murojaat qilay?",lead:"Muammoingizni yozing yoki tahlil yoxud re
 const MIC={"en": {"mic": "Press and speak", "micOn": "Listening… press to stop", "micNote": "Your phone or browser (Google or Apple) turns your voice into text. Check it above, then press Show me.", "micErr": "We could not hear you. Allow the microphone, or write instead."}, "hi": {"mic": "दबाएँ और बोलें", "micOn": "सुन रहे हैं… रोकने के लिए दबाएँ", "micNote": "आपका फ़ोन या ब्राउज़र (Google या Apple) आवाज़ को लिखावट में बदलता है। ऊपर देख लें, फिर बताइए दबाएँ।", "micErr": "आवाज़ नहीं आई। माइक की इजाज़त दें, या लिख दें।"}, "ar": {"mic": "اضغط وتكلم", "micOn": "نستمع… اضغط للإيقاف", "micNote": "هاتفك أو متصفحك (Google أو Apple) يحوّل صوتك إلى نص. راجعه في الأعلى ثم اضغط أرشدني.", "micErr": "لم نسمعك. اسمح باستخدام الميكروفون أو اكتب بدلاً من ذلك."}, "bn": {"mic": "চাপুন আর বলুন", "micOn": "শুনছি… থামাতে চাপুন", "micNote": "আপনার ফোন বা ব্রাউজার (Google বা Apple) আপনার কথা লেখায় বদলে দেয়। উপরে দেখে নিন, তারপর দেখান চাপুন।", "micErr": "শোনা যায়নি। মাইক্রোফোনের অনুমতি দিন, বা লিখে দিন।"}, "ru": {"mic": "Нажмите и говорите", "micOn": "Слушаем… нажмите, чтобы остановить", "micNote": "Телефон или браузер (Google или Apple) превращает голос в текст. Проверьте текст выше и нажмите «Показать».", "micErr": "Мы вас не услышали. Разрешите микрофон или напишите текстом."}, "uz": {"mic": "Bosing va gapiring", "micOn": "Tinglayapmiz… to‘xtatish uchun bosing", "micNote": "Telefon yoki brauzer (Google yoki Apple) ovozingizni matnga aylantiradi. Yuqorida tekshiring, keyin Ko‘rsating tugmasini bosing.", "micErr": "Ovoz eshitilmadi. Mikrofonga ruxsat bering yoki yozib yuboring."}};
 for(const k in MIC)Object.assign(S[k],MIC[k]);
 const MORE={"en": {"cam": "Take a photo", "pick": "Choose photo or PDF", "got": "Attached", "micBlocked": "The microphone is blocked. Allow it for this site in your browser settings, then press again.", "micNo": "This browser cannot listen. Open the site in Chrome, or press the 🎤 on your phone’s keyboard."}, "hi": {"cam": "फ़ोटो खींचें", "pick": "फ़ोटो या PDF चुनें", "got": "लग गई", "micBlocked": "माइक बंद है। ब्राउज़र की सेटिंग में इस साइट को माइक की इजाज़त दें, फिर दबाएँ।", "micNo": "इस ब्राउज़र में सुनना नहीं चलता। साइट Chrome में खोलें, या फ़ोन के कीबोर्ड पर 🎤 दबाएँ।"}, "ar": {"cam": "التقط صورة", "pick": "اختر صورة أو PDF", "got": "تم الإرفاق", "micBlocked": "الميكروفون محظور. اسمح به لهذا الموقع من إعدادات المتصفح ثم اضغط مجدداً.", "micNo": "هذا المتصفح لا يستطيع الاستماع. افتح الموقع في Chrome أو اضغط 🎤 في لوحة مفاتيح هاتفك."}, "bn": {"cam": "ছবি তুলুন", "pick": "ছবি বা PDF বেছে নিন", "got": "যুক্ত হয়েছে", "micBlocked": "মাইক্রোফোন বন্ধ আছে। ব্রাউজার সেটিংসে এই সাইটকে অনুমতি দিন, তারপর আবার চাপুন।", "micNo": "এই ব্রাউজারে শোনা যায় না। সাইটটি Chrome-এ খুলুন, বা ফোনের কিবোর্ডের 🎤 চাপুন।"}, "ru": {"cam": "Сделать фото", "pick": "Выбрать фото или PDF", "got": "Прикреплено", "micBlocked": "Микрофон заблокирован. Разрешите его для этого сайта в настройках браузера и нажмите снова.", "micNo": "Этот браузер не умеет слушать. Откройте сайт в Chrome или нажмите 🎤 на клавиатуре телефона."}, "uz": {"cam": "Suratga oling", "pick": "Rasm yoki PDF tanlang", "got": "Biriktirildi", "micBlocked": "Mikrofon bloklangan. Brauzer sozlamalarida bu saytga ruxsat bering va qayta bosing.", "micNo": "Bu brauzer eshita olmaydi. Saytni Chrome’da oching yoki telefon klaviaturasidagi 🎤 ni bosing."}};
+const STUCK={en:"Your phone did not send any words. Tap in the box above and press the 🎤 on your keyboard. That works on almost every phone.",hi:"आपके फ़ोन से आवाज़ नहीं आई। ऊपर बॉक्स में दबाएँ और कीबोर्ड पर बना 🎤 दबाकर बोलें। यह लगभग हर फ़ोन में चलता है।",ar:"لم يصل أي كلام من هاتفك. اضغط في المربع أعلاه ثم اضغط 🎤 في لوحة المفاتيح.",bn:"আপনার ফোন থেকে কোনো কথা আসেনি। উপরের বাক্সে চাপুন, তারপর কিবোর্ডের 🎤 চাপুন।",ru:"Телефон не передал ни слова. Нажмите на поле выше, затем 🎤 на клавиатуре.",uz:"Telefoningizdan ovoz kelmadi. Yuqoridagi maydonni bosing, so‘ng klaviaturadagi 🎤 ni bosing."};
+for(const k in STUCK)S[k].micStuck=STUCK[k];
 for(const k in MORE)Object.assign(S[k],MORE[k]);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -90,6 +94,14 @@ let L=new URLSearchParams(location.search).get('lang')||get(world?'lang':'guide-
 if(!S[L])L='en';
 function paint(){const t=S[L];document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';document.title=t.h1+' — BharatMed';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);$('lang').value=L}
 paint();
+const android=/Android/i.test(navigator.userAgent);
+$('inappGo').href=android?'intent://'+location.host+location.pathname+location.search+'#Intent;scheme=https;package=com.android.chrome;end':location.href;
+$('inappGo').hidden=!android;
+$('inappCopy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('inappMsg').textContent='✓ Copied. Open Chrome and paste it. / कॉपी हो गया। Chrome खोलकर पेस्ट करें।'}catch(x){$('inappMsg').textContent=location.href}};
+function showInapp(scroll){$('inapp').hidden=false;if(scroll)$('inapp').scrollIntoView({behavior:'smooth'})}
+if(/; wv\)|WhatsApp|Instagram|FBAN|FBAV|Line\/|GSA\//.test(navigator.userAgent))showInapp();
+let pickDog;
+for(const id of ['cam','file'])$(id).addEventListener('click',()=>{clearTimeout(pickDog);const had=chosen;pickDog=setTimeout(()=>{if(chosen===had&&document.visibilityState=='visible')showInapp(true)},7000)});
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const VOICE={en:'en-IN',hi:'hi-IN',ar:'ar-SA',bn:'bn-BD',ru:'ru-RU',uz:'uz-UZ'};
 let rec=null;
@@ -100,12 +112,13 @@ try{const q=sessionStorage.getItem('guide-text');if(q){$('text').value=q.slice(0
   const p=JSON.parse(sessionStorage.getItem('place')||'null');if(!world&&p&&(p.district||p.state))$('city').value=p.district||p.state}catch(e){}
 if(SR){$('micBox').hidden=false;micPaint();
   $('mic').onclick=()=>{
-    if(rec){rec.stop();return}
+    if(rec){const old=rec;rec=null;micPaint();try{old.abort()}catch(x){}$('micHint').textContent=$('text').value.trim()?S[L].micNote:S[L].micStuck;return}
     const r=new SR(),before=$('text').value.trim();let heard='';
     r.lang=VOICE[L];r.continuous=!/Android/i.test(navigator.userAgent);r.interimResults=true;
-    r.onresult=e=>{if(rec!==r)return;heard=Array.from(e.results).map(x=>x[0].transcript.trim()).join(' ');$('text').value=[before,heard].filter(Boolean).join(' ').slice(0,2000)};
-    r.onerror=e=>{if(e.error=='aborted')return;const k=e.error=='not-allowed'?'micBlocked':['service-not-allowed','network','language-not-supported'].includes(e.error)?'micNo':'micErr';$('micHint').textContent=S[L][k]};
-    r.onend=()=>{if(rec===r){rec=null;micPaint();if(heard)$('micHint').textContent=S[L].micNote}};
+    let dog=setTimeout(()=>{if(rec!==r)return;rec=null;micPaint();try{r.abort()}catch(x){}$('micHint').textContent=S[L].micStuck},9000);
+    r.onresult=e=>{if(rec!==r)return;clearTimeout(dog);heard=Array.from(e.results).map(x=>x[0].transcript.trim()).join(' ');$('text').value=[before,heard].filter(Boolean).join(' ').slice(0,2000)};
+    r.onerror=e=>{clearTimeout(dog);if(e.error=='aborted')return;if(rec===r){rec=null;micPaint()}if(['not-allowed','service-not-allowed'].includes(e.error))showInapp(true);const k=e.error=='not-allowed'?'micBlocked':['service-not-allowed','network','language-not-supported'].includes(e.error)?'micNo':'micErr';$('micHint').textContent=S[L][k]};
+    r.onend=()=>{clearTimeout(dog);if(rec===r){rec=null;micPaint();if(heard)$('micHint').textContent=S[L].micNote}};
     $('micHint').textContent='';rec=r;micPaint();
     try{r.start()}catch(x){rec=null;micPaint();$('micHint').textContent=S[L].micErr}
   };
@@ -173,7 +186,7 @@ $('f').onsubmit=async e=>{
   if(!$('consent').checked){m.textContent=t.agree;return}
   btn.disabled=true;m.textContent=t.wait;
   try{
-    const body={text,lang:L,consent:true};
+    const body={text,lang:$('ans').value||L,consent:true};
     if(file)body.file=await prep(file);
     const r=await fetch('/api/guide',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
     if(!r.ok)throw'err';

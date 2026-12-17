@@ -1,6 +1,26 @@
 // IVF and IUI prices as published by each centre, checked by hand. Add a centre only with a source link for its price.
 import { useState } from "react";
 import { ExternalLink } from "lucide-react";
+import { Link } from "react-router-dom";
+import { useQuery } from "@tanstack/react-query";
+import { loadIndex, matchesMore } from "../lib/realData";
+import { CityBox, LocateButton } from "../components/Place";
+
+function FertilityNearYou() {
+  const { data: ix } = useQuery({ queryKey: ["hospital-index"], queryFn: loadIndex, staleTime: Infinity });
+  const [place, setPlace] = useState<{ state: string; district: string } | null>(() => { try { const p = JSON.parse(sessionStorage.getItem("place") || "null"); return p?.district ? p : null; } catch { return null; } });
+  if (!ix) return null;
+  const all = ix.rows.filter((r) => matchesMore(r, "IVF & Fertility"));
+  const rows = place ? all.filter((r) => r.state === place.state && r.district === place.district) : [];
+  return (
+    <section data-testid="fertility-near" className="space-y-4 bg-teal-50 border border-teal-200 rounded-2xl p-5">
+      <h2 className="text-2xl font-bold">IVF and fertility centres in {place ? place.district : "your city"}</h2>
+      <p className="text-sm">We know of {all.length} across India. Choose your city to see the ones there.</p>
+      <div className="grid sm:grid-cols-2 gap-3 items-end"><CityBox ix={ix} onPick={setPlace} /><LocateButton ix={ix} onPick={setPlace} /></div>
+      {place && (rows.length ? <ul className="grid sm:grid-cols-2 gap-2">{rows.map((r) => <li key={r.id}><Link className="block bg-white border border-slate-200 rounded-xl p-3 text-sm hover:border-teal-500" to={`/hospitals/${r.id}`}>{r.name}</Link></li>)}</ul> : <p className="text-sm">None with IVF or fertility in the name is in our list for {place.district}. Try the nearest big city.</p>)}
+    </section>
+  );
+}
 
 type Centre = { city: "Jabalpur" | "Pune" | "Gujarat"; name: string; place: string; phone: string; iui: string; ivf: string; icsi: string; notIncluded: string; note?: string; source: string; sourceName: string; low: number };
 const NS = "Not published";
@@ -50,6 +70,7 @@ export default function IvfPage() {
           </article>
         ))}
       </div>
+      <FertilityNearYou />
       <section className="bg-white border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h2 className="font-bold">Before you pay</h2>
         <ul className="list-disc pl-5 space-y-1">
