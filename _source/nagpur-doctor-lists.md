@@ -14,10 +14,12 @@ Doctor names come only from each hospital's own website: every department team p
 | s5961 | Max Super Speciality Hospital, Nagpur (earlier Alexis) | 93 | 2026-12-17 |
 | aHOSP27G16710 / aHOSP27G16712 / ow958733124 | Government Medical College & Hospital (GMC), Nagpur | 133 | 2026-12-17 |
 | h17940 | NKP Salve Institute & Lata Mangeshkar Hospital, Digdoh Hills | 151 | 2026-12-17 |
+| h17848 / ow758158865 | Central India Institute of Medical Sciences (CIIMS), Bajaj Nagar | 33 | 2026-12-17 |
 
 Notes: AIIMS lists faculty only (no residents). Max says 200+ doctors; its own page lists 93.
 GMC: teaching faculty from gmcnagpur.org department faculty pages. Not yet published on the site ("Content coming soon"): Cardiology, CVTS, Gastroenterology, Neurology, Urology, Rheumatology, Emergency Medicine, Dermatology, Anaesthesiology. Other super-speciality pages not yet checked: Nephrology, Neurosurgery, Medical Oncology, Endocrinology, Clinical Haematology, Paediatric Surgery, Plastic Surgery.
 NKP SIMS: clinical teaching faculty from the college's NMC faculty list (Feb 2026 PDF on nkpsims.edu.in). The city branch h17936 (Sitabuldi) and the Katol branch aHOSP27P26165316 are separate places and are not given this list.
+CIIMS: faculty-members page and doctor profiles on ciimsnagpur.com. Social service and PR staff left out. Swati Bawane and Swati Chavan are the same person on the site. "Dr. Ashish Sharma" (named in a Google summary) is not on the CIIMS site; the cardiology page names no doctors.
 
 ## Next: main hospitals still to do (in this order)
 
@@ -130,7 +132,6 @@ NKP SIMS: clinical teaching faculty from the college's NMC faculty list (Feb 202
 | h17847 | Central India Cancer Research Institute |  |
 | n20 | Central India Institute of Hematology and Oncology (CIIHO) |  |
 | j3683 | Central India Institute Of Hemotology & Oncology |  |
-| h17848 | Central India Institute Of Medical Sciences |  |
 | h17912 | Central India's Child Hospital and Research Institute |  |
 | h17849 | Central Neurological Institute |  |
 | h18046 | CGHS Dispensary No. 2A | Government |
@@ -159,7 +160,6 @@ NKP SIMS: clinical teaching faculty from the college's NMC faculty list (Feb 202
 | h18035 | Choudhary Hospital | Private |
 | s5712 | Choudhury multispeculialty hospital |  |
 | on5042266734 | CIIHO Blood & Cancer Hospital |  |
-| ow758158865 | CIIMS Hospital |  |
 | aHOSP27P210453 | CITY HOSPITAL | Private |
 | on7631501027 | City Line Multispeciality Hospital |  |
 | h17914 | Colours Children Hospital |  |
