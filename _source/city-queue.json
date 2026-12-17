@@ -48,6 +48,7 @@
   "Jabalpur: NSCB departments from a non-official college page; Metro Hospital numbers conflict between listings; Marble City listings show different phones.",
   "Bhopal: AIIMS Bhopal and Hamidia phones left empty (only third-party, conflicting numbers); their facility lists come from third-party pages.",
   "Indore: MY phone is the MGM Medical College number; Bombay Hospital source page may not be the official site; CHL and Medanta facility lists are partial; Choithram departments partly from a listing site.",
-  "Nagpur, 17 Dec: KIMS-Kingsway and Wockhardt first had only home-page highlights (13 and 12); now 80 from KIMS department team pages and 37 from all Wockhardt pages. Indore CARE CHL, Bombay Hospital and Medanta lists still cover only a few departments."
+  "Nagpur, 17 Dec: KIMS-Kingsway and Wockhardt first had only home-page highlights (13 and 12); now 80 from KIMS department team pages and 37 from all Wockhardt pages. Indore CARE CHL, Bombay Hospital and Medanta lists still cover only a few departments.",
+  "Nagpur, 17 Dec (part 1): AIIMS Nagpur (163 faculty) and Max Nagpur (93) added. Done and left list, with the next main hospitals in order, is in _source/nagpur-doctor-lists.md."
  ]
 }
