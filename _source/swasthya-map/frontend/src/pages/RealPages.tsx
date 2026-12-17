@@ -44,7 +44,7 @@ function DeptDoctors({ id }: { id: string }) {
   const [sp] = useSearchParams();
   const { data } = useQuery({ queryKey: ["named-doctors"], queryFn: loadDoctors, staleTime: Infinity });
   const dept = sp.get("dept") || PROBLEMS.find((p) => p.id === sp.get("problem"))?.dept || "";
-  const re = DEPT_WORDS[dept];
+  const re = DEPT_WORDS[dept] ?? (MORE_DEPTS[dept] && new RegExp(MORE_DEPTS[dept].join("|"), "i"));
   if (!re || !data) return null;
   const docs = data.hospitals.filter((h) => h.ids.includes(id)).flatMap((h) => h.doctors).filter((d) => re.test(d.dept));
   if (!docs.length) return <p className="text-xs text-slate-500">{dept}: doctor's name not added yet. Call the hospital to confirm.</p>;
@@ -306,18 +306,58 @@ function matchDoctors<T extends Doctor & { hospital?: string }>(list: T[], q: st
   });
 }
 
+// Broad specialties for browsing a hospital's doctors. A doctor shows under every specialty their department names.
+const SPECIALTIES: [string, RegExp][] = [
+  ["Heart (Cardiology)", /cardi|heart/i], ["Kidney (Nephrology)", /nephro|kidney|dialysis/i], ["Urology", /\burolog|\buro\b|\buro-|androlog/i],
+  ["Cancer (Oncology)", /onco|cancer|tumou?r/i], ["Brain, Nerves & Spine (Neurology)", /neuro|brain|spine|stroke/i],
+  ["Bones & Joints (Orthopaedics)", /ortho(?!dont)|joint|\bbones?\b(?! marrow)|arthroplast|arthroscop|sports|knee|\bhip\b/i],
+  ["Children (Paediatrics)", /pa?ediatric|child|neonat|newborn/i], ["Women (Gynaecology & Pregnancy)", /obstet|gyn|pregnan|infertil|\bivf\b|reproduct|fetal/i],
+  ["Stomach & Liver (Gastro)", /gastro|hepat|liver|endoscop|digest|\bhpb\b|colorect|proctol/i], ["Chest & Lungs (Pulmonology)", /pulmo|chest|lung|respirat|\btb\b|tubercul/i],
+  ["Diabetes & Hormones (Endocrinology)", /endocrin|diabet|thyroid/i], ["Skin (Dermatology)", /dermat|skin|cosmetol|venereol/i], ["Eye (Ophthalmology)", /ophthal|\beye/i],
+  ["Ear, Nose & Throat (ENT)", /\bent\b|otolaryng|otorhino|\bear\b|throat|head (and|&) neck|audiolog/i],
+  ["Teeth (Dental)", /dental|dentist|\boral|maxillofac|orthodont|endodont|periodont|prosthodont/i], ["Mind (Psychiatry)", /psych|mental/i],
+  ["Blood (Haematology)", /haemat|hemat|blood/i], ["Joints & Arthritis (Rheumatology)", /rheumat/i], ["Plastic surgery & Burns", /plastic|burn|reconstruct/i],
+  ["Blood vessels (Vascular)", /\bvascular|endovascular/i], ["General & Laparoscopic Surgery", /general surg|general,? lap|laparoscop|bariatric|minimal access|^surgery|general and lap/i],
+  ["General Medicine", /internal med|general med|physician|^medicine/i], ["Infections (Infectious Diseases)", /infect/i],
+  ["ICU & Emergency", /critical|intensiv|\bicu\b|emergenc|casualty/i], ["Anaesthesia", /an(a)?esth/i], ["Scans (Radiology)", /radiol|imaging|sonolog|nuclear/i],
+  ["Lab (Pathology)", /patholog|microbio|biochem|\blab/i], ["Physiotherapy & Rehab", /physio|rehab|physical med/i], ["Pain & Palliative care", /\bpain|palliat/i],
+  ["Diet & Nutrition", /nutri|diet/i], ["Transplant", /transplant/i], ["Foot care", /podiat|foot/i],
+];
+const NOT_GIVEN = "Department not given";
+function specialtiesOf(dept: string): string[] {
+  const s = SPECIALTIES.filter(([, re]) => re.test(dept)).map(([n]) => n);
+  if (s.length) return s;
+  return [!dept.trim() || /consultant|not stated|not given/i.test(dept) ? NOT_GIVEN : dept.split(/[(,;]/)[0].trim()];
+}
+
 function HospitalDoctors({ id }: { id: string }) {
   const [q, setQ] = useState("");
+  const [spec, setSpec] = useState("");
   const found = useFound(id);
   const { data } = useQuery({ queryKey: ["doctors"], queryFn: loadDoctors, staleTime: Infinity });
   const g = data?.hospitals.find((x) => x.ids.includes(id));
-  const rows = g ? matchDoctors(g.doctors, q) : [];
+  const groups = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const d of g?.doctors ?? []) for (const s of specialtiesOf(d.dept)) m.set(s, (m.get(s) ?? 0) + 1);
+    return [...m].sort((a, b) => (a[0] === NOT_GIVEN ? 1 : b[0] === NOT_GIVEN ? -1 : a[0].localeCompare(b[0])));
+  }, [g]);
+  const rows = g ? matchDoctors(spec ? g.doctors.filter((d) => specialtiesOf(d.dept).includes(spec)) : g.doctors, q) : [];
+  const chip = (on: boolean) => `text-xs font-semibold px-2.5 py-1 rounded-full border ${on ? "bg-teal-700 text-white border-teal-700" : "bg-white text-teal-900 border-teal-200"}`;
   return (
     <section data-testid="hospital-doctors" className="space-y-3">
       <h2 className="font-bold">Doctors{g && ` (${g.doctors.length})`}</h2>
       {g ? (
         <>
           <p className="text-sm text-slate-600">From the hospital's own website, checked on {data!.checked}. {g.note} Call <a className="text-teal-700 underline font-semibold" href={`tel:${g.phone.replace(/[^\d+]/g, "")}`}>{g.phone}</a> to confirm the doctor's day and time before you go.</p>
+          {groups.length > 1 && (
+            <div className="space-y-1.5">
+              <p className="text-sm font-semibold">Browse by specialty</p>
+              <div data-testid="specialty-chips" role="group" aria-label="Browse doctors by specialty" className="flex flex-wrap gap-2">
+                <button type="button" aria-pressed={!spec} onClick={() => setSpec("")} className={chip(!spec)}>All ({g.doctors.length})</button>
+                {groups.map(([s, n]) => <button type="button" key={s} aria-pressed={spec === s} onClick={() => setSpec(spec === s ? "" : s)} className={chip(spec === s)}>{s} ({n})</button>)}
+              </div>
+            </div>
+          )}
           {g.doctors.length > 6 && <input aria-label="Search this hospital's doctors" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search doctor or department, e.g. heart" className={`${box} w-full`} />}
           {rows.length ? <DoctorRows list={rows} book={g.book} /> : <p className="text-sm text-slate-500">No doctor here matches that.</p>}
           <p className="text-xs text-slate-500"><a href={g.source} target="_blank" rel="noreferrer" className="underline">Source: the hospital's doctor page</a> · <a href="https://www.nmc.org.in/information-desk/indian-medical-register/" target="_blank" rel="noreferrer" className="underline">Check a doctor's registration (NMC)</a></p>
@@ -354,6 +394,8 @@ function NamedDoctors({ state, district }: { state: string; district: string }) 
 
 function RealDetail({ id }: { id: string }) {
   const { data: h, isError, isPending } = useQuery({ queryKey: ["real-hospital", id], queryFn: () => loadHospital(id), staleTime: Infinity });
+  const { data: named } = useQuery({ queryKey: ["doctors"], queryFn: loadDoctors, staleTime: Infinity });
+  const hasDoctors = !!named?.hospitals.some((x) => x.ids.includes(id));
   if (isError || isPending) return <Loading error={isError} />;
   if (!h) return <p className="max-w-5xl mx-auto p-8 text-slate-500">Hospital not found. <Link to="/hospitals" className="text-teal-700 underline">Back to the directory</Link></p>;
   const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([h.name, h.address, h.district, h.state, h.pin].filter(Boolean).join(", "))}`;
@@ -388,6 +430,7 @@ function RealDetail({ id }: { id: string }) {
               <p className="text-xs text-slate-500">Worked out from the hospital's Ayushman registration and its name. It may be incomplete or include services that are not available every day. Call to confirm.</p>
             </>
           ) : <p className="text-sm text-slate-500">The official lists do not give the departments of this hospital.</p>}
+          {hasDoctors && <p data-testid="see-specialties" className="text-sm text-teal-800 font-semibold">To find a doctor, browse the doctors by specialty below.</p>}
         </section>
         <HospitalDoctors id={h.id} />
         <dl className="divide-y text-sm">
