@@ -70,6 +70,7 @@ button.go:disabled{opacity:.5}
   <button class="go" data-t="go"></button>
   <p class="msg" id="msg" role="status"></p>
 </form>
+<section class="box" id="talk" hidden aria-live="polite"><div id="tlog"></div><div id="topts" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"></div><div id="tin" style="display:flex;gap:8px;margin-top:8px" hidden><input id="tans" type="text" maxlength="200" style="margin:0"><button type="button" class="act" id="tsend" style="margin:0;border:0;font:inherit;font-weight:600"></button></div><p style="margin-top:12px"><button type="button" class="act" id="tskip" style="border:0;font:inherit"></button> <label style="font-size:14px;white-space:nowrap"><input type="checkbox" id="tspeak"> 🔊</label></p></section>
 <div id="out" class="notranslate" aria-live="polite"></div>
 <p class="note" data-t="disc"></p>
 <p class="note"><a href="/devices">Home health kit, stents, pacemakers and other implants: what to ask and what the rules say →</a></p>
@@ -255,10 +256,11 @@ function needsOf(a){
   for(const [f,v] of Object.entries(FAC))if(!AUTO_OFF.has(f)&&(a.match||[]).some(m=>String(m).length>3&&(v[0].startsWith(String(m).toLowerCase())||String(m).toLowerCase().startsWith(v[0]))))n.add(f);
   return n;
 }
+const SLT={en:['Choose your state','Choose your city or district'],hi:['अपना राज्य चुनें','अपना शहर या ज़िला चुनें']};
 async function cityPicker(a){
-  const u=PICKT[L]||PICKT.en,t=CT[L]||CT.en,lab=f=>FAC[f][1][L]||FAC[f][1].en,d=await json('/india/doctors.json'),need=needsOf(a),FD=((await json('/india/hospital-facilities.json'))||{}).hospitals||{};
+  const sl=SLT[L]||SLT.en,u=PICKT[L]||PICKT.en,t=CT[L]||CT.en,lab=f=>FAC[f][1][L]||FAC[f][1].en,d=await json('/india/doctors.json'),need=needsOf(a),FD=((await json('/india/hospital-facilities.json'))||{}).hospitals||{};
   const sec=document.createElement('section');sec.id='cityPick';
-  sec.innerHTML=`<h2>${esc(u[0])}</h2><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px" id="chips"></div><div style="display:flex;gap:8px;margin-top:10px"><input type="text" id="city2" maxlength="60" style="margin:0" placeholder="${esc(u[1])}"><button type="button" class="act" id="cityGo" style="margin:0;border:0;font:inherit;font-weight:600">${esc(u[2])}</button></div><div id="cityOut"></div>`;
+  sec.innerHTML=`<h2>${esc(u[0])}</h2><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px" id="chips"></div><div style="display:flex;flex-direction:column;gap:8px;margin-top:10px"><select id="stSel" aria-label="${esc(sl[0])}" style="margin:0;width:100%"><option value="">${esc(sl[0])}</option></select><select id="dsSel" aria-label="${esc(sl[1])}" style="margin:0;width:100%" disabled><option value="">${esc(sl[1])}</option></select></div><div id="cityOut"></div>`;
   const moreSel=()=>{const rest=Object.keys(FAC).filter(f=>!CORE.has(f)&&!need.has(f));return rest.length?`<select id="moreSp" aria-label="${esc(L=='hi'?'और डॉक्टर चुनें':'More doctor types')}" style="margin-top:8px"><option value="">${esc(L=='hi'?'➕ और डॉक्टर चुनें':'➕ More doctor types')}</option>${rest.map(f=>`<option value="${f}">${esc(lab(f))}</option>`).join('')}</select>`:''};
   const pick=new Set(),cm=CM[L]||CM.en;
   const cmpHtml=list=>{const r=cm.rows,row=(k,fn)=>`<tr><th style="text-align:start;vertical-align:top;padding:8px;min-width:96px;font-size:13px">${esc(r[k])}</th>${list.map(x=>`<td style="vertical-align:top;padding:8px;font-size:13px;min-width:150px;border-inline-start:1px solid var(--line)">${fn(x)}</td>`).join('')}</tr>`;
@@ -296,18 +298,22 @@ async function cityPicker(a){
     }
     if(!show.length)h+=`<p>${esc(u[3])}</p>`;
     o.innerHTML=h+link(map(a.doctor_en+' hospital in '+c),S[L].map+': '+raw);
+    if(cur.st){const tk=cur.tk=Math.random();callList(a,{names:[cur.raw],state:cur.st}).then(x=>{if(x&&cur.tk==tk&&o.isConnected)o.insertAdjacentHTML('beforeend',x)})}
     o.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{const f=b.dataset.f;need.has(f)?need.delete(f):need.add(f);paint()});
     const draw=()=>{const c=o.querySelector('#cmp');if(c)c.innerHTML=pick.size>=2?cmpHtml(show.filter(x=>pick.has(x.name))):''};
     if(show.length>1){try{if(!sessionStorage.getItem('bm-cmp')){sessionStorage.setItem('bm-cmp','1');popup()}}catch(e){}}
     o.querySelectorAll('[data-cmp]').forEach(c=>c.onchange=()=>{if(c.checked){if(pick.size>=4){c.checked=false;return}pick.add(c.dataset.cmp)}else pick.delete(c.dataset.cmp);draw()});draw();
     o.querySelector('#moreSp')?.addEventListener('change',e=>{if(e.target.value){need.add(e.target.value);paint()}});
     $('acts')?.remove();actions()};
-  const go=name=>{const raw=String(name).trim();if(!raw)return;cur={raw,c:CITY_HI[raw]||raw};paint()};
+  const go=(name,st)=>{const raw=String(name).trim();if(!raw)return;cur={raw,c:CITY_HI[raw]||raw,st:st||''};paint()};
   const cd=await json('/india/city-hospitals.json');
   const cities=[...new Set([...(d?d.hospitals:[]).map(h=>h.city),...Object.keys(cd?cd.cities:{})])].sort((x,y)=>(y=='Jabalpur')-(x=='Jabalpur')||x.localeCompare(y));
   if(a.bigger_city&&!cities.includes(a.bigger_city))cities.unshift(a.bigger_city);
   for(const c of cities){const b=document.createElement('button');b.type='button';b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600';b.textContent=c;b.onclick=()=>go(c);sec.querySelector('#chips').appendChild(b)}
-  sec.querySelector('#cityGo').onclick=()=>go(sec.querySelector('#city2').value);
+  const stSel=sec.querySelector('#stSel'),dsSel=sec.querySelector('#dsSel'),DD=await json('/india/districts.json')||{};
+  Object.entries(DD).sort((x,y)=>x[1].n.localeCompare(y[1].n)).forEach(([k,v])=>stSel.add(new Option(v.n,k)));
+  stSel.onchange=()=>{dsSel.length=1;const v=DD[stSel.value];dsSel.disabled=!v;if(v)Object.entries(v.d).forEach(([k,n])=>dsSel.add(new Option(n,n)))};
+  dsSel.onchange=()=>{if(dsSel.value&&DD[stSel.value])go(dsSel.value,DD[stSel.value].n)};
   const after=$('opinion')||$('out').children[1];after?after.after(sec):$('out').appendChild(sec);
 }
 // ---- Find the best place for this patient: a few questions, then doctors by distance
@@ -447,7 +453,7 @@ async function show(a,city,country){
 $('f').onsubmit=async e=>{
   e.preventDefault();if(rec)stopMic();const t=S[L],m=$('msg'),btn=e.target.querySelector('button.go');
   $('out').textContent='';
-  const file=chosen,text=$('text').value.trim();
+  const file=chosen,text=($('text').value.trim()+(iv.done?iv.note():'')).slice(0,2000);
   if(!file&&!text){m.textContent=t.need;return}
   if(!$('consent').checked){m.textContent=t.agree;return}
   btn.disabled=true;m.textContent=t.wait;
@@ -462,6 +468,31 @@ $('f').onsubmit=async e=>{
   }catch(x){m.textContent=x=='big'?t.big:t.err}
   btn.disabled=false;
 };
+// ---- Short interview before the full answer
+const TK={en:{send:"Send",skip:"Skip questions, show the result now",ph:"Type your answer",go:"See the right doctor and hospitals",you:"You",us:"BharatMed",emer:"Please act now: ",err:"We could not ask more questions. Showing the result."},
+hi:{send:"भेजें",skip:"सवाल छोड़ें, अभी नतीजा दिखाएँ",ph:"अपना जवाब लिखें",go:"सही डॉक्टर और अस्पताल देखें",you:"आप",us:"BharatMed",emer:"अभी क़दम उठाएँ: ",err:"और सवाल नहीं पूछ पाए। नतीजा दिखा रहे हैं।"}};
+const SPK={en:'en-IN',hi:'hi-IN',bn:'bn-IN',mr:'mr-IN',gu:'gu-IN',ta:'ta-IN',te:'te-IN',kn:'kn-IN',ml:'ml-IN',pa:'pa-IN',ur:'ur-IN'};
+let iv={hist:[],text:'',done:false,q:'',note(){return this.hist.length?'\n\nQuestions asked and the answers: '+this.hist.map(h=>h.q+' -> '+h.a).join(' | '):''}};
+function ivReset(){iv={hist:[],text:'',done:false,q:'',note:iv.note};$('talk').hidden=true;$('tlog').textContent='';$('topts').textContent=''}
+$('text').addEventListener('input',()=>{if(iv.hist.length||iv.done)ivReset()});
+function say(who,txt,bold){const d=document.createElement('p');d.style.cssText='margin-top:8px;'+(who?'':'background:#fff7ed;border-radius:12px;padding:10px');d.innerHTML=(who?'<small>'+esc(who)+'</small><br>':'')+(bold?'<b>':'')+esc(txt)+(bold?'</b>':'');$('tlog').appendChild(d);if($('tspeak').checked&&!who&&window.speechSynthesis){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=SPK[$('ans').value||L]||'en-IN';speechSynthesis.speak(u)}catch(x){}}}
+function tkT(){return TK[L]||TK.en}
+function paintTalk(){const k=tkT();$('tsend').textContent=k.send;$('tskip').textContent=k.skip;$('tans').placeholder=k.ph}
+async function talkStep(){
+  const k=tkT();$('topts').textContent='';$('tin').hidden=true;
+  let r;try{const x=await fetch('/api/talk',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:iv.text,lang:$('ans').value||L,history:iv.hist,consent:true})});if(!x.ok)throw 0;r=await x.json()}catch(e){$('msg').textContent=k.err;iv.done=true;$('talk').hidden=true;$('f').requestSubmit();return}
+  if(r.action=='ask'){iv.q=r.question;say('',r.question,true);const ans=a=>{if(!String(a).trim())return;say(k.you,a);iv.hist.push({q:iv.q,a:String(a).slice(0,300)});$('tans').value='';talkStep()};
+    (r.options||[]).forEach(o=>{const b=document.createElement('button');b.type='button';b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600';b.textContent=o;b.onclick=()=>ans(o);$('topts').appendChild(b)});
+    $('tin').hidden=false;$('tsend').onclick=()=>ans($('tans').value);$('tans').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();ans($('tans').value)}};$('tans').focus({preventScroll:true});return}
+  if(r.action=='emergency')say('',k.emer+r.message,true);else say('',r.message);
+  iv.done=true;const b=document.createElement('button');b.type='button';b.className='go';b.textContent=k.go;b.onclick=()=>$('f').requestSubmit();$('topts').appendChild(b);
+  if(r.action=='emergency'){const a=document.createElement('a');a.className='act';a.href='tel:108';a.textContent='📞 108';$('topts').prepend(a)}
+}
+function startTalk(text){ivReset();iv.text=text;$('talk').hidden=false;paintTalk();$('tskip').onclick=()=>{iv.done=true;$('f').requestSubmit()};$('talk').scrollIntoView({behavior:'smooth',block:'nearest'});talkStep()}
+const origSubmit=$('f').onsubmit;
+$('f').onsubmit=async e=>{e.preventDefault();const t=S[L],text=$('text').value.trim();
+  if(!chosen&&text&&!iv.done){if(!$('consent').checked){$('msg').textContent=t.agree;return}$('msg').textContent='';if(rec)stopMic();startTalk(text);return}
+  return origSubmit(e)};
 </script>
 </body>
 </html>
