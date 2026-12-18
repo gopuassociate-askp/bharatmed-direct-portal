@@ -1,0 +1,57 @@
+{
+ "note": "Every knowledge page, its sources and when it was last checked. Review each page at the interval. A doctor reviewer must be recorded before the page is promoted.",
+ "pages": {
+  "devices": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 90,
+   "doctorReview": "pending",
+   "translations": "pending until content is approved"
+  },
+  "transplants": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 90,
+   "doctorReview": "pending",
+   "translations": "pending until content is approved"
+  },
+  "implants": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 90,
+   "doctorReview": "pending",
+   "translations": "pending until content is approved"
+  },
+  "infections": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 90,
+   "doctorReview": "pending",
+   "translations": "pending until content is approved"
+  },
+  "obesity": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 90,
+   "doctorReview": "pending",
+   "translations": "pending until content is approved"
+  },
+  "hot": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 180,
+   "doctorReview": "pending",
+   "translations": "pending until content is approved"
+  },
+  "nutrition": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 180,
+   "doctorReview": "pending",
+   "translations": "pending until content is approved"
+  }
+ },
+ "watch": [
+  "CGHS rate list and orders",
+  "NPPA stent and knee implant ceilings (knee ceilings run to 15 Jan 2027)",
+  "NOTTO and THOTA rules",
+  "ADIP scheme",
+  "NVHCP and NACO programmes",
+  "National immunisation schedule",
+  "Artificial heart trials (BiVACOR, SynCardia)",
+  "Indian obesity guidelines and GLP-1 availability"
+ ]
+}
