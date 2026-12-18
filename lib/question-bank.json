@@ -1,6 +1,6 @@
 {
  "_note": "DRAFT question bank prepared by Claude for doctor review. Not medical advice. Each complaint: ordered questions and red flags. Doctors edit this file.",
- "version": 1,
+ "version": 2,
  "updated": "2026-12-18",
  "reviewed": false,
  "complaints": [
@@ -1443,6 +1443,1122 @@
     ],
     [
      "Is someone caring for them?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "cold-throat",
+   "title": "Cold, sore throat or blocked nose",
+   "keywords": "cold, zukam, sore throat, gala kharab, runny nose",
+   "area": "General medicine",
+   "red": "trouble breathing, cannot swallow, fever above 3 days",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there trouble swallowing or breathing?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it with ear pain or sinus pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Are you around someone with flu or TB?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "vomiting",
+   "title": "Vomiting or nausea",
+   "keywords": "vomiting, ulti, nausea, ji machlana",
+   "area": "Gastroenterology",
+   "red": "blood in vomit, cannot keep water down, no urine for 8 hours, severe headache",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How many times a day?",
+     [
+      "1 to 2",
+      "3 to 5",
+      "More than 5"
+     ]
+    ],
+    [
+     "Is there belly pain or loose motions?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Can you keep water down?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Passing urine as usual?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "acidity",
+   "title": "Acidity, burning or reflux",
+   "keywords": "acidity, gas, jalan, heartburn, indigestion",
+   "area": "Gastroenterology",
+   "red": "black stools, vomiting blood, chest pain with sweating",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it after meals or at night?",
+     [
+      "After meals",
+      "At night",
+      "Anytime"
+     ]
+    ],
+    [
+     "Any difficulty swallowing or weight loss?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any black stools or vomiting blood?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you take painkillers regularly?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "weight-loss",
+   "title": "Unexplained weight loss or fever for weeks",
+   "keywords": "weight loss, vajan kam, night sweats, loss of appetite",
+   "area": "General medicine",
+   "red": "coughing blood, severe weakness, persistent fever",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How much weight lost?",
+     [
+      "Under 3 kg",
+      "3 to 6 kg",
+      "More than 6 kg"
+     ]
+    ],
+    [
+     "Over how long?",
+     [
+      "Weeks",
+      "Months"
+     ]
+    ],
+    [
+     "Any cough, fever or night sweats?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any lump, bleeding or change in stools?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "swelling-legs",
+   "title": "Swelling of feet or face",
+   "keywords": "swelling, sujan, edema, feet swelling",
+   "area": "Nephrology",
+   "red": "one painful swollen leg, breathlessness, chest pain",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where is the swelling?",
+     [
+      "Both feet",
+      "One leg",
+      "Face",
+      "Whole body"
+     ]
+    ],
+    [
+     "Any breathlessness or reduced urine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Known heart, kidney or liver disease?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is one leg painful, red or warm?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "palpitations",
+   "title": "Palpitations or dizziness",
+   "keywords": "palpitation, dhadkan, dizziness, chakkar, fainting",
+   "area": "Cardiology",
+   "red": "fainting, chest pain, breathlessness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the heartbeat fast, irregular, or both?",
+     [
+      "Fast",
+      "Irregular",
+      "Both"
+     ]
+    ],
+    [
+     "Any fainting or chest pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you take tea, coffee, tobacco or alcohol heavily?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any known heart or thyroid problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "varicose-clots",
+   "title": "Leg pain, varicose veins or clots",
+   "keywords": "varicose, leg pain, naso ka phoolna, vein, clot",
+   "area": "Vascular surgery",
+   "red": "sudden swollen painful leg, chest pain, cold blue foot",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the leg swollen, red or warm?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is pain worse on walking and relieved by rest?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any ulcer or dark skin on the leg?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any long travel, surgery or bed rest recently?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "hernia",
+   "title": "Lump in groin or belly",
+   "keywords": "hernia, groin lump, gaanth pet, swelling in groin",
+   "area": "General surgery",
+   "red": "hard painful lump with vomiting",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Does the lump appear on coughing or standing?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it painful or hard?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any vomiting or no passing of stools?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Can it be pushed back?",
+     [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "gallstone",
+   "title": "Gallbladder or kidney stone pain",
+   "keywords": "gallstone, stone, pathri, colic, renal colic",
+   "area": "Gastroenterology",
+   "red": "severe pain with fever, yellow eyes, unable to pass urine",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where is the pain?",
+     [
+      "Right upper belly",
+      "Side or back",
+      "Lower belly or groin"
+     ]
+    ],
+    [
+     "Is there vomiting or fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any yellow eyes or dark urine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Was a stone seen on a scan?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "prostate",
+   "title": "Urine flow problem in men",
+   "keywords": "prostate, weak stream, urine rukna, frequent night urine",
+   "area": "Urology",
+   "red": "unable to pass urine, fever with chills",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the stream weak or interrupted?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you wake at night to pass urine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any blood in urine or burning?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any fever or pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "infertility",
+   "title": "Trying for a baby",
+   "keywords": "infertility, not conceiving, garbh nahi, ivf",
+   "area": "Obstetrics and Gynecology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How long trying?",
+     [
+      "Under 1 year",
+      "1 to 2 years",
+      "More than 2 years"
+     ]
+    ],
+    [
+     "Age of the woman?",
+     [
+      "Under 30",
+      "30 to 35",
+      "Over 35"
+     ]
+    ],
+    [
+     "Any test or treatment done?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any known thyroid, PCOS or sperm problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "breast",
+   "title": "Breast problem",
+   "keywords": "breast lump, breast pain, stan, nipple discharge",
+   "area": "Oncology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Lump",
+      "Pain",
+      "Discharge",
+      "Skin change"
+     ]
+    ],
+    [
+     "Is the lump growing or hard?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any family history of breast cancer?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the woman breastfeeding?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "child-growth",
+   "title": "Child growth, development or feeding",
+   "keywords": "child growth, development, not walking, not talking, underweight",
+   "area": "Pediatrics",
+   "red": "loss of skills, fits, not feeding",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age of the child?",
+     [
+      "Under 1 year",
+      "1 to 3 years",
+      "3 to 6 years",
+      "Over 6 years"
+     ]
+    ],
+    [
+     "What is the worry?",
+     [
+      "Weight",
+      "Height",
+      "Speech",
+      "Walking",
+      "Behaviour"
+     ]
+    ],
+    [
+     "Was the baby born early or small?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Are vaccines up to date?",
+     [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "child-skin-allergy",
+   "title": "Child or adult with allergy, wheeze or rash",
+   "keywords": "allergy, wheezing, asthma child, eczema, sneezing",
+   "area": "Pediatrics",
+   "red": "swelling of lips or tongue, trouble breathing",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there wheeze or breathing difficulty?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it worse in dust, smoke or seasons?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any itchy rash or swelling of lips?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any family history of asthma or allergy?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "vision-diabetes",
+   "title": "Eye problem with diabetes or BP",
+   "keywords": "diabetic retinopathy, bp eye, glaucoma, blurry vision",
+   "area": "Ophthalmology",
+   "red": "sudden vision loss, severe eye pain",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is vision blurred, with floaters or dark patches?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you have diabetes or BP?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "When was the eye last checked?",
+     [
+      "This year",
+      "Long ago",
+      "Never"
+     ]
+    ],
+    [
+     "Any eye pain or redness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "hearing",
+   "title": "Hearing loss or ringing",
+   "keywords": "hearing loss, kaan band, tinnitus, deaf, cochlear",
+   "area": "ENT",
+   "red": "sudden hearing loss in one ear",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "One ear or both?",
+     [
+      "One",
+      "Both"
+     ]
+    ],
+    [
+     "Sudden or slow?",
+     [
+      "Sudden",
+      "Slow"
+     ]
+    ],
+    [
+     "Is it a child with delayed speech?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any ear discharge or dizziness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sleep-snoring",
+   "title": "Snoring, sleep or tiredness",
+   "keywords": "snoring, sleep apnea, daytime sleepiness, insomnia",
+   "area": "Pulmonology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Does someone say you stop breathing in sleep?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you feel sleepy in the daytime?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you have BP, sugar or weight gain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any morning headache?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "addiction",
+   "title": "Tobacco, alcohol or drug use",
+   "keywords": "alcohol, daru, tobacco, gutka, addiction, nasha",
+   "area": "Psychiatry",
+   "red": "fits, confusion, vomiting blood",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What substance?",
+     [
+      "Alcohol",
+      "Tobacco",
+      "Other drugs"
+     ]
+    ],
+    [
+     "How long?",
+     [
+      "Under 1 year",
+      "1 to 5 years",
+      "More than 5 years"
+     ]
+    ],
+    [
+     "Any shaking, fits or seeing things when you stop?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you want to stop?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "snake-dog-bite",
+   "title": "Animal bite or sting",
+   "keywords": "dog bite, snake bite, bichhu, sting, kutte ne kata",
+   "area": "Emergency",
+   "red": "snake bite, bite on face or head, breathing trouble, swelling spreading",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What bit?",
+     [
+      "Dog or monkey",
+      "Snake",
+      "Scorpion",
+      "Insect"
+     ]
+    ],
+    [
+     "When?",
+     [
+      "Just now",
+      "Hours ago",
+      "Days ago"
+     ]
+    ],
+    [
+     "Is the area swelling or is there breathing trouble?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Was the dog vaccinated?",
+     [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "poison-overdose",
+   "title": "Poisoning or overdose",
+   "keywords": "poison, overdose, zeher, pesticide, tablets swallowed",
+   "area": "Emergency",
+   "red": "drowsiness, vomiting, fits, any pesticide or deliberate overdose",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What was taken?",
+     [
+      "Pesticide",
+      "Tablets",
+      "Household chemical",
+      "Not sure"
+     ]
+    ],
+    [
+     "When?",
+     [
+      "Just now",
+      "Hours ago"
+     ]
+    ],
+    [
+     "Is the person awake and breathing normally?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Was it taken on purpose?",
+     [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "surgery-follow",
+   "title": "After surgery or discharge",
+   "keywords": "after surgery, post operative, discharge, stitches, wound",
+   "area": "General surgery",
+   "red": "fever with wound pus, severe pain, bleeding, breathlessness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What operation was done and when?",
+     [
+      "This week",
+      "This month",
+      "Longer ago"
+     ]
+    ],
+    [
+     "Is the wound red, swollen or draining?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any fever, vomiting or severe pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Are you able to eat and pass urine and stool?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "rehab",
+   "title": "Stroke recovery, rehab or long-term care",
+   "keywords": "rehab, physiotherapy, stroke recovery, bedridden, caregiver",
+   "area": "Rehabilitation",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Weakness after stroke",
+      "After fracture",
+      "Spinal injury",
+      "Long illness"
+     ]
+    ],
+    [
+     "Can the patient walk or sit?",
+     [
+      "Walk",
+      "Sit",
+      "Bedridden"
+     ]
+    ],
+    [
+     "Any bed sores or swallowing difficulty?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Who is giving care?",
+     [
+      "Family",
+      "Nurse",
+      "Nobody"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "second-opinion",
+   "title": "Second opinion on advised surgery or implant",
+   "keywords": "second opinion, surgery advised, stent advised, bypass advised, implant cost",
+   "area": "General medicine",
+   "red": "chest pain right now, severe bleeding",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What has been advised?",
+     [
+      "Heart procedure",
+      "Joint replacement",
+      "Cancer treatment",
+      "Other surgery"
+     ]
+    ],
+    [
+     "Do you have reports and scans?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it an emergency or can it wait some days?",
+     [
+      "Emergency",
+      "Can wait"
+     ]
+    ],
+    [
+     "Have you been told the cost?",
      [
       "Yes",
       "No"
