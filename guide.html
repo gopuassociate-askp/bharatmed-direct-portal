@@ -70,7 +70,7 @@ button.go:disabled{opacity:.5}
   <button class="go" data-t="go"></button>
   <p class="msg" id="msg" role="status"></p>
 </form>
-<section class="box" id="talk" hidden aria-live="polite">
+<section class="box" id="talk" aria-live="polite">
 <h3 id="tqh" style="margin:0 0 6px"></h3><div id="tq" style="min-height:60px;border:2px solid #fed7aa;border-radius:14px;padding:12px;background:#fff7ed;font-weight:600"></div>
 <p style="margin:8px 0"><button type="button" class="act" id="tread" style="border:0;font:inherit"></button> <label style="font-size:14px"><input type="checkbox" id="tspeak"> <span id="tauto"></span></label></p>
 <div id="topts" style="display:flex;flex-wrap:wrap;gap:8px"></div>
@@ -477,11 +477,13 @@ $('f').onsubmit=async e=>{
   btn.disabled=false;
 };
 // ---- Short interview before the full answer
-const TK={en:{qh:"Question",ah:"Your answer (type, or use the microphone)",read:"🔊 Read the question aloud",auto:"Read each question aloud",hist:"What we have said so far",send:"Send",skip:"Skip questions, show the result now",ph:"Type your answer",go:"See the right doctor and hospitals",you:"You",us:"BharatMed",emer:"Please act now: ",err:"We could not ask more questions right now."},
-hi:{qh:"सवाल",ah:"आपका जवाब (लिखें, या माइक दबाएँ)",read:"🔊 सवाल सुनें",auto:"हर सवाल अपने आप सुनाएँ",hist:"अब तक की बातचीत",send:"भेजें",skip:"सवाल छोड़ें, अभी नतीजा दिखाएँ",ph:"अपना जवाब लिखें",go:"सही डॉक्टर और अस्पताल देखें",you:"आप",us:"BharatMed",emer:"अभी क़दम उठाएँ: ",err:"अभी और सवाल नहीं पूछ पाए।"}};
+const TK={en:{rh:"Our reply",idle:"Type or speak your problem above, tick the box and press the button. Our questions and advice will appear here, and you answer in the box that opens below.",qh:"Our question",ah:"Your answer (type, or use the microphone)",read:"🔊 Read the question aloud",auto:"Read each question aloud",hist:"What we have said so far",send:"Send",skip:"Skip questions, show the result now",ph:"Type your answer",go:"See the right doctor and hospitals",you:"You",us:"BharatMed",emer:"Please act now: ",err:"We could not ask more questions right now."},
+hi:{rh:"हमारा जवाब",idle:"ऊपर अपनी तकलीफ़ लिखें या बोलें, डिब्बे पर निशान लगाएँ और बटन दबाएँ। हमारे सवाल और सलाह यहाँ दिखेंगे, और आप नीचे खुलने वाले डिब्बे में जवाब देंगे।",qh:"हमारा सवाल",ah:"आपका जवाब (लिखें, या माइक दबाएँ)",read:"🔊 सवाल सुनें",auto:"हर सवाल अपने आप सुनाएँ",hist:"अब तक की बातचीत",send:"भेजें",skip:"सवाल छोड़ें, अभी नतीजा दिखाएँ",ph:"अपना जवाब लिखें",go:"सही डॉक्टर और अस्पताल देखें",you:"आप",us:"BharatMed",emer:"अभी क़दम उठाएँ: ",err:"अभी और सवाल नहीं पूछ पाए।"}};
 const SPK={en:'en-IN',hi:'hi-IN',bn:'bn-IN',mr:'mr-IN',gu:'gu-IN',ta:'ta-IN',te:'te-IN',kn:'kn-IN',ml:'ml-IN',pa:'pa-IN',ur:'ur-IN'};
 let iv={hist:[],text:'',done:false,q:'',note(){return this.hist.length?'\n\nQuestions asked and the answers: '+this.hist.map(h=>h.q+' -> '+h.a).join(' | '):''}};
-function ivReset(){iv={hist:[],text:'',done:false,q:'',note:iv.note};$('talk').hidden=true;$('tlog').textContent='';$('topts').textContent=''}
+function idle(){const k=tkT();$('tqh').textContent=k.rh;$('tq').textContent=k.idle;for(const id of ['tin','tah','tread','tskip','tmh'])$(id).hidden=true;$('tspeak').parentNode.hidden=true;$('topts').textContent='';$('thist').parentNode.hidden=true}
+function live(){for(const id of ['tread','tskip','tmh'])$(id).hidden=false;$('tspeak').parentNode.hidden=false;$('thist').parentNode.hidden=false}
+function ivReset(){iv={hist:[],text:'',done:false,q:'',note:iv.note};$('tlog').textContent='';idle()}
 $('text').addEventListener('input',()=>{if(iv.hist.length||iv.done)ivReset()});
 function speak(txt){if(!window.speechSynthesis||!txt)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=SPK[$('ans').value||L]||'en-IN';speechSynthesis.speak(u)}catch(x){}}
 function say(who,txt,bold){const d=document.createElement('p');d.style.cssText='margin-top:6px';d.innerHTML='<small>'+esc(who||tkT().us)+'</small><br>'+esc(txt);$('tlog').appendChild(d);if(!who){$('tq').textContent=txt;$('tread').onclick=()=>speak(txt);if($('tspeak').checked)speak(txt)}}
@@ -495,7 +497,7 @@ function tkT(){return TK[L]||TK.en}
 function paintTalk(){const k=tkT();$('tqh').textContent=k.qh;$('tah').textContent=k.ah;$('tread').textContent=k.read;$('tauto').textContent=k.auto;$('thist').textContent=k.hist;$('tsend').textContent=k.send;$('tskip').textContent=k.skip;$('tans').placeholder=k.ph}
 async function talkStep(){
   const k=tkT();$('topts').textContent='';$('tin').hidden=true;$('tah').hidden=true;
-  let r;try{const x=await fetch('/api/talk',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:iv.text,lang:$('ans').value||L,history:iv.hist,consent:true})});if(!x.ok)throw new Error('HTTP '+x.status);r=await x.json()}catch(e){iv.done=true;$('talk').hidden=false;$('tq').textContent=k.err+' ('+(e&&e.message||'service')+')';$('tin').hidden=true;$('tah').hidden=true;const b=document.createElement('button');b.type='button';b.className='go';b.textContent=k.go;b.onclick=()=>$('f').requestSubmit();$('topts').appendChild(b);return}
+  let r;try{const x=await fetch('/api/talk',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:iv.text,lang:$('ans').value||L,history:iv.hist,consent:true})});if(!x.ok)throw new Error('HTTP '+x.status);r=await x.json()}catch(e){iv.done=true;live();$('tq').textContent=k.err+' ('+(e&&e.message||'service')+')';$('tin').hidden=true;$('tah').hidden=true;const b=document.createElement('button');b.type='button';b.className='go';b.textContent=k.go;b.onclick=()=>$('f').requestSubmit();$('topts').appendChild(b);return}
   if(r.action=='ask'){iv.q=r.question;say('',r.question,true);const ans=a=>{if(!String(a).trim())return;say(k.you,a);iv.hist.push({q:iv.q,a:String(a).slice(0,300)});$('tans').value='';talkStep()};
     (r.options||[]).forEach(o=>{const b=document.createElement('button');b.type='button';b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600';b.textContent=o;b.onclick=()=>ans(o);$('topts').appendChild(b)});
     $('tin').hidden=false;$('tah').hidden=false;$('tsend').onclick=()=>ans($('tans').value);$('tans').onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();ans($('tans').value)}};$('tans').focus({preventScroll:true});return}
@@ -503,12 +505,13 @@ async function talkStep(){
   iv.done=true;const b=document.createElement('button');b.type='button';b.className='go';b.textContent=k.go;b.onclick=()=>$('f').requestSubmit();$('topts').appendChild(b);
   if(r.action=='emergency'){const a=document.createElement('a');a.className='act';a.href='tel:108';a.textContent='📞 108';$('topts').prepend(a)}
 }
-function startTalk(text){ivReset();tMic();iv.text=text;$('talk').hidden=false;paintTalk();$('tskip').onclick=()=>{iv.done=true;$('f').requestSubmit()};$('talk').scrollIntoView({behavior:'smooth',block:'nearest'});talkStep()}
+function startTalk(text){ivReset();tMic();iv.text=text;live();paintTalk();$('tskip').onclick=()=>{iv.done=true;$('f').requestSubmit()};$('talk').scrollIntoView({behavior:'smooth',block:'nearest'});talkStep()}
+idle();$('lang').addEventListener('change',()=>{if(!iv.text)idle()});
 const origSubmit=$('f').onsubmit;
 $('f').onsubmit=async e=>{e.preventDefault();const t=S[L],text=$('text').value.trim();
   if(!chosen&&text&&!iv.done){if(!$('consent').checked){$('msg').textContent=t.agree;return}$('msg').textContent='';if(rec)stopMic();startTalk(text);return}
   return origSubmit(e)};
 </script>
-<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v2 · 18 Dec 2026, 11:00</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
+<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v3 · 18 Dec 2026, 11:30</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
 </body>
 </html>
