@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obesity: understand your weight, and your choices — BharatMed</title>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#9a3412"><script src="/app.js" defer></script>
+<style>
+:root{--brand:#9a3412;--soft:#fff7ed;--line:#fed7aa;--ink:#1d2b26;--mut:#5c6760}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.55;background:#fff}
+header{padding:12px 18px;background:var(--brand)}header a{color:#fff;text-decoration:none;font-weight:650}
+main{max-width:760px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.2}h2{font-size:22px;margin-top:30px}
+p,ul,ol{margin-top:10px}ul,ol{padding-inline-start:22px}li{margin-top:6px}
+.lead{color:var(--mut)}
+.card{border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px;background:var(--soft)}
+.card h3{font-size:18px}
+.k{display:block;font-size:13px;font-weight:700;color:var(--brand);margin-top:10px;text-transform:uppercase;letter-spacing:.03em}
+.warn{background:#fef3c7;border:1px solid #f59e0b;border-radius:14px;padding:14px;margin-top:18px}
+table{border-collapse:collapse;width:100%;margin-top:10px;font-size:15px}td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--soft)}
+small,.note{color:var(--mut);font-size:13px}.note{margin-top:22px}
+</style></head><body>
+<header><a href="/guide">← BharatMed</a></header>
+<main>
+
+<h1>Obesity: your weight and your choices</h1>
+<p class="lead">Indians develop diabetes, heart disease and fatty liver at a lower weight than people in the West. So India uses lower cut-offs.</p>
+<div class="card"><h3>Check yourself</h3>
+<label>Weight (kg) <input id="w" type="number" min="10" max="300" style="width:90px"></label>
+<label style="margin-left:10px">Height (cm) <input id="h" type="number" min="80" max="230" style="width:90px"></label>
+<label style="margin-left:10px">Waist (cm) <input id="wa" type="number" min="40" max="200" style="width:90px"></label>
+<p><button type="button" id="go" style="padding:10px 16px;border-radius:10px;border:0;background:#9a3412;color:#fff;font-size:16px">Check</button></p>
+<p id="out" style="font-weight:650"></p></div>
+<ul><li>Under 18.5: underweight. 18.5 to 22.9: healthy range for Indians.</li><li>23 to 24.9: overweight. 25 or more: obese (Indian consensus).</li>
+<li>Belly fat matters most. A large waist raises risk even with a normal weight. Common Indian cut-offs are about 90 cm for men and 80 cm for women.</li></ul>
+<h2>What works</h2>
+<div class="card"><h3>1. Food, activity, sleep (everyone)</h3><p>Fewer sweets, sugary drinks and fried snacks. More vegetables, pulses and protein. Smaller rice and roti portions, eaten slowly. At least 150 minutes of brisk walking a week, and enough sleep. A loss of 5 to 10 percent of body weight already lowers sugar and BP.</p></div>
+<div class="card"><h3>2. Medicines (only with a doctor)</h3><p>Semaglutide (Wegovy launched in India in December 2025) and tirzepatide are now available. Trials show about 15 percent weight loss. They are prescription medicines with side effects, they are costly, and weight often returns if they are stopped. Do not buy them online or from a gym or a clinic without a doctor's check-up.</p></div>
+<div class="card"><h3>3. Surgery and procedures</h3><p>About 20,000 weight-loss (bariatric) surgeries are done in India each year. It is usually considered for a very high BMI, or a lower BMI with diabetes or other illness. Indian guidelines use lower BMI cut-offs than Western ones. An endocrinologist and a bariatric surgeon decide together. Ask about the surgeon's experience, the nutrition follow-up, and the total package cost.</p></div>
+<div class="warn"><b>See a doctor soon</b> if weight gain comes with breathlessness, leg swelling, very high thirst or urination, or if a child is overweight. Children and pregnant women should not diet on their own.</div>
+<p class="note">General information, not medical advice. Sources: Obesity and Metabolic Surgery Society of India and Endocrine Society of India consensus (Aug 2026), Indian obesity review (Clinical Obesity, 2026), The Print and South First reports (2026). Checked 18 Dec 2026.</p>
+<script>
+const $=i=>document.getElementById(i);
+$('go').onclick=()=>{const w=+$('w').value,h=+$('h').value/100,wa=+$('wa').value;if(!w||!h){$('out').textContent='Please enter weight and height.';return}
+const b=w/(h*h);let c=b<18.5?'underweight':b<23?'healthy range':b<25?'overweight (Indian cut-off)':'obese (Indian cut-off)';
+$('out').textContent='BMI '+b.toFixed(1)+': '+c+'.'+(wa?(wa>=90?' Waist is above the usual limit for both men and women. ':wa>=80?' Waist is above the usual limit for women. ':''):'')+' This is a screening number. Please see a doctor for advice.'};
+</script>
+</main></body></html>
