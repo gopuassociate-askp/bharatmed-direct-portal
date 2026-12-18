@@ -98,9 +98,28 @@ Not done: Deenanath Mangeshkar Pune (doctor pages blocked to readers), Sahyadri 
 
 Not done: Manipal Mukundapur Kolkata, CIMS Ahmedabad (lists load only by script), Shalby SG Highway (only 2 readable, left out), Civil Hospital Ahmedabad (not tried yet).
 
+## Done (part 6, 18 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Jaipur | Fortis Escorts, Malviya Nagar | i2900, h23142 | 70 | partial (site says 81) |
+| Jaipur | Narayana Multispeciality, Pratap Nagar | h23255, aHOSP8P104941 | 33 | partial (list loads on scroll) |
+| Jaipur | Mahatma Gandhi Hospital, Sitapura | h23718, aHOSP8P105068 | 325 | mostly |
+| Jaipur | Eternal Hospital, Jawahar Circle | i4804, j5070, s6767, aHOSP8P166696 | 83 | yes |
+| Jaipur | Manipal, Vidyadhar Nagar | aHOSP8P104947, j5148 | 60 | partial (half without speciality) |
+| Kochi | Amrita (AIMS), Edappally | h13879, h14108, h14112, j2647, ow133980401 | 69 | partial (key departments only; site says 365) |
+| Kochi | Aster Medcity, Cheranalloor | i1724, j2648, ow482585472 | 95 | partial (key centres) |
+| Kochi | VPS Lakeshore, Maradu | h13901 | 39 | partial (key departments) |
+| Kochi | Rajagiri, Aluva | i4626, s4090 | 302 | nearly complete |
+| Kochi | Lisie, Kaloor | h13855, j2662 | 391 | yes |
+| Indore | Apollo, Vijay Nagar | aHOSP23P88578 | 40 | partial (site says 46) |
+| Bhopal | Hamidia (Gandhi Medical College) | h14700 | 151 | partial (11 clinical departments) |
+
+Not done: SMS Hospital Jaipur and AIIMS Bhopal (government sites refuse automated reading), Bansal Bhopal and MY Hospital Indore (lists not readable), Chirayu Bhopal (no list found), Renai Medicity Kochi (not tried). Bombay Hospital Indore, CARE CHL Indore and Medanta Indore have only small kidney-page lists and need a full pass.
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
 - Delhi: complete Apollo, Max Saket, Manipal Dwarka; Medanta Gurugram, Fortis Memorial Gurugram, Max Patparganj, RML, LNJP.
 - Bengaluru, Chennai, Hyderabad: fill partial lists with a browser later (Apollo, MIOT, Manipal, AIG, CARE).
-- Then: Jaipur, Kochi, Indore, Bhopal, Jabalpur, Patna, Bhubaneswar, Coimbatore, Vellore.
+- Then: Jabalpur, Patna, Bhubaneswar, Coimbatore, Vellore; full lists for Bombay Hospital, CHL and Medanta Indore.
