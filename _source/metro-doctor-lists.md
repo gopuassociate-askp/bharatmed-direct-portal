@@ -138,9 +138,21 @@ Not done: SMS Hospital Jaipur and AIIMS Bhopal (government sites refuse automate
 
 Not done: IGIMS and PMCH Patna, AIIMS Bhubaneswar (sites not readable this round), NSCB Jabalpur (only 2018 to 2019 lists, left out), Ganga Coimbatore (list loads by script), GKNM and Sri Ramakrishna Coimbatore (not tried yet).
 
+## Done (part 8, 18 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Indore | Bombay Hospital, Ring Road | h15242, j2933 | 60 (was 2) | yes |
+| Indore | CARE CHL, A.B. Road | h15044, h15050, h15243, i1747 | 71 (was 7) | yes |
+| Indore | Medanta, Vijay Nagar | aHOSP23P122607, i1832 | 38 (was 4) | yes |
+| Coimbatore | GKNM, Pappanaickenpalayam | h24419 | 68 | partial (14 departments) |
+| Coimbatore | Sri Ramakrishna, Sidhapudur | h24430, aHOSP33P19133 | 136 | yes |
+
+Not done: Renai Medicity Kochi (site refuses automated reading).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
 - Delhi: complete Apollo, Max Saket, Manipal Dwarka; Medanta Gurugram, Fortis Memorial Gurugram, Max Patparganj, RML, LNJP.
 - Bengaluru, Chennai, Hyderabad: fill partial lists with a browser later (Apollo, MIOT, Manipal, AIG, CARE).
-- Then: full lists for Bombay Hospital, CHL and Medanta Indore.
+- Then: retry IGIMS, PMCH, AIIMS Bhubaneswar, AIIMS Bhopal, SMS Jaipur; Renai Kochi and Ganga Coimbatore need a browser.
