@@ -27,6 +27,11 @@ const TOOL = {
       match: { type: 'array', items: { type: 'string' }, description: '1-4 lowercase English word stems to match this speciality in a doctor list, e.g. ["urolog","kidney"]' },
       category: { type: 'string', enum: CATS },
       bigger_city: { type: 'string', description: 'Only if the patient gave a small town in India where this kind of specialist is unlikely to practise: the nearest larger city that has them, in plain English, e.g. Jabalpur. Otherwise an empty string.' },
+      also: { type: 'array', description: 'Other specialists this patient needs besides "doctor". Empty if none. See the rules for linked specialists.', items: { type: 'object', properties: {
+        doctor: { type: 'string', description: 'Kind of doctor, in the reply language' },
+        doctor_en: { type: 'string', description: 'Same in plain English' },
+        match: { type: 'array', items: { type: 'string' }, description: '1-4 lowercase English word stems for this speciality, e.g. ["cardio"]' },
+        why: { type: 'string', description: 'One short sentence in the reply language: why this doctor is needed as well' } }, required: ['doctor', 'doctor_en', 'match', 'why'] } },
       next: { type: 'string', description: 'Two or three short sentences in the reply language: how soon to be seen and what to carry. No medicines, no doses, no treatment advice.' },
       ask: { type: 'array', items: { type: 'string' }, description: 'Three short questions in the reply language that the patient can ask the doctor' },
       opinion: { type: 'string', description: 'Empty if level is emergency or the matter is not medical. Otherwise 3 to 5 short sentences in the reply language: your frank suggestion to this family on how to go about it, as a well-informed friend would say it. See the rules for opinion.' },
@@ -43,7 +48,7 @@ const TOOL = {
         },
         required: ['q', 'options'] } }
     },
-    required: ['medical', 'readable', 'level', 'problem', 'doctor', 'doctor_en', 'match', 'category', 'next', 'ask', 'opinion', 'needs', 'town', 'questions']
+    required: ['medical', 'readable', 'level', 'problem', 'doctor', 'doctor_en', 'match', 'category', 'also', 'next', 'ask', 'opinion', 'needs', 'town', 'questions']
   }
 };
 const LIB = require('./_data/danger.json').problems.map(p => `${p.name} | can wait days: ${p.wait} | doctor today: ${p.today} | EMERGENCY: ${p.emergency} | useful reports: ${p.reports} | hospital needs: ${p.needs}`).join('\n');
@@ -59,6 +64,7 @@ For kidney reports: eGFR below 15, or high potassium, is an emergency. eGFR 15 t
 Write "questions" the way an experienced doctor takes a history for this exact complaint: red flags first, then what changes the choice of doctor or hospital (since when, how bad, what makes it worse, relevant past illness, medicines being taken, earlier tests, pregnancy where relevant). Chest pain, a child's fever, a fracture, a breast lump and a kidney report must each get different questions. Do not ask what the patient already told you or what the report already shows. Do not ask name, address or phone. Do not ask town, age, diabetes, heart disease or how they will pay; the website asks those itself. Mark danger true on every answer that would make you send them to emergency now.
 A person with known poor kidney function or a bad kidney report who is vomiting, cannot eat, is drowsy, breathless or passing very little urine is an emergency.
 Even when level is emergency, "doctor", "doctor_en", "match" and "category" must name the specialist for the underlying problem (a kidney patient who is vomiting: nephrologist, ["nephrolog"]), because the website also shows where to go once the patient is stable.
+Linked specialists: "doctor" is the specialist for what the patient complains of now. If the complaint may be linked to an ongoing treatment from another specialty (for example gas, stomach upset or dizziness after heart surgery, a heart patient on many medicines, a kidney patient with swelling and breathlessness), or the family doubts the current treatment or wants a second opinion on it, put the specialist who should REVIEW that ongoing treatment in "also" (for example a cardiologist to review the whole medicine list after bypass surgery), with a one-sentence "why". Never say a medicine is the cause and never tell them to stop, reduce or change any medicine: say only that the reviewing specialist can check whether the list still suits the patient, and that they should carry the full prescription list and discharge papers. "needs" must cover both specialists. Leave "also" empty when it does not truly apply.
 Rules for opinion: take a position, do not sit on the fence. The writer is often a relative or friend asking for the patient. If they have been going to the same doctor or hospital for months without relief, keep being readmitted, have been told to have an operation, or are unsure of the diagnosis, say plainly that taking a second opinion now is reasonable, from which kind of specialist and which kind of hospital, ask them to collect the discharge summary, all reports and prescriptions from the current hospital, and give one question to put to the new doctor. A second opinion needs nobody's permission: never say or imply they must ask the current doctor or hospital first. Otherwise say whether seeing someone close to home is enough or a bigger centre is worth the journey, and what would change that. Never criticise or blame any doctor or hospital, never tell them to stop current treatment or medicines, and never promise a result.
 Danger-sign library for the commonest problems. When the complaint fits a line, use it: if anything in that line's EMERGENCY column is present, level is emergency; otherwise make your "questions" the ones that would move this patient from one column to the next (for leg swelling: one leg or both, is it red or hot, is there breathlessness), mark danger true on answers that reach the EMERGENCY column, and name the useful reports in "next". The library is a floor, not a ceiling: a danger sign that is not listed is still a danger sign.
 ${LIB}
@@ -98,6 +104,9 @@ module.exports = async (req, res) => {
     if (!r.ok) { console.error('guide upstream', r.status); return res.status(502).json({ error: 'ai' }); }
     const out = ((await r.json()).content || []).find(x => x.type === 'tool_use');
     if (!out || !out.input || !out.input.level) return res.status(502).json({ error: 'ai' });
+    const also = Array.isArray(out.input.also) ? out.input.also.filter(x => x && typeof x.doctor === 'string' && typeof x.why === 'string').slice(0, 3) : [];
+    out.input.also = also;
+    if (Array.isArray(out.input.match)) out.input.match = [...new Set([...out.input.match, ...also.flatMap(x => Array.isArray(x.match) ? x.match : [])])];
     // "medicine" alone would also match Reproductive, Emergency or Critical Care Medicine
     if (Array.isArray(out.input.match)) out.input.match = [...new Set(out.input.match.flatMap(k => /^(general( physician| medicine)?|medicine?|medicin|physician|internal( medicine)?)$/i.test(String(k).trim()) ? ['general medicine', 'internal medicine'] : [k]))];
     if (!b.file) out.input.readable = true; // nothing to read: never ask for a clearer photo
