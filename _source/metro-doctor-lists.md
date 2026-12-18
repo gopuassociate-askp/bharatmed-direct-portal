@@ -61,10 +61,31 @@ Doctor names come only from each hospital's own website (or its group's official
 
 Not done: Continental Hyderabad (list shows no doctors without a browser), Rajiv Gandhi Govt General Hospital Chennai (site could not be read).
 
+## Done (part 4, 18 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Chandigarh | PGIMER, Sector 12 | h2620, h2629, aHOSP37G26966 | 45 | very partial (heads of departments and two faculty tables) |
+| Chandigarh | GMCH, Sector 32 | h2621, aHOSP4G15575 | 100 | mostly |
+| Mohali | Fortis, Sector 62 | j4971, h22462 | 144 | mostly |
+| Mohali | Max Super Speciality, Phase 6 | i2787, j4979, s6472, h22450 | 84 | yes |
+| Lucknow | SGPGIMS | h29495, aHOSP9G52164, on7510640813 | 182 | partial (26 departments) |
+| Lucknow | Medanta | aHOSP9P112655, i5565, j6940, s9524 | 144 | mostly |
+| Lucknow | Apollomedics | aHOSP9P114813 | 68 | partial |
+| Lucknow | KGMU and Gandhi Memorial Hospital | aHOSP9G27344, h29499 | 252 | partial |
+| Lucknow | RMLIMS | h29467 | 35 | very partial |
+| Pune | Ruby Hall Clinic, Sassoon Road | h18955 | 201 | partial |
+| Pune | Ruby Hall Clinic, Wanowrie | h18752, j4196 | 106 | yes |
+| Pune | Ruby Hall Clinic, Hinjawadi | j4195 | 77 | yes |
+| Pune | Jehangir Hospital | h18951 | 215 | yes |
+| Pune | KEM Hospital, Rasta Peth | h18520, h18954 | 168 | partial (some surname letters) |
+
+Not done: Deenanath Mangeshkar Pune (doctor pages blocked to readers), Sahyadri Deccan Pune (doctor pages load only by script), Sassoon Pune (not tried yet).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
 - Delhi: complete Apollo, Max Saket, Manipal Dwarka; Medanta Gurugram, Fortis Memorial Gurugram, Max Patparganj, RML, LNJP.
 - Bengaluru, Chennai, Hyderabad: fill partial lists with a browser later (Apollo, MIOT, Manipal, AIG, CARE).
 - Kolkata: Medica Mukundapur, SSKM, Manipal Salt Lake.
-- Chandigarh, Lucknow, Pune: not started.
+- Then: Ahmedabad, Jaipur, Kochi, Indore, Bhopal, Jabalpur, Patna, Bhubaneswar, Coimbatore, Vellore.
