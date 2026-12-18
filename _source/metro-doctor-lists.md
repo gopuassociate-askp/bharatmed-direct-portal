@@ -82,10 +82,25 @@ Not done: Continental Hyderabad (list shows no doctors without a browser), Rajiv
 
 Not done: Deenanath Mangeshkar Pune (doctor pages blocked to readers), Sahyadri Deccan Pune (doctor pages load only by script), Sassoon Pune (not tried yet).
 
+## Done (part 5, 18 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Kolkata | Manipal EM Bypass (earlier Medica), Mukundapur | j7285, aHOSP19P26240395 | 52 | partial (list loads by script) |
+| Kolkata | Manipal Broadway (earlier AMRI Salt Lake) | h31617, h31619, h31635, i4348, s9947, aHOSP19P26179988 | 18 | very partial |
+| Kolkata | Manipal Salt Lake (earlier Columbia Asia) | h31629, j7227, ow173731205 | 15 | very partial |
+| Kolkata | Fortis Anandapur | h31621 | 144 | yes |
+| Kolkata | SSKM / IPGME&R | h31450, aHOSP19G26194263, ow52097642 | 254 | partial (OPD schedule and some faculty lists) |
+| Ahmedabad | Apollo International, Bhat | h5030, h6690, h6692 | 61 | partial |
+| Ahmedabad | GCRI cancer hospital, Asarwa | aHS24007086 | 86 | mostly |
+| Ahmedabad | Sterling, Gurukul | h5796, aHOSP24P65745, i5414, j1370 | 11 | very partial (site says 44) |
+| Ahmedabad | Zydus, Thaltej | i5020, ow367432722 | 33 | partial (from specialty pages) |
+
+Not done: Manipal Mukundapur Kolkata, CIMS Ahmedabad (lists load only by script), Shalby SG Highway (only 2 readable, left out), Civil Hospital Ahmedabad (not tried yet).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
 - Delhi: complete Apollo, Max Saket, Manipal Dwarka; Medanta Gurugram, Fortis Memorial Gurugram, Max Patparganj, RML, LNJP.
 - Bengaluru, Chennai, Hyderabad: fill partial lists with a browser later (Apollo, MIOT, Manipal, AIG, CARE).
-- Kolkata: Medica Mukundapur, SSKM, Manipal Salt Lake.
-- Then: Ahmedabad, Jaipur, Kochi, Indore, Bhopal, Jabalpur, Patna, Bhubaneswar, Coimbatore, Vellore.
+- Then: Jaipur, Kochi, Indore, Bhopal, Jabalpur, Patna, Bhubaneswar, Coimbatore, Vellore.
