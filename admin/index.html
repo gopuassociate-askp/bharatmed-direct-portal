@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow"><title>Admin — BharatMed Direct</title>
-<style>
+<style>body.locked main,body.locked header{display:none}#lock{max-width:360px;margin:20vh auto;padding:20px;background:#fff;border-radius:14px;text-align:center}#lock input{width:100%;padding:10px;margin:10px 0}body:not(.locked) #lock{display:none}
 *{box-sizing:border-box;margin:0}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f1f1fb;color:#1e1b4b;line-height:1.55}
 header{background:#312e81;color:#fff}
@@ -18,7 +18,7 @@ h1{font-size:26px;line-height:1.25}
 .soon{border-top-color:#a5a3c2;background:#fafaff}
 .tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;background:#ececfa;color:#4b4880;border-radius:999px;padding:4px 10px}
 [lang=hi] .en,[lang=en] .hi{display:none}
-</style></head><body>
+</style></head><body class="locked"><div id="lock"><h3>BharatMed admin</h3><p>Enter the owner password.</p><input type="password" id="lockPw" autocomplete="off"><button type="button" id="lockGo" style="padding:10px 16px">Open</button><p id="lockMsg" style="color:#b91c1c;margin-top:8px"></p></div>
 <header><div class="bar"><b>BharatMed Admin</b><button id="t"><span class="hi">English</span><span class="en">हिन्दी</span></button></div></header>
 <main>
 <h1><span class="hi">एडमिन पैनल</span><span class="en">Admin panel</span></h1>
@@ -42,4 +42,11 @@ document.getElementById('spGo').onclick=async()=>{const o=document.getElementByI
  const f=n=>Math.round(n).toLocaleString('en-IN'),esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
  const tbl=(title,list)=>`<h4 style="margin:12px 0 4px">${title}</h4>`+(list.length?list.map(p=>{const tot=p.rows.reduce((s,x)=>s+x.usd,0);return `<div style="margin:6px 0"><b>${esc(p.period)}</b> · about ₹${f(tot*d.inrPerUsd)} ($${tot.toFixed(3)})<table style="width:100%;font-size:13px">`+p.rows.map(x=>`<tr><td>${esc(x.provider)} ${esc(x.task)}</td><td>${x.calls} calls</td><td>${f(x.inTok/1000)}k in / ${f(x.outTok/1000)}k out</td><td>${x.provider=='gemini'?'free tier ₹0':x.unpriced?'price not set':'₹'+f(x.usd*d.inrPerUsd)}</td></tr>`).join('')+'</table></div>'}).join(''):'<p>No data yet.</p>');
  const s=d.sessions;o.innerHTML=`<p><b>Sessions saved:</b> ${s.total} (from the question bank: ${s.fromBank}, new problem areas: ${s.newProblems}; by brain: ${esc(JSON.stringify(s.byBrain))})</p>`+(st?`<p><b>Interview brain now:</b> ${esc(st.interview)} · Gemini keys ${st.geminiKeys} (at limit: ${st.keysAtLimit})</p>`:'')+tbl('By week',d.weeks)+tbl('By month',d.months)+'<p style="color:#57534e">Estimates from token counts. Claude Haiku 5.5 is priced at $0.10 in and $0.50 out per million tokens; the rupee rate is set on the server (default 90 per dollar). The exact bill is in your Claude and Google accounts.</p>'}catch(e){o.textContent='Could not reach the server.'}};
+
+document.getElementById('lockGo').onclick=async()=>{const m=document.getElementById('lockMsg'),pw=document.getElementById('lockPw').value;m.textContent='…';
+ try{const r=await fetch('/api/found-doctors/usage',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({password:pw})});
+ if(r.status==429){m.textContent='Too many tries. Please wait an hour.';return}
+ if(!r.ok){m.textContent='Wrong password.';return}
+ document.body.classList.remove('locked');const sp=document.getElementById('spPw');if(sp)sp.value=pw;document.getElementById('lockPw').value=''}catch(e){m.textContent='Could not reach the server.'}};
+document.getElementById('lockPw').onkeydown=e=>{if(e.key=='Enter')document.getElementById('lockGo').click()};
 </script></body></html>
