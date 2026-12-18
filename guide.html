@@ -431,6 +431,47 @@ function finder(a,city){
   };
   const first=$('out').children[1];first?first.after(sec):$('out').appendChild(sec);
 }
+// ---- पूरी सलाह: paid detailed guidance (India side, never in an emergency)
+const PT={en:{h:"📋 Full guidance · ₹{p}",b:"Get full guidance · ₹{p}",sub:"Your report explained line by line, which doctor and in what order, tests to discuss, questions for the doctor, danger signs, second opinion and how to keep costs down. Prepared by AI. Not a doctor's advice.",free:"Everything above stays free. Pay only if you want this.",safe:"Money is taken only after your guidance is ready. If we cannot prepare it, Razorpay returns it automatically.",agree:"I agree to the terms and refund policy, and to what I wrote or uploaded being sent to an AI service (Anthropic, outside India).",terms:"Read terms and refunds",tick:"Please tick the box first.",open:"Opening payment…",work:"Payment received. Preparing your guidance, about 30 seconds. Please do not close this page.",fail:"This did not complete. If money left your account and you see no guidance, it will come back automatically. Payment ID: ",retry:"Try again (no new payment)",no:"Payment could not start. Please try again in a minute.",emergency:"This may be an emergency. Do not wait for this guidance: call 108 or go to the nearest emergency now. We have not taken your money; the hold is returned automatically.",unreadable:"We could not read the report clearly, so we have not taken your money. Take the photo again in good light.",notmedical:"This does not look like a health problem or report, so we have not taken your money.",back:" You will not be charged again for this.",s:{report:"What the report says",doctor:"Whom to see, in what order",tests:"Tests to discuss with the doctor",ask:"Ask the doctor",danger:"🔴 Go to emergency if",second:"Second opinion",money:"Keeping the cost down"},save:"Save or print",note:"Prepared by AI for understanding only. AI can be wrong. A doctor who examines the patient decides."},
+hi:{h:"📋 पूरी सलाह · ₹{p}",b:"पूरी सलाह लें · ₹{p}",sub:"रिपोर्ट एक-एक लाइन समझाकर, किस डॉक्टर को किस क्रम में, कौन-सी जाँच पर बात करें, डॉक्टर से क्या पूछें, ख़तरे के निशान, दूसरी राय और ख़र्च कैसे बचे। AI से तैयार। यह डॉक्टरी सलाह नहीं है।",free:"ऊपर सब कुछ मुफ़्त ही है। यह चाहें तभी पैसे दें।",safe:"पैसे तभी कटेंगे जब सलाह तैयार हो जाए। न बन पाए तो Razorpay अपने आप लौटा देता है।",agree:"मैं शर्तों और रिफ़ंड नीति से, और अपनी लिखी या डाली बात AI सेवा (Anthropic, भारत से बाहर) को भेजे जाने से सहमत हूँ।",terms:"शर्तें और रिफ़ंड पढ़ें",tick:"पहले बॉक्स पर टिक करें।",open:"पेमेंट खुल रहा है…",work:"पेमेंट हो गया। आपकी सलाह बन रही है, क़रीब 30 सेकंड। यह पेज बंद न करें।",fail:"पूरा नहीं हो पाया। अगर खाते से पैसे गए और सलाह न दिखे, तो वे अपने आप लौट आएँगे। Payment ID: ",retry:"फिर कोशिश करें (दोबारा पैसे नहीं)",no:"पेमेंट शुरू नहीं हो पाया। एक मिनट बाद फिर करें।",emergency:"यह इमरजेंसी हो सकती है। इस सलाह का इंतज़ार न करें: 108 मिलाएँ या अभी सबसे पास की इमरजेंसी में जाएँ। हमने आपके पैसे नहीं लिए; रोकी हुई रकम अपने आप लौट आएगी।",unreadable:"रिपोर्ट साफ़ नहीं पढ़ी गई, इसलिए हमने पैसे नहीं लिए। अच्छी रोशनी में फ़ोटो दोबारा लें।",notmedical:"यह बीमारी या रिपोर्ट नहीं लगती, इसलिए हमने पैसे नहीं लिए।",back:" इसके लिए दोबारा पैसे नहीं कटेंगे।",s:{report:"रिपोर्ट क्या कहती है",doctor:"किसको, किस क्रम में दिखाएँ",tests:"डॉक्टर से इन जाँचों की बात करें",ask:"डॉक्टर से पूछें",danger:"🔴 ये हो तो इमरजेंसी में जाएँ",second:"दूसरी राय",money:"ख़र्च कैसे बचाएँ"},save:"सेव या प्रिंट करें",note:"सिर्फ़ समझने के लिए, AI से तैयार। AI ग़लत हो सकता है। फ़ैसला वही डॉक्टर करेगा जो मरीज़ को देखेगा।"}};
+let asked=null;
+const sha=async s=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),b=>b.toString(16).padStart(2,'0')).join('');
+const loadRzp=()=>window.Razorpay?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://checkout.razorpay.com/v1/checkout.js';s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.appendChild(s)});
+async function paidBox(){
+  const input=asked,cfg=await json('/api/advice');
+  if(!cfg||!cfg.ready||!input||input!==asked||$('paid'))return;
+  const t=PT[L]||PT.en,p=x=>x.replace('{p}',cfg.price);
+  const sec=document.createElement('section');sec.id='paid';sec.style.cssText='border:2px solid #9a3412;background:var(--soft)';
+  sec.innerHTML=`<h2>${esc(p(t.h))}</h2><p>${esc(t.sub)}</p><p><b>${esc(t.free)}</b></p><p><small>${esc(t.safe)}</small></p><label class="ok"><input type="checkbox" id="payOk"><span>${esc(t.agree)} <a href="/policy" target="_blank" rel="noopener">${esc(t.terms)}</a></span></label><button type="button" class="go" id="payGo">${esc(p(t.b))}</button><p class="msg" id="payMsg" role="status"></p><div id="payOut"></div>`;
+  const q=id=>sec.querySelector('#'+id),m=q('payMsg'),btn=q('payGo');
+  let paid=null;
+  async function fetchAdvice(){
+    btn.disabled=true;m.textContent=t.work;
+    try{
+      const r=await fetch('/api/advice',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'advice',input,...paid})});
+      if(!r.ok)throw'err';
+      const d=await r.json();
+      if(d.outcome!='ok'){m.textContent=t[d.outcome]||t.fail+paid.payment;btn.hidden=true;if(d.outcome=='emergency')m.insertAdjacentHTML('afterend','<a class="act" style="background:#b91c1c;color:#fff;text-align:center" href="tel:108">108</a>');return}
+      const a=d.advice;m.textContent='';btn.hidden=true;q('payOk').closest('label').hidden=true;
+      q('payOut').innerHTML=`<p style="margin-top:14px">${esc(a.summary)}</p>`+Object.entries(t.s).map(([k,h])=>Array.isArray(a[k])&&a[k].length?`<h2 style="margin-top:18px">${esc(h)}</h2><ul>${a[k].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'').join('')+`<p class="note">${esc(t.note)}<br>Payment ID: ${esc(paid.payment)}</p><button type="button" class="act" style="width:100%;border:1px solid var(--line);font:inherit" id="payPrint">🖨 ${esc(t.save)}</button>`;
+      q('payPrint').onclick=()=>print();$('acts')?.remove();actions();
+    }catch(x){m.textContent=t.fail+paid.payment+'.'+t.back;btn.textContent=t.retry;btn.disabled=false}
+  }
+  btn.onclick=async()=>{
+    if(paid)return fetchAdvice();
+    if(!q('payOk').checked){m.textContent=t.tick;return}
+    btn.disabled=true;m.textContent=t.open;
+    try{
+      const [r]=await Promise.all([fetch('/api/advice',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'order',digest:await sha(input)})}),loadRzp()]);
+      if(!r.ok)throw'err';
+      const o=await r.json();
+      new Razorpay({key:o.key,order_id:o.order,amount:o.amount,currency:'INR',name:'BharatMed',description:'पूरी सलाह',theme:{color:'#9a3412'},
+        handler:x=>{paid={order:x.razorpay_order_id,payment:x.razorpay_payment_id,signature:x.razorpay_signature};fetchAdvice()},
+        modal:{ondismiss:()=>{if(!paid){btn.disabled=false;m.textContent=''}}}}).open();
+    }catch(x){m.textContent=t.no;btn.disabled=false}
+  };
+  ($('finder')||$('out').lastElementChild).after(sec);
+}
 async function show(a,city,country){
   const t=S[L],sec=(h,body)=>`<section><h2>${esc(h)}</h2>${body}</section>`;
   if(!a.medical){$('msg').textContent=t.notmed;return}
@@ -458,6 +499,7 @@ async function show(a,city,country){
   $('out').innerHTML=h;
   if(typeof a.opinion=='string'&&a.opinion.trim()){const o=document.createElement('section');o.id='opinion';o.style.cssText='border:2px solid #9a3412';o.innerHTML=`<h2>${esc((CT[L]||CT.en).opinion)}</h2>`+a.opinion.trim().replace(/\\+"/g,'"').split(/\n+/).map(x=>`<p>${esc(x)}</p>`).join('');const f0=$('out').firstElementChild;f0?f0.after(o):$('out').appendChild(o)}
   if(!world){if(a.level=='emergency'){emergencyOptions(a,city);await cityPicker(a);$('out').appendChild($('cityPick'))}else{await cityPicker(a);finder(a,city)}}actions();$('out').scrollIntoView({behavior:'smooth'});
+  if(!world&&a.level!='emergency')paidBox();
 }
 $('f').onsubmit=async e=>{
   e.preventDefault();if(rec)stopMic();const t=S[L],m=$('msg'),btn=e.target.querySelector('button.go');
@@ -469,6 +511,7 @@ $('f').onsubmit=async e=>{
   try{
     const body={text,lang:$('ans').value||L,city:$('city').value.trim(),consent:true};
     if(file)body.file=await prep(file);
+    asked=JSON.stringify({text:body.text,lang:body.lang,city:body.city,file:body.file||null});
     const r=await fetch('/api/guide',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
     if(r.status==503&&(await r.clone().json().catch(()=>({}))).error=='budget')throw'budget';
     if(!r.ok)throw'err';
@@ -518,6 +561,6 @@ $('f').onsubmit=async e=>{e.preventDefault();const t=S[L],text=$('text').value.t
   if(!chosen&&text&&!iv.done){if(!$('consent').checked){$('msg').textContent=t.agree;return}$('msg').textContent='';if(rec)stopMic();startTalk(text);return}
   return origSubmit(e)};
 </script>
-<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v9 · 18 Dec 2026, 15:00</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
+<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v10 · 18 Dec 2026, 16:00</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
 </body>
 </html>
