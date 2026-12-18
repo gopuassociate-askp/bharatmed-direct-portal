@@ -1,0 +1,1454 @@
+{
+ "_note": "DRAFT question bank prepared by Claude for doctor review. Not medical advice. Each complaint: ordered questions and red flags. Doctors edit this file.",
+ "version": 1,
+ "updated": "2026-12-18",
+ "reviewed": false,
+ "complaints": [
+  {
+   "id": "abdominal-pain",
+   "title": "Stomach or belly pain",
+   "keywords": "stomach pain, belly pain, pet dard, pet mein dard",
+   "area": "Gastroenterology",
+   "red": "severe pain, black stools, vomiting blood, rigid belly, pregnancy with pain",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where is the pain?",
+     [
+      "Upper belly",
+      "Lower belly",
+      "Right side",
+      "Left side",
+      "All over"
+     ]
+    ],
+    [
+     "Is there vomiting or loose motions?",
+     [
+      "Vomiting",
+      "Loose motions",
+      "Both",
+      "Neither"
+     ]
+    ],
+    [
+     "Is there fever, or black or bloody stools?",
+     [
+      "Fever",
+      "Black or bloody stools",
+      "Both",
+      "Neither"
+     ]
+    ],
+    [
+     "Is it related to food?",
+     [
+      "Worse after food",
+      "Better after food",
+      "Not related"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fever",
+   "title": "Fever",
+   "keywords": "fever, bukhar, temperature",
+   "area": "General medicine",
+   "red": "fever with confusion, stiff neck, fits, breathlessness, child very drowsy, fever above 5 days",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How high does it go, if measured?",
+     [
+      "Below 100 F",
+      "100 to 102 F",
+      "Above 102 F",
+      "Not measured"
+     ]
+    ],
+    [
+     "Any other symptom with it?",
+     [
+      "Cough or cold",
+      "Rash",
+      "Burning urine",
+      "Loose motions",
+      "Body ache only"
+     ]
+    ],
+    [
+     "Any recent mosquito bites, travel or sick contact?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it getting worse?",
+     [
+      "Getting worse",
+      "Same",
+      "Getting better"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "chest-pain",
+   "title": "Chest pain",
+   "keywords": "chest pain, seene mein dard, heaviness",
+   "area": "Cardiology",
+   "red": "pressure with sweating, spread to arm or jaw, breathlessness, fainting",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is it like?",
+     [
+      "Pressure or heaviness",
+      "Sharp, with breathing",
+      "Burning after food",
+      "Only on touching"
+     ]
+    ],
+    [
+     "Does it spread to arm, jaw or back, or come with sweating?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Does walking or climbing bring it on?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you have diabetes, high BP, or a heart problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "breathlessness",
+   "title": "Breathlessness or cough",
+   "keywords": "cough, breathless, saans, khansi, asthma",
+   "area": "Pulmonology",
+   "red": "cannot speak full sentences, blue lips, coughing blood, chest pain",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it with cough?",
+     [
+      "Dry cough",
+      "Cough with phlegm",
+      "Cough with blood",
+      "No cough"
+     ]
+    ],
+    [
+     "Is there wheeze or chest tightness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you smoke or are you around smoke or dust?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Can you speak a full sentence without stopping?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "headache",
+   "title": "Headache",
+   "keywords": "headache, sir dard, migraine",
+   "area": "Neurology",
+   "red": "sudden severe headache, weakness, speech trouble, fits, fever with stiff neck",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where is it?",
+     [
+      "One side",
+      "Whole head",
+      "Back of head",
+      "Behind the eyes"
+     ]
+    ],
+    [
+     "Any vomiting, vision change or weakness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it the worst headache of your life, or sudden?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you have high BP?",
+     [
+      "Yes",
+      "No",
+      "Do not know"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "back-pain",
+   "title": "Back or neck pain",
+   "keywords": "back pain, kamar dard, neck pain, sciatica",
+   "area": "Orthopedics",
+   "red": "leg weakness, loss of urine or stool control, after major injury, with fever",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Does the pain go down the leg?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any numbness, weakness, or trouble passing urine or stool?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Did it follow a fall or heavy lifting?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it worse at night or at rest?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "joint-pain",
+   "title": "Joint pain or swelling",
+   "keywords": "knee pain, joint pain, ghutne mein dard, arthritis, swelling",
+   "area": "Orthopedics",
+   "red": "hot swollen joint with fever, unable to bear weight after injury",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which joint?",
+     [
+      "Knee",
+      "Hip",
+      "Shoulder",
+      "Hands or feet",
+      "Many joints"
+     ]
+    ],
+    [
+     "Is it stiff in the morning for long?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it swollen, red or hot?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Did you have an injury?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "diabetes",
+   "title": "High sugar or diabetes",
+   "keywords": "sugar, diabetes, madhumeh, thirst, frequent urine",
+   "area": "Endocrinology",
+   "red": "vomiting with high sugar, deep fast breathing, drowsiness, very high sugar reading",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Have you been told you have diabetes?",
+     [
+      "Yes",
+      "No",
+      "Not tested"
+     ]
+    ],
+    [
+     "Do you have excess thirst, frequent urine or weight loss?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you have wounds that do not heal, or tingling feet?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "When was your sugar last checked?",
+     [
+      "This month",
+      "This year",
+      "Long ago",
+      "Never"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "blood-pressure",
+   "title": "High blood pressure",
+   "keywords": "bp, blood pressure, hypertension, dizziness",
+   "area": "Cardiology",
+   "red": "very high reading with chest pain, weakness, speech trouble, severe headache",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Do you know your usual reading?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any headache, chest pain or blurred vision?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you take regular treatment?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any swelling of feet or breathlessness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "skin",
+   "title": "Skin problem",
+   "keywords": "skin, rash, itching, khujli, daane",
+   "area": "Dermatology",
+   "red": "rash with fever and breathing trouble, swelling of lips or face, spreading blisters",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where is it?",
+     [
+      "Face",
+      "Scalp",
+      "Body",
+      "Hands or feet",
+      "Everywhere"
+     ]
+    ],
+    [
+     "Is it itchy, painful, or neither?",
+     [
+      "Itchy",
+      "Painful",
+      "Neither"
+     ]
+    ],
+    [
+     "Does it have pus or fluid?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any new soap, cream, food or medicine recently?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "urine",
+   "title": "Urine problem",
+   "keywords": "urine burning, peshab, uti, stone, kidney",
+   "area": "Urology",
+   "red": "unable to pass urine, severe side pain with vomiting, fever with shaking",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Burning",
+      "Frequent urge",
+      "Blood in urine",
+      "Difficulty passing",
+      "Pain in the side"
+     ]
+    ],
+    [
+     "Any fever or chills?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any known stone or prostate problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any swelling of face or feet?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "kidney-disease",
+   "title": "Kidney disease",
+   "keywords": "kidney, creatinine, dialysis, kidney failure",
+   "area": "Nephrology",
+   "red": "breathlessness, very little urine, confusion, high potassium symptoms",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is dialysis already advised or running?",
+     [
+      "Running",
+      "Advised",
+      "No"
+     ]
+    ],
+    [
+     "What was the last creatinine, if known?",
+     [
+      "Normal",
+      "High",
+      "Do not know"
+     ]
+    ],
+    [
+     "Do you have diabetes or high BP?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any swelling or reduced urine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "liver",
+   "title": "Liver or jaundice problem",
+   "keywords": "jaundice, liver, peeliya, hepatitis, fatty liver",
+   "area": "Gastroenterology",
+   "red": "vomiting blood, confusion, drowsiness, swollen belly with fever",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the skin or eye yellow?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any swelling of belly or legs?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any alcohol use or past hepatitis?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any vomiting blood or black stools?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pregnancy",
+   "title": "Pregnancy concern",
+   "keywords": "pregnant, pregnancy, garbh, delivery, bleeding",
+   "area": "Obstetrics and Gynecology",
+   "red": "bleeding, severe pain, reduced baby movement, fits, severe headache with swelling",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How many months?",
+     [
+      "Under 3",
+      "3 to 6",
+      "6 to 9",
+      "Not sure"
+     ]
+    ],
+    [
+     "Any bleeding or leaking?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the baby moving normally?",
+     [
+      "Yes",
+      "Less",
+      "Not applicable"
+     ]
+    ],
+    [
+     "Any headache with swelling or blurred vision?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "periods",
+   "title": "Periods or women's problem",
+   "keywords": "periods, mahavari, white discharge, pcos, irregular",
+   "area": "Obstetrics and Gynecology",
+   "red": "soaking a pad each hour, fainting, severe pain with missed period",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Heavy bleeding",
+      "Irregular",
+      "Painful",
+      "Missed",
+      "Discharge"
+     ]
+    ],
+    [
+     "How old are you?",
+     [
+      "Under 18",
+      "18 to 40",
+      "40 to 50",
+      "Over 50"
+     ]
+    ],
+    [
+     "Is there pain in the lower belly?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any chance of pregnancy?",
+     [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "child-fever-cough",
+   "title": "Child with fever, cough or loose motions",
+   "keywords": "child, baby, bachcha, infant, bukhar, loose motions",
+   "area": "Pediatrics",
+   "red": "under 3 months with fever, not feeding, fast breathing, fits, very sleepy, no urine for 8 hours",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How old is the child?",
+     [
+      "Under 3 months",
+      "3 to 12 months",
+      "1 to 5 years",
+      "Over 5 years"
+     ]
+    ],
+    [
+     "Is the child feeding and playing normally?",
+     [
+      "Yes",
+      "Less than usual",
+      "No"
+     ]
+    ],
+    [
+     "Any vomiting, fast breathing, or fits?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Passing urine as usual?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "eye",
+   "title": "Eye problem",
+   "keywords": "eye, aankh, vision, red eye, cataract",
+   "area": "Ophthalmology",
+   "red": "sudden loss of vision, chemical splash, injury, severe pain",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Redness or pain",
+      "Blurred vision",
+      "Sudden loss of vision",
+      "Watering or discharge",
+      "Flashes or floaters"
+     ]
+    ],
+    [
+     "One eye or both?",
+     [
+      "One",
+      "Both"
+     ]
+    ],
+    [
+     "Any injury or chemical?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you wear glasses or have diabetes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ent",
+   "title": "Ear, nose or throat problem",
+   "keywords": "ear pain, throat, gala, nose, hearing, sinus",
+   "area": "ENT",
+   "red": "trouble breathing, cannot swallow saliva, sudden hearing loss, nosebleed that will not stop",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Ear pain",
+      "Hearing loss",
+      "Sore throat",
+      "Blocked nose",
+      "Voice change"
+     ]
+    ],
+    [
+     "Any discharge or fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Difficulty swallowing or breathing?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any dizziness with it?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "dental",
+   "title": "Dental problem",
+   "keywords": "tooth, daant, gum, dental",
+   "area": "Dental",
+   "red": "facial swelling with fever or trouble swallowing",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Toothache",
+      "Swollen gum",
+      "Broken tooth",
+      "Bleeding gum",
+      "Mouth ulcer"
+     ]
+    ],
+    [
+     "Any facial swelling or fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the ulcer older than 3 weeks?",
+     [
+      "Yes",
+      "No",
+      "Not applicable"
+     ]
+    ],
+    [
+     "Do you chew tobacco or smoke?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mental",
+   "title": "Low mood, worry or sleep problem",
+   "keywords": "stress, anxiety, tension, depression, sleep, neend",
+   "area": "Psychiatry",
+   "red": "thoughts of self-harm, hearing voices, not eating or sleeping for days",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the main problem?",
+     [
+      "Low mood",
+      "Worry or fear",
+      "Sleeplessness",
+      "Anger",
+      "Addiction"
+     ]
+    ],
+    [
+     "Is it affecting work or daily life?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any thoughts of harming yourself?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there a family member who can be with you?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "paralysis",
+   "title": "Weakness, numbness, fits or dizziness",
+   "keywords": "paralysis, lakwa, weakness, numb, fits, seizure, chakkar",
+   "area": "Neurology",
+   "red": "face drooping, arm weakness, slurred speech, first fit, sudden loss of balance",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the weakness on one side?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is speech slurred or the face drooping?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Did it start suddenly?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any known fits, BP or diabetes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "cancer",
+   "title": "Lump, cancer concern or weight loss",
+   "keywords": "lump, gaanth, cancer, tumour, weight loss, biopsy",
+   "area": "Oncology",
+   "red": "bleeding, trouble breathing or swallowing, severe pain, sudden weight loss",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where is the lump or problem?",
+     [
+      "Breast",
+      "Neck",
+      "Belly",
+      "Skin",
+      "Other"
+     ]
+    ],
+    [
+     "Is it growing?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any weight loss or bleeding?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Has a biopsy or scan been done?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "injury",
+   "title": "Injury or fracture",
+   "keywords": "fracture, injury, chot, accident, burn, bleeding",
+   "area": "Orthopedics",
+   "red": "head injury with drowsiness, heavy bleeding, deformed limb, large burn",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What happened?",
+     [
+      "Fall",
+      "Road accident",
+      "Cut or bleeding",
+      "Burn",
+      "Sports"
+     ]
+    ],
+    [
+     "Can the part be moved?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there bleeding, deformity or severe swelling?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any head injury, vomiting or drowsiness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "piles",
+   "title": "Piles, constipation or loose motions",
+   "keywords": "piles, bawaseer, constipation, kabz, loose motions, fissure",
+   "area": "Gastroenterology",
+   "red": "black stools, heavy bleeding, severe pain, dehydration",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Constipation",
+      "Loose motions",
+      "Pain or bleeding at the anus",
+      "Gas and bloating"
+     ]
+    ],
+    [
+     "Is there blood?",
+     [
+      "Fresh red blood",
+      "Black stools",
+      "No"
+     ]
+    ],
+    [
+     "Any weight loss?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any change in habit for weeks?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "thyroid",
+   "title": "Thyroid or weight problem",
+   "keywords": "thyroid, weight gain, weight loss, obesity, motapa",
+   "area": "Endocrinology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Weight gain",
+      "Weight loss",
+      "Neck swelling",
+      "Tiredness",
+      "Hair fall"
+     ]
+    ],
+    [
+     "Was a thyroid test done?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any palpitations or heat intolerance?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there a family history of thyroid or diabetes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "heart-known",
+   "title": "Known heart problem or after heart surgery",
+   "keywords": "heart, bypass, stent, angioplasty, valve, pacemaker, CABG",
+   "area": "Cardiology",
+   "red": "chest pain, breathlessness, fainting, swelling of legs",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What treatment was done?",
+     [
+      "Stent",
+      "Bypass",
+      "Valve",
+      "Pacemaker",
+      "Not operated"
+     ]
+    ],
+    [
+     "When was it done?",
+     [
+      "This month",
+      "This year",
+      "Long ago"
+     ]
+    ],
+    [
+     "Any new chest pain or breathlessness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you take your regular treatment?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "anemia",
+   "title": "Weakness, tiredness or low blood",
+   "keywords": "weakness, kamzori, anemia, khoon ki kami, tired",
+   "area": "General medicine",
+   "red": "fainting, chest pain, black stools",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there breathlessness on walking?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any bleeding anywhere, including heavy periods?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is food mostly vegetarian?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any weight loss?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "hiv-hepatitis",
+   "title": "HIV, hepatitis or infection concern",
+   "keywords": "hiv, aids, hepatitis, tb, tuberculosis, infection",
+   "area": "Infectious diseases",
+   "red": "cough with blood, high fever, severe weakness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which one?",
+     [
+      "HIV",
+      "Hepatitis B or C",
+      "TB",
+      "Not sure"
+     ]
+    ],
+    [
+     "Has a test been done?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is treatment running?",
+     [
+      "Yes",
+      "No",
+      "Not applicable"
+     ]
+    ],
+    [
+     "Any fever, cough for weeks or weight loss?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "elderly-fall",
+   "title": "Elderly care or recent fall",
+   "keywords": "old age, bujurg, fall, memory, dementia, bedridden",
+   "area": "Geriatrics",
+   "red": "head injury, sudden confusion, unable to stand after a fall",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Fall",
+      "Memory loss",
+      "Not eating",
+      "Confusion",
+      "Bed sores"
+     ]
+    ],
+    [
+     "Any injury to head or hip?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any new medicine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is someone caring for them?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  }
+ ]
+}

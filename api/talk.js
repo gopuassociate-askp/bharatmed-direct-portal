@@ -1,5 +1,8 @@
-// Short interview before the full answer: asks one question at a time, gives brief general advice,
-// or says "go to emergency". Never diagnoses, never names medicines or doses. Nothing is stored.
+// Short interview before the full answer: asks one question at a time (from a ready-made, doctor-reviewable
+// question bank first; new questions only if the bank has none), gives brief general advice, or says "go to emergency".
+// Never diagnoses, never names medicines or doses. Only the problem area and question/answer pairs are saved
+// (no free text, no names, no digits) to the sink in QA_SINK_URL, and to the function log.
+const BANK = require('../lib/question-bank.json').complaints;
 const MODEL = process.env.GUIDE_MODEL || 'claude-haiku-5-5';
 const LANGS = { en: 'English', hi: 'Hindi', bn: 'Bangla', mr: 'Marathi', gu: 'Gujarati', ta: 'Tamil', te: 'Telugu', kn: 'Kannada', ml: 'Malayalam', pa: 'Punjabi', ur: 'Urdu', or: 'Odia', as: 'Assamese', ar: 'Arabic', ru: 'Russian' };
 const MAXQ = 5;
@@ -11,21 +14,41 @@ function limited(ip) {
   if (a.length >= 40) return true;
   a.push(now); hits.set(ip, a); return false;
 }
+function bankFor(text) {
+  const t = text.toLowerCase();
+  const hit = BANK.filter(c => c.keywords.split(',').some(k => k.trim().length > 2 && t.includes(k.trim())));
+  const full = c => `[${c.id}] ${c.title}. Questions in order: ${c.qs.map(q => q[0] + ' (' + q[1].join(' / ') + ')').join(' | ')}. Emergency signs: ${c.red || 'none listed'}`;
+  const list = hit.length && hit.length <= 3 ? hit.map(full).concat(['Other complaints in the bank (titles only): ' + BANK.filter(c => !hit.includes(c)).map(c => `[${c.id}] ${c.title}`).join('; ')]) : BANK.map(full);
+  return list.join('\n');
+}
+const clean = (x, n) => String(x || '').replace(/[0-9]/g, '#').replace(/\S+@\S+/g, '').slice(0, n);
+async function save(topic, hist, action, isNew) {
+  const rec = { t: new Date().toISOString().slice(0, 10), topic: clean(topic, 60), fromBank: !isNew, outcome: action, qa: hist.map(h => [clean(h.q, 200), clean(h.a, 80)]) };
+  console.log('QA_SESSION ' + JSON.stringify(rec));
+  const url = process.env.QA_SINK_URL;
+  if (url) { try { await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-sink-key': process.env.QA_SINK_KEY || '' }, body: JSON.stringify(rec), signal: AbortSignal.timeout(4000) }); } catch (e) { console.error('sink failed'); } }
+}
 const TOOL = {
   name: 'step',
   description: 'Choose the next step of the short interview.',
   input_schema: {
     type: 'object',
     properties: {
+      topic: { type: 'string', description: 'The bank id of the matching complaint (for example abdominal-pain), or "new: <short problem area in English>" if no bank complaint fits.' },
       action: { type: 'string', enum: ['ask', 'emergency', 'ready'], description: 'ask: ask one more question. emergency: the answers suggest the patient should go to an emergency department now. ready: enough has been asked; give a short general note and invite the patient to see the full guidance.' },
       question: { type: 'string', description: 'For ask: ONE short question in the reply language, answerable without medical knowledge. Empty otherwise.' },
       options: { type: 'array', items: { type: 'string' }, description: 'For ask: 2 to 4 short tap answers in the reply language, or an empty list if a free answer is better (for example "since when").' },
       message: { type: 'string', description: 'For emergency: 2 short sentences: go to the nearest emergency department now or call 108, and why in plain words. For ready: 2 to 4 short sentences of general advice (rest, fluids, light food, what to watch for, when to see a doctor). Never name a medicine or dose. Empty for ask.' }
     },
-    required: ['action', 'question', 'options', 'message']
+    required: ['topic', 'action', 'question', 'options', 'message']
   }
 };
-const SYSTEM = lang => `You are the first step of a health-navigation website in India. You are a signpost, not a doctor. A patient (or family member) has written a complaint. You run a very short interview, one question at a time, like a caring doctor's assistant.
+const SYSTEM = (lang, bank) => `READY-MADE QUESTION BANK (written for doctors to review). First pick the complaint that fits and use its questions, in its order, skipping any the patient already answered in the complaint or in earlier answers. Use the bank's exact question meaning and answer choices, translated into the reply language. Ask a question that is not in the bank only if the bank has no complaint that fits, or an answer opens something the bank does not cover. Set topic to the bank id, or "new: ..." when you go outside the bank.
+
+${bank}
+
+---
+`+`You are the first step of a health-navigation website in India. You are a signpost, not a doctor. A patient (or family member) has written a complaint. You run a very short interview, one question at a time, like a caring doctor's assistant.
 Rules:
 - Ask only ONE question per turn. Keep it short and simple. First question (when nothing has been asked yet): usually "since when" or whatever matters most for this complaint.
 - Never diagnose. Never name any medicine, dose, injection or treatment. Never promise a cause.
@@ -59,7 +82,7 @@ module.exports = async (req, res) => {
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 700, system: SYSTEM(lang), tools: [TOOL], tool_choice: { type: 'tool', name: 'step' }, messages: [{ role: 'user', content: transcript }] }),
+      body: JSON.stringify({ model: MODEL, max_tokens: 700, system: SYSTEM(lang, bankFor(text)), tools: [TOOL], tool_choice: { type: 'tool', name: 'step' }, messages: [{ role: 'user', content: transcript }] }),
       signal: AbortSignal.timeout(25000)
     });
     if (!r.ok) { console.error('talk upstream', r.status); return res.status(502).json({ error: 'ai' }); }
@@ -68,6 +91,7 @@ module.exports = async (req, res) => {
     if (!i || !['ask', 'emergency', 'ready'].includes(i.action)) return res.status(502).json({ error: 'ai' });
     let action = i.action;
     if (action === 'ask' && (hist.length >= MAXQ || !String(i.question || '').trim())) action = 'ready';
+    if (action !== 'ask') await save(i.topic || 'unknown', hist, action, /^new/i.test(String(i.topic || '')));
     return res.status(200).json({
       action,
       question: String(i.question || '').slice(0, 300),
