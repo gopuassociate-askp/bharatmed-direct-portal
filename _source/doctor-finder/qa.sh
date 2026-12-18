@@ -3,7 +3,7 @@
 # It makes a secret key for you, shows it once on this screen, and does not send it anywhere.
 set -e
 D=/opt/doctor-finder
-URL=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/caf1a6f5a4f3b7a9a15c6aa7e61b4b2d12e60ad9/_source/doctor-finder/web.mjs
+URL=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/36ac00ad4c33a0da6b07ba772be601cd6d10142d/_source/doctor-finder/web.mjs
 [ -f "$D/web.env" ] || { echo "Your saved keys were not found. Nothing changed. Please tell Claude."; exit 1; }
 curl -fsSL "$URL" -o "$D/web.mjs.new"
 mkdir -p "$D/qa"; chown 1000:1000 "$D/qa"
