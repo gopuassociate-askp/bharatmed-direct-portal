@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BharatMed</string>
+    <!-- The website this app shows. Change here if the domain changes. -->
+    <string name="start_url">https://bharatmed-direct-portal-soh5.vercel.app/</string>
+</resources>

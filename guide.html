@@ -107,7 +107,7 @@ const android=/Android/i.test(navigator.userAgent);
 $('inappGo').href=android?'intent://'+location.host+location.pathname+location.search+'#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end':location.href;
 $('inappGo').hidden=!android;$('inappCopy').hidden=android;
 $('inappCopy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('inappMsg').textContent='✓ Copied. Paste it in any browser. / कॉपी हो गया। किसी भी browser में पेस्ट करें।'}catch(x){$('inappMsg').textContent=location.href}};
-function showInapp(scroll){$('inapp').hidden=false;if(scroll)$('inapp').scrollIntoView({behavior:'smooth'})}
+function showInapp(scroll){if(/BharatMedApp/.test(navigator.userAgent))return;$('inapp').hidden=false;if(scroll)$('inapp').scrollIntoView({behavior:'smooth'})}
 let pickDog;
 for(const id of ['cam','file'])$(id).addEventListener('click',()=>{clearTimeout(pickDog);const had=chosen;pickDog=setTimeout(()=>{if(chosen===had&&document.visibilityState=='visible')showInapp(true)},7000)});
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;

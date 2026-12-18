@@ -1,5 +1,6 @@
 // Offers "Install app" in browsers that support it. No browser is forced.
 (()=>{
+  if(/BharatMedApp/.test(navigator.userAgent))return;
   const bar=(text,act)=>{
     const d=document.createElement('div');d.id='bm-bar';d.className='notranslate';
     d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483647;display:flex;gap:8px';
