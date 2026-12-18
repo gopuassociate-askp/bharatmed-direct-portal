@@ -1,13 +1,13 @@
 {
  "_note": "DRAFT question bank prepared by Claude for doctor review. Not medical advice. Each complaint: ordered questions and red flags. Doctors edit this file.",
- "version": 2,
+ "version": 3,
  "updated": "2026-12-18",
  "reviewed": false,
  "complaints": [
   {
    "id": "abdominal-pain",
    "title": "Stomach or belly pain",
-   "keywords": "stomach pain, belly pain, pet dard, pet mein dard",
+   "keywords": "stomach pain, belly pain, pet dard, pet mein dard, पेट दर्द, पेट में दर्द, पेट दुख रहा, pet dukh, pet dukhta, pet mein maroda, पेट दुख, पेट दुखता, पेट में मरोड़",
    "area": "Gastroenterology",
    "red": "severe pain, black stools, vomiting blood, rigid belly, pregnancy with pain",
    "qs": [
@@ -62,7 +62,7 @@
   {
    "id": "fever",
    "title": "Fever",
-   "keywords": "fever, bukhar, temperature",
+   "keywords": "fever, bukhar, temperature, बुखार, तेज़ बुखार, ताप, bukhar hai, badan garam, शरीर गरम, बदन गरम",
    "area": "General medicine",
    "red": "fever with confusion, stiff neck, fits, breathlessness, child very drowsy, fever above 5 days",
    "qs": [
@@ -115,7 +115,7 @@
   {
    "id": "chest-pain",
    "title": "Chest pain",
-   "keywords": "chest pain, seene mein dard, heaviness",
+   "keywords": "chest pain, seene mein dard, heaviness, सीने में दर्द, छाती में दर्द, सीना भारी, seena dukh, chhati dukh, सीना दुख",
    "area": "Cardiology",
    "red": "pressure with sweating, spread to arm or jaw, breathlessness, fainting",
    "qs": [
@@ -164,7 +164,7 @@
   {
    "id": "breathlessness",
    "title": "Breathlessness or cough",
-   "keywords": "cough, breathless, saans, khansi, asthma",
+   "keywords": "cough, breathless, saans, khansi, asthma, सांस फूलना, खांसी, सांस लेने में तकलीफ, saans nahi, dam phoolna, सांस नहीं आती",
    "area": "Pulmonology",
    "red": "cannot speak full sentences, blue lips, coughing blood, chest pain",
    "qs": [
@@ -213,7 +213,7 @@
   {
    "id": "headache",
    "title": "Headache",
-   "keywords": "headache, sir dard, migraine",
+   "keywords": "headache, sir dard, migraine, सिर दर्द, सर दर्द, माइग्रेन, sir dukh, sar dukh, सिर दुख, सर दुखता",
    "area": "Neurology",
    "red": "sudden severe headache, weakness, speech trouble, fits, fever with stiff neck",
    "qs": [
@@ -263,7 +263,7 @@
   {
    "id": "back-pain",
    "title": "Back or neck pain",
-   "keywords": "back pain, kamar dard, neck pain, sciatica",
+   "keywords": "back pain, kamar dard, neck pain, sciatica, कमर दर्द, पीठ दर्द, सायटिका, kamar dukh, कमर दुख",
    "area": "Orthopedics",
    "red": "leg weakness, loss of urine or stool control, after major injury, with fever",
    "qs": [
@@ -310,7 +310,7 @@
   {
    "id": "joint-pain",
    "title": "Joint pain or swelling",
-   "keywords": "knee pain, joint pain, ghutne mein dard, arthritis, swelling",
+   "keywords": "knee pain, joint pain, ghutne mein dard, arthritis, swelling, घुटने में दर्द, जोड़ों का दर्द, गठिया, ghutne dukh, ghutna dukh, घुटने दुख, घुटना दुखता",
    "area": "Orthopedics",
    "red": "hot swollen joint with fever, unable to bear weight after injury",
    "qs": [
@@ -360,7 +360,7 @@
   {
    "id": "diabetes",
    "title": "High sugar or diabetes",
-   "keywords": "sugar, diabetes, madhumeh, thirst, frequent urine",
+   "keywords": "sugar, diabetes, madhumeh, thirst, frequent urine, शुगर, मधुमेह, डायबिटीज़, प्यास ज़्यादा",
    "area": "Endocrinology",
    "red": "vomiting with high sugar, deep fast breathing, drowsiness, very high sugar reading",
    "qs": [
@@ -410,7 +410,7 @@
   {
    "id": "blood-pressure",
    "title": "High blood pressure",
-   "keywords": "bp, blood pressure, hypertension, dizziness",
+   "keywords": "bp, blood pressure, hypertension, dizziness, बीपी, ब्लड प्रेशर, उच्च रक्तचाप",
    "area": "Cardiology",
    "red": "very high reading with chest pain, weakness, speech trouble, severe headache",
    "qs": [
@@ -457,7 +457,7 @@
   {
    "id": "skin",
    "title": "Skin problem",
-   "keywords": "skin, rash, itching, khujli, daane",
+   "keywords": "skin, rash, itching, khujli, daane, त्वचा, खुजली, दाने, चकत्ते, chamdi, skin problem, चमड़ी",
    "area": "Dermatology",
    "red": "rash with fever and breathing trouble, swelling of lips or face, spreading blisters",
    "qs": [
@@ -508,7 +508,7 @@
   {
    "id": "urine",
    "title": "Urine problem",
-   "keywords": "urine burning, peshab, uti, stone, kidney",
+   "keywords": "urine burning, peshab, uti, stone, kidney, पेशाब में जलन, पेशाब, यूरिन, peshab mein dikkat, peshab jalan, पेशाब में दिक्कत",
    "area": "Urology",
    "red": "unable to pass urine, severe side pain with vomiting, fever with shaking",
    "qs": [
@@ -558,7 +558,7 @@
   {
    "id": "kidney-disease",
    "title": "Kidney disease",
-   "keywords": "kidney, creatinine, dialysis, kidney failure",
+   "keywords": "kidney, creatinine, dialysis, kidney failure, किडनी, गुर्दा",
    "area": "Nephrology",
    "red": "breathlessness, very little urine, confusion, high potassium symptoms",
    "qs": [
@@ -607,7 +607,7 @@
   {
    "id": "liver",
    "title": "Liver or jaundice problem",
-   "keywords": "jaundice, liver, peeliya, hepatitis, fatty liver",
+   "keywords": "jaundice, liver, peeliya, hepatitis, fatty liver, लिवर, जिगर, पीलिया",
    "area": "Gastroenterology",
    "red": "vomiting blood, confusion, drowsiness, swollen belly with fever",
    "qs": [
@@ -654,7 +654,7 @@
   {
    "id": "pregnancy",
    "title": "Pregnancy concern",
-   "keywords": "pregnant, pregnancy, garbh, delivery, bleeding",
+   "keywords": "pregnant, pregnancy, garbh, delivery, bleeding, गर्भवती, प्रेगनेंसी, गर्भ",
    "area": "Obstetrics and Gynecology",
    "red": "bleeding, severe pain, reduced baby movement, fits, severe headache with swelling",
    "qs": [
@@ -704,7 +704,7 @@
   {
    "id": "periods",
    "title": "Periods or women's problem",
-   "keywords": "periods, mahavari, white discharge, pcos, irregular",
+   "keywords": "periods, mahavari, white discharge, pcos, irregular, माहवारी, पीरियड, सफ़ेद पानी",
    "area": "Obstetrics and Gynecology",
    "red": "soaking a pad each hour, fainting, severe pain with missed period",
    "qs": [
@@ -757,7 +757,7 @@
   {
    "id": "child-fever-cough",
    "title": "Child with fever, cough or loose motions",
-   "keywords": "child, baby, bachcha, infant, bukhar, loose motions",
+   "keywords": "child, baby, bachcha, infant, bukhar, loose motions, बच्चे को बुखार, बच्चा, शिशु",
    "area": "Pediatrics",
    "red": "under 3 months with fever, not feeding, fast breathing, fits, very sleepy, no urine for 8 hours",
    "qs": [
@@ -807,7 +807,7 @@
   {
    "id": "eye",
    "title": "Eye problem",
-   "keywords": "eye, aankh, vision, red eye, cataract",
+   "keywords": "eye, aankh, vision, red eye, cataract, आँख, नज़र, दिखाई नहीं देता",
    "area": "Ophthalmology",
    "red": "sudden loss of vision, chemical splash, injury, severe pain",
    "qs": [
@@ -857,7 +857,7 @@
   {
    "id": "ent",
    "title": "Ear, nose or throat problem",
-   "keywords": "ear pain, throat, gala, nose, hearing, sinus",
+   "keywords": "ear pain, throat, gala, nose, hearing, sinus, कान, नाक, गला, गले में दर्द",
    "area": "ENT",
    "red": "trouble breathing, cannot swallow saliva, sudden hearing loss, nosebleed that will not stop",
    "qs": [
@@ -907,7 +907,7 @@
   {
    "id": "dental",
    "title": "Dental problem",
-   "keywords": "tooth, daant, gum, dental",
+   "keywords": "tooth, daant, gum, dental, दांत, मसूड़े",
    "area": "Dental",
    "red": "facial swelling with fever or trouble swallowing",
    "qs": [
@@ -958,7 +958,7 @@
   {
    "id": "mental",
    "title": "Low mood, worry or sleep problem",
-   "keywords": "stress, anxiety, tension, depression, sleep, neend",
+   "keywords": "stress, anxiety, tension, depression, sleep, neend, तनाव, चिंता, नींद, अवसाद",
    "area": "Psychiatry",
    "red": "thoughts of self-harm, hearing voices, not eating or sleeping for days",
    "qs": [
@@ -1008,7 +1008,7 @@
   {
    "id": "paralysis",
    "title": "Weakness, numbness, fits or dizziness",
-   "keywords": "paralysis, lakwa, weakness, numb, fits, seizure, chakkar",
+   "keywords": "paralysis, lakwa, weakness, numb, fits, seizure, chakkar, लकवा, कमज़ोरी, चक्कर, दौरा",
    "area": "Neurology",
    "red": "face drooping, arm weakness, slurred speech, first fit, sudden loss of balance",
    "qs": [
@@ -1055,7 +1055,7 @@
   {
    "id": "cancer",
    "title": "Lump, cancer concern or weight loss",
-   "keywords": "lump, gaanth, cancer, tumour, weight loss, biopsy",
+   "keywords": "lump, gaanth, cancer, tumour, weight loss, biopsy, गांठ, कैंसर, वज़न घटना",
    "area": "Oncology",
    "red": "bleeding, trouble breathing or swallowing, severe pain, sudden weight loss",
    "qs": [
@@ -1105,7 +1105,7 @@
   {
    "id": "injury",
    "title": "Injury or fracture",
-   "keywords": "fracture, injury, chot, accident, burn, bleeding",
+   "keywords": "fracture, injury, chot, accident, burn, bleeding, चोट, फ्रैक्चर, दुर्घटना, जल गया",
    "area": "Orthopedics",
    "red": "head injury with drowsiness, heavy bleeding, deformed limb, large burn",
    "qs": [
@@ -1155,7 +1155,7 @@
   {
    "id": "piles",
    "title": "Piles, constipation or loose motions",
-   "keywords": "piles, bawaseer, constipation, kabz, loose motions, fissure",
+   "keywords": "piles, bawaseer, constipation, kabz, loose motions, fissure, बवासीर, कब्ज़, दस्त",
    "area": "Gastroenterology",
    "red": "black stools, heavy bleeding, severe pain, dehydration",
    "qs": [
@@ -1205,7 +1205,7 @@
   {
    "id": "thyroid",
    "title": "Thyroid or weight problem",
-   "keywords": "thyroid, weight gain, weight loss, obesity, motapa",
+   "keywords": "thyroid, weight gain, weight loss, obesity, motapa, थायरॉइड, मोटापा, वज़न",
    "area": "Endocrinology",
    "red": "",
    "qs": [
@@ -1255,7 +1255,7 @@
   {
    "id": "heart-known",
    "title": "Known heart problem or after heart surgery",
-   "keywords": "heart, bypass, stent, angioplasty, valve, pacemaker, CABG",
+   "keywords": "heart, bypass, stent, angioplasty, valve, pacemaker, CABG, दिल, बाईपास, स्टेंट, एंजियोप्लास्टी",
    "area": "Cardiology",
    "red": "chest pain, breathlessness, fainting, swelling of legs",
    "qs": [
@@ -1306,7 +1306,7 @@
   {
    "id": "anemia",
    "title": "Weakness, tiredness or low blood",
-   "keywords": "weakness, kamzori, anemia, khoon ki kami, tired",
+   "keywords": "weakness, kamzori, anemia, khoon ki kami, tired, कमज़ोरी, खून की कमी, थकान, khoon kam, chakkar aate, tired, थकावट",
    "area": "General medicine",
    "red": "fainting, chest pain, black stools",
    "qs": [
@@ -1353,7 +1353,7 @@
   {
    "id": "hiv-hepatitis",
    "title": "HIV, hepatitis or infection concern",
-   "keywords": "hiv, aids, hepatitis, tb, tuberculosis, infection",
+   "keywords": "hiv, aids, hepatitis, tb, tuberculosis, infection, एचआईवी, हेपेटाइटिस, टीबी",
    "area": "Infectious diseases",
    "red": "cough with blood, high fever, severe weakness",
    "qs": [
@@ -1403,7 +1403,7 @@
   {
    "id": "elderly-fall",
    "title": "Elderly care or recent fall",
-   "keywords": "old age, bujurg, fall, memory, dementia, bedridden",
+   "keywords": "old age, bujurg, fall, memory, dementia, bedridden, बुज़ुर्ग, गिर गए, याददाश्त",
    "area": "Geriatrics",
    "red": "head injury, sudden confusion, unable to stand after a fall",
    "qs": [
@@ -1453,7 +1453,7 @@
   {
    "id": "cold-throat",
    "title": "Cold, sore throat or blocked nose",
-   "keywords": "cold, zukam, sore throat, gala kharab, runny nose",
+   "keywords": "cold, zukam, sore throat, gala kharab, runny nose, gala dukh, gale mein kharash, गला दुख, गले में खराश",
    "area": "General medicine",
    "red": "trouble breathing, cannot swallow, fever above 3 days",
    "qs": [
@@ -1500,7 +1500,7 @@
   {
    "id": "vomiting",
    "title": "Vomiting or nausea",
-   "keywords": "vomiting, ulti, nausea, ji machlana",
+   "keywords": "vomiting, ulti, nausea, ji machlana, ulti aa rahi, उल्टी आ रही",
    "area": "Gastroenterology",
    "red": "blood in vomit, cannot keep water down, no urine for 8 hours, severe headache",
    "qs": [
@@ -2559,6 +2559,3795 @@
     ],
     [
      "Have you been told the cost?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "loose-motions",
+   "title": "Loose motions or dysentery",
+   "keywords": "loose motion, dast, patla potty, diarrhoea, दस्त, पतला पैखाना, पेचिश",
+   "area": "Gastroenterology",
+   "red": "blood in stool, dehydration, no urine 8 hours, child very drowsy",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How many times a day?",
+     [
+      "2 to 3",
+      "4 to 8",
+      "More than 8"
+     ]
+    ],
+    [
+     "Is there blood or mucus?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there vomiting or fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Can the patient drink fluids?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "constipation",
+   "title": "Constipation",
+   "keywords": "constipation, kabz, potty nahi aati, कब्ज़",
+   "area": "Gastroenterology",
+   "red": "blood in stool, severe belly pain, vomiting",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How many days without a motion?",
+     [
+      "2 to 3",
+      "4 to 7",
+      "More than a week"
+     ]
+    ],
+    [
+     "Is there pain or blood while passing?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any weight loss or change in habit for weeks?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "bloating",
+   "title": "Gas, bloating or heaviness in the belly",
+   "keywords": "gas, pet phoolna, bloating, pet bhaari, गैस, पेट फूलना",
+   "area": "Gastroenterology",
+   "red": "severe pain, vomiting, black stools",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it after meals?",
+     [
+      "Yes",
+      "No",
+      "Always"
+     ]
+    ],
+    [
+     "Any weight loss or loss of appetite?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any change in stools?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "blood-in-stool",
+   "title": "Blood in stool or black stool",
+   "keywords": "blood in stool, khoon potty mein, kala potty, piles bleeding, मल में खून, काला पैखाना",
+   "area": "Gastroenterology",
+   "red": "heavy bleeding, dizziness, black tarry stool",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What colour?",
+     [
+      "Bright red",
+      "Dark red",
+      "Black"
+     ]
+    ],
+    [
+     "Is there pain at the anus?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any weakness, dizziness or weight loss?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "vomiting-child",
+   "title": "Child vomiting or not feeding",
+   "keywords": "bachcha ulti, baby vomiting, doodh nahi pi raha, बच्चे को उल्टी",
+   "area": "Pediatrics",
+   "red": "green vomit, blood, very sleepy, no urine for 8 hours, under 3 months",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age of the child?",
+     [
+      "Under 3 months",
+      "3 to 12 months",
+      "1 to 5 years",
+      "Over 5 years"
+     ]
+    ],
+    [
+     "How many times?",
+     [
+      "1 to 2",
+      "3 to 5",
+      "More than 5"
+     ]
+    ],
+    [
+     "Is the child passing urine and drinking?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "child-cold",
+   "title": "Child with cold or cough",
+   "keywords": "bachche ko khansi, child cough, naak behna, बच्चे को खांसी, ज़ुकाम",
+   "area": "Pediatrics",
+   "red": "fast breathing, chest pulling in, blue lips, not feeding",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age of the child?",
+     [
+      "Under 3 months",
+      "3 to 12 months",
+      "1 to 5 years",
+      "Over 5 years"
+     ]
+    ],
+    [
+     "Is the child breathing fast or noisily?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "child-rash",
+   "title": "Child with rash or spots",
+   "keywords": "bachche ko daane, chickenpox, measles, chheenta, बच्चे को दाने, माता",
+   "area": "Pediatrics",
+   "red": "rash with breathing trouble, very sleepy, purple spots",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Are the spots with fluid or dry?",
+     [
+      "Fluid",
+      "Dry",
+      "Both"
+     ]
+    ],
+    [
+     "Any sick contact at home or school?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "newborn",
+   "title": "Newborn problem",
+   "keywords": "newborn, naya janma baccha, jaundice baby, peela baccha, नवजात, बच्चा पीला",
+   "area": "Pediatrics",
+   "red": "yellow in first day, not feeding, fever, fits",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How many days old?",
+     [
+      "1 to 3",
+      "4 to 14",
+      "15 to 28"
+     ]
+    ],
+    [
+     "Is the baby feeding well?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the skin or eye yellow?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "vaccination",
+   "title": "Vaccination question",
+   "keywords": "vaccine, tika, tikakaran, vaccination schedule, टीका, टीकाकरण",
+   "area": "Pediatrics",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "For whom?",
+     [
+      "Baby",
+      "Child",
+      "Adult",
+      "Pregnant woman",
+      "Elderly"
+     ]
+    ],
+    [
+     "Which one are you asking about?",
+     [
+      "Routine schedule",
+      "Missed dose",
+      "Travel",
+      "Dog bite",
+      "Other"
+     ]
+    ],
+    [
+     "Any allergy to a vaccine before?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "period-pain",
+   "title": "Painful or heavy periods",
+   "keywords": "period pain, mahavari dard, heavy bleeding, maahwari, माहवारी में दर्द, ज़्यादा खून",
+   "area": "Obstetrics and Gynecology",
+   "red": "soaking a pad every hour, fainting, severe pain with missed period",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the bleeding heavy?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the pain stopping daily work?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any chance of pregnancy?",
+     [
+      "Yes",
+      "No",
+      "Not sure"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "missed-period",
+   "title": "Missed period or pregnancy test",
+   "keywords": "period miss, mahavari nahi aayi, pregnancy test, late period, माहवारी नहीं आई",
+   "area": "Obstetrics and Gynecology",
+   "red": "severe one-sided pain, fainting, heavy bleeding",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How many days late?",
+     [
+      "Under 10",
+      "10 to 30",
+      "More than 30"
+     ]
+    ],
+    [
+     "Was a pregnancy test done?",
+     [
+      "Positive",
+      "Negative",
+      "Not done"
+     ]
+    ],
+    [
+     "Any pain or bleeding?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "white-discharge",
+   "title": "White discharge or itching in women",
+   "keywords": "white discharge, safed paani, safed pani, itching private part, सफ़ेद पानी, खुजली",
+   "area": "Obstetrics and Gynecology",
+   "red": "fever, severe lower belly pain, foul bleeding",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there a bad smell or colour change?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there itching or burning?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the woman married or sexually active?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "menopause",
+   "title": "Menopause symptoms",
+   "keywords": "menopause, hot flushes, periods band, garmi lagna, रजोनिवृत्ति",
+   "area": "Obstetrics and Gynecology",
+   "red": "heavy bleeding after periods stopped",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age?",
+     [
+      "Under 40",
+      "40 to 50",
+      "Over 50"
+     ]
+    ],
+    [
+     "Which symptom bothers most?",
+     [
+      "Hot flushes",
+      "Mood",
+      "Sleep",
+      "Bleeding",
+      "Bone pain"
+     ]
+    ],
+    [
+     "Any bleeding after 1 year without periods?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pregnancy-early",
+   "title": "Early pregnancy care",
+   "keywords": "pregnant, garbhavastha, pregnancy care, first trimester, गर्भावस्था",
+   "area": "Obstetrics and Gynecology",
+   "red": "bleeding, severe pain, reduced baby movement, fits, severe headache",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How many months?",
+     [
+      "Under 3",
+      "3 to 6",
+      "6 to 9"
+     ]
+    ],
+    [
+     "Is this the first pregnancy?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any BP, sugar or thyroid problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "delivery",
+   "title": "Labour or delivery planning",
+   "keywords": "delivery, labour pain, normal delivery, cesarean, प्रसव, डिलीवरी",
+   "area": "Obstetrics and Gynecology",
+   "red": "water breaking, bleeding, reduced baby movement, regular strong pains",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How many weeks?",
+     [
+      "Under 37",
+      "37 to 40",
+      "Over 40"
+     ]
+    ],
+    [
+     "Is it your first baby?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Was the earlier delivery normal or caesarean?",
+     [
+      "Normal",
+      "Caesarean",
+      "None"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "postpartum",
+   "title": "Problem after delivery",
+   "keywords": "after delivery, postpartum, breastfeeding problem, delivery ke baad, प्रसव के बाद",
+   "area": "Obstetrics and Gynecology",
+   "red": "heavy bleeding, fever, severe pain, thoughts of harm",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How long since delivery?",
+     [
+      "Under 2 weeks",
+      "2 to 6 weeks",
+      "More than 6 weeks"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Bleeding",
+      "Fever",
+      "Breast pain",
+      "Low mood",
+      "Wound pain"
+     ]
+    ],
+    [
+     "Is the baby feeding well?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "contraception",
+   "title": "Family planning",
+   "keywords": "family planning, contraception, garbhnirodh, copper t, nasbandi, परिवार नियोजन",
+   "area": "Obstetrics and Gynecology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Who is asking?",
+     [
+      "Woman",
+      "Man",
+      "Couple"
+     ]
+    ],
+    [
+     "Do you want a short or long method?",
+     [
+      "Short",
+      "Long",
+      "Permanent"
+     ]
+    ],
+    [
+     "Any BP, clots or breastfeeding?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "erectile",
+   "title": "Sexual health problem in men",
+   "keywords": "erectile dysfunction, sexual weakness, nightfall, mardana kamzori, यौन कमज़ोरी, नपुंसकता",
+   "area": "Urology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Erection",
+      "Early ejaculation",
+      "Low desire",
+      "Pain"
+     ]
+    ],
+    [
+     "Any diabetes, BP or heart problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any stress or sleep problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "testicle",
+   "title": "Pain or swelling in the testicle",
+   "keywords": "testicle pain, andkosh, swelling scrotum, hydrocele, अंडकोष में दर्द",
+   "area": "Urology",
+   "red": "sudden severe pain, vomiting",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the pain sudden and severe?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there swelling or redness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any fever or burning urine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "std",
+   "title": "Genital infection or discharge",
+   "keywords": "std, std test, discharge, sexual infection, genital sore, गुप्त रोग",
+   "area": "Dermatology and Venereology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the problem?",
+     [
+      "Discharge",
+      "Sore or ulcer",
+      "Itching",
+      "Burning urine"
+     ]
+    ],
+    [
+     "Is the partner also having symptoms?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any new partner recently?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "kidney-stone",
+   "title": "Kidney stone",
+   "keywords": "kidney stone, pathri, gurde ki pathri, renal colic, किडनी की पथरी",
+   "area": "Urology",
+   "red": "fever with pain, unable to pass urine, severe vomiting",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where is the pain?",
+     [
+      "Back or side",
+      "Lower belly",
+      "Groin"
+     ]
+    ],
+    [
+     "Is there blood in urine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Was a stone seen on scan?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "urine-leak",
+   "title": "Urine leakage or frequent urge",
+   "keywords": "urine leak, peshab nikal jana, frequent urination, bar bar peshab, पेशाब रुकता नहीं",
+   "area": "Urology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it on coughing, or a sudden urge?",
+     [
+      "Coughing",
+      "Sudden urge",
+      "Both"
+     ]
+    ],
+    [
+     "Any burning or blood?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any diabetes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "dialysis",
+   "title": "Dialysis or advanced kidney disease",
+   "keywords": "dialysis, kidney failure, creatinine high, kidney kharab, डायलिसिस, किडनी फेल",
+   "area": "Nephrology",
+   "red": "breathlessness, very little urine, confusion",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is dialysis running, advised, or not yet?",
+     [
+      "Running",
+      "Advised",
+      "Not yet"
+     ]
+    ],
+    [
+     "Which city is the patient in?",
+     []
+    ],
+    [
+     "Is a transplant being considered?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "transplant-eval",
+   "title": "Transplant evaluation",
+   "keywords": "kidney transplant, liver transplant, donor, ट्रांसप्लांट, किडनी बदलना",
+   "area": "Transplant",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which organ?",
+     [
+      "Kidney",
+      "Liver",
+      "Heart",
+      "Other"
+     ]
+    ],
+    [
+     "Is there a living donor?",
+     [
+      "Yes",
+      "No",
+      "Not yet"
+     ]
+    ],
+    [
+     "Is the patient registered anywhere?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "hepatitis-b-c",
+   "title": "Hepatitis B or C",
+   "keywords": "hepatitis b, hepatitis c, hep b, hbsag positive, पीलिया बी, हेपेटाइटिस",
+   "area": "Gastroenterology",
+   "red": "vomiting blood, confusion, swelling of belly",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which type?",
+     [
+      "B",
+      "C",
+      "Not sure"
+     ]
+    ],
+    [
+     "Was the test done?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is treatment running?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fatty-liver",
+   "title": "Fatty liver or liver enzymes high",
+   "keywords": "fatty liver, sgpt high, liver ki sujan, lipid, फैटी लिवर",
+   "area": "Gastroenterology",
+   "red": "yellow eyes, belly swelling, vomiting blood",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Was it seen on ultrasound?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you take alcohol?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any diabetes or weight gain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "typhoid-malaria",
+   "title": "Fever with chills, typhoid, malaria or dengue",
+   "keywords": "typhoid, malaria, dengue, chikungunya, tez bukhar, ठंड लगकर बुखार, डेंगू",
+   "area": "General medicine",
+   "red": "bleeding, drowsiness, severe weakness, breathlessness, fever above 5 days",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there chills and shaking?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any rash, bleeding gums, or severe body pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any mosquito exposure or recent travel?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tb",
+   "title": "Long cough, TB or cough with blood",
+   "keywords": "tb, tuberculosis, lambi khansi, khansi mein khoon, टीबी, खांसी में खून",
+   "area": "Pulmonology",
+   "red": "coughing blood, breathlessness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the cough more than 2 weeks?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any fever at night or weight loss?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any family member with TB?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "asthma",
+   "title": "Asthma or wheeze",
+   "keywords": "asthma, dama, saans phoolna, wheeze, अस्थमा, दमा, सांस फूलना",
+   "area": "Pulmonology",
+   "red": "cannot speak sentences, blue lips",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it worse at night or with dust?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you already use an inhaler?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any attack needing hospital in the past year?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "copd",
+   "title": "Smoker's cough or COPD",
+   "keywords": "copd, smoker cough, bidi, cigarette cough, धूम्रपान खांसी",
+   "area": "Pulmonology",
+   "red": "blue lips, severe breathlessness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How long have you smoked?",
+     [
+      "Never",
+      "Under 10 years",
+      "More than 10 years"
+     ]
+    ],
+    [
+     "Is there phlegm every morning?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you get breathless on stairs?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "covid-flu",
+   "title": "Flu-like illness",
+   "keywords": "flu, viral, viral fever, covid, body ache, वायरल, फ्लू, viral hai, वायरल हुआ, वायरल है, viral hua",
+   "area": "General medicine",
+   "red": "breathlessness, confusion, chest pain",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there body ache and fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there loss of taste or smell?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any breathlessness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "heart-attack-signs",
+   "title": "Chest pressure or possible heart attack",
+   "keywords": "heart attack, seene mein dabav, ghabrahat, sweating chest, दिल का दौरा, सीने में दबाव",
+   "area": "Cardiology",
+   "red": "pressure with sweating, spread to arm or jaw, fainting",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there pressure or heaviness in the chest?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there sweating, nausea or spread to arm or jaw?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it happening now?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "heart-failure",
+   "title": "Swelling and breathlessness (heart)",
+   "keywords": "heart failure, pumping weak, dil kamzor, EF low, दिल कमज़ोर",
+   "area": "Cardiology",
+   "red": "breathless at rest, chest pain",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Can you lie flat without breathlessness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any swelling of feet?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "What was the last EF, if known?",
+     [
+      "Normal",
+      "Low",
+      "Not known"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "high-cholesterol",
+   "title": "High cholesterol",
+   "keywords": "cholesterol, lipid profile, ldl, कोलेस्ट्रॉल",
+   "area": "Cardiology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there diabetes, BP or smoking?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any family history of heart disease?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any chest pain on walking?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stroke-signs",
+   "title": "Sudden weakness, speech or face change",
+   "keywords": "stroke, lakwa, paralysis attack, speech slurred, मुंह टेढ़ा, लकवा",
+   "area": "Neurology",
+   "red": "any sudden weakness, face drooping, slurred speech",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Did it start suddenly?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is one side weak?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "When did it start?",
+     [
+      "Under 4 hours",
+      "4 to 24 hours",
+      "Earlier"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fits",
+   "title": "Fits or seizures",
+   "keywords": "fits, seizure, mirgi, epilepsy, daura, मिर्गी, दौरा",
+   "area": "Neurology",
+   "red": "fit lasting over 5 minutes, first fit, injury",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it the first fit?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the person on treatment?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any fever or head injury?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "migraine",
+   "title": "Recurring headache or migraine",
+   "keywords": "migraine, aadha sir dard, recurring headache, माइग्रेन, आधासीसी",
+   "area": "Neurology",
+   "red": "sudden worst headache, weakness, vomiting with stiff neck",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it one-sided with nausea or light sensitivity?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "How many days a month?",
+     [
+      "Under 4",
+      "4 to 14",
+      "More than 14"
+     ]
+    ],
+    [
+     "Any aura or vision change?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "vertigo",
+   "title": "Dizziness or spinning",
+   "keywords": "vertigo, chakkar, sir ghoomna, dizziness, चक्कर, सिर घूमना",
+   "area": "ENT / Neurology",
+   "red": "weakness, speech trouble, fainting",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Does the room spin on turning the head?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any hearing loss or ringing?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any BP or sugar problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "memory",
+   "title": "Forgetfulness or memory loss",
+   "keywords": "memory loss, bhulna, dementia, alzheimer, याददाश्त, भूलना",
+   "area": "Neurology / Geriatrics",
+   "red": "sudden confusion, hallucination",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age of the person?",
+     [
+      "Under 60",
+      "60 to 75",
+      "Over 75"
+     ]
+    ],
+    [
+     "Is it affecting daily work?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any sudden change or fall?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "numbness",
+   "title": "Tingling or numb hands and feet",
+   "keywords": "tingling, jhunjhuni, numbness, sunn, झनझनाहट, सुन्न",
+   "area": "Neurology",
+   "red": "sudden weakness, loss of bladder control",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which part?",
+     [
+      "Hands",
+      "Feet",
+      "One side",
+      "Both sides"
+     ]
+    ],
+    [
+     "Any diabetes or B12 deficiency?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any neck or back pain with it?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "neck-pain",
+   "title": "Neck or shoulder pain",
+   "keywords": "neck pain, gardan dard, cervical, shoulder pain, गर्दन में दर्द, कंधे का दर्द",
+   "area": "Orthopedics",
+   "red": "arm weakness, chest pain",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Does the pain go down the arm?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any numbness or weakness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you use a phone or computer for long?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "knee-replacement",
+   "title": "Knee or hip replacement question",
+   "keywords": "knee replacement, hip replacement, ghutna badalna, घुटना प्रत्यारोपण",
+   "area": "Orthopedics",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which joint?",
+     [
+      "Knee",
+      "Hip",
+      "Shoulder"
+     ]
+    ],
+    [
+     "Has surgery been advised?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Can you walk without support?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fracture",
+   "title": "Broken bone or sprain",
+   "keywords": "fracture, haddi tootna, sprain, mod, हड्डी टूटना, मोच",
+   "area": "Orthopedics",
+   "red": "bone through skin, numb limb",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where?",
+     [
+      "Arm",
+      "Leg",
+      "Back",
+      "Neck",
+      "Other"
+     ]
+    ],
+    [
+     "Can the part be moved?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there deformity or severe swelling?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "osteoporosis",
+   "title": "Weak bones or calcium",
+   "keywords": "osteoporosis, bone density, calcium, haddi kamzor, हड्डी कमज़ोर",
+   "area": "Orthopedics / Endocrinology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age?",
+     [
+      "Under 40",
+      "40 to 60",
+      "Over 60"
+     ]
+    ],
+    [
+     "Any fracture after a small fall?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any steroid use?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "heel-pain",
+   "title": "Heel, foot or muscle pain",
+   "keywords": "heel pain, edi dard, plantar, muscle pain, एड़ी में दर्द",
+   "area": "Orthopedics",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it worse in the morning steps?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any injury or swelling?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any diabetes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "gout-uric",
+   "title": "Uric acid or gout",
+   "keywords": "uric acid, gout, joint swelling toe, यूरिक एसिड",
+   "area": "Rheumatology",
+   "red": "hot swollen joint with fever",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the big toe or another joint swollen?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "How many attacks before?",
+     [
+      "None",
+      "1 to 2",
+      "Many"
+     ]
+    ],
+    [
+     "Any kidney problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "arthritis",
+   "title": "Joint stiffness and pain (arthritis)",
+   "keywords": "arthritis, gathiya, joint stiffness, ra factor, गठिया",
+   "area": "Rheumatology",
+   "red": "hot swollen joint with fever",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the morning stiffness more than 30 minutes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Are small joints of hands involved?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any family history?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sugar-high",
+   "title": "Sugar levels high or unstable",
+   "keywords": "sugar high, sugar badh gayi, diabetes control, hba1c, शुगर बढ़ गई",
+   "area": "Endocrinology",
+   "red": "vomiting, deep fast breathing, drowsiness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What was the last sugar reading?",
+     [
+      "Below 200",
+      "200 to 300",
+      "Above 300",
+      "Not known"
+     ]
+    ],
+    [
+     "Are you on tablets or insulin?",
+     [
+      "Tablets",
+      "Insulin",
+      "None"
+     ]
+    ],
+    [
+     "Any wounds, vision change or tingling?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sugar-low",
+   "title": "Low sugar, sweating or shakiness",
+   "keywords": "low sugar, hypoglycemia, kamzori paseena, कम शुगर",
+   "area": "Endocrinology",
+   "red": "fainting, confusion",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Do you take insulin or sugar tablets?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Did you skip a meal?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Does eating sweet help?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "thyroid-neck",
+   "title": "Thyroid swelling or test abnormal",
+   "keywords": "thyroid, goitre, tsh high, gale ki gaanth, थायरॉइड, घेंघा",
+   "area": "Endocrinology",
+   "red": "difficulty breathing, rapidly growing lump",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there a visible swelling?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Was TSH tested?",
+     [
+      "Normal",
+      "High",
+      "Low",
+      "Not done"
+     ]
+    ],
+    [
+     "Any weight change or palpitations?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "obesity",
+   "title": "Weight gain or obesity",
+   "keywords": "obesity, motapa, weight loss, vajan kam karna, मोटापा, वज़न घटाना",
+   "area": "Endocrinology / Bariatrics",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Height and weight roughly?",
+     [
+      "BMI under 25",
+      "25 to 30",
+      "30 to 35",
+      "Over 35"
+     ]
+    ],
+    [
+     "Any diabetes, BP or joint pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Have you tried diet and exercise?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "vitamin-deficiency",
+   "title": "Vitamin D or B12 deficiency",
+   "keywords": "vitamin d, b12, kamzori, calcium kami, विटामिन डी, बी12",
+   "area": "General medicine",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What did the report show?",
+     [
+      "Vitamin D low",
+      "B12 low",
+      "Both",
+      "Not tested"
+     ]
+    ],
+    [
+     "Any tingling, tiredness or bone pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Are you vegetarian?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "hair-fall",
+   "title": "Hair fall or baldness",
+   "keywords": "hair fall, baal jhadna, baldness, गंजापन, बाल झड़ना",
+   "area": "Dermatology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it patchy or all over?",
+     [
+      "Patchy",
+      "All over",
+      "Front thinning"
+     ]
+    ],
+    [
+     "Any thyroid, anaemia or recent illness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any stress or crash diet?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "acne",
+   "title": "Pimples or acne",
+   "keywords": "pimples, muhase, acne, चेहरे पर दाने, मुँहासे",
+   "area": "Dermatology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age?",
+     [
+      "Under 18",
+      "18 to 30",
+      "Over 30"
+     ]
+    ],
+    [
+     "Is there scarring or pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any irregular periods (women)?",
+     [
+      "Yes",
+      "No",
+      "Not applicable"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fungal",
+   "title": "Ringworm, fungal or itching",
+   "keywords": "ringworm, daad, fungal, khujli, दाद, फंगल, खुजली",
+   "area": "Dermatology",
+   "red": "spreading with fever",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Where is it?",
+     [
+      "Groin",
+      "Body",
+      "Scalp",
+      "Nails",
+      "Feet"
+     ]
+    ],
+    [
+     "Is it spreading in the family?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Have you used any steroid cream?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "skin-white-patch",
+   "title": "White patches or skin colour change",
+   "keywords": "white patch, safed daag, vitiligo, leucoderma, सफ़ेद दाग, कोढ़",
+   "area": "Dermatology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it numb to touch?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it spreading?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any family history?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "burns",
+   "title": "Burn or scald",
+   "keywords": "burn, jal gaya, scald, aag se jalna, जलना",
+   "area": "Emergency / Plastic surgery",
+   "red": "large area, face, hands, chemical, children",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How large?",
+     [
+      "Smaller than palm",
+      "Bigger than palm",
+      "Very large"
+     ]
+    ],
+    [
+     "Which part?",
+     [
+      "Hands or face",
+      "Body",
+      "Leg"
+     ]
+    ],
+    [
+     "Blisters or open skin?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "wound",
+   "title": "Wound, cut or infection",
+   "keywords": "wound, ghav, cut, infection, pus, घाव, मवाद, चोट",
+   "area": "General surgery",
+   "red": "spreading redness, fever, deep wound",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there pus, bad smell or spreading redness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it healing?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any diabetes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "diabetic-foot",
+   "title": "Diabetic foot ulcer",
+   "keywords": "diabetic foot, foot ulcer, paer mein ghav, पैर का घाव, मधुमेह",
+   "area": "Endocrinology / Vascular",
+   "red": "black skin, spreading redness, fever",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there a wound on the foot?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the foot numb?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it getting bigger or smelly?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "piles-fissure",
+   "title": "Piles, fissure or fistula",
+   "keywords": "piles, bawasir, fissure, fistula, बवासीर, भगंदर",
+   "area": "General surgery",
+   "red": "heavy bleeding",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there pain, bleeding or a lump?",
+     [
+      "Pain",
+      "Bleeding",
+      "Lump",
+      "Discharge"
+     ]
+    ],
+    [
+     "Is it after hard stools?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "How long?",
+     [
+      "Days",
+      "Months"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "appendix",
+   "title": "Right lower belly pain",
+   "keywords": "appendix, right lower pain, pet mein daayi taraf dard, एपेंडिक्स",
+   "area": "General surgery",
+   "red": "severe pain, rigid belly, vomiting, fever",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Did it start near the navel then move right?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any fever or vomiting?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Pain on coughing or jumping?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "jaundice",
+   "title": "Yellow eyes or skin",
+   "keywords": "jaundice, peeliya, yellow eyes, पीलिया",
+   "area": "Gastroenterology",
+   "red": "confusion, vomiting blood, drowsiness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the urine dark?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there belly pain or fever?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any alcohol or herbal medicine use?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ulcer",
+   "title": "Mouth ulcer or tongue sore",
+   "keywords": "mouth ulcer, chhale, muh ke chhale, जीभ पर छाला, मुँह के छाले",
+   "area": "ENT / Dental",
+   "red": "non-healing over 3 weeks, bleeding",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it more than 3 weeks?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you chew tobacco or smoke?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it painful or a white or red patch?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "toothache",
+   "title": "Toothache or swollen gum",
+   "keywords": "toothache, daant dard, gum swelling, masoode, दांत दर्द, मसूड़े",
+   "area": "Dental",
+   "red": "face swelling, fever, trouble swallowing",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the pain with hot or cold, or at night?",
+     [
+      "Hot or cold",
+      "Night",
+      "Constant"
+     ]
+    ],
+    [
+     "Is the face or gum swollen?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is there a broken or decayed tooth?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "jaw",
+   "title": "Jaw pain or mouth not opening",
+   "keywords": "jaw pain, munh nahi khulta, tmj, जबड़ा दर्द",
+   "area": "Dental / ENT",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the mouth opening limited?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any tobacco or supari?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any clicking or earache?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nose-bleed",
+   "title": "Nosebleed",
+   "keywords": "nosebleed, naak se khoon, nakseer, नकसीर",
+   "area": "ENT",
+   "red": "bleeding over 20 minutes, after head injury",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How long does it bleed?",
+     [
+      "Under 10 minutes",
+      "10 to 20",
+      "Over 20"
+     ]
+    ],
+    [
+     "Any BP?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any blood thinner medicine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sinus",
+   "title": "Sinus or blocked nose",
+   "keywords": "sinus, naak band, sinusitis, साइनस, नाक बंद",
+   "area": "ENT",
+   "red": "fever with eye swelling, severe headache",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there facial pain or heaviness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any yellow or green discharge?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it worse in the season change?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ear-pain",
+   "title": "Ear pain or discharge",
+   "keywords": "ear pain, kaan dard, kaan se paani, कान दर्द, कान से पानी",
+   "area": "ENT",
+   "red": "fever with swelling behind the ear, facial weakness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there pus or water?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any hearing loss?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any recent cold or swimming?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "snoring-adenoid",
+   "title": "Child snoring or mouth breathing",
+   "keywords": "child snoring, adenoid, tonsils, बच्चे का खर्राटा, टॉन्सिल",
+   "area": "ENT / Pediatrics",
+   "red": "pauses in breathing",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Does the child breathe through the mouth?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Are there repeated throat infections?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is school performance affected?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "cataract",
+   "title": "Cloudy vision or cataract",
+   "keywords": "cataract, motiyabind, dhundhla dikhna, मोतियाबिंद, धुंधला",
+   "area": "Ophthalmology",
+   "red": "sudden vision loss",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the vision cloudy or glare?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Are glasses no longer helping?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any diabetes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "eye-red",
+   "title": "Red, painful or watering eye",
+   "keywords": "red eye, aankh lal, conjunctivitis, aankh aana, आँख लाल, आँख आना",
+   "area": "Ophthalmology",
+   "red": "severe pain, vision loss, chemical, injury",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is there sticky discharge?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is it painful or light-sensitive?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you wear contact lenses?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "children-eyes",
+   "title": "Child squint or poor vision",
+   "keywords": "child squint, bachche ki nazar, spectacles child, भेंगापन",
+   "area": "Ophthalmology",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age?",
+     [
+      "Under 3",
+      "3 to 8",
+      "Over 8"
+     ]
+    ],
+    [
+     "Does the eye turn in or out?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Does the child sit close to the TV or hold books close?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "anxiety",
+   "title": "Anxiety or panic",
+   "keywords": "anxiety, panic, ghabrahat, tension, डर, घबराहट, चिंता",
+   "area": "Psychiatry",
+   "red": "thoughts of self-harm",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it sudden attacks or constant worry?",
+     [
+      "Attacks",
+      "Constant"
+     ]
+    ],
+    [
+     "Is sleep disturbed?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any caffeine, tobacco or alcohol?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "depression",
+   "title": "Low mood or loss of interest",
+   "keywords": "depression, udaasi, man nahi lagta, उदासी, डिप्रेशन",
+   "area": "Psychiatry",
+   "red": "thoughts of ending life",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Since how long?",
+     [
+      "Under 2 weeks",
+      "2 weeks to months",
+      "Long"
+     ]
+    ],
+    [
+     "Is sleep or appetite changed?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you have someone to talk to?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sleep",
+   "title": "Cannot sleep",
+   "keywords": "insomnia, neend nahi aati, sleeplessness, नींद नहीं आती",
+   "area": "Psychiatry / Sleep",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is it difficulty falling asleep or waking early?",
+     [
+      "Falling asleep",
+      "Waking early",
+      "Both"
+     ]
+    ],
+    [
+     "Any worry, pain or night urination?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Do you use mobile at night or tea late?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "child-behaviour",
+   "title": "Child behaviour or studies",
+   "keywords": "child behaviour, adhd, autism, padhai mein dhyan, बच्चे का व्यवहार",
+   "area": "Pediatrics / Psychiatry",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age?",
+     [
+      "Under 5",
+      "5 to 12",
+      "Teen"
+     ]
+    ],
+    [
+     "What is the concern?",
+     [
+      "Attention",
+      "Speech",
+      "Anger",
+      "Studies",
+      "Social"
+     ]
+    ],
+    [
+     "Does it happen at home and school?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tobacco-quit",
+   "title": "Quitting tobacco",
+   "keywords": "quit smoking, tambakhu chhodna, gutka, cigarette chhodna, तंबाकू छोड़ना, सिगरेट छोड़ना",
+   "area": "Preventive",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What do you use?",
+     [
+      "Cigarette or bidi",
+      "Gutka or chewing",
+      "Both"
+     ]
+    ],
+    [
+     "How many a day?",
+     [
+      "Under 5",
+      "5 to 15",
+      "More than 15"
+     ]
+    ],
+    [
+     "Have you tried quitting before?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "alcohol-quit",
+   "title": "Quitting alcohol",
+   "keywords": "alcohol, daru chhodna, drinking problem, शराब छोड़ना",
+   "area": "Psychiatry",
+   "red": "fits, shaking, seeing things when stopping",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "How often do you drink?",
+     [
+      "Weekly",
+      "Daily",
+      "Heavy daily"
+     ]
+    ],
+    [
+     "Any shaking or fits when you stop?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any liver problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "screening",
+   "title": "Health check-up or screening",
+   "keywords": "health checkup, full body checkup, cancer screening, master health check, हेल्थ चेकअप, जाँच",
+   "area": "Preventive",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Age?",
+     [
+      "Under 30",
+      "30 to 45",
+      "45 to 60",
+      "Over 60"
+     ]
+    ],
+    [
+     "Any family history of heart disease, cancer or diabetes?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any symptom now?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "cancer-treatment",
+   "title": "Cancer treatment advice",
+   "keywords": "cancer, kaensar, chemotherapy, radiation, biopsy positive, कैंसर, कीमोथेरेपी",
+   "area": "Oncology",
+   "red": "fever during chemo, bleeding, breathlessness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which part of the body?",
+     [
+      "Breast",
+      "Mouth or throat",
+      "Lung",
+      "Stomach or bowel",
+      "Blood",
+      "Other"
+     ]
+    ],
+    [
+     "Has the biopsy confirmed cancer?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is treatment started?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "palliative",
+   "title": "Care for a seriously ill person",
+   "keywords": "palliative, terminal, last stage, ICU long stay, गंभीर बीमार देखभाल",
+   "area": "Palliative care",
+   "red": "severe pain, breathlessness",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the main problem?",
+     [
+      "Pain",
+      "Breathlessness",
+      "Not eating",
+      "Bed sores",
+      "Family support"
+     ]
+    ],
+    [
+     "Is the patient at home or in hospital?",
+     [
+      "Home",
+      "Hospital"
+     ]
+    ],
+    [
+     "Who is the caregiver?",
+     [
+      "Family",
+      "Nurse",
+      "Nobody"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "elderly-weak",
+   "title": "Elderly weakness or poor appetite",
+   "keywords": "old age weakness, bujurg kamzori, khana nahi khata, बुज़ुर्ग कमज़ोरी",
+   "area": "Geriatrics",
+   "red": "sudden confusion, fall with injury",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the person eating less?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any falls or giddiness?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any new medicine?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "cghs-abroad",
+   "title": "Cost, insurance or CGHS question",
+   "keywords": "cghs, ayushman, insurance, claim rejected, cashless, बीमा, आयुष्मान, क्लेम रिजेक्ट",
+   "area": "Insurance navigation",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which scheme?",
+     [
+      "CGHS",
+      "Ayushman Bharat",
+      "ESI",
+      "Private insurance",
+      "None"
+     ]
+    ],
+    [
+     "What is the issue?",
+     [
+      "Claim rejected",
+      "Extra charge asked",
+      "Pre-approval",
+      "Which hospital is covered"
+     ]
+    ],
+    [
+     "Is it for an operation or implant?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "report-read",
+   "title": "Understanding a test report",
+   "keywords": "report samajhna, test report, blood report, ct scan report, mri report, रिपोर्ट समझाइए",
+   "area": "General medicine",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What kind of report?",
+     [
+      "Blood test",
+      "Scan or X-ray",
+      "ECG",
+      "Biopsy",
+      "Discharge summary"
+     ]
+    ],
+    [
+     "Who is it for?",
+     [
+      "Self",
+      "Parent",
+      "Child",
+      "Other"
+     ]
+    ],
+    [
+     "Is something marked high or low?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "foreign-patient",
+   "title": "Foreign patient seeking treatment in India",
+   "keywords": "medical tourism, treatment in india, foreign patient, visa, indian hospital cost",
+   "area": "Medical travel",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which country do you live in?",
+     []
+    ],
+    [
+     "What treatment is needed?",
+     []
+    ],
+    [
+     "Is there a diagnosis and reports?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "implant-device",
+   "title": "Implant or device question",
+   "keywords": "stent, pacemaker, valve, implant, joint implant, cochlear, स्टेंट, पेसमेकर",
+   "area": "Cardiology / Orthopedics",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Which implant or device?",
+     []
+    ],
+    [
+     "Is it advised, or already done?",
+     [
+      "Advised",
+      "Done"
+     ]
+    ],
+    [
+     "Are you being asked to pay extra over the package?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "diet-nutrition",
+   "title": "Food and nutrition question",
+   "keywords": "diet, kya khana chahiye, nutrition, protein, weight gain food, आहार, क्या खाएँ",
+   "area": "Nutrition",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the goal?",
+     [
+      "Lose weight",
+      "Gain weight",
+      "Control sugar",
+      "Heart health",
+      "General"
+     ]
+    ],
+    [
+     "Any illness or allergy?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Vegetarian or non-vegetarian?",
+     [
+      "Vegetarian",
+      "Non-vegetarian",
+      "Eggetarian"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exercise",
+   "title": "Exercise or fitness advice",
+   "keywords": "exercise, yoga, walking, fitness, कसरत, योग, चलना",
+   "area": "Preventive",
+   "red": "chest pain on exertion",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Any heart, BP or joint problem?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "What is your age group?",
+     [
+      "Under 30",
+      "30 to 50",
+      "Over 50"
+     ]
+    ],
+    [
+     "What is the goal?",
+     [
+      "Weight",
+      "Sugar",
+      "Strength",
+      "General"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "heat-stroke",
+   "title": "Heat or cold related illness",
+   "keywords": "heat stroke, loo lagna, sunstroke, thand lagna, लू लगना",
+   "area": "Emergency",
+   "red": "confusion, very hot dry skin, no sweating, fainting",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the person confused or very drowsy?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is the skin hot and dry?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Was the person working or travelling in sun?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "choking",
+   "title": "Something stuck or swallowed",
+   "keywords": "swallowed coin, stuck in throat, gala fas gaya, nigal liya, गले में फंसा",
+   "area": "Emergency",
+   "red": "cannot breathe or speak",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Can the person breathe and speak?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "What was swallowed?",
+     [
+      "Food",
+      "Coin or small object",
+      "Battery",
+      "Not sure"
+     ]
+    ],
+    [
+     "Is there drooling or pain?",
+     [
+      "Yes",
+      "No"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "electric-shock",
+   "title": "Electric shock or drowning",
+   "keywords": "electric shock, current laga, drowning, paani mein doob, करंट लगा, डूबना",
+   "area": "Emergency",
+   "red": "any loss of consciousness, burns, breathing trouble",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "Is the person awake and breathing?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Any burn marks?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "How long ago?",
+     [
+      "Just now",
+      "Hours ago"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "travel-fitness",
+   "title": "Fit to travel for treatment?",
+   "keywords": "fit to travel, flight after surgery, travel with patient, यात्रा के लिए फिट",
+   "area": "Medical travel",
+   "red": "",
+   "qs": [
+    [
+     "Since when?",
+     [
+      "Since today",
+      "2 to 3 days",
+      "About a week",
+      "Several weeks",
+      "Months or more"
+     ]
+    ],
+    [
+     "What is the main illness?",
+     []
+    ],
+    [
+     "Is the patient able to walk and sit for hours?",
+     [
+      "Yes",
+      "No"
+     ]
+    ],
+    [
+     "Is oxygen, dialysis or a stretcher needed?",
      [
       "Yes",
       "No"

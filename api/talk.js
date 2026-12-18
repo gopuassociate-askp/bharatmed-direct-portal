@@ -18,10 +18,12 @@ function limited(ip) {
 }
 function bankFor(text) {
   const t = text.toLowerCase();
-  const hit = BANK.filter(c => c.keywords.split(',').some(k => k.trim().length > 2 && t.includes(k.trim())));
-  const full = c => `[${c.id}] ${c.title}. Questions in order: ${c.qs.map(q => q[0] + ' (' + q[1].join(' / ') + ')').join(' | ')}. Emergency signs: ${c.red || 'none listed'}`;
-  const list = hit.length && hit.length <= 3 ? hit.map(full).concat(['Other complaints in the bank (titles only): ' + BANK.filter(c => !hit.includes(c)).map(c => `[${c.id}] ${c.title}`).join('; ')]) : BANK.map(full);
-  return list.join('\n');
+  const words = t.split(/[^a-z\u0900-\u097f]+/).filter(w => w.length > 3);
+  const score = c => c.keywords.split(',').reduce((n, k) => { k = k.trim(); return n + (k.length > 2 && t.includes(k) ? 2 : 0); }, 0) + words.filter(w => c.title.toLowerCase().includes(w)).length;
+  const ranked = BANK.map(c => [score(c), c]).filter(x => x[0] > 0).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => x[1]);
+  const full = c => `[${c.id}] ${c.title}. Questions in order: ${c.qs.map(q => q[0] + (q[1].length ? ' (' + q[1].join(' / ') + ')' : '')).join(' | ')}. Emergency signs: ${c.red || 'none listed'}`;
+  const titles = BANK.filter(c => !ranked.includes(c)).map(c => `[${c.id}] ${c.title}`).join('; ');
+  return (ranked.length ? 'Closest complaints in the bank, with their questions:\n' + ranked.map(full).join('\n') + '\n\nOther complaints (titles only): ' : 'No complaint matched by words. All complaint titles in the bank (choose the closest id for topic, but ask your own questions): ') + titles;
 }
 const clean = (x, n) => String(x || '').replace(/[0-9]/g, '#').replace(/\S+@\S+/g, '').slice(0, n);
 async function save(topic, hist, action, isNew, brain) {
@@ -79,7 +81,7 @@ const TOOL = {
     required: ['picture', 'topic', 'action', 'question', 'options', 'message']
   }
 };
-const SYSTEM = (lang, bank) => `READY-MADE QUESTION BANK (written for doctors to review). First pick the complaint that fits and use its questions, in its order, skipping any the patient already answered in the complaint or in earlier answers. Use the bank's exact question meaning and answer choices, translated into the reply language. Ask a question that is not in the bank only if the bank has no complaint that fits, or an answer opens something the bank does not cover. Set topic to the bank id, or "new: ..." when you go outside the bank.
+const SYSTEM = (lang, bank) => `READY-MADE QUESTION BANK. First pick the complaint that fits and use its questions, in its order, skipping any the patient already answered in the complaint or in earlier answers. Use the bank's exact question meaning and answer choices, translated into the reply language. Ask a question that is not in the bank only if the bank has no complaint that fits, or an answer opens something the bank does not cover. Set topic to the bank id, or "new: ..." when you go outside the bank.
 
 ${bank}
 
