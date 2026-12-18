@@ -30,6 +30,10 @@ button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;f
 <label>Specialities covered<input type="text" id="services" maxlength="160" placeholder="e.g. Cardiology, Nephrology, Urology, Orthopaedics"></label>
 <label>Your doctors, with speciality<textarea id="h-doctors" rows="3" maxlength="330" placeholder="e.g. Dr. A Sharma - Urology; Dr. B Jain - ENT"></textarea></label>
 <label>Number of beds<input type="text" id="h-beds" maxlength="20" placeholder="e.g. 100"></label>
+<label>ICU beds<input type="text" id="h-icu" maxlength="20" placeholder="e.g. 20"></label>
+<label>Room charges per day<input type="text" id="h-rooms" maxlength="120" placeholder="e.g. General 1500, semi-private 3000, private 5000, ICU 12000"></label>
+<label>Machines and equipment<input type="text" id="h-mach" maxlength="120" placeholder="e.g. CT, MRI, cath lab, dialysis machines, robotic surgery"></label>
+<p class="muted">Charges and equipment are shown as reported by the hospital, not verified by us.</p>
 <b style="display:block;margin-top:14px;font-size:14px">Facilities you have</b>
 <div id="h-fac" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px"></div>
 </div>
@@ -75,7 +79,7 @@ f.onsubmit=async e=>{e.preventDefault();$('go').disabled=true;$('msg').textConte
   const d=Object.fromEntries(new FormData(f));d.kind=$('kind').value;d.agree=$('agree').checked;
   if(d.kind=='hospital'){d.speciality=$('services').value;d.qualification=d.registration=d.place='';
     const fac=[...document.querySelectorAll('#h-fac input:checked')].map(x=>x.value);
-    d.about=[$('h-beds').value&&'Beds: '+$('h-beds').value,fac.length&&'Facilities: '+fac.join(', '),$('h-doctors').value&&'Doctors: '+$('h-doctors').value,d.about].filter(Boolean).join('. ');
+    d.about=[$('h-beds').value&&'Beds: '+$('h-beds').value,$('h-icu').value&&'ICU beds: '+$('h-icu').value,$('h-rooms').value&&'Room per day: '+$('h-rooms').value,$('h-mach').value&&'Machines: '+$('h-mach').value,fac.length&&'Facilities: '+fac.join(', '),$('h-doctors').value&&'Doctors: '+$('h-doctors').value,d.about].filter(Boolean).join('. ');
     if(d.about.length>600){$('msg').textContent='This is a little too long. Please shorten the doctors list or the note.';$('go').disabled=false;return}}
   try{const r=await fetch('/api/found-doctors/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
     const j=await r.json();$('msg').textContent=j.message||'Could not send. Please try again.';if(j.added){f.reset();$('kind').onchange()}

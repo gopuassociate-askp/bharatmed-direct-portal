@@ -1,0 +1,22 @@
+{
+ "checked": "2026-12-18",
+ "how": "Only what a hospital's own website or a named listing site states, with the link. Leave a field empty if no source states it. Room and ICU charges are not published by most hospitals: add them only from the hospital's own tariff page or from the hospital itself.",
+ "hospitals": {
+  "AIIMS Nagpur": {
+   "beds": "940 functional beds", "icu": "110 intensive care beds", "machines": [], "rooms": "",
+   "src": [["https://aiimsnagpur.edu.in/about-us", "hospital website"]]
+  },
+  "Max Super Speciality Hospital, Nagpur (earlier Alexis)": {
+   "beds": "200+ beds", "icu": "", "machines": ["Modular operation theatres", "Kidney transplant and liver transplant listed", "JCI accredited"], "rooms": "",
+   "src": [["https://maxhealthcare.in/hospital-network/max-super-speciality-hospital-nagpur", "hospital website"]]
+  },
+  "CARE Hospital, Nagpur": {
+   "beds": "", "icu": "ICU nursing 1:1; 2 isolation rooms with dialysis; 5-bed emergency unit", "machines": ["Cath lab", "CT scan", "Heart-lung machine and IABP", "4 operation theatres and 1 emergency theatre", "ALS ambulances"], "rooms": "",
+   "src": [["https://www.carehospitals.com/service-and-facility/care-super-specialty-hospital-nagpur", "hospital website"]]
+  },
+  "KIMS-Kingsway Hospitals, Nagpur": {
+   "beds": "300+ beds", "icu": "80+ critical care beds", "machines": ["9 modular operation theatres", "Cath lab and a hybrid cath lab", "MRI", "64-slice CT", "Bone marrow transplant unit"], "rooms": "",
+   "src": [["https://www.kimshospitals.com/nagpur", "hospital website: beds"], ["https://www.practo.com/nagpur/hospital/nephrology-clinic-dhantoli", "listing site: ICU, theatres"], ["https://www.digitalhealthnews.com/kims-nagpur-launches-central-india-s-first-hybrid-cathlab-to-strengthen-cardiac-surgical-capabilities", "news: hybrid cath lab"]]
+  }
+ }
+}
