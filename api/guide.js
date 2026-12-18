@@ -74,9 +74,10 @@ Write problem, doctor, next, ask, opinion and questions entirely in ${lang} and 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   const key = process.env.ANTHROPIC_API_KEY;
-  if (req.method === 'GET') return res.status(200).json({ ready: !!key });
+  const GEM = require('../lib/gemini');
+  if (req.method === 'GET') return res.status(200).json({ ready: !!(key || GEM.gemKeys().length) });
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
-  if (!key) return res.status(503).json({ error: 'off' });
+  if (!key && !GEM.gemKeys().length) return res.status(503).json({ error: 'off' });
   const origin = req.headers.origin;
   try { if (!origin || new URL(origin).host !== req.headers.host) return res.status(403).json({ error: 'origin' }); }
   catch { return res.status(403).json({ error: 'origin' }); }
@@ -95,16 +96,33 @@ module.exports = async (req, res) => {
   const city = String(b.city || '').slice(0, 60);
   if (city) content.push({ type: 'text', text: 'The patient says their city or town is: ' + city });
   try {
-    const r = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 4000, system: SYSTEM(LANGS[b.lang] || 'English'), tools: [TOOL], tool_choice: { type: 'tool', name: 'answer' }, messages: [{ role: 'user', content }] }),
-      signal: AbortSignal.timeout(50000)
-    });
-    if (!r.ok) { console.error('guide upstream', r.status); return res.status(502).json({ error: 'ai' }); }
-    const data = await r.json();
-    await require('../lib/usage')({ provider: 'claude', model: MODEL, task: 'final', inTok: (data.usage || {}).input_tokens || 0, outTok: (data.usage || {}).output_tokens || 0 });
-    const out = (data.content || []).find(x => x.type === 'tool_use');
+    const usage = require('../lib/usage');
+    const system = SYSTEM(LANGS[b.lang] || 'English');
+    const userText = content.filter(c => c.type === 'text').map(c => c.text).join('\n\n');
+    let out = null;
+    // 1. Free Gemini writes the general answer for typed problems. 2. Claude reads reports, scans and ECGs, and is the back-up.
+    if (!b.file && GEM.gemKeys().length) {
+      try {
+        const sch = { ...TOOL.input_schema, _max: 4000 };
+        const gr = await GEM.askGemini(system, userText, sch);
+        await usage({ provider: 'gemini', model: GEM.GEM_MODEL, task: 'final', inTok: gr.usage.inTok, outTok: gr.usage.outTok });
+        if (gr.out && gr.out.level) out = { input: gr.out };
+      } catch (e) { console.error('guide gemini failed', e.message); }
+    }
+    if (!out) {
+      if (!key) return res.status(502).json({ error: 'ai' });
+      if (!(await require('../lib/budget')())) return res.status(503).json({ error: 'budget' });
+      const r = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+        body: JSON.stringify({ model: MODEL, max_tokens: 4000, system, tools: [TOOL], tool_choice: { type: 'tool', name: 'answer' }, messages: [{ role: 'user', content }] }),
+        signal: AbortSignal.timeout(50000)
+      });
+      if (!r.ok) { console.error('guide upstream', r.status); return res.status(502).json({ error: 'ai' }); }
+      const data = await r.json();
+      await usage({ provider: 'claude', model: MODEL, task: b.file ? 'report' : 'final', inTok: (data.usage || {}).input_tokens || 0, outTok: (data.usage || {}).output_tokens || 0 });
+      out = (data.content || []).find(x => x.type === 'tool_use');
+    }
     if (!out || !out.input || !out.input.level) return res.status(502).json({ error: 'ai' });
     const also = Array.isArray(out.input.also) ? out.input.also.filter(x => x && typeof x.doctor === 'string' && typeof x.why === 'string').slice(0, 3) : [];
     out.input.also = also;

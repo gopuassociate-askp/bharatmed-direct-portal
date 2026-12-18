@@ -14,6 +14,14 @@ try { photos = JSON.parse(fs.readFileSync(`${dir}/photos.json`)); } catch (e) { 
 const save = () => { fs.writeFileSync(`${dir}/photos.json.tmp`, JSON.stringify(photos)); fs.renameSync(`${dir}/photos.json.tmp`, `${dir}/photos.json`); };
 if (!fs.existsSync(`${dir}/photos.json`)) save();
 
+// Today's Claude spend, kept in memory and rebuilt from usage.jsonl at start. Stops paid answers when the daily cap is reached.
+const INR = +E.INR_PER_USD || 90, CAP_INR = +E.CLAUDE_DAILY_INR || 300;
+let PRICES = { 'claude-haiku-5-5': [0.10, 0.50] };
+try { if (E.PRICES_JSON) PRICES = { ...PRICES, ...JSON.parse(E.PRICES_JSON) }; } catch {}
+const today = () => new Date().toISOString().slice(0, 10);
+let spend = { day: today(), usd: 0 };
+const addSpend = u => { if (u.provider !== 'claude') return; if (spend.day !== today()) spend = { day: today(), usd: 0 }; if (u.t !== spend.day) return; const p = PRICES[u.model] || PRICES['claude-haiku-5-5']; spend.usd += (u.inTok * p[0] + u.outTok * p[1]) / 1e6; };
+try { for (const l of fs.readFileSync(`${E.QA_DIR || dir}/usage.jsonl`, 'utf8').split('\n')) { if (l) { try { addSpend(JSON.parse(l)); } catch {} } } } catch {}
 const hits = new Map();
 function allow(key, max, span) {
   const now = Date.now(), list = (hits.get(key) || []).filter(t => now - t < span);
@@ -132,7 +140,7 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && ['/bhopal.json', '/photos.json', '/listed.json'].includes(path)) {
     return fs.readFile(dir + path, 'utf8', (e, t) => e ? send(res, 404, {}) : send(res, 200, t));
   }
-  if (req.method !== 'POST' || !['/upload', '/join', '/remove', '/qa', '/usage'].includes(path)) return send(res, 404, {});
+  if (req.method !== 'POST' || !['/upload', '/join', '/remove', '/qa', '/usage', '/budget'].includes(path)) return send(res, 404, {});
   const chunks = []; let size = 0;
   req.on('data', c => { size += c.length; if (size <= 6 * MB) chunks.push(c); });
   req.on('end', async () => {
@@ -141,6 +149,12 @@ const server = http.createServer((req, res) => {
       let p; try { p = JSON.parse(Buffer.concat(chunks)); } catch { return send(res, 400, { message: 'Could not read the upload.' }); }
       if (!p || typeof p !== 'object') return send(res, 400, { message: 'Could not read the form.' });
       const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress).split(',')[0];
+      if (path === '/budget') {
+        const k = String(req.headers['x-sink-key'] || '');
+        if (!E.QA_SINK_KEY || k.length < 16 || !timingSafeEqual(hash(k), hash(E.QA_SINK_KEY))) return send(res, 403, {});
+        if (spend.day !== today()) spend = { day: today(), usd: 0 };
+        return send(res, 200, { allow: spend.usd * INR < CAP_INR, spentInr: Math.round(spend.usd * INR * 100) / 100, capInr: CAP_INR });
+      }
       if (path === '/qa') {
         // Question-and-answer sessions sent by the website's server. Problem area and short answers only, never names.
         const k = String(req.headers['x-sink-key'] || '');
@@ -150,7 +164,7 @@ const server = http.createServer((req, res) => {
         if (p.kind === 'usage') {
           const u = { t: cut(p.t, 10), provider: cut(p.provider, 12), model: String(p.model || '').replace(/[^A-Za-z0-9._-]/g, '').slice(0, 40), task: cut(p.task, 12), inTok: Math.min(Math.max(+p.inTok || 0, 0), 2e6), outTok: Math.min(Math.max(+p.outTok || 0, 0), 2e6) };
           u.t = String(p.t || '').slice(0, 10);
-          fs.appendFileSync(`${E.QA_DIR || dir}/usage.jsonl`, JSON.stringify(u) + '\n');
+          fs.appendFileSync(`${E.QA_DIR || dir}/usage.jsonl`, JSON.stringify(u) + '\n'); addSpend(u);
           return send(res, 200, { ok: true });
         }
         const rec = { t: cut(p.t, 10), topic: cut(p.topic, 60), fromBank: !!p.fromBank, outcome: cut(p.outcome, 12), brain: cut(p.brain, 10), qa: (Array.isArray(p.qa) ? p.qa : []).slice(0, 8).map(r => [cut(r && r[0], 200), cut(r && r[1], 80)]) };
@@ -171,7 +185,8 @@ const server = http.createServer((req, res) => {
         const agg = (keyFn) => { const m = {}; for (const u of read('usage.jsonl')) { if (!/^\d{4}-\d\d-\d\d$/.test(u.t)) continue; const k = keyFn(u.t), r = (m[k] ||= {}), id = `${u.provider}|${u.task}`, x = (r[id] ||= { provider: u.provider, task: u.task, calls: 0, inTok: 0, outTok: 0, usd: 0 }); const pr = u.provider === 'gemini' ? (price[u.model] || [0, 0]) : (price[u.model] || null); x.calls++; x.inTok += u.inTok; x.outTok += u.outTok; if (pr) x.usd += (u.inTok * pr[0] + u.outTok * pr[1]) / 1e6; else x.unpriced = true; } return Object.entries(m).sort((a, b) => b[0].localeCompare(a[0])).slice(0, 12).map(([k, r]) => ({ period: k, rows: Object.values(r) })); };
         const sess = read('qa-sessions.jsonl'), by = {};
         for (const s of sess) { const k = (s.brain || 'claude'); by[k] = (by[k] || 0) + 1; }
-        return send(res, 200, { inrPerUsd: inr, weeks: agg(wk), months: agg(d => d.slice(0, 7)), sessions: { total: sess.length, byBrain: by, fromBank: sess.filter(s => s.fromBank).length, newProblems: sess.filter(s => !s.fromBank).length } });
+        if (spend.day !== today()) spend = { day: today(), usd: 0 };
+        return send(res, 200, { claudeTodayInr: Math.round(spend.usd * INR * 100) / 100, claudeDailyCapInr: CAP_INR, inrPerUsd: inr, weeks: agg(wk), months: agg(d => d.slice(0, 7)), sessions: { total: sess.length, byBrain: by, fromBank: sess.filter(s => s.fromBank).length, newProblems: sess.filter(s => !s.fromBank).length } });
       }
       if (path === '/join') {
         if (!allow('join:' + ip, 6, HOUR) || !allow('join', 150, DAY)) return send(res, 429, { message: 'We have received many listings. Please try again later.' });

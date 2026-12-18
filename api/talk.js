@@ -5,7 +5,6 @@
 const usage = require('../lib/usage');
 const BANK = require('../lib/question-bank.json').complaints;
 const MODEL = process.env.GUIDE_MODEL || 'claude-haiku-5-5';
-const GEM_MODEL = process.env.TALK_GEMINI_MODEL || 'gemini-flash-latest';
 const LANGS = { en: 'English', hi: 'Hindi', bn: 'Bangla', mr: 'Marathi', gu: 'Gujarati', ta: 'Tamil', te: 'Telugu', kn: 'Kannada', ml: 'Malayalam', pa: 'Punjabi', ur: 'Urdu', or: 'Odia', as: 'Assamese', ar: 'Arabic', ru: 'Russian' };
 const MAXQ = 8;
 const hits = new Map();
@@ -43,39 +42,7 @@ async function save(topic, hist, action, isNew, brain) {
   const url = process.env.QA_SINK_URL;
   if (url) { try { await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-sink-key': process.env.QA_SINK_KEY || '' }, body: JSON.stringify(rec), signal: AbortSignal.timeout(4000) }); } catch (e) { console.error('sink failed'); } }
 }
-// Free Gemini draws the interview questions when GEMINI_API_KEY is set; Claude is the fallback.
-const gs = x => Array.isArray(x) ? x : [];
-function toGemini(sch) {
-  if (Array.isArray(sch)) return sch.map(toGemini);
-  if (!sch || typeof sch !== 'object') return sch;
-  const o = {};
-  for (const [k, v] of Object.entries(sch)) { if (k === 'description' && false) continue; o[k] = k === 'type' ? String(v).toUpperCase() : toGemini(v); }
-  return o;
-}
-const gemKeys = () => String(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || '').split(',').map(x => x.trim()).filter(Boolean);
-const cool = new Map(); let rot = 0, lastGem = { ok: null, at: 0, why: '' };
-async function askGemini(system, user, schema) {
-  const keys = gemKeys().filter(k => !(cool.get(k) > Date.now()));
-  if (!keys.length) { lastGem = { ok: false, at: Date.now(), why: 'all keys at their limit' }; throw new Error('gemini limit on all keys'); }
-  for (let n = 0; n < keys.length; n++) {
-    const k = keys[(rot + n) % keys.length];
-    try { const out = await askGeminiWith(k, system, user, schema); rot = (rot + n) % keys.length; lastGem = { ok: true, at: Date.now(), why: '' }; return out; }
-    catch (e) { if (/ 429| 403/.test(e.message)) cool.set(k, Date.now() + 3600e3); lastGem = { ok: false, at: Date.now(), why: e.message }; }
-  }
-  throw new Error('gemini failed: ' + lastGem.why);
-}
-async function askGeminiWith(apiKey, system, user, schema) {
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEM_MODEL}:generateContent`, {
-    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
-    body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: toGemini(schema), temperature: 0.3, maxOutputTokens: 800 } }),
-    signal: AbortSignal.timeout(20000)
-  });
-  if (!r.ok) throw new Error('gemini ' + r.status);
-  const j = await r.json();
-  const txt = ((j.candidates || [])[0] || {}).content;
-  const um = j.usageMetadata || {};
-  return { out: JSON.parse(gs(txt && txt.parts).map(p => p.text || '').join('')), usage: { inTok: um.promptTokenCount || 0, outTok: (um.candidatesTokenCount || 0) + (um.thoughtsTokenCount || 0) } };
-}
+const { GEM_MODEL, gemKeys, askGemini, status: gemStatus } = require('../lib/gemini');
 const TOOL = {
   name: 'step',
   description: 'Choose the next step of the short interview.',
@@ -113,7 +80,7 @@ Write every word in ${lang}, in that language's own script (no mixing, no romani
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   const key = process.env.ANTHROPIC_API_KEY;
-  if (req.method === 'GET') return res.status(200).json({ ready: !!(key || gemKeys().length), interview: gemKeys().length ? (lastGem.ok === false ? 'claude (gemini at its limit or failing: ' + lastGem.why + ')' : 'gemini') : 'claude', geminiKeys: gemKeys().length, keysAtLimit: gemKeys().filter(k => cool.get(k) > Date.now()).length });
+  if (req.method === 'GET') { const g = gemStatus(); return res.status(200).json({ ready: !!(key || g.keys), interview: g.keys ? (g.ok === false ? 'claude (gemini at its limit or failing: ' + g.why + ')' : 'gemini') : 'claude', geminiKeys: g.keys, keysAtLimit: g.atLimit }); }
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
   const origin = req.headers.origin;
   try { if (!origin || new URL(origin).host !== req.headers.host) return res.status(403).json({ error: 'origin' }); }
