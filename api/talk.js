@@ -2,6 +2,7 @@
 // question bank first; new questions only if the bank has none), gives brief general advice, or says "go to emergency".
 // Never diagnoses, never names medicines or doses. Only the problem area and question/answer pairs are saved
 // (no free text, no names, no digits) to the sink in QA_SINK_URL, and to the function log.
+const usage = require('../lib/usage');
 const BANK = require('../lib/question-bank.json').complaints;
 const MODEL = process.env.GUIDE_MODEL || 'claude-haiku-5-5';
 const GEM_MODEL = process.env.TALK_GEMINI_MODEL || 'gemini-flash-latest';
@@ -57,8 +58,10 @@ async function askGeminiWith(apiKey, system, user, schema) {
     signal: AbortSignal.timeout(20000)
   });
   if (!r.ok) throw new Error('gemini ' + r.status);
-  const txt = (((await r.json()).candidates || [])[0] || {}).content;
-  return JSON.parse(gs(txt && txt.parts).map(p => p.text || '').join(''));
+  const j = await r.json();
+  const txt = ((j.candidates || [])[0] || {}).content;
+  const um = j.usageMetadata || {};
+  return { out: JSON.parse(gs(txt && txt.parts).map(p => p.text || '').join('')), usage: { inTok: um.promptTokenCount || 0, outTok: (um.candidatesTokenCount || 0) + (um.thoughtsTokenCount || 0) } };
 }
 const TOOL = {
   name: 'step',
@@ -68,7 +71,7 @@ const TOOL = {
     properties: {
       picture: { type: 'string', description: 'One or two short sentences, in the reply language, saying what we understand of the problem so far (what, since when, how bad, other symptoms, known illnesses). Update it every turn.' },
       topic: { type: 'string', description: 'The bank id of the matching complaint (for example abdominal-pain), or "new: <short problem area in English>" if no bank complaint fits.' },
-      action: { type: 'string', enum: ['ask', 'emergency', 'ready'], description: 'ask: ask one more question. emergency: the answers suggest the patient should go to an emergency department now. ready: enough has been asked; give a short general note and invite the patient to see the full guidance.' },
+      action: { type: 'string', enum: ['ask', 'emergency', 'ready', 'offtopic'], description: 'offtopic: the message is not about health or a medical problem (for example law, shopping, news, chat). ask: ask one more question. emergency: the answers suggest the patient should go to an emergency department now. ready: enough has been asked; give a short general note and invite the patient to see the full guidance.' },
       question: { type: 'string', description: 'For ask: ONE short question in the reply language, answerable without medical knowledge. Empty otherwise.' },
       options: { type: 'array', items: { type: 'string' }, description: 'For ask: 2 to 4 short tap answers in the reply language, or an empty list if a free answer is better (for example "since when").' },
       message: { type: 'string', description: 'For emergency: 2 short sentences: go to the nearest emergency department now or call 108, and why in plain words. For ready: 2 to 4 short sentences of general advice (rest, fluids, light food, what to watch for, when to see a doctor). Never name a medicine or dose. Empty for ask.' }
@@ -84,6 +87,7 @@ ${bank}
 `+`You are the first step of a health-navigation website in India. You are a signpost, not a doctor. A patient (or family member) has written a complaint. You run a very short interview, one question at a time, like a caring doctor's assistant.
 Rules:
 - Your job is to build a complete picture of the problem before the patient gets the final answer: what, since when, how bad, getting better or worse, related symptoms, known illnesses, treatment so far, and anything else a good doctor would ask. Ask until the picture is complete, then choose "ready". Do not ask what the patient already told you.
+- If the patient's message is not about a health or medical problem (any other topic, a joke, a test message, nonsense), choose "offtopic" and in message say in 1 or 2 short sentences that this place only helps with health problems and ask them to use another place for that topic, or to describe a health problem here. Never answer the other topic.
 - Ask only ONE question per turn. Keep it short and simple. First question (when nothing has been asked yet): usually "since when" or whatever matters most for this complaint.
 - Never diagnose. Never name any medicine, dose, injection or treatment. Never promise a cause.
 - If any answer or the complaint suggests an emergency (chest pain with sweating, trouble breathing, fainting, stroke signs, heavy bleeding, very high fever with confusion, severe injury, black stools or vomiting blood, a child unable to feed or very drowsy, thoughts of self-harm), choose "emergency" at once.
@@ -116,8 +120,8 @@ module.exports = async (req, res) => {
     let i = null;
     let brain = 'claude';
     if (gemKeys().length) {
-      try { i = await askGemini(SYSTEM(lang, bankFor(text)), transcript, TOOL.input_schema); } catch (e) { console.error('talk gemini failed', e.message); }
-      if (i && !['ask', 'emergency', 'ready'].includes(i.action)) i = null;
+      try { const g = await askGemini(SYSTEM(lang, bankFor(text)), transcript, TOOL.input_schema); i = g.out; await usage({ provider: 'gemini', model: GEM_MODEL, task: 'interview', inTok: g.usage.inTok, outTok: g.usage.outTok }); } catch (e) { console.error('talk gemini failed', e.message); }
+      if (i && !['ask', 'emergency', 'ready', 'offtopic'].includes(i.action)) i = null;
       if (i) brain = 'gemini';
     }
     if (!i) {
@@ -129,13 +133,15 @@ module.exports = async (req, res) => {
         signal: AbortSignal.timeout(25000)
       });
       if (!r.ok) { console.error('talk upstream', r.status); return res.status(502).json({ error: 'ai' }); }
-      const out = ((await r.json()).content || []).find(x => x.type === 'tool_use');
+      const cj = await r.json();
+      const out = (cj.content || []).find(x => x.type === 'tool_use');
       i = out && out.input;
+      await usage({ provider: 'claude', model: MODEL, task: 'interview', inTok: ((cj.usage || {}).input_tokens) || 0, outTok: ((cj.usage || {}).output_tokens) || 0 });
     }
-    if (!i || !['ask', 'emergency', 'ready'].includes(i.action)) return res.status(502).json({ error: 'ai' });
+    if (!i || !['ask', 'emergency', 'ready', 'offtopic'].includes(i.action)) return res.status(502).json({ error: 'ai' });
     let action = i.action;
     if (action === 'ask' && (hist.length >= MAXQ || !String(i.question || '').trim())) action = 'ready';
-    if (action !== 'ask') await save(i.topic || 'unknown', hist, action, /^new/i.test(String(i.topic || '')), brain);
+    if (action !== 'ask' && action !== 'offtopic') await save(i.topic || 'unknown', hist, action, /^new/i.test(String(i.topic || '')), brain);
     return res.status(200).json({
       action,
       picture: String(i.picture || '').slice(0, 400),

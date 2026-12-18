@@ -102,7 +102,9 @@ module.exports = async (req, res) => {
       signal: AbortSignal.timeout(50000)
     });
     if (!r.ok) { console.error('guide upstream', r.status); return res.status(502).json({ error: 'ai' }); }
-    const out = ((await r.json()).content || []).find(x => x.type === 'tool_use');
+    const data = await r.json();
+    await require('../lib/usage')({ provider: 'claude', model: MODEL, task: 'final', inTok: (data.usage || {}).input_tokens || 0, outTok: (data.usage || {}).output_tokens || 0 });
+    const out = (data.content || []).find(x => x.type === 'tool_use');
     if (!out || !out.input || !out.input.level) return res.status(502).json({ error: 'ai' });
     const also = Array.isArray(out.input.also) ? out.input.also.filter(x => x && typeof x.doctor === 'string' && typeof x.why === 'string').slice(0, 3) : [];
     out.input.also = also;

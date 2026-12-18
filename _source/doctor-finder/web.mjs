@@ -132,7 +132,7 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && ['/bhopal.json', '/photos.json', '/listed.json'].includes(path)) {
     return fs.readFile(dir + path, 'utf8', (e, t) => e ? send(res, 404, {}) : send(res, 200, t));
   }
-  if (req.method !== 'POST' || !['/upload', '/join', '/remove', '/qa'].includes(path)) return send(res, 404, {});
+  if (req.method !== 'POST' || !['/upload', '/join', '/remove', '/qa', '/usage'].includes(path)) return send(res, 404, {});
   const chunks = []; let size = 0;
   req.on('data', c => { size += c.length; if (size <= 6 * MB) chunks.push(c); });
   req.on('end', async () => {
@@ -147,9 +147,31 @@ const server = http.createServer((req, res) => {
         if (!E.QA_SINK_KEY || k.length < 16 || !timingSafeEqual(hash(k), hash(E.QA_SINK_KEY))) return send(res, 403, {});
         if (size > 20000 || !allow('qa', 20000, DAY)) return send(res, 429, {});
         const cut = (x, n) => String(x ?? '').replace(/[0-9]/g, '#').slice(0, n);
+        if (p.kind === 'usage') {
+          const u = { t: cut(p.t, 10), provider: cut(p.provider, 12), model: String(p.model || '').replace(/[^A-Za-z0-9._-]/g, '').slice(0, 40), task: cut(p.task, 12), inTok: Math.min(Math.max(+p.inTok || 0, 0), 2e6), outTok: Math.min(Math.max(+p.outTok || 0, 0), 2e6) };
+          u.t = String(p.t || '').slice(0, 10);
+          fs.appendFileSync(`${E.QA_DIR || dir}/usage.jsonl`, JSON.stringify(u) + '\n');
+          return send(res, 200, { ok: true });
+        }
         const rec = { t: cut(p.t, 10), topic: cut(p.topic, 60), fromBank: !!p.fromBank, outcome: cut(p.outcome, 12), brain: cut(p.brain, 10), qa: (Array.isArray(p.qa) ? p.qa : []).slice(0, 8).map(r => [cut(r && r[0], 200), cut(r && r[1], 80)]) };
+        rec.t = String(p.t || '').slice(0, 10);
         fs.appendFileSync(`${E.QA_DIR || dir}/qa-sessions.jsonl`, JSON.stringify(rec) + '\n');
         return send(res, 200, { ok: true });
+      }
+      if (path === '/usage') {
+        // Spending summary for the admin page. Owner password required. Prices are estimates: edit PRICES_JSON to change them.
+        if (!allow('password', 60, HOUR)) return send(res, 429, { message: 'Too many tries. Try again in an hour.' });
+        if (!isOwner(p.password || '')) return send(res, 403, { message: 'The owner password is not correct.' });
+        hits.get('password').pop();
+        const read = f => { try { return fs.readFileSync(`${E.QA_DIR || dir}/${f}`, 'utf8').split('\n').filter(Boolean).map(l => { try { return JSON.parse(l); } catch { return null; } }).filter(Boolean); } catch { return []; } };
+        let price = { 'claude-haiku-5-5': [0.10, 0.50] };
+        try { if (E.PRICES_JSON) price = { ...price, ...JSON.parse(E.PRICES_JSON) }; } catch {}
+        const inr = +E.INR_PER_USD || 90;
+        const wk = d => { const x = new Date(d + 'T00:00:00Z'); const day = (x.getUTCDay() + 6) % 7; x.setUTCDate(x.getUTCDate() - day); return x.toISOString().slice(0, 10); };
+        const agg = (keyFn) => { const m = {}; for (const u of read('usage.jsonl')) { if (!/^\d{4}-\d\d-\d\d$/.test(u.t)) continue; const k = keyFn(u.t), r = (m[k] ||= {}), id = `${u.provider}|${u.task}`, x = (r[id] ||= { provider: u.provider, task: u.task, calls: 0, inTok: 0, outTok: 0, usd: 0 }); const pr = u.provider === 'gemini' ? (price[u.model] || [0, 0]) : (price[u.model] || null); x.calls++; x.inTok += u.inTok; x.outTok += u.outTok; if (pr) x.usd += (u.inTok * pr[0] + u.outTok * pr[1]) / 1e6; else x.unpriced = true; } return Object.entries(m).sort((a, b) => b[0].localeCompare(a[0])).slice(0, 12).map(([k, r]) => ({ period: k, rows: Object.values(r) })); };
+        const sess = read('qa-sessions.jsonl'), by = {};
+        for (const s of sess) { const k = (s.brain || 'claude'); by[k] = (by[k] || 0) + 1; }
+        return send(res, 200, { inrPerUsd: inr, weeks: agg(wk), months: agg(d => d.slice(0, 7)), sessions: { total: sess.length, byBrain: by, fromBank: sess.filter(s => s.fromBank).length, newProblems: sess.filter(s => !s.fromBank).length } });
       }
       if (path === '/join') {
         if (!allow('join:' + ip, 6, HOUR) || !allow('join', 150, DAY)) return send(res, 429, { message: 'We have received many listings. Please try again later.' });

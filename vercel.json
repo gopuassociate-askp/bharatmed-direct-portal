@@ -12,6 +12,10 @@
       "destination": "http://189.72.180.193:8787/join"
     },
     {
+      "source": "/api/found-doctors/usage",
+      "destination": "http://189.72.180.193:8787/usage"
+    },
+    {
       "source": "/api/found-doctors/remove",
       "destination": "http://189.72.180.193:8787/remove"
     },
