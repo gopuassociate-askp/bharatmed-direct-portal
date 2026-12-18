@@ -23,8 +23,8 @@ function bankFor(text) {
   return list.join('\n');
 }
 const clean = (x, n) => String(x || '').replace(/[0-9]/g, '#').replace(/\S+@\S+/g, '').slice(0, n);
-async function save(topic, hist, action, isNew) {
-  const rec = { t: new Date().toISOString().slice(0, 10), topic: clean(topic, 60), fromBank: !isNew, outcome: action, qa: hist.map(h => [clean(h.q, 200), clean(h.a, 80)]) };
+async function save(topic, hist, action, isNew, brain) {
+  const rec = { t: new Date().toISOString().slice(0, 10), topic: clean(topic, 60), fromBank: !isNew, outcome: action, brain, qa: hist.map(h => [clean(h.q, 200), clean(h.a, 80)]) };
   console.log('QA_SESSION ' + JSON.stringify(rec));
   const url = process.env.QA_SINK_URL;
   if (url) { try { await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-sink-key': process.env.QA_SINK_KEY || '' }, body: JSON.stringify(rec), signal: AbortSignal.timeout(4000) }); } catch (e) { console.error('sink failed'); } }
@@ -38,9 +38,21 @@ function toGemini(sch) {
   for (const [k, v] of Object.entries(sch)) { if (k === 'description' && false) continue; o[k] = k === 'type' ? String(v).toUpperCase() : toGemini(v); }
   return o;
 }
+const gemKeys = () => String(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || '').split(',').map(x => x.trim()).filter(Boolean);
+const cool = new Map(); let rot = 0, lastGem = { ok: null, at: 0, why: '' };
 async function askGemini(system, user, schema) {
+  const keys = gemKeys().filter(k => !(cool.get(k) > Date.now()));
+  if (!keys.length) { lastGem = { ok: false, at: Date.now(), why: 'all keys at their limit' }; throw new Error('gemini limit on all keys'); }
+  for (let n = 0; n < keys.length; n++) {
+    const k = keys[(rot + n) % keys.length];
+    try { const out = await askGeminiWith(k, system, user, schema); rot = (rot + n) % keys.length; lastGem = { ok: true, at: Date.now(), why: '' }; return out; }
+    catch (e) { if (/ 429| 403/.test(e.message)) cool.set(k, Date.now() + 3600e3); lastGem = { ok: false, at: Date.now(), why: e.message }; }
+  }
+  throw new Error('gemini failed: ' + lastGem.why);
+}
+async function askGeminiWith(apiKey, system, user, schema) {
   const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEM_MODEL}:generateContent`, {
-    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
+    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
     body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: toGemini(schema), temperature: 0.3, maxOutputTokens: 800 } }),
     signal: AbortSignal.timeout(20000)
   });
@@ -84,9 +96,9 @@ Write every word in ${lang}, in that language's own script (no mixing, no romani
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   const key = process.env.ANTHROPIC_API_KEY;
-  if (req.method === 'GET') return res.status(200).json({ ready: !!(key || process.env.GEMINI_API_KEY), interview: process.env.GEMINI_API_KEY ? 'gemini' : 'claude' });
+  if (req.method === 'GET') return res.status(200).json({ ready: !!(key || gemKeys().length), interview: gemKeys().length ? (lastGem.ok === false ? 'claude (gemini at its limit or failing: ' + lastGem.why + ')' : 'gemini') : 'claude', geminiKeys: gemKeys().length, keysAtLimit: gemKeys().filter(k => cool.get(k) > Date.now()).length });
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
-  if (!key && !process.env.GEMINI_API_KEY) return res.status(503).json({ error: 'off' });
+  if (!key && !gemKeys().length) return res.status(503).json({ error: 'off' });
   const origin = req.headers.origin;
   try { if (!origin || new URL(origin).host !== req.headers.host) return res.status(403).json({ error: 'origin' }); }
   catch { return res.status(403).json({ error: 'origin' }); }
@@ -102,9 +114,11 @@ module.exports = async (req, res) => {
     + `\n\nQuestions asked so far: ${hist.length} of at most ${MAXQ}.`;
   try {
     let i = null;
-    if (process.env.GEMINI_API_KEY) {
+    let brain = 'claude';
+    if (gemKeys().length) {
       try { i = await askGemini(SYSTEM(lang, bankFor(text)), transcript, TOOL.input_schema); } catch (e) { console.error('talk gemini failed', e.message); }
       if (i && !['ask', 'emergency', 'ready'].includes(i.action)) i = null;
+      if (i) brain = 'gemini';
     }
     if (!i) {
       if (!key) return res.status(502).json({ error: 'ai' });
@@ -121,7 +135,7 @@ module.exports = async (req, res) => {
     if (!i || !['ask', 'emergency', 'ready'].includes(i.action)) return res.status(502).json({ error: 'ai' });
     let action = i.action;
     if (action === 'ask' && (hist.length >= MAXQ || !String(i.question || '').trim())) action = 'ready';
-    if (action !== 'ask') await save(i.topic || 'unknown', hist, action, /^new/i.test(String(i.topic || '')));
+    if (action !== 'ask') await save(i.topic || 'unknown', hist, action, /^new/i.test(String(i.topic || '')), brain);
     return res.status(200).json({
       action,
       picture: String(i.picture || '').slice(0, 400),

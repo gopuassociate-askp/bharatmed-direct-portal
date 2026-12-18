@@ -147,7 +147,7 @@ const server = http.createServer((req, res) => {
         if (!E.QA_SINK_KEY || k.length < 16 || !timingSafeEqual(hash(k), hash(E.QA_SINK_KEY))) return send(res, 403, {});
         if (size > 20000 || !allow('qa', 20000, DAY)) return send(res, 429, {});
         const cut = (x, n) => String(x ?? '').replace(/[0-9]/g, '#').slice(0, n);
-        const rec = { t: cut(p.t, 10), topic: cut(p.topic, 60), fromBank: !!p.fromBank, outcome: cut(p.outcome, 12), qa: (Array.isArray(p.qa) ? p.qa : []).slice(0, 8).map(r => [cut(r && r[0], 200), cut(r && r[1], 80)]) };
+        const rec = { t: cut(p.t, 10), topic: cut(p.topic, 60), fromBank: !!p.fromBank, outcome: cut(p.outcome, 12), brain: cut(p.brain, 10), qa: (Array.isArray(p.qa) ? p.qa : []).slice(0, 8).map(r => [cut(r && r[0], 200), cut(r && r[1], 80)]) };
         fs.appendFileSync(`${E.QA_DIR || dir}/qa-sessions.jsonl`, JSON.stringify(rec) + '\n');
         return send(res, 200, { ok: true });
       }
