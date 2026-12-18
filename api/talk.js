@@ -25,6 +25,17 @@ function bankFor(text) {
   const titles = BANK.filter(c => !ranked.includes(c)).map(c => `[${c.id}] ${c.title}`).join('; ');
   return (ranked.length ? 'Closest complaints in the bank, with their questions:\n' + ranked.map(full).join('\n') + '\n\nOther complaints (titles only): ' : 'No complaint matched by words. All complaint titles in the bank (choose the closest id for topic, but ask your own questions): ') + titles;
 }
+// Fixed emergency filter: runs before any AI, so urgent cases get an answer instantly, even if every AI is down.
+const URGENT = [
+  { re: /behosh|बेहोश|unconscious|not breathing|stopped breathing|saans nahi le|सांस नहीं ले|साँस नहीं ले/i, phone: '108', en: 'This sounds like an emergency. Call 108 now or go to the nearest emergency department. Do not wait.', hi: 'यह आपातकाल लग रहा है। अभी 108 पर फ़ोन करें या सबसे नज़दीकी अस्पताल के इमरजेंसी में जाएँ। इंतज़ार न करें।' },
+  { re: /(chest|seene|seena|सीने|छाती|chhati).{0,40}(pain|dard|दर्द|dabav|दबाव|heavy|bhaari).{0,80}(sweat|paseen|पसीन|left arm|haath|हाथ|jaw|jabda|जबड़)|(sweat|paseen|पसीन).{0,60}(chest|seene|seena|सीने|छाती)|heart attack|दिल का दौरा|हार्ट अटैक/i, phone: '108', en: 'Chest pain with sweating can be a heart attack. Call 108 now or go to the nearest emergency department. Sit down and keep still while you wait.', hi: 'पसीने के साथ सीने का दर्द दिल का दौरा हो सकता है। अभी 108 पर फ़ोन करें या नज़दीकी इमरजेंसी में जाएँ। इंतज़ार करते हुए बैठे रहें और हिलें नहीं।' },
+  { re: /(face|chehra|munh|मुंह|मुँह|चेहरा).{0,25}(tedha|टेढ़|droop|crooked)|lakwa|लकवा|slurred|bol nahi pa|बोल नहीं पा|one side.{0,20}(weak|paraly)|एक तरफ़.{0,20}(कमज़ोर|लकवा)/i, phone: '108', en: 'These can be signs of a stroke. Call 108 now. Every minute matters. Note the time it started.', hi: 'ये लकवे के लक्षण हो सकते हैं। अभी 108 पर फ़ोन करें। हर मिनट क़ीमती है। शुरू होने का समय याद रखें।' },
+  { re: /snake ?bite|saanp ne kata|सांप ने काट|साँप ने काट|सांप काट/i, phone: '108', en: 'A snake bite is an emergency. Call 108 or go to a hospital now. Keep the person calm and still, and do not cut or suck the wound.', hi: 'सांप का काटना आपातकाल है। अभी 108 पर फ़ोन करें या अस्पताल जाएँ। मरीज़ को शांत और स्थिर रखें। घाव को काटें या चूसें नहीं।' },
+  { re: /poison|zeher|ज़हर|जहर|pesticide|keetnashak|कीटनाशक|overdose|ओवरडोज़|गोलियाँ खा ली|goliyan kha li/i, phone: '108', en: 'Poisoning or an overdose is an emergency. Call 108 or go to the nearest hospital now. Take the container or tablets with you. Do not make the person vomit.', hi: 'ज़हर या ज़्यादा दवा खाना आपातकाल है। अभी 108 पर फ़ोन करें या नज़दीकी अस्पताल जाएँ। डिब्बा या गोलियाँ साथ ले जाएँ। उल्टी कराने की कोशिश न करें।' },
+  { re: /vomiting blood|blood vomit|khoon ki ulti|खून की उल्टी|उल्टी में खून|ulti mein khoon/i, phone: '108', en: 'Vomiting blood is an emergency. Call 108 or go to the nearest emergency department now.', hi: 'खून की उल्टी आपातकाल है। अभी 108 पर फ़ोन करें या नज़दीकी इमरजेंसी में जाएँ।' },
+  { re: /bleeding.{0,15}(not stop|won'?t stop|will not stop)|khoon nahi ruk|खून नहीं रुक/i, phone: '108', en: 'Bleeding that does not stop is an emergency. Press firmly on the wound with a clean cloth and call 108 or go to hospital now.', hi: 'जो खून नहीं रुक रहा, वह आपातकाल है। साफ़ कपड़े से घाव को कसकर दबाएँ और अभी 108 पर फ़ोन करें या अस्पताल जाएँ।' },
+  { re: /suicide|khudkushi|आत्महत्या|want to die|marna chahta|marna chahti|मरना चाहता|मरना चाहती|jeena nahi|जीना नहीं/i, phone: '14416', en: 'I am sorry you are in so much pain. You do not have to face this alone. Please call Tele-MANAS on 14416, which is free and open all day and night. If you are in danger right now, call 108 or tell someone near you.', hi: 'आप बहुत तकलीफ़ में हैं, इसका हमें दुख है। आप अकेले नहीं हैं। कृपया Tele-MANAS के 14416 नंबर पर फ़ोन करें। यह मुफ़्त है और दिन-रात चालू रहता है। अगर अभी ख़तरा है तो 108 पर फ़ोन करें या अपने पास किसी को बताएँ।' }
+];
 const clean = (x, n) => String(x || '').replace(/[0-9]/g, '#').replace(/\S+@\S+/g, '').slice(0, n);
 async function save(topic, hist, action, isNew, brain) {
   const rec = { t: new Date().toISOString().slice(0, 10), topic: clean(topic, 60), fromBank: !isNew, outcome: action, brain, qa: hist.map(h => [clean(h.q, 200), clean(h.a, 80)]) };
@@ -104,7 +115,6 @@ module.exports = async (req, res) => {
   const key = process.env.ANTHROPIC_API_KEY;
   if (req.method === 'GET') return res.status(200).json({ ready: !!(key || gemKeys().length), interview: gemKeys().length ? (lastGem.ok === false ? 'claude (gemini at its limit or failing: ' + lastGem.why + ')' : 'gemini') : 'claude', geminiKeys: gemKeys().length, keysAtLimit: gemKeys().filter(k => cool.get(k) > Date.now()).length });
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
-  if (!key && !gemKeys().length) return res.status(503).json({ error: 'off' });
   const origin = req.headers.origin;
   try { if (!origin || new URL(origin).host !== req.headers.host) return res.status(403).json({ error: 'origin' }); }
   catch { return res.status(403).json({ error: 'origin' }); }
@@ -115,6 +125,12 @@ module.exports = async (req, res) => {
   if (limited(String(req.headers['x-forwarded-for'] || '').split(',')[0])) return res.status(429).json({ error: 'busy' });
   const hist = (Array.isArray(b.history) ? b.history : []).slice(0, MAXQ + 1)
     .filter(h => h && typeof h.q === 'string' && typeof h.a === 'string').map(h => ({ q: h.q.slice(0, 300), a: h.a.slice(0, 300) }));
+  const urgent = URGENT.find(u => u.re.test(text));
+  if (urgent && (b.lang === 'hi' || b.lang === 'en' || !b.lang)) {
+    await save('urgent-filter', [], 'emergency', false, 'rules');
+    return res.status(200).json({ action: 'emergency', picture: '', question: '', options: [], message: b.lang === 'en' ? urgent.en : urgent.hi, phone: urgent.phone });
+  }
+  if (!key && !gemKeys().length) return res.status(503).json({ error: 'off' });
   const lang = LANGS[b.lang] || 'English';
   const transcript = 'The patient writes:\n' + text + (hist.length ? '\n\nQuestions so far:\n' + hist.map((h, i) => `${i + 1}. Q: ${h.q}\n   A: ${h.a}`).join('\n') : '\n\n(No questions asked yet.)')
     + `\n\nQuestions asked so far: ${hist.length} of at most ${MAXQ}.`;
