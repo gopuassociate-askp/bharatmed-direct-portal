@@ -1,7 +1,5 @@
-{"updated":"2026-12-18","note":"Only items reviewed by a person are listed. Each links to the official source.","items":[
-{"id":"cdsco-brexpiprazole-2026","date":"2026-02-16","source":"CDSCO (India)","kind":"drug","title":"Brexpiprazole tablets","text":"India's drug regulator listed brexpiprazole tablets as a newly approved drug for schizophrenia. It is a prescription medicine.","link":"https://cdsco.gov.in/opencms/en/Approval_new/Approved-New-Drugs/","reviewedBy":"pending doctor review","reviewedOn":""},
-{"id":"fda-zycubo-2026","date":"2026-01-12","source":"FDA (US)","kind":"drug","title":"Copper histidinate","text":"The US regulator approved copper histidinate for children with Menkes disease, a rare inherited disorder. Not yet an approval in India.","link":"https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026","reviewedBy":"pending doctor review","reviewedOn":""},
-{"id":"fda-icotrokinra-2026","date":"2026-03-17","source":"FDA (US)","kind":"drug","title":"Icotrokinra","text":"The US regulator approved icotrokinra for moderate to severe plaque psoriasis in people 12 and older who need systemic treatment or light therapy. Not yet an approval in India.","link":"https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026","reviewedBy":"pending doctor review","reviewedOn":""},
-{"id":"tech-bivacor-2026","date":"2026-12-10","source":"Company report","kind":"device","title":"BiVACOR total artificial heart","text":"The magnetically levitated artificial heart has been implanted in 18 patients and plans an FDA pivotal-trial application in early 2027. It is investigational and not approved for sale anywhere.","link":"https://www.mpo-mag.com/breaking-news/bivacors-total-artificial-heart-surpasses-1100-days-of-patient-support/","reviewedBy":"pending doctor review","reviewedOn":""},
-{"id":"policy-hpv-2026","date":"2026-03-16","source":"Government of India (PIB)","kind":"programme","title":"HPV vaccine in the national programme","text":"India launched nationwide HPV vaccination (against cervical cancer) and an Indian-made Td vaccine in 2026.","link":"https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026320830601.pdf","reviewedBy":"pending doctor review","reviewedOn":""}
-]}
+{
+ "updated": "2026-12-18",
+ "note": "Only items approved by a doctor reviewer appear here.",
+ "items": []
+}

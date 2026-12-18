@@ -11,37 +11,64 @@
    "checked": "2026-12-18",
    "reviewEveryDays": 90,
    "doctorReview": "pending",
-   "translations": "pending until content is approved"
+   "translations": "pending until content is approved",
+   "public": false
   },
   "implants": {
    "checked": "2026-12-18",
    "reviewEveryDays": 90,
    "doctorReview": "pending",
-   "translations": "pending until content is approved"
+   "translations": "pending until content is approved",
+   "public": false
   },
   "infections": {
    "checked": "2026-12-18",
    "reviewEveryDays": 90,
    "doctorReview": "pending",
-   "translations": "pending until content is approved"
+   "translations": "pending until content is approved",
+   "public": false
   },
   "obesity": {
    "checked": "2026-12-18",
    "reviewEveryDays": 90,
    "doctorReview": "pending",
-   "translations": "pending until content is approved"
+   "translations": "pending until content is approved",
+   "public": false
   },
   "hot": {
    "checked": "2026-12-18",
    "reviewEveryDays": 180,
    "doctorReview": "pending",
-   "translations": "pending until content is approved"
+   "translations": "pending until content is approved",
+   "public": false
   },
   "nutrition": {
    "checked": "2026-12-18",
    "reviewEveryDays": 180,
    "doctorReview": "pending",
-   "translations": "pending until content is approved"
+   "translations": "pending until content is approved",
+   "public": false
+  },
+  "updates": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 30,
+   "translations": "pending until content is approved",
+   "doctorReview": "pending",
+   "public": false
+  },
+  "drugs": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 180,
+   "translations": "pending until content is approved",
+   "doctorReview": "pending",
+   "public": false
+  },
+  "doctors": {
+   "checked": "2026-12-18",
+   "reviewEveryDays": 30,
+   "translations": "pending until content is approved",
+   "doctorReview": "pending",
+   "public": false
   }
  },
  "watch": [
@@ -53,5 +80,6 @@
   "National immunisation schedule",
   "Artificial heart trials (BiVACOR, SynCardia)",
   "Indian obesity guidelines and GLP-1 availability"
- ]
+ ],
+ "rule": "A page with public:false is noindexed and not linked from the guide. Set public:true, remove noindex and add the link only after the doctor reviewer is recorded."
 }

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Medical updates — BharatMed</title>
 <link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#9a3412"><script src="/app.js" defer></script>
 <style>
@@ -25,12 +25,13 @@ small,.note{color:var(--mut);font-size:13px}.note{margin-top:22px}
 <p class="lead">New drug approvals, devices and health programmes, in plain words, each with a link to the official source. This is information, not advice and not an advertisement. Prescription medicines are for use only on a doctor's advice.</p>
 <p id="up"><small>Loading…</small></p>
 <div id="list"></div>
-<p class="note">Items are collected from regulators and official bodies, then checked by a person before they appear here. Items marked "pending doctor review" have not yet been reviewed by a doctor. An approval in another country does not mean a medicine is available in India. Learn how approvals work on the <a href="/drugs">drugs page</a>.</p>
+<p class="note">Items are collected from regulators and official bodies, written in our own words, then checked by a doctor before they appear here. Every item here has been checked by a doctor before it was added. An approval in another country does not mean a medicine is available in India. Learn how approvals work on the <a href="/drugs">drugs page</a>.</p>
+<p><small>Doctors: see the <a href="/doctors">professional view</a>.</small></p>
 <script>
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 fetch('/india/updates.json').then(r=>r.json()).then(j=>{
  document.getElementById('up').innerHTML='<small>Last updated '+esc(j.updated)+'</small>';
- document.getElementById('list').innerHTML=j.items.sort((a,b)=>b.date.localeCompare(a.date)).map(i=>`<div class="card"><small>${esc(i.date)} · ${esc(i.source)} · ${esc(i.kind)}</small><h3>${esc(i.title)}</h3><p>${esc(i.text)}</p><p><a href="${/^https:\/\//.test(i.link)?esc(i.link):'#'}" target="_blank" rel="noopener">Official source</a>${i.reviewedBy?' · <small>'+esc(i.reviewedBy)+'</small>':''}</p></div>`).join('');
+ document.getElementById('list').innerHTML=!j.items.length?'<div class="card"><p>New items appear here after a doctor has checked them. Please check back soon.</p></div>':j.items.sort((a,b)=>b.date.localeCompare(a.date)).map(i=>`<div class="card"><small>${esc(i.date)} · ${esc(i.source)} · ${esc(i.kind)}</small><h3>${esc(i.title)}</h3><p>${esc(i.text)}</p><p><small>Type: ${esc(i.evidence||'')} · Reference: ${esc(i.reference||'')}</small></p><p><a href="${/^https:\/\//.test(i.link)?esc(i.link):'#'}" target="_blank" rel="noopener">Official source</a>${i.reviewedBy?' · <small>'+esc(i.reviewedBy)+'</small>':''}</p></div>`).join('');
 }).catch(()=>{document.getElementById('up').textContent='Could not load updates. Please try again.'});
 </script>
 </main></body></html>
