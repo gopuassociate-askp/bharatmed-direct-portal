@@ -5,7 +5,7 @@
 const BANK = require('../lib/question-bank.json').complaints;
 const MODEL = process.env.GUIDE_MODEL || 'claude-haiku-5-5';
 const LANGS = { en: 'English', hi: 'Hindi', bn: 'Bangla', mr: 'Marathi', gu: 'Gujarati', ta: 'Tamil', te: 'Telugu', kn: 'Kannada', ml: 'Malayalam', pa: 'Punjabi', ur: 'Urdu', or: 'Odia', as: 'Assamese', ar: 'Arabic', ru: 'Russian' };
-const MAXQ = 5;
+const MAXQ = 8;
 const hits = new Map();
 function limited(ip) {
   const now = Date.now();
@@ -34,13 +34,14 @@ const TOOL = {
   input_schema: {
     type: 'object',
     properties: {
+      picture: { type: 'string', description: 'One or two short sentences, in the reply language, saying what we understand of the problem so far (what, since when, how bad, other symptoms, known illnesses). Update it every turn.' },
       topic: { type: 'string', description: 'The bank id of the matching complaint (for example abdominal-pain), or "new: <short problem area in English>" if no bank complaint fits.' },
       action: { type: 'string', enum: ['ask', 'emergency', 'ready'], description: 'ask: ask one more question. emergency: the answers suggest the patient should go to an emergency department now. ready: enough has been asked; give a short general note and invite the patient to see the full guidance.' },
       question: { type: 'string', description: 'For ask: ONE short question in the reply language, answerable without medical knowledge. Empty otherwise.' },
       options: { type: 'array', items: { type: 'string' }, description: 'For ask: 2 to 4 short tap answers in the reply language, or an empty list if a free answer is better (for example "since when").' },
       message: { type: 'string', description: 'For emergency: 2 short sentences: go to the nearest emergency department now or call 108, and why in plain words. For ready: 2 to 4 short sentences of general advice (rest, fluids, light food, what to watch for, when to see a doctor). Never name a medicine or dose. Empty for ask.' }
     },
-    required: ['topic', 'action', 'question', 'options', 'message']
+    required: ['picture', 'topic', 'action', 'question', 'options', 'message']
   }
 };
 const SYSTEM = (lang, bank) => `READY-MADE QUESTION BANK (written for doctors to review). First pick the complaint that fits and use its questions, in its order, skipping any the patient already answered in the complaint or in earlier answers. Use the bank's exact question meaning and answer choices, translated into the reply language. Ask a question that is not in the bank only if the bank has no complaint that fits, or an answer opens something the bank does not cover. Set topic to the bank id, or "new: ..." when you go outside the bank.
@@ -50,6 +51,7 @@ ${bank}
 ---
 `+`You are the first step of a health-navigation website in India. You are a signpost, not a doctor. A patient (or family member) has written a complaint. You run a very short interview, one question at a time, like a caring doctor's assistant.
 Rules:
+- Your job is to build a complete picture of the problem before the patient gets the final answer: what, since when, how bad, getting better or worse, related symptoms, known illnesses, treatment so far, and anything else a good doctor would ask. Ask until the picture is complete, then choose "ready". Do not ask what the patient already told you.
 - Ask only ONE question per turn. Keep it short and simple. First question (when nothing has been asked yet): usually "since when" or whatever matters most for this complaint.
 - Never diagnose. Never name any medicine, dose, injection or treatment. Never promise a cause.
 - If any answer or the complaint suggests an emergency (chest pain with sweating, trouble breathing, fainting, stroke signs, heavy bleeding, very high fever with confusion, severe injury, black stools or vomiting blood, a child unable to feed or very drowsy, thoughts of self-harm), choose "emergency" at once.
@@ -94,6 +96,7 @@ module.exports = async (req, res) => {
     if (action !== 'ask') await save(i.topic || 'unknown', hist, action, /^new/i.test(String(i.topic || '')));
     return res.status(200).json({
       action,
+      picture: String(i.picture || '').slice(0, 400),
       question: String(i.question || '').slice(0, 300),
       options: Array.isArray(i.options) ? i.options.map(x => String(x).slice(0, 60)).slice(0, 4) : [],
       message: String(i.message || '').slice(0, 700)

@@ -72,13 +72,14 @@ button.go:disabled{opacity:.5}
 </form>
 <section class="box" id="talk" aria-live="polite">
 <h3 id="tqh" style="margin:0 0 6px"></h3><div id="tq" style="min-height:60px;border:2px solid #fed7aa;border-radius:14px;padding:12px;background:#fff7ed;font-weight:600"></div>
+<p id="tpic" style="margin:8px 0 0;font-size:15px;color:#57534e"></p>
 <p style="margin:8px 0"><button type="button" class="act" id="tread" style="border:0;font:inherit"></button> <label style="font-size:14px"><input type="checkbox" id="tspeak"> <span id="tauto"></span></label></p>
 <div id="topts" style="display:flex;flex-wrap:wrap;gap:8px"></div>
 <h3 id="tah" style="margin:12px 0 6px"></h3>
 <div id="tin" style="display:flex;gap:8px;align-items:stretch"><textarea id="tans" rows="2" maxlength="200" style="margin:0;flex:1"></textarea><div style="display:flex;flex-direction:column;gap:6px"><button type="button" class="act" id="tmic" style="margin:0;border:0;font:inherit">🎤</button><button type="button" class="act" id="tsend" style="margin:0;border:0;font:inherit;font-weight:600"></button></div></div>
 <p id="tmh" class="hint" role="status"></p>
 <details style="margin-top:8px"><summary id="thist"></summary><div id="tlog"></div></details>
-<p style="margin-top:10px"><button type="button" class="act" id="tskip" style="border:0;font:inherit"></button></p></section>
+<p style="margin-top:10px"><button type="button" class="act" id="tskip" style="border:0;font:inherit"></button></p><button type="button" class="go" id="tfinal" hidden></button></section>
 <div id="out" class="notranslate" aria-live="polite"></div>
 <p class="note" data-t="disc"></p>
 <p class="note"><a href="/knowledge">📚 Knowledge pages (draft): transplants, implants, infections, obesity, nutrition, medicines →</a> · <a href="/devices">Home health kit →</a></p>
@@ -125,7 +126,7 @@ const VOICE={en:'en-IN',hi:'hi-IN',ar:'ar-SA',bn:'bn-BD',ru:'ru-RU',uz:'uz-UZ'};
 let rec=null;
 function micPaint(){$('micText').textContent=S[L][rec?'micOn':'mic'];$('micIcon').textContent=rec?'⏹':'🎤';$('mic').classList.toggle('live',!!rec)}
 let chosen=null;
-for(const id of ['cam','file'])$(id).onchange=e=>{const f=e.target.files[0];if(f){chosen=f;$('got').textContent='✓ '+S[L].got+': '+f.name}e.target.value=''};
+for(const id of ['cam','file'])$(id).onchange=e=>{const f=e.target.files[0];if(f){chosen=f;$('got').textContent='✓ '+S[L].got+': '+f.name;const sb=document.querySelector('#f button.go');if(sb)sb.textContent=S[L].go}e.target.value=''};
 try{const q=sessionStorage.getItem('guide-text');if(q){$('text').value=q.slice(0,2000);sessionStorage.removeItem('guide-text')}
 }catch(e){}
 const WHERE={en:["Where does the patient live?","For yourself or for someone dear, just tell us the patient's town or village. We will search from there.","e.g. Narsinghpur, Gadarwara, Sagar"],hi:["मरीज़ कहाँ रहते हैं?","अपने लिए हो या किसी अपने के लिए, बस मरीज़ का शहर या गाँव बता दीजिए। हम वहीं से खोजेंगे।","जैसे: नरसिंहपुर, गाडरवारा, सागर"]};
@@ -477,12 +478,12 @@ $('f').onsubmit=async e=>{
   btn.disabled=false;
 };
 // ---- Short interview before the full answer
-const TK={en:{rh:"Our reply",idle:"Type or speak your problem above, tick the box and press the button. Our questions and advice will appear here, and you answer in the box that opens below.",qh:"Our question",ah:"Your answer (type, or use the microphone)",read:"🔊 Read the question aloud",auto:"Read each question aloud",hist:"What we have said so far",send:"Send",skip:"Skip questions, show the result now",ph:"Type your answer",go:"See the right doctor and hospitals",you:"You",us:"BharatMed",emer:"Please act now: ",err:"We could not ask more questions right now."},
-hi:{rh:"हमारा जवाब",idle:"ऊपर अपनी तकलीफ़ लिखें या बोलें, डिब्बे पर निशान लगाएँ और बटन दबाएँ। हमारे सवाल और सलाह यहाँ दिखेंगे, और आप नीचे खुलने वाले डिब्बे में जवाब देंगे।",qh:"हमारा सवाल",ah:"आपका जवाब (लिखें, या माइक दबाएँ)",read:"🔊 सवाल सुनें",auto:"हर सवाल अपने आप सुनाएँ",hist:"अब तक की बातचीत",send:"भेजें",skip:"सवाल छोड़ें, अभी नतीजा दिखाएँ",ph:"अपना जवाब लिखें",go:"सही डॉक्टर और अस्पताल देखें",you:"आप",us:"BharatMed",emer:"अभी क़दम उठाएँ: ",err:"अभी और सवाल नहीं पूछ पाए।"}};
+const TK={en:{start:"Start: ask me questions",pic:"What we understand so far: ",fin:"We now have the full picture. Press the button below to see the right doctor and hospitals.",rh:"Our reply",idle:"Type or speak your problem above, tick the box and press the button. Our questions and advice will appear here, and you answer in the box that opens below.",qh:"Our question",ah:"Your answer (type, or use the microphone)",read:"🔊 Read the question aloud",auto:"Read each question aloud",hist:"What we have said so far",send:"Send",skip:"Skip questions, show the result now",ph:"Type your answer",go:"See the right doctor and hospitals",you:"You",us:"BharatMed",emer:"Please act now: ",err:"We could not ask more questions right now."},
+hi:{start:"शुरू करें: मुझसे सवाल पूछें",pic:"अब तक हमने समझा: ",fin:"अब पूरी तस्वीर साफ़ है। सही डॉक्टर और अस्पताल देखने के लिए नीचे का बटन दबाएँ।",rh:"हमारा जवाब",idle:"ऊपर अपनी तकलीफ़ लिखें या बोलें, डिब्बे पर निशान लगाएँ और बटन दबाएँ। हमारे सवाल और सलाह यहाँ दिखेंगे, और आप नीचे खुलने वाले डिब्बे में जवाब देंगे।",qh:"हमारा सवाल",ah:"आपका जवाब (लिखें, या माइक दबाएँ)",read:"🔊 सवाल सुनें",auto:"हर सवाल अपने आप सुनाएँ",hist:"अब तक की बातचीत",send:"भेजें",skip:"सवाल छोड़ें, अभी नतीजा दिखाएँ",ph:"अपना जवाब लिखें",go:"सही डॉक्टर और अस्पताल देखें",you:"आप",us:"BharatMed",emer:"अभी क़दम उठाएँ: ",err:"अभी और सवाल नहीं पूछ पाए।"}};
 const SPK={en:'en-IN',hi:'hi-IN',bn:'bn-IN',mr:'mr-IN',gu:'gu-IN',ta:'ta-IN',te:'te-IN',kn:'kn-IN',ml:'ml-IN',pa:'pa-IN',ur:'ur-IN'};
 let iv={hist:[],text:'',done:false,q:'',note(){return this.hist.length?'\n\nQuestions asked and the answers: '+this.hist.map(h=>h.q+' -> '+h.a).join(' | '):''}};
-function idle(){const k=tkT();$('tqh').textContent=k.rh;$('tq').textContent=k.idle;for(const id of ['tin','tah','tread','tskip','tmh'])$(id).hidden=true;$('tspeak').parentNode.hidden=true;$('topts').textContent='';$('thist').parentNode.hidden=true}
-function live(){for(const id of ['tread','tskip','tmh'])$(id).hidden=false;$('tspeak').parentNode.hidden=false;$('thist').parentNode.hidden=false}
+function idle(){const k=tkT();$('tfinal').hidden=true;$('tpic').textContent='';const sb=document.querySelector('#f button.go');if(sb&&!chosen&&TK[L])sb.textContent=k.start;$('tqh').textContent=k.rh;$('tq').textContent=k.idle;for(const id of ['tin','tah','tread','tskip','tmh'])$(id).hidden=true;$('tspeak').parentNode.hidden=true;$('topts').textContent='';$('thist').parentNode.hidden=true}
+function live(){$('tfinal').hidden=true;for(const id of ['tread','tskip','tmh'])$(id).hidden=false;$('tspeak').parentNode.hidden=false;$('thist').parentNode.hidden=false}
 function ivReset(){iv={hist:[],text:'',done:false,q:'',note:iv.note};$('tlog').textContent='';idle()}
 $('text').addEventListener('input',()=>{if(iv.hist.length||iv.done)ivReset()});
 function speak(txt){if(!window.speechSynthesis||!txt)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=SPK[$('ans').value||L]||'en-IN';speechSynthesis.speak(u)}catch(x){}}
@@ -494,15 +495,18 @@ function tMic(){if(!SR){$('tmic').hidden=true;return}$('tmic').hidden=false;$('t
   r.onend=()=>{tr=null;$('tmic').textContent='🎤'};r.onerror=()=>{tr=null;$('tmic').textContent='🎤'};
   try{r.start();$('tmic').textContent='⏹'}catch(x){tr=null}}}
 function tkT(){return TK[L]||TK.en}
-function paintTalk(){const k=tkT();$('tqh').textContent=k.qh;$('tah').textContent=k.ah;$('tread').textContent=k.read;$('tauto').textContent=k.auto;$('thist').textContent=k.hist;$('tsend').textContent=k.send;$('tskip').textContent=k.skip;$('tans').placeholder=k.ph}
+function paintTalk(){const k=tkT();$('tfinal').textContent=k.go;$('tqh').textContent=k.qh;$('tah').textContent=k.ah;$('tread').textContent=k.read;$('tauto').textContent=k.auto;$('thist').textContent=k.hist;$('tsend').textContent=k.send;$('tskip').textContent=k.skip;$('tans').placeholder=k.ph}
 async function talkStep(){
   const k=tkT();$('topts').textContent='';$('tin').hidden=true;$('tah').hidden=true;
-  let r;try{const x=await fetch('/api/talk',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:iv.text,lang:$('ans').value||L,history:iv.hist,consent:true})});if(!x.ok)throw new Error('HTTP '+x.status);r=await x.json()}catch(e){iv.done=true;live();$('tq').textContent=k.err+' ('+(e&&e.message||'service')+')';$('tin').hidden=true;$('tah').hidden=true;const b=document.createElement('button');b.type='button';b.className='go';b.textContent=k.go;b.onclick=()=>$('f').requestSubmit();$('topts').appendChild(b);return}
+  let r;try{const x=await fetch('/api/talk',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:iv.text,lang:$('ans').value||L,history:iv.hist,consent:true})});if(!x.ok)throw new Error('HTTP '+x.status);r=await x.json()}catch(e){iv.done=true;live();$('tq').textContent=k.err+' ('+(e&&e.message||'service')+')';$('tin').hidden=true;$('tah').hidden=true;$('tfinal').hidden=false;$('tfinal').textContent=k.go;$('tfinal').onclick=()=>$('f').requestSubmit();return}
+  $('tpic').textContent=r.picture?k.pic+r.picture:'';
   if(r.action=='ask'){iv.q=r.question;say('',r.question,true);const ans=a=>{if(!String(a).trim())return;say(k.you,a);iv.hist.push({q:iv.q,a:String(a).slice(0,300)});$('tans').value='';talkStep()};
     (r.options||[]).forEach(o=>{const b=document.createElement('button');b.type='button';b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600';b.textContent=o;b.onclick=()=>ans(o);$('topts').appendChild(b)});
     $('tin').hidden=false;$('tah').hidden=false;$('tsend').onclick=()=>ans($('tans').value);$('tans').onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();ans($('tans').value)}};$('tans').focus({preventScroll:true});return}
   if(r.action=='emergency')say('',k.emer+r.message,true);else say('',r.message);
-  iv.done=true;const b=document.createElement('button');b.type='button';b.className='go';b.textContent=k.go;b.onclick=()=>$('f').requestSubmit();$('topts').appendChild(b);
+  iv.done=true;$('tskip').hidden=true;$('tin').hidden=true;$('tah').hidden=true;const fb=$('tfinal');fb.hidden=false;fb.textContent=k.go;fb.onclick=()=>$('f').requestSubmit();
+  if(r.action!='emergency'){$('tq').style.whiteSpace='pre-line';$('tq').textContent+='\n\n'+k.fin}
+  fb.scrollIntoView({behavior:'smooth',block:'nearest'});
   if(r.action=='emergency'){const a=document.createElement('a');a.className='act';a.href='tel:108';a.textContent='📞 108';$('topts').prepend(a)}
 }
 function startTalk(text){ivReset();tMic();iv.text=text;live();paintTalk();$('tskip').onclick=()=>{iv.done=true;$('f').requestSubmit()};$('talk').scrollIntoView({behavior:'smooth',block:'nearest'});talkStep()}
@@ -512,6 +516,6 @@ $('f').onsubmit=async e=>{e.preventDefault();const t=S[L],text=$('text').value.t
   if(!chosen&&text&&!iv.done){if(!$('consent').checked){$('msg').textContent=t.agree;return}$('msg').textContent='';if(rec)stopMic();startTalk(text);return}
   return origSubmit(e)};
 </script>
-<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v3 · 18 Dec 2026, 11:30</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
+<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v4 · 18 Dec 2026, 12:00</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
 </body>
 </html>
