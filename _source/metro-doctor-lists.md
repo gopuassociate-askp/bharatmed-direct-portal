@@ -117,9 +117,30 @@ Not done: Manipal Mukundapur Kolkata, CIMS Ahmedabad (lists load only by script)
 
 Not done: SMS Hospital Jaipur and AIIMS Bhopal (government sites refuse automated reading), Bansal Bhopal and MY Hospital Indore (lists not readable), Chirayu Bhopal (no list found), Renai Medicity Kochi (not tried). Bombay Hospital Indore, CARE CHL Indore and Medanta Indore have only small kidney-page lists and need a full pass.
 
+## Done (part 7, 18 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Patna | AIIMS Patna | h2117, on8411203150, on8411203151, on8411203152, on8411203120, on8411203121 | 122 | partial (from OPD schedule) |
+| Patna | Paras HMRI, Bailey Road | h2122 | 68 | partial |
+| Patna | Mahavir Cancer Sansthan | h2354, aHOSP10P21072 | 39 | mostly |
+| Patna | Ruban Memorial, Patliputra Colony | j748 | 27 | partial (page 1 not readable) |
+| Jabalpur | Omega Hospitals, Nagrath Chowk | aHOSP23P204946 | 5 | yes |
+| Bhubaneswar | IMS and SUM, Kalinga Nagar | h20649, h20976, h20977, aHOSP21P110552 | 284 | yes (faculty list of May 2024) |
+| Bhubaneswar | KIMS, KIIT Campus 5 | h20648, i5178, h21009 | 247 | yes |
+| Bhubaneswar | Apollo, Sainik School Road | h20979, aHOSP21P110531 | 27 | partial (site says 78) |
+| Bhubaneswar | Manipal (earlier AMRI), Khandagiri | aHOSP21P110566, i2652 | 66 | partial |
+| Bhubaneswar | CARE, Chandrasekharpur | s6168, aHOSP21P110538 | 11 | very partial |
+| Vellore | CMC, Ida Scudder Road | h26019, h25998 | 242 | partial (12 key departments) |
+| Vellore | Naruvi | i6083 | 23 | partial |
+| Coimbatore | PSG Hospitals, Peelamedu | h24316 | 188 | nearly complete |
+| Coimbatore | KMCH, Avanashi Road | h24363 | 178 | partial |
+
+Not done: IGIMS and PMCH Patna, AIIMS Bhubaneswar (sites not readable this round), NSCB Jabalpur (only 2018 to 2019 lists, left out), Ganga Coimbatore (list loads by script), GKNM and Sri Ramakrishna Coimbatore (not tried yet).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
 - Delhi: complete Apollo, Max Saket, Manipal Dwarka; Medanta Gurugram, Fortis Memorial Gurugram, Max Patparganj, RML, LNJP.
 - Bengaluru, Chennai, Hyderabad: fill partial lists with a browser later (Apollo, MIOT, Manipal, AIG, CARE).
-- Then: Jabalpur, Patna, Bhubaneswar, Coimbatore, Vellore; full lists for Bombay Hospital, CHL and Medanta Indore.
+- Then: full lists for Bombay Hospital, CHL and Medanta Indore.
