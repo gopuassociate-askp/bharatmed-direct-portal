@@ -132,7 +132,7 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && ['/bhopal.json', '/photos.json', '/listed.json'].includes(path)) {
     return fs.readFile(dir + path, 'utf8', (e, t) => e ? send(res, 404, {}) : send(res, 200, t));
   }
-  if (req.method !== 'POST' || !['/upload', '/join', '/remove'].includes(path)) return send(res, 404, {});
+  if (req.method !== 'POST' || !['/upload', '/join', '/remove', '/qa'].includes(path)) return send(res, 404, {});
   const chunks = []; let size = 0;
   req.on('data', c => { size += c.length; if (size <= 6 * MB) chunks.push(c); });
   req.on('end', async () => {
@@ -141,6 +141,16 @@ const server = http.createServer((req, res) => {
       let p; try { p = JSON.parse(Buffer.concat(chunks)); } catch { return send(res, 400, { message: 'Could not read the upload.' }); }
       if (!p || typeof p !== 'object') return send(res, 400, { message: 'Could not read the form.' });
       const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress).split(',')[0];
+      if (path === '/qa') {
+        // Question-and-answer sessions sent by the website's server. Problem area and short answers only, never names.
+        const k = String(req.headers['x-sink-key'] || '');
+        if (!E.QA_SINK_KEY || k.length < 16 || !timingSafeEqual(hash(k), hash(E.QA_SINK_KEY))) return send(res, 403, {});
+        if (size > 20000 || !allow('qa', 20000, DAY)) return send(res, 429, {});
+        const cut = (x, n) => String(x ?? '').replace(/[0-9]/g, '#').slice(0, n);
+        const rec = { t: cut(p.t, 10), topic: cut(p.topic, 60), fromBank: !!p.fromBank, outcome: cut(p.outcome, 12), qa: (Array.isArray(p.qa) ? p.qa : []).slice(0, 8).map(r => [cut(r && r[0], 200), cut(r && r[1], 80)]) };
+        fs.appendFileSync(`${E.QA_DIR || dir}/qa-sessions.jsonl`, JSON.stringify(rec) + '\n');
+        return send(res, 200, { ok: true });
+      }
       if (path === '/join') {
         if (!allow('join:' + ip, 6, HOUR) || !allow('join', 150, DAY)) return send(res, 429, { message: 'We have received many listings. Please try again later.' });
         return send(res, ...(await listing(p)));
