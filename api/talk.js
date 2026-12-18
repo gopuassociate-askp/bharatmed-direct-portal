@@ -4,6 +4,7 @@
 // (no free text, no names, no digits) to the sink in QA_SINK_URL, and to the function log.
 const BANK = require('../lib/question-bank.json').complaints;
 const MODEL = process.env.GUIDE_MODEL || 'claude-haiku-5-5';
+const GEM_MODEL = process.env.TALK_GEMINI_MODEL || 'gemini-flash-latest';
 const LANGS = { en: 'English', hi: 'Hindi', bn: 'Bangla', mr: 'Marathi', gu: 'Gujarati', ta: 'Tamil', te: 'Telugu', kn: 'Kannada', ml: 'Malayalam', pa: 'Punjabi', ur: 'Urdu', or: 'Odia', as: 'Assamese', ar: 'Arabic', ru: 'Russian' };
 const MAXQ = 8;
 const hits = new Map();
@@ -27,6 +28,25 @@ async function save(topic, hist, action, isNew) {
   console.log('QA_SESSION ' + JSON.stringify(rec));
   const url = process.env.QA_SINK_URL;
   if (url) { try { await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-sink-key': process.env.QA_SINK_KEY || '' }, body: JSON.stringify(rec), signal: AbortSignal.timeout(4000) }); } catch (e) { console.error('sink failed'); } }
+}
+// Free Gemini draws the interview questions when GEMINI_API_KEY is set; Claude is the fallback.
+const gs = x => Array.isArray(x) ? x : [];
+function toGemini(sch) {
+  if (Array.isArray(sch)) return sch.map(toGemini);
+  if (!sch || typeof sch !== 'object') return sch;
+  const o = {};
+  for (const [k, v] of Object.entries(sch)) { if (k === 'description' && false) continue; o[k] = k === 'type' ? String(v).toUpperCase() : toGemini(v); }
+  return o;
+}
+async function askGemini(system, user, schema) {
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEM_MODEL}:generateContent`, {
+    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
+    body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: toGemini(schema), temperature: 0.3, maxOutputTokens: 800 } }),
+    signal: AbortSignal.timeout(20000)
+  });
+  if (!r.ok) throw new Error('gemini ' + r.status);
+  const txt = (((await r.json()).candidates || [])[0] || {}).content;
+  return JSON.parse(gs(txt && txt.parts).map(p => p.text || '').join(''));
 }
 const TOOL = {
   name: 'step',
@@ -64,9 +84,9 @@ Write every word in ${lang}, in that language's own script (no mixing, no romani
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   const key = process.env.ANTHROPIC_API_KEY;
-  if (req.method === 'GET') return res.status(200).json({ ready: !!key });
+  if (req.method === 'GET') return res.status(200).json({ ready: !!(key || process.env.GEMINI_API_KEY), interview: process.env.GEMINI_API_KEY ? 'gemini' : 'claude' });
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
-  if (!key) return res.status(503).json({ error: 'off' });
+  if (!key && !process.env.GEMINI_API_KEY) return res.status(503).json({ error: 'off' });
   const origin = req.headers.origin;
   try { if (!origin || new URL(origin).host !== req.headers.host) return res.status(403).json({ error: 'origin' }); }
   catch { return res.status(403).json({ error: 'origin' }); }
@@ -81,15 +101,23 @@ module.exports = async (req, res) => {
   const transcript = 'The patient writes:\n' + text + (hist.length ? '\n\nQuestions so far:\n' + hist.map((h, i) => `${i + 1}. Q: ${h.q}\n   A: ${h.a}`).join('\n') : '\n\n(No questions asked yet.)')
     + `\n\nQuestions asked so far: ${hist.length} of at most ${MAXQ}.`;
   try {
-    const r = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 700, system: SYSTEM(lang, bankFor(text)), tools: [TOOL], tool_choice: { type: 'tool', name: 'step' }, messages: [{ role: 'user', content: transcript }] }),
-      signal: AbortSignal.timeout(25000)
-    });
-    if (!r.ok) { console.error('talk upstream', r.status); return res.status(502).json({ error: 'ai' }); }
-    const out = ((await r.json()).content || []).find(x => x.type === 'tool_use');
-    const i = out && out.input;
+    let i = null;
+    if (process.env.GEMINI_API_KEY) {
+      try { i = await askGemini(SYSTEM(lang, bankFor(text)), transcript, TOOL.input_schema); } catch (e) { console.error('talk gemini failed', e.message); }
+      if (i && !['ask', 'emergency', 'ready'].includes(i.action)) i = null;
+    }
+    if (!i) {
+      if (!key) return res.status(502).json({ error: 'ai' });
+      const r = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+        body: JSON.stringify({ model: MODEL, max_tokens: 700, system: SYSTEM(lang, bankFor(text)), tools: [TOOL], tool_choice: { type: 'tool', name: 'step' }, messages: [{ role: 'user', content: transcript }] }),
+        signal: AbortSignal.timeout(25000)
+      });
+      if (!r.ok) { console.error('talk upstream', r.status); return res.status(502).json({ error: 'ai' }); }
+      const out = ((await r.json()).content || []).find(x => x.type === 'tool_use');
+      i = out && out.input;
+    }
     if (!i || !['ask', 'emergency', 'ready'].includes(i.action)) return res.status(502).json({ error: 'ai' });
     let action = i.action;
     if (action === 'ask' && (hist.length >= MAXQ || !String(i.question || '').trim())) action = 'ready';
