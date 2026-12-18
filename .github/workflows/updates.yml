@@ -1,0 +1,21 @@
+name: Collect medical update drafts
+on:
+  schedule: [{ cron: '30 3 * * 1' }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node _source/updates/collect.mjs
+      - name: Save drafts to a separate branch (nothing goes live)
+        run: |
+          git config user.name "bharatmed-bot"; git config user.email "bot@users.noreply.github.com"
+          git checkout -B updates-pending
+          git add _source/updates/pending.json
+          git diff --cached --quiet || git commit -m "New draft updates for review"
+          git push -f origin updates-pending

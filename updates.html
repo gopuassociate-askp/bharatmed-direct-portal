@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medical updates — BharatMed</title>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#9a3412"><script src="/app.js" defer></script>
+<style>
+:root{--brand:#9a3412;--soft:#fff7ed;--line:#fed7aa;--ink:#1d2b26;--mut:#5c6760}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.55;background:#fff}
+header{padding:12px 18px;background:var(--brand)}header a{color:#fff;text-decoration:none;font-weight:650}
+main{max-width:760px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.2}h2{font-size:22px;margin-top:30px}
+p,ul,ol{margin-top:10px}ul,ol{padding-inline-start:22px}li{margin-top:6px}
+.lead{color:var(--mut)}
+.card{border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px;background:var(--soft)}
+.card h3{font-size:18px}
+.k{display:block;font-size:13px;font-weight:700;color:var(--brand);margin-top:10px;text-transform:uppercase;letter-spacing:.03em}
+.warn{background:#fef3c7;border:1px solid #f59e0b;border-radius:14px;padding:14px;margin-top:18px}
+table{border-collapse:collapse;width:100%;margin-top:10px;font-size:15px}td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--soft)}
+small,.note{color:var(--mut);font-size:13px}.note{margin-top:22px}
+</style></head><body>
+<header><a href="/guide">← BharatMed</a></header>
+<main>
+
+<h1>Medical updates</h1>
+<p class="lead">New drug approvals, devices and health programmes, in plain words, each with a link to the official source. This is information, not advice and not an advertisement. Prescription medicines are for use only on a doctor's advice.</p>
+<p id="up"><small>Loading…</small></p>
+<div id="list"></div>
+<p class="note">Items are collected from regulators and official bodies, then checked by a person before they appear here. Items marked "pending doctor review" have not yet been reviewed by a doctor. An approval in another country does not mean a medicine is available in India. Learn how approvals work on the <a href="/drugs">drugs page</a>.</p>
+<script>
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('/india/updates.json').then(r=>r.json()).then(j=>{
+ document.getElementById('up').innerHTML='<small>Last updated '+esc(j.updated)+'</small>';
+ document.getElementById('list').innerHTML=j.items.sort((a,b)=>b.date.localeCompare(a.date)).map(i=>`<div class="card"><small>${esc(i.date)} · ${esc(i.source)} · ${esc(i.kind)}</small><h3>${esc(i.title)}</h3><p>${esc(i.text)}</p><p><a href="${/^https:\/\//.test(i.link)?esc(i.link):'#'}" target="_blank" rel="noopener">Official source</a>${i.reviewedBy?' · <small>'+esc(i.reviewedBy)+'</small>':''}</p></div>`).join('');
+}).catch(()=>{document.getElementById('up').textContent='Could not load updates. Please try again.'});
+</script>
+</main></body></html>
