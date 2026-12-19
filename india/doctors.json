@@ -72203,6 +72203,1120 @@
      "dept": "General Surgery"
     }
    ]
+  },
+  {
+   "ids": [
+    "h11055",
+    "aHOSP1G55326"
+   ],
+   "name": "Sher-i-Kashmir Institute of Medical Sciences (SKIMS), Soura, Srinagar",
+   "city": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "phone": "",
+   "book": "https://www.skims.ac.in/index.php/departments.html",
+   "source": "https://www.skims.ac.in/index.php/departments.html",
+   "note": "Partial: faculty taken from 12 of the institute's own department pages (cardiology, CVTS, neuro, cancer, kidney, urology, plastic surgery, gynaecology, gastroenterology); other departments not read. The SKIMS Medical College Hospital at Bemina is a separate place.",
+   "doctors": [
+    {
+     "name": "Dr. Imran Hafeez",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Aamir Rashid",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Mohd Iqbal Dar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Jan Mohd Sheikh",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Zubair Ashraf Hakeem",
+     "dept": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Farooq Ahmad Ganie",
+     "dept": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Sarbjit Singh Chhiber",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Abrar Ahad Wani",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Nayil Khursheed Malik",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sajad Hussain Arif",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mohsin Fayaz",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ravouf Parvez Asimi",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Mohammad Maqbool Wani",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Feroze Ahmad Mir",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Syed Nisar Ahmad",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Faisal Rashid",
+     "dept": "Medical Oncology (cancer), Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Mohammad Hussain Mir",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ulfat Ara Wani",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Abdul Wahid Mir",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Arshad Manzoor Najmi",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Tariq Rassol Malik",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Shaqul-qamar Wani",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kaneez Fatima",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Shahida Nasreen",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Asifa Andleeb",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Mushtaq Ahmad Sofi",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Muzafar Maqsood Wani",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Imtiyaz Ahmad Wani",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Manzoor Ahmad Parry",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Rayees Yousuf",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Bhat Arif Hamid",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Abdul Rouf Khawja",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Malik Sajad Ahmad",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Sajad Ahmad Para",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Saqib Mehdi",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Sheikh Adil Bashir",
+     "dept": "Plastic, Reconstructive & Microsurgery"
+    },
+    {
+     "name": "Dr. Haroon Rashid Zargar",
+     "dept": "Plastic, Reconstructive & Microsurgery"
+    },
+    {
+     "name": "Dr. Altaf Rasool",
+     "dept": "Plastic, Reconstructive & Microsurgery"
+    },
+    {
+     "name": "Dr. Mir Mohsin",
+     "dept": "Plastic, Reconstructive & Microsurgery"
+    },
+    {
+     "name": "Dr. Akram Hussain Bijli",
+     "dept": "Plastic, Reconstructive & Microsurgery"
+    },
+    {
+     "name": "Dr. Peerzada Umar Farooq Baba",
+     "dept": "Plastic, Reconstructive & Microsurgery"
+    },
+    {
+     "name": "Dr. Mir Yasir",
+     "dept": "Plastic, Reconstructive & Microsurgery"
+    },
+    {
+     "name": "Dr. Cimona Lyn Saldanha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Rabia Khurshid",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Saima Wani",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nadia Khurshid",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Mushtaq Ahmad Khan",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Shaheena Parveen",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Shaheen Nazir",
+     "dept": "Gastroenterology (stomach and liver)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP1G208100"
+   ],
+   "name": "All India Institute of Medical Sciences (AIIMS) Jammu, Vijaypur, Samba",
+   "city": "Jammu",
+   "state": "Jammu and Kashmir",
+   "phone": "",
+   "book": "https://www.aiimsjammu.edu.in/department-here/",
+   "source": "https://www.aiimsjammu.edu.in/department-here/",
+   "note": "Partial: faculty taken from 12 of the institute's own department pages (cardiac, orthopaedics, neuro, cancer, plastic surgery, kidney, gynaecology, dentistry); the Neurology and Urology pages name no faculty, and other departments were not read. Two entries with only a first name were left out.",
+   "doctors": [
+    {
+     "name": "Dr. Mayank Saini",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Zubair Farooq",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sartaj Ahmad Guroo",
+     "dept": "Cardiothoracic & Vascular Surgery (CTVS)"
+    },
+    {
+     "name": "Dr. Amit Thakur",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rashid Anjum",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Tarsem Motten",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sabarithanam Ravi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shaurya Darbari",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Kanav Gupta",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Paras Khanna",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Shabab Lalit Angurana",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Girija Priya",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Rahul Gorka",
+     "dept": "Burns & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Asheesh Kumar",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Meeta Gupta",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Renu Sharma",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Natasha Gupta",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Shivani Sharma",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Neha Rathore",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Vishakha Gupta",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Saurabh Kumar Gupta",
+     "dept": "Conservative Dentistry"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h1385",
+    "j467",
+    "aHOSP28P95926"
+   ],
+   "name": "Manipal Hospital, Tadepalli (near Kanaka Durga Varadhi), Vijayawada",
+   "city": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "phone": "0866 2222 111",
+   "book": "https://www.manipalhospitals.com/vijayawada/doctors-list/",
+   "source": "https://www.manipalhospitals.com/vijayawada/sitemap/",
+   "note": "Partial: names from the Doctors section of the Vijayawada unit's sitemap page on manipalhospitals.com, which ends with View more; the doctor-list pages load by script and showed no names. Specialities are taken from each doctor's profile link there.",
+   "doctors": [
+    {
+     "name": "Dr. Uday Kiran G",
+     "dept": "Pulmonary Medicine & Respiratory Sciences (chest)"
+    },
+    {
+     "name": "Dr. Lakshmi Prasuna",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sridhar A.V.S.S.N",
+     "dept": "Nephrology (kidney), Renal Transplant"
+    },
+    {
+     "name": "Dr. Ch. Manoj Kumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ravi Sankar Ganji",
+     "dept": "Urology (urinary tract), Andrology, Kidney Transplant"
+    },
+    {
+     "name": "Dr. B. Raj Kumar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Satish Babu M",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Murali Krishna N",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. M. Prashanth",
+     "dept": "Plastic & Cosmetic Surgery"
+    },
+    {
+     "name": "Dr. Murali Chekuri",
+     "dept": "Neuro Sciences"
+    },
+    {
+     "name": "Dr. Venkata Krishna Sandeep",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. G V Reddy",
+     "dept": "Orthopaedics, Joint Replacement, Arthroscopy"
+    },
+    {
+     "name": "Dr. V Dharmendra Kumar",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. B Uday Kiran",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Gutta Lokesh",
+     "dept": "Interventional Pulmonology"
+    },
+    {
+     "name": "Dr. B K Deepak",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S Hema Sowjanya",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Mikkilineni Anupama",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Swarna K",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sarada M",
+     "dept": "Oral Medicine & Radiology"
+    },
+    {
+     "name": "Dr. Sudheer Kumar .G",
+     "dept": "Neuro Spine Surgery"
+    },
+    {
+     "name": "Dr. Chandra Mouli R. V",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. P Ravi Kumar",
+     "dept": "Paediatrics (children), Neonatology"
+    },
+    {
+     "name": "Dr. Srinivasan B",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Vuppu Ravikanth",
+     "dept": "Neuro Spine Surgery"
+    },
+    {
+     "name": "Dr. Sagar Vemuri",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anil Kumar Karanam",
+     "dept": "Cardiac Anaesthesia (heart)"
+    },
+    {
+     "name": "Dr. Balaji Vara Prasad",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. RamaKrishna Vangara",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. P Sireesha",
+     "dept": "Laboratory Medicine"
+    },
+    {
+     "name": "Dr. G Krishna Reddy",
+     "dept": "Medical Oncology (cancer), Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Sravan Kumar Bodepudi",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. K. Noah",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Srinivasa Rao .T",
+     "dept": "ICU & Critical Care"
+    },
+    {
+     "name": "Dr. N. Sandeep",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Misbah Lateefa",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ch. Pooja",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Kiran Kumar Mannava",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. S Krishna Raja",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. V Srikanth Reddy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Vamsi Chalasani",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. R Dinesh Reddy",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Harika Uppalapati",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Lakshmi Navya Cheekatla",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Deepika Ponnuru V A",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Rajesh Chandra",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. V B Praveen Naidu",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Ratti Dilip Kumar",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Rajesh Bathini",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Samarasimha Reddy D",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Raja Aravinda Sai Gogineni",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ravi D",
+     "dept": "General, Minimal Access & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Varun Dasari",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. V Dinesh Kumar Gontla",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Shankar Rao U",
+     "dept": "Cardiac Anaesthesia (heart)"
+    },
+    {
+     "name": "Dr. Vemuri Nandan",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. K. Sasikanth Reddy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hari Prasad N",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Pavan N",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Varun Pamidi",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Bhavani M",
+     "dept": "Hemato-Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Chamundeswari T",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Vikram Kudumula",
+     "dept": "Paediatric Cardiology (heart)"
+    },
+    {
+     "name": "Dr. S K Moinuddin Chisty",
+     "dept": "Paediatric Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Girish Bathina",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tom Cherian",
+     "dept": "Liver Transplant Surgery"
+    },
+    {
+     "name": "Dr. Srimukhi Anumolu",
+     "dept": "Paediatrics (children), Neonatology"
+    },
+    {
+     "name": "Dr. Gude Anupama",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Satya Narayana Mandalapu",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Madamsetty Sri Divya",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kavitha Bathula",
+     "dept": "Gynaecology & Laparoscopic Surgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h832",
+    "j456"
+   ],
+   "name": "Aster Ramesh Hospital, Main Centre, Ring Road near ITI College, Vijayawada",
+   "city": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "phone": "0866 2463 463",
+   "book": "https://www.asterhospitals.in/hospitals/aster-ramesh-vijayawada-main",
+   "source": "https://www.asterhospitals.in/doctors/hospital/aster-ramesh-vijayawada-main-1966",
+   "note": "Partial: Ramesh Hospitals is now Aster Ramesh and its site sends to asterhospitals.in. Taken from pages 0 to 8 of the Main Centre doctor list (5 a page, Load More continues) plus doctors named on the hospital page; stored copies were of different dates (Oct and Dec 2026), so pages overlapped and some names may be skipped. The MG Road centre is a separate place.",
+   "doctors": [
+    {
+     "name": "Dr. Maj. Gen. Dr.Somasundaram Kumaravelu Retd.",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. P Ramesh Babu",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Kommineni Sai Sreeja",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sumanas Gopal Datta Kolli",
+     "dept": "Endocrinology & Diabetology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Sowmya Devi Uppaluri",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kondari Sai Sundeep",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Ravindranath Mangalagiri",
+     "dept": "Pulmonology, Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Raja Ramesh Nukavarapu",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Mounika Gopalam",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. M. Vinay Gandhi",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Lingamaneni Niharika",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. V. Nageswara Rao Goteti",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Gorrepati Harish Chowdary",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Archana Pusarla",
+     "dept": "Clinical Imaging & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Talluri Ajay",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Karthik Tipparapu",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Sandeep Avireneni",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Raju Badipati",
+     "dept": "Bariatric & Metabolic Surgery"
+    },
+    {
+     "name": "Dr. Sri Nayana Kolli",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. L Rama Rao",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Pavan Kumar Dammalapati",
+     "dept": "Anesthesiology, Cardiac Anaesthesiology"
+    },
+    {
+     "name": "Dr. N Bala Krishna",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Bharath Siddarth Chigurupati",
+     "dept": "Cardiac Surgery (heart)"
+    },
+    {
+     "name": "Dr. Sai Kiranmayee Borra",
+     "dept": "Gastro Science"
+    },
+    {
+     "name": "Dr. Shahanaz Shaik",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Mamatha Gorijavolu",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. K Hima Bindu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Moturu Dharanindra",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. MV Rama Subramanyam",
+     "dept": "Clinical Imaging & Interventional Radiology"
+    },
+    {
+     "name": "Dr. P Chaya Devi",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sasank Vuyyuru",
+     "dept": "Clinical Imaging & Interventional Radiology"
+    },
+    {
+     "name": "Dr. H S Somanath",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Ram Manohar Talupula",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. G Rama Mohan Rao",
+     "dept": "General Surgery & Allied Specialities"
+    },
+    {
+     "name": "Dr. G Krishna Mohan",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Y Sowjanya",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Shivaprasad B Mukkannavar",
+     "dept": "Cardiac Surgery (heart)"
+    },
+    {
+     "name": "Dr. Phani Raja Kumar M",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Anusha Kattula",
+     "dept": "Pediatric Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Meghana S",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bharat Chandra Katragadda",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Harini Pavuluri",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. K V R Kishore",
+     "dept": "Spine Surgery"
+    },
+    {
+     "name": "Dr. Rajesh Polavarapu",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. P Bhaskara Naidu",
+     "dept": "Cardiology (heart)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i1231",
+    "aHOSP20P00397"
+   ],
+   "name": "Manipal Hospital (earlier Bhagwan Mahavir Medica Superspecialty Hospital), Bariatu Road, Ranchi",
+   "city": "Ranchi",
+   "state": "Jharkhand",
+   "phone": "0651 662 1000",
+   "book": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+   "source": "https://www.manipalhospitals.com/ranchi/sitemap/",
+   "note": "Partial: Medica Ranchi is now Manipal Hospitals Ranchi. Names from the Doctors section of the Ranchi unit's sitemap page on manipalhospitals.com, which ends with View more; the doctor-list pages load by script and showed no names. Specialities are taken from each doctor's profile link there; one first-name-only entry left out.",
+   "doctors": [
+    {
+     "name": "Dr. Rajesh Kumar Singh",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Anirban Roy",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Rakesh Agarwal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Dhananjay Kumar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Anjana Gandhi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rakesh Kumar Thakur",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Antriksh Kumar",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Rashmi Singh",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Gautam Chandra",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Siddharth Kumar",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Rohit Kumar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Snigdha Chaterjee",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Rohit Kumar Sengar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Kanhaiya Kumar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Manoj Kumar Ray",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Vijay Kumar Mishra",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Vinod Kumar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Archana Kumari",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Satish Sharma",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sheetal Sadashiv Bankar",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Saurabh Toppo",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vikram Singh",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Shankhneel Singh",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Deepak Chandra Prakash",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Deepak Kumar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Aman Sainky",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Amit Kumar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Amit Prakash Chandra",
+     "dept": "Cardiac Anaesthesia (heart)"
+    },
+    {
+     "name": "Dr. Arnab Roy",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Pankaj Kumar Mishra",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Shekhar Swaroop",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Abhinav Mishra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Samir Saurabh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Amar Prem",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Nidhi Jha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rakhi Jha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Tejveer Singh",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Rohit Keshav",
+     "dept": "Neurology (brain and nerves), Movement Disorders"
+    },
+    {
+     "name": "Dr. Kumar Ujjwal",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Kumar Prateek",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Gaganjot Kaur",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. A Nilekya Naidu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shailendra Mohan Shukla",
+     "dept": "Urology (urinary tract)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i5646",
+    "aHOSP20P113938"
+   ],
+   "name": "Paras HEC Hospital, Sector 3, Dhurwa (near JSCA Stadium), Ranchi",
+   "city": "Ranchi",
+   "state": "Jharkhand",
+   "phone": "8080808069",
+   "book": "https://www.parashospitals.com/ranchi/doctor-near-me",
+   "source": "https://www.parashospitals.com/ranchi/doctor-near-me",
+   "note": "Partial: the first 20 doctors of Paras Health's Ranchi doctor list (Load More continues by script) plus the doctors named on its Ranchi neurology, cardiac sciences, cancer care and orthopaedics pages. Other specialities were not read.",
+   "doctors": [
+    {
+     "name": "Dr. Ashutosh Kumar Thakur",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kunal Hazari",
+     "dept": "CTVS"
+    },
+    {
+     "name": "Dr. Ashok Kumar Baidya",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Brig Alok Chandra",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Arun Kumar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Awkash Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Gunjesh Kumar Singh",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kunal Kumar Singh",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Madan Prasad Gupta",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Mahesh Kushwaha",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Nibha Niharika Kumar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Nirmal Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Onkar Kumar Jha",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Pathak Kumar Nishant Shivram",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Preeti Singh",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rupesh Kumar Singh",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sanjiv Kumar Sharma",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Saumik Chatterjee",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Vikas Anand",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Vivek Kumar David",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Nandita Kujur",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Om Prakash Kunwar",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sumit Arora",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Abhijeet Kumar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Abhishek Kumar",
+     "dept": "CTVS"
+    },
+    {
+     "name": "Dr. Abhinav Shekhar",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Nishant Bhardwaj",
+     "dept": "Radiation Oncology (cancer)"
+    }
+   ]
   }
  ]
 }

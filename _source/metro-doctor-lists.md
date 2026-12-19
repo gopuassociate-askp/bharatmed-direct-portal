@@ -224,6 +224,19 @@ Left out: Apollo Guwahati (8 names) and MMI Narayana Raipur (9 names), too few; 
 
 Left out: Sir Sunderlal BHU (only a 2021 OPD list), KMC Mangaluru (list does not separate Attavar and Ambedkar Circle units), Sterling Vadodara (9 names). Not done: Mahavir Surat (site refuses readers), Bhailal Amin, Baroda Heart Institute, Shrinathji and SSG Vadodara.
 
+## Done (part 14, 19 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Srinagar | SKIMS, Soura | h11055, aHOSP1G55326 | 49 | partial (12 departments) |
+| Jammu | AIIMS Jammu, Vijaypur | aHOSP1G208100 | 21 | partial |
+| Vijayawada | Manipal, Tadepalli | h1385, j467, aHOSP28P95926 | 71 | partial (sitemap list) |
+| Vijayawada | Aster Ramesh, Main Centre | h832, j456 | 45 | partial |
+| Ranchi | Manipal (earlier Medica), Bariatu | i1231, aHOSP20P00397 | 43 | partial (sitemap list) |
+| Ranchi | Paras HEC, Dhurwa | i5646, aHOSP20P113938 | 27 | partial |
+
+Not done: Andhra Hospitals Vijayawada (own site gone), RIMS Ranchi (newest list 2023), Narayana Katra, HCG Manavata and Apollo Nashik (no readable list), Wockhardt Nashik (not tried).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
