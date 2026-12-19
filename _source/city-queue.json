@@ -51,5 +51,6 @@
   "Nagpur, 17 Dec: KIMS-Kingsway and Wockhardt first had only home-page highlights (13 and 12); now 80 from KIMS department team pages and 37 from all Wockhardt pages. Indore CARE CHL, Bombay Hospital and Medanta lists still cover only a few departments.",
   "Nagpur, 17 Dec (part 1): AIIMS Nagpur (163 faculty) and Max Nagpur (93) added. Done and left list, with the next main hospitals in order, is in _source/nagpur-doctor-lists.md.",
   "Metros, 17 Dec (part 1): 15 hospitals in Mumbai, Delhi, Chennai and Kolkata added (2,700 doctors). Done and left list is in _source/metro-doctor-lists.md."
- ]
+ ],
+ "record": "Master record of what is added, pending and claimed: _source/city-progress.md. Read it after git pull, update it after every batch. This queue only tracks facility cards (india/city-hospitals.json); doctor lists (india/doctors.json) are tracked in the master record."
 }
