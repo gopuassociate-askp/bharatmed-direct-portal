@@ -169,6 +169,21 @@ Not done: Renai Medicity Kochi (site refuses automated reading).
 
 Not done: Hinduja Khar (list loads by script), NIMS Hyderabad (site refuses readers), SMS Jaipur, AIIMS Bhopal, IGIMS Patna, AIIMS Bhubaneswar (retried 19 Dec, still refuse readers), MGM Malar and MGM Aminjikarai Chennai, Sakra and Sparsh Bengaluru (not tried yet).
 
+## Done (part 10, 19 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| New Delhi | Max Patparganj | s1754, i384 | 177 (was 97) | yes |
+| Gurugram | Medanta - The Medicity | h9530, h9378 | 110 (was 32) | partial (list has 45 pages) |
+| Gurugram | Fortis Memorial Research Institute | h9469, i1013, j1777 | 133 (was 30) | mostly (2 pages failed) |
+| Gurugram | Artemis | h9522, h9538, i921, j1760 | 63 (was 26) | partial (site says 160) |
+| Navi Mumbai | Hiranandani Fortis, Vashi | h17700, h19814, j3933 | 84 (was 26) | mostly (1 page failed) |
+| Chennai | MGM Healthcare, Aminjikarai | i5552 | 62 | partial |
+| Bengaluru | Sakra World Hospital, Bellandur | h12821, j2223 | 99 | yes |
+| Bengaluru | Sparsh, Infantry Road | h12759, j2245 | 67 | yes |
+
+Not done: MGM Malar Adyar (MGM site does not mark Malar doctors), Kidwai Bengaluru (site refuses readers; only 6 names, left out), NIMHANS (not tried).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
