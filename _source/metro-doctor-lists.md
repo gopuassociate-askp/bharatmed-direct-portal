@@ -200,6 +200,18 @@ Not done: MGM Malar Adyar (MGM site does not mark Malar doctors), Kidwai Bengalu
 
 Not done: AIIMS Rishikesh (roster PDF does not keep departments as text), Regional Cancer Centre Thiruvananthapuram (site refuses readers), Ananthapuri and MG Cancer Hospital (not tried).
 
+## Done (part 12, 19 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Guwahati | Narayana Superspeciality, Amingaon | aHOSP18P67478, j607 | 25 | partial |
+| Raipur | Ramkrishna CARE, Pachpedi Naka | h3014, aHOSP22P00545 | 23 | partial (key departments) |
+| Varanasi | MPMMCC and Homi Bhabha Cancer Hospital (Tata Memorial) | aHOSP9G107883, aHOSP9G10890 | 82 | yes (joint faculty list of both campuses, Oct 2026) |
+| Madurai | Meenakshi Mission Hospital | h25259, aHOSP33P211636 | 26 | partial (key departments) |
+| Madurai | Apollo Speciality, K.K. Nagar | h25217 | 42 | partial |
+
+Left out: Apollo Guwahati (8 names) and MMI Narayana Raipur (9 names), too few; Dr. B. Borooah Cancer Institute (only a 2024 staff list, mostly without departments). Not done: Sir Sunderlal BHU, Velammal Madurai, KMC Attavar and A. J. Mangaluru, JSS and Apollo BGS Mysuru.
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
