@@ -184,6 +184,22 @@ Not done: Hinduja Khar (list loads by script), NIMS Hyderabad (site refuses read
 
 Not done: MGM Malar Adyar (MGM site does not mark Malar doctors), Kidwai Bengaluru (site refuses readers; only 6 names, left out), NIMHANS (not tried).
 
+## Done (part 11, 19 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Ludhiana | Dayanand Medical College & Hospital | h22068, aHOSP3P26206578 | 160 | yes (faculty list of Nov 2024) |
+| Ludhiana | CMC Ludhiana | h22175, h22246 | 149 | mostly |
+| Ludhiana | Fortis, Chandigarh Road | aHOSP3P26138332, j4929 | 48 | yes |
+| Dehradun | Max Super Speciality | h30583 | 81 | mostly |
+| Dehradun | Himalayan Hospital, Jolly Grant | h30633, aHOSP5P02636, i4214 | 146 | yes |
+| Thiruvananthapuram | KIMSHEALTH, Anayara | h14508, j2793 | 77 | partial (key specialities) |
+| Thiruvananthapuram | SCTIMST | h14494, aHOSP32G111384 | 21 | partial (neurology full, other heads only) |
+| Visakhapatnam | CARE, Ramnagar | i18, aHOSP28P95676, j524, s1006 | 15 | very partial |
+| Visakhapatnam | Apollo Health City, Arilova | i181 | 19 | partial (site says 67) |
+
+Not done: AIIMS Rishikesh (roster PDF does not keep departments as text), Regional Cancer Centre Thiruvananthapuram (site refuses readers), Ananthapuri and MG Cancer Hospital (not tried).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
