@@ -212,6 +212,18 @@ Not done: AIIMS Rishikesh (roster PDF does not keep departments as text), Region
 
 Left out: Apollo Guwahati (8 names) and MMI Narayana Raipur (9 names), too few; Dr. B. Borooah Cancer Institute (only a 2024 staff list, mostly without departments). Not done: Sir Sunderlal BHU, Velammal Madurai, KMC Attavar and A. J. Mangaluru, JSS and Apollo BGS Mysuru.
 
+## Done (part 13, 19 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Surat | Kiran Multi Super Speciality, Katargam | i895, aHOSP24P58269 | 147 | yes (29 without department) |
+| Surat | Sunshine Global, Dumas Road | aHOSP24P13136 | 34 | partial (key specialities) |
+| Mangaluru | A. J. Hospital, Kuntikana | h13055, i1240, j2453 | 16 | partial (7 departments) |
+| Mysuru | JSS Hospital, M G Road | h13438, aHOSP29P87982, i1606, j2481 | 225 | nearly complete |
+| Mysuru | Apollo BGS, Kuvempunagar | h13497, j2472 | 25 | partial (site says 75) |
+
+Left out: Sir Sunderlal BHU (only a 2021 OPD list), KMC Mangaluru (list does not separate Attavar and Ambedkar Circle units), Sterling Vadodara (9 names). Not done: Mahavir Surat (site refuses readers), Bhailal Amin, Baroda Heart Institute, Shrinathji and SSG Vadodara.
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
