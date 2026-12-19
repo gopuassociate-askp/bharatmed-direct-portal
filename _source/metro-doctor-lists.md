@@ -150,6 +150,25 @@ Not done: IGIMS and PMCH Patna, AIIMS Bhubaneswar (sites not readable this round
 
 Not done: Renai Medicity Kochi (site refuses automated reading).
 
+## Done (part 9, 19 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Mumbai | Gleneagles (earlier Global), Parel | h17716, h16567 | 142 | yes |
+| Mumbai | Wockhardt, Mumbai Central | b143 | 213 | mostly (about 20 without department) |
+| Mumbai | Saifee, Charni Road | h17646 | 348 | yes |
+| Navi Mumbai | Hiranandani Fortis, Vashi | h17700, h19814, j3933 | 26 | partial (site says 115) |
+| Gurugram | Medanta - The Medicity | h9530, h9378 | 32 | partial (first pages only) |
+| Gurugram | Fortis Memorial Research Institute | h9469, i1013, j1777 | 30 | partial (site says 168) |
+| Gurugram | Artemis | h9522, h9538, i921, j1760 | 26 | partial (ortho and heart only) |
+| New Delhi | Max Patparganj | s1754, i384 | 97 | partial (pages 1 and 2 of 4) |
+| Hyderabad | Basavatarakam cancer hospital | h26687, aHOSP36P133266, j6077 | 119 | yes |
+| Hyderabad | Continental, Gachibowli | h26724, aHOSP36P133432 | 14 | very partial |
+| Hyderabad | Gleneagles, Lakdi-ka-pul | h26679, aHOSP36P133472 | 28 | partial |
+| Chennai | Dr. Rela Institute, Chromepet | i4588, j5300 | 144 | nearly complete |
+
+Not done: Hinduja Khar (list loads by script), NIMS Hyderabad (site refuses readers), SMS Jaipur, AIIMS Bhopal, IGIMS Patna, AIIMS Bhubaneswar (retried 19 Dec, still refuse readers), MGM Malar and MGM Aminjikarai Chennai, Sakra and Sparsh Bengaluru (not tried yet).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
