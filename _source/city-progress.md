@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 21 cities, 122 hospitals with doctor lists, 14259 doctors.
+Totals: 47 cities, 184 hospitals with doctor lists, 19888 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -23,45 +23,65 @@ Totals: 21 cities, 122 hospitals with doctor lists, 14259 doctors.
 | Jabalpur | 8 | 186 | yes |
 | Bhopal | 1 | 151 | yes |
 | Indore | 4 | 209 | yes |
-| Mumbai | 11 | 2129 | no |
-| Delhi | 8 | 2043 | no |
-| Chennai | 6 | 970 | no |
-| Bengaluru | 6 | 806 | no |
-| Hyderabad | 5 | 510 | no |
+| Mumbai | 14 | 2832 | no |
+| Delhi | 14 | 2944 | no |
+| Chennai | 8 | 1176 | no |
+| Bengaluru | 11 | 1122 | no |
+| Hyderabad | 8 | 671 | no |
 | Kolkata | 10 | 922 | no |
 | Pune | 5 | 767 | no |
 | Ahmedabad | 4 | 191 | no |
-| Lucknow | 5 | 681 | no |
+| Lucknow | 6 | 795 | no |
 | Jaipur | 5 | 571 | no |
 | Chandigarh | 2 | 145 | no |
-| Raipur | - | - | no |
-| Varanasi | - | - | no |
+| Raipur | 1 | 23 | no |
+| Varanasi | 1 | 82 | no |
 | Patna | 4 | 256 | no |
 | Bhubaneswar | 5 | 635 | no |
-| Guwahati | - | - | no |
-| Surat | - | - | no |
-| Vadodara | - | - | no |
-| Visakhapatnam | - | - | no |
+| Guwahati | 1 | 25 | no |
+| Surat | 2 | 181 | no |
+| Vadodara | 1 | 46 | no |
+| Visakhapatnam | 3 | 64 | no |
 | Kochi | 5 | 896 | no |
 | Coimbatore | 4 | 570 | no |
-| Madurai | - | - | no |
+| Madurai | 2 | 68 | no |
 | Vellore | 2 | 265 | no |
 | Puducherry | - | - | no |
 | Mohali | 2 | 228 | no |
+| Thiruvananthapuram | 3 | 226 | no |
+| Ludhiana | 3 | 357 | no |
+| Dehradun | 2 | 227 | no |
+| Mangaluru | 1 | 16 | no |
+| Mysuru | 2 | 250 | no |
+| Srinagar | 1 | 49 | no |
+| Jammu | 1 | 21 | no |
+| Vijayawada | 2 | 116 | no |
+| Ranchi | 2 | 70 | no |
+| Gurugram | 4 | 574 | no |
+| Navi Mumbai | 1 | 95 | no |
+| Faridabad | 1 | 38 | no |
+| Bathinda | 1 | 30 | no |
+| Kanpur | 1 | 82 | no |
+| Noida | 2 | 215 | no |
+| Ghaziabad | 1 | 223 | no |
+| Amritsar | 1 | 40 | no |
+| Kalyan | 1 | 64 | no |
+| Greater Noida | 1 | 46 | no |
 <!-- COUNTS-END -->
 
 ## Cities with no doctor list yet (start here, nightly round)
 
-Raipur, Varanasi, Guwahati, Surat, Vadodara, Visakhapatnam, Madurai, Puducherry.
+Puducherry (all other queue cities now have doctor lists; new cities beyond the queue are listed in the counts table).
 
 ## Pending in cities already started (doctor lists)
 
-- Mumbai: Reliance P to Z, Lilavati, Jaslok, Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
-- Delhi: complete Apollo, Max Saket, Manipal Dwarka; Medanta Gurugram, Fortis Memorial Gurugram, Max Patparganj, RML, LNJP.
-- Bengaluru, Chennai, Hyderabad, Kolkata: partial lists to fill with a browser (Apollo, MIOT, Manipal, AIG, CARE).
-- Pune: Deenanath Mangeshkar, Sahyadri Deccan (pages blocked or script-only), Sassoon (not tried).
-- Ahmedabad: CIMS, Shalby, Civil Hospital.
-- Patna: IGIMS, PMCH. Bhubaneswar: AIIMS. Bhopal: AIIMS, Bansal, Chirayu. Jaipur: SMS Hospital. Kochi: Renai Medicity. Coimbatore: Ganga. Jabalpur: NSCB. Indore: MY Hospital.
+Updated 20 Dec 2026. Partial lists and left-out hospitals to complete (add only the missing doctors; never search again for a doctor already listed):
+- Mumbai: Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar (list loads 9 at a time in a browser); Kokilaben Navi Mumbai.
+- Delhi NCR: Apollo Sarita Vihar, Medanta Gurugram (about half the pages), RML, LNJP.
+- Bengaluru, Chennai, Hyderabad: Apollo Bengaluru, MIOT, AIG, CARE Banjara Hills, Continental (lists load by script); NIMS, Kidwai, NIMHANS (sites refuse readers or lists not found).
+- Thiruvananthapuram: KIMSHEALTH (site refuses this browser), SCTIMST (heads only), RCC (refuses readers).
+- Pune: Deenanath Mangeshkar, Sahyadri Deccan, Sassoon. Ahmedabad: CIMS, Shalby, Civil Hospital.
+- Patna: IGIMS, PMCH. Bhubaneswar: AIIMS. Bhopal: AIIMS, Bansal, Chirayu. Jaipur: SMS Hospital. Kochi: Renai Medicity. Coimbatore: Ganga. Jabalpur: NSCB. Indore: MY Hospital. Surat: Mahavir. Vadodara: Baroda Heart Institute, SSG. Nashik: no list yet (Wockhardt refuses readers, HCG and Apollo show too few).
 - Continental Hyderabad, Rajiv Gandhi Government General Hospital Chennai.
 - Nagpur: GMC super-speciality pages not published yet; other branches (NewEra, Midas, Suretech) not matched.
 
