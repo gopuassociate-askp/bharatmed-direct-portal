@@ -267,6 +267,21 @@ Not done: Baroda Heart Institute (only 10 on its site), Wockhardt Nashik (site r
 
 Not done: Max Shalimar Bagh (not started), KIMSHEALTH (site refuses this browser), Hinduja Khar (loads 9 doctors at a time in a browser; too costly for now).
 
+## Done (part 17, 20 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| New Delhi | Fortis, Shalimar Bagh | c47, j897 | 151 (was 93) | nearly complete |
+| New Delhi | Max Super Speciality, Shalimar Bagh | c19, i474, j1119 | 181 | yes |
+| New Delhi | Max Super Speciality, Dwarka | c99 | 116 | yes |
+| Lucknow | Max Super Speciality, Gomti Nagar | h29479 (directory lists the address as Sahara India Medical Institute) | 114 | yes |
+| Amritsar | Fortis Escorts | j4763, h21468 | 40 | yes |
+| Kalyan | Fortis, Kalyan Shil Road | h20209 | 64 | yes |
+| New Delhi | Fortis Flt. Lt. Rajan Dhall, Vasant Kunj | i340, j1111 | 96 | yes |
+| Greater Noida | Fortis, Surajpur | c584, j7022 | 46 | yes |
+
+Next Fortis units: Kangra or Raipur, Nagarbhavi Bengaluru. Fortis list pattern: /doctors/hospital/<slug>?field_hospitals=<N>&page=<P>; Max pattern: maxhealthcare.in/doctor/<unit>.
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
