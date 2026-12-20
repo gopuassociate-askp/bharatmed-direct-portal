@@ -237,6 +237,20 @@ Left out: Sir Sunderlal BHU (only a 2021 OPD list), KMC Mangaluru (list does not
 
 Not done: Andhra Hospitals Vijayawada (own site gone), RIMS Ranchi (newest list 2023), Narayana Katra, HCG Manavata and Apollo Nashik (no readable list), Wockhardt Nashik (not tried).
 
+## Done (part 15, 20 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Gurugram | Fortis Memorial Research Institute | h9469, i1013, j1777 | 156 (was 133) | yes |
+| Navi Mumbai | Hiranandani Fortis, Vashi | h17700, h19814, j3933 | 95 (was 84) | yes |
+| Gurugram | Medanta - The Medicity | h9530, h9378 | 178 (was 110) | partial (about half the pages) |
+| Gurugram | Artemis | h9522, h9538, i921, j1760 | 98 (was 63) | mostly |
+| Thiruvananthapuram | Ananthapuri Hospitals | h14500 | 128 | yes |
+| Visakhapatnam | Mahatma Gandhi Cancer Hospital | h1213, aHOSP28P95685 | 30 | yes |
+| Vadodara | Bhailal Amin General Hospital | h8400 | 46 | partial (16 of 32 specialities) |
+
+Not done: Baroda Heart Institute (only 10 on its site), Wockhardt Nashik (site refuses readers), NIMHANS (faculty lists not found), Velammal Madurai (not finished).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
