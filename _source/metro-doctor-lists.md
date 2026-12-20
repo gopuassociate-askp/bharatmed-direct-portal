@@ -282,6 +282,16 @@ Not done: Max Shalimar Bagh (not started), KIMSHEALTH (site refuses this browser
 
 Next Fortis units: Kangra or Raipur, Nagarbhavi Bengaluru. Fortis list pattern: /doctors/hospital/<slug>?field_hospitals=<N>&page=<P>; Max pattern: maxhealthcare.in/doctor/<unit>.
 
+## Done (part 18, 20 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Bengaluru | Fortis, Nagarbhavi | h12675, j2104, i1547 | 58 | yes |
+| Gurugram | Max Hospital, Sushant Lok | h9376, h9525, i972, s2597 | 142 | yes |
+| New Delhi | Max Smart Super Speciality, Saket | c34, s1755 | 180 | yes |
+
+Not done: Fortis Kangra (not on the Fortis site).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
