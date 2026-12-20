@@ -251,6 +251,22 @@ Not done: Andhra Hospitals Vijayawada (own site gone), RIMS Ranchi (newest list 
 
 Not done: Baroda Heart Institute (only 10 on its site), Wockhardt Nashik (site refuses readers), NIMHANS (faculty lists not found), Velammal Madurai (not finished).
 
+## Done (part 16, 20 Dec 2026)
+
+| City | Hospital | Directory ids | Doctors | Complete? |
+|---|---|---|---|---|
+| Faridabad | Fortis Escorts, Neelam Bata Road | h9261, j1691 | 38 | yes |
+| Bengaluru | Fortis, Cunningham Road | h12676, j2102 | 59 | mostly (last page failed) |
+| Bengaluru | Fortis, Rajajinagar | h12548, j2105 | 33 | yes |
+| Bathinda | Max Super Speciality, Mansa Road | aHOSP3P26118339, i2788, s6471 | 30 | yes |
+| Kanpur | Regency Hospital (Tower 1), Sarvodaya Nagar | h29096, j6926 | 82 | yes |
+| Noida | Jaypee (now Max), Sector 128 | c570, j7008, s9185 | 142 | yes |
+| Noida | Fortis, Sector 62 | h28415, j7003 | 73 | mostly |
+| Ghaziabad | Max Super Speciality, Vaishali | c497, i3941, j6832 | 223 | yes |
+| New Delhi | Fortis, Shalimar Bagh | c47, j897 | 93 | partial (8 of 14 pages) |
+
+Not done: Max Shalimar Bagh (not started), KIMSHEALTH (site refuses this browser), Hinduja Khar (loads 9 doctors at a time in a browser; too costly for now).
+
 ## Next
 
 - Mumbai: finish Reliance P to Z, Lilavati, Jaslok and Hinduja smaller specialities; Hinduja Khar, Kokilaben Navi Mumbai, Fortis Hiranandani Vashi.
