@@ -329,3 +329,10 @@ Not done: Fortis Kangra (not on the Fortis site).
 | All India Institute of Medical Sciences (AIIMS), Changsari, Guwahati | aHOSP18G160023 | 37 |
 | Jubilee Mission Medical College Hospital, Thrissur | h14573, h14631 | 117 |
 | Caritas Hospital, Thellakom, Kottayam | h14202 | 142 |
+
+## Done (part 21, 21 Dec 2026)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Indira Gandhi Medical College and Hospital (IGMC), Lakkar Bazar, Shimla | h10495, h10740, h10762, aHS02011033 | 139 |
+| SDM College of Medical Sciences and Hospital, Sattur, Dharwad | h13128, or2073088 | 168 |
