@@ -319,3 +319,13 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Kauvery Hospital, K.C. Road, Tennur, Tiruchirappalli | h25679, aHOSP33P26178259, aHOSP33P19465 | 71 |
 | Kauvery Heartcity, Alexandria Road, Cantonment, Tiruchirappalli | aHOSP33P170514 | 22 |
 | Manipal Hospital, Dalmia Board, Salem-Bangalore Highway, Salem | h24579, h25468, aHOSP33P84713 | 33 |
+
+## Done (part 20, 21 Dec 2026)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| All India Institute of Medical Sciences (AIIMS) Bathinda, Bathinda | aHOSP3G128888, ow775912805 | 53 |
+| All India Institute of Medical Sciences (AIIMS) Deoghar, Devipur, Deoghar | aHOSP20G203647 | 66 |
+| All India Institute of Medical Sciences (AIIMS), Changsari, Guwahati | aHOSP18G160023 | 37 |
+| Jubilee Mission Medical College Hospital, Thrissur | h14573, h14631 | 117 |
+| Caritas Hospital, Thellakom, Kottayam | h14202 | 142 |

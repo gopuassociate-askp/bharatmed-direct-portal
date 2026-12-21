@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 58 cities, 200 hospitals with doctor lists, 21660 doctors.
+Totals: 60 cities, 205 hospitals with doctor lists, 22075 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -38,7 +38,7 @@ Totals: 58 cities, 200 hospitals with doctor lists, 21660 doctors.
 | Varanasi | 1 | 82 | no |
 | Patna | 4 | 256 | no |
 | Bhubaneswar | 5 | 635 | no |
-| Guwahati | 1 | 25 | no |
+| Guwahati | 2 | 62 | no |
 | Surat | 2 | 181 | no |
 | Vadodara | 1 | 46 | no |
 | Visakhapatnam | 3 | 64 | no |
@@ -60,7 +60,7 @@ Totals: 58 cities, 200 hospitals with doctor lists, 21660 doctors.
 | Gurugram | 4 | 574 | no |
 | Navi Mumbai | 1 | 95 | no |
 | Faridabad | 1 | 38 | no |
-| Bathinda | 1 | 30 | no |
+| Bathinda | 2 | 83 | no |
 | Kanpur | 1 | 82 | no |
 | Noida | 2 | 215 | no |
 | Ghaziabad | 1 | 223 | no |
@@ -70,13 +70,15 @@ Totals: 58 cities, 200 hospitals with doctor lists, 21660 doctors.
 | Rishikesh | 1 | 140 | no |
 | Jodhpur | 1 | 154 | no |
 | Kozhikode | 2 | 311 | no |
-| Thrissur | 1 | 221 | no |
+| Thrissur | 2 | 338 | no |
 | Gorakhpur | 1 | 77 | no |
 | Mangalagiri | 1 | 146 | no |
 | Bilaspur (HP) | 1 | 65 | no |
 | Panaji | 1 | 83 | no |
 | Tiruchirappalli | 3 | 152 | no |
 | Salem | 1 | 33 | no |
+| Deoghar | 1 | 66 | no |
+| Kottayam | 1 | 142 | no |
 <!-- COUNTS-END -->
 
 ## Cities with no doctor list yet (start here, nightly round)
@@ -96,7 +98,8 @@ Updated 20 Dec 2026. Partial lists and left-out hospitals to complete (add only 
 - Nagpur: GMC super-speciality pages not published yet; other branches (NewEra, Midas, Suretech) not matched.
 
 - Added 21 Dec, still partial (add only missing doctors): JIPMER Puducherry (about 16 clinical departments not read), PIMS Puducherry (10 departments), AIIMS Raipur (9 departments), AIIMS Rishikesh (Endocrinology, Trauma), Aster MIMS Kozhikode (list pages after 41), Baby Memorial Kozhikode (about 33 speciality pages), Amala Thrissur (6 departments), Manipal Goa and Manipal Salem (sitemap lists end in "View more").
-- Not done yet: MGMCRI Puducherry (names load by script only), Jubilee Mission Thrissur, Maa Kauvery and Kauvery Cancer Institute Trichy (no directory id).
+- Also partial: AIIMS Guwahati (Neurosurgery, Urology, Eye, Radiology, Plastic, Chest, Psychiatry, Dental, Neonatology not read), AIIMS Bathinda (some departments from the OPD roster only), Jubilee Mission Thrissur (27 of 48 department pages not read), Caritas Kottayam (anaesthesia, emergency, critical care, radiology, neonatology not read).
+- Not done yet: MGMCRI Puducherry and AIIMS Kalyani (names load by script only), AIIMS Bibinagar (site refuses readers), Maa Kauvery and Kauvery Cancer Institute Trichy (no directory id).
 
 Full lists with reasons are in the two detail records above. Move an item out of this list only when its doctors are in `india/doctors.json`.
 
@@ -109,7 +112,7 @@ Every city still in `todo` of `_source/city-queue.json` has no card yet. Done so
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-21 Dec 2026 23:25 IST | doctor lists | AIIMS Bathinda, Deoghar, Kalyani, Bibinagar, Guwahati; Jubilee Mission Thrissur; Caritas Kottayam | nightly round
+(no active claims)
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
@@ -117,7 +120,7 @@ Doctor lists in `india/doctors.json` show in the app by themselves (the pages re
 Status 21 Dec 2026: all 48 city names in doctors.json are in the table (v12). If a run adds a city that is not in this list, write its name here and the main chat adds it next time. Do not edit guide.html in a data run.
 Also keep `_source/swasthya-map/frontend/public/doctors.json` equal to `india/doctors.json` (copied on 21 Dec 2026), so a rebuild of the /india app cannot bring back an old list.
 
-New cities waiting for the app table (added 21 Dec 2026): Puducherry, Rishikesh, Jodhpur, Kozhikode, Thrissur, Gorakhpur, Mangalagiri, Bilaspur (HP), Panaji, Tiruchirappalli, Salem.
+New cities waiting for the app table (added 21 Dec 2026): Puducherry, Rishikesh, Jodhpur, Kozhikode, Thrissur, Gorakhpur, Mangalagiri, Bilaspur (HP), Panaji, Tiruchirappalli, Salem, Deoghar, Kottayam.
 
 ## Rules
 
