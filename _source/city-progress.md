@@ -97,6 +97,7 @@ Before starting a hospital or a city, add one line below, commit and push it to 
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
 21 Dec 2026 22:50 IST | doctor lists | Puducherry (JIPMER, others); AIIMS Rishikesh, Jodhpur, Raipur; Kozhikode (Aster MIMS, Baby Memorial), Thrissur | nightly round
+21 Dec 2026 23:05 IST | doctor lists | rest of Aster MIMS Kozhikode, Baby Memorial, Amala Thrissur; AIIMS Gorakhpur, Mangalagiri, Bilaspur (HP); Manipal Goa, Kauvery Tiruchirappalli, Manipal Salem | nightly round
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
