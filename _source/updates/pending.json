@@ -83,5 +83,605 @@
    "doctors"
   ],
   "status": "draft"
+ },
+ {
+  "id": "fda-2026-12-17-semaglutide-and-cagrilintide",
+  "source": "FDA (US)",
+  "name": "Glemway",
+  "ingredient": "semaglutide and cagrilintide",
+  "date": "2026-12-17",
+  "use": "To use in weight reduction and long-term maintenance in adults with obesity or adults with overweight with at least one weight-related comorbid condition, in conjunction with a reduced-calorie diet and increased physical activity",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-12-14-ianalumab-bdux",
+  "source": "FDA (US)",
+  "name": "Khondaya",
+  "ingredient": "ianalumab-bdux",
+  "date": "2026-12-14",
+  "use": "To treat adults with severe Sjögren’s disease",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-12-03-tirabrutinib",
+  "source": "FDA (US)",
+  "name": "Velexbru",
+  "ingredient": "tirabrutinib",
+  "date": "2026-12-03",
+  "use": "To treat adults with primary central nervous system lymphoma",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-24-bezuclastinib",
+  "source": "FDA (US)",
+  "name": "Ekitna",
+  "ingredient": "bezuclastinib",
+  "date": "2026-11-24",
+  "use": "To treat advanced gastrointestinal stromal tumors, in combination with sunitinib, in adults who have received prior treatment with imatinib",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-23-ribitol",
+  "source": "FDA (US)",
+  "name": "Welgemda",
+  "ingredient": "ribitol",
+  "date": "2026-11-23",
+  "use": "To treat limb-girdle muscular dystrophy type 2I/R9",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-18-cemdisiran",
+  "source": "FDA (US)",
+  "name": "Livsayis",
+  "ingredient": "cemdisiran",
+  "date": "2026-11-18",
+  "use": "To treat anti-acetylcholine receptor antibody-positive generalized myasthenia gravis",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-18-venglustat",
+  "source": "FDA (US)",
+  "name": "Infilbray",
+  "ingredient": "venglustat",
+  "date": "2026-11-18",
+  "use": "To treat the neurological symptoms of Type 3 Gaucher disease",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-17-adrabetadex",
+  "source": "FDA (US)",
+  "name": "Lembaz",
+  "ingredient": "adrabetadex",
+  "date": "2026-11-17",
+  "use": "To treat a severe form of Niemann-Pick disease type C",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-17-neladalkib",
+  "source": "FDA (US)",
+  "name": "Nelkarmi",
+  "ingredient": "neladalkib",
+  "date": "2026-11-17",
+  "use": "To treat locally advanced or metastatic anaplastic lymphoma kinase-positive non-small cell lung cancer after certain previous therapies",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-16-giredestrant",
+  "source": "FDA (US)",
+  "name": "Wilserdly",
+  "ingredient": "giredestrant",
+  "date": "2026-11-16",
+  "use": "To treat adults with estrogen receptor-positive, human epidermal growth factor receptor 2-negative, estrogen receptor 1-mutated locally advanced or metastatic breast cancer whose disease has recurred during or after endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-13-gefurulimab-gaks",
+  "source": "FDA (US)",
+  "name": "Klygefa",
+  "ingredient": "gefurulimab-gaks",
+  "date": "2026-11-13",
+  "use": "To treat anti-acetylcholine receptor antibody-positive generalized myasthenia gravis",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-13-pimicotinib",
+  "source": "FDA (US)",
+  "name": "Pimjetmi",
+  "ingredient": "pimicotinib",
+  "date": "2026-11-13",
+  "use": "To treat adults with symptomatic tenosynovial giant cell tumors in whom surgical resection may cause worsening functional limitation or severe morbidity",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-11-09-asundexian",
+  "source": "FDA (US)",
+  "name": "Sunharbo",
+  "ingredient": "asundexian",
+  "date": "2026-11-09",
+  "use": "To reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-10-20-bepirovirsen",
+  "source": "FDA (US)",
+  "name": "Hibsago",
+  "ingredient": "bepirovirsen",
+  "date": "2026-10-20",
+  "use": "To treat chronic hepatitis B virus infection in certain adults without cirrhosis, in combination with existing antiviral therapy",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-10-09-pritelivir",
+  "source": "FDA (US)",
+  "name": "Hovilpri",
+  "ingredient": "pritelivir",
+  "date": "2026-10-09",
+  "use": "To treat adults with weakened immune systems who have mucocutaneous lesions caused by herpes simplex virus infection and have not responded to other therapies",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-28-tiratricol",
+  "source": "FDA (US)",
+  "name": "Emcitate",
+  "ingredient": "tiratricol",
+  "date": "2026-09-28",
+  "use": "To treat peripheral thyrotoxicosis in patients with MCT8 deficiency",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-25-zilurgisertib",
+  "source": "FDA (US)",
+  "name": "Atebrioz",
+  "ingredient": "zilurgisertib",
+  "date": "2026-09-25",
+  "use": "To reduce the volume of total new heterotopic ossification in adults and pediatric patients 12 years and older with fibrodysplasia ossificans progressiva",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-25-tavapadon",
+  "source": "FDA (US)",
+  "name": "Juvmo",
+  "ingredient": "tavapadon",
+  "date": "2026-09-25",
+  "use": "To treat Parkinson’s disease in adults",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-23-lirafugratinib",
+  "source": "FDA (US)",
+  "name": "Lyrfigtu",
+  "ingredient": "lirafugratinib",
+  "date": "2026-09-23",
+  "use": "To adults with previously treated unresectable, locally advanced or metastatic cholangiocarcinoma harboring a fibroblast growth factor receptor 2 gene fusion or other rearrangement",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-23-insulin-efsitora-alfa-gobe",
+  "source": "FDA (US)",
+  "name": "Onswik",
+  "ingredient": "insulin efsitora alfa-gobe",
+  "date": "2026-09-23",
+  "use": "To improve glycemic control in adults with type 2 diabetes mellitus, as an adjunct to diet and exercise",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-11-floretyrosine-f-18",
+  "source": "FDA (US)",
+  "name": "Pixclara",
+  "ingredient": "floretyrosine F 18",
+  "date": "2026-09-11",
+  "use": "To use with positron emission tomography to differentiate recurrent or progressive glioma from treatment-related change in conjunction with other diagnostic evaluations",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-11-apitegromab-mstn",
+  "source": "FDA (US)",
+  "name": "Isembyld",
+  "ingredient": "apitegromab-mstn",
+  "date": "2026-09-11",
+  "use": "To treat spinal muscular atrophy in adults and pediatric patients 2 years of age and older who are currently receiving an SMN2-targeted treatment",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-04-camizestrant",
+  "source": "FDA (US)",
+  "name": "Etcamah",
+  "ingredient": "camizestrant",
+  "date": "2026-09-04",
+  "use": "To treat hormone receptor-positive, human epidermal growth factor receptor 2-negative, locally advanced or metastatic breast cancer upon detection of ESR1 mutation during aromatase inhibitor and CDK4/6 inhibitor therapy",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-09-03-zilganersen",
+  "source": "FDA (US)",
+  "name": "Zanvastro",
+  "ingredient": "zilganersen",
+  "date": "2026-09-03",
+  "use": "To treat Alexander disease in pediatric and adult patients",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-08-28-rusfertide",
+  "source": "FDA (US)",
+  "name": "Mimrylo",
+  "ingredient": "rusfertide",
+  "date": "2026-08-28",
+  "use": "To treat erythrocytosis in adults with polycythemia vera",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-08-27-brepocitinib",
+  "source": "FDA (US)",
+  "name": "Lisraya",
+  "ingredient": "brepocitinib",
+  "date": "2026-08-27",
+  "use": "To treat dermatomyositis in adults",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-08-26-daraxonrasib",
+  "source": "FDA (US)",
+  "name": "Rasonque",
+  "ingredient": "daraxonrasib",
+  "date": "2026-08-26",
+  "use": "To treat metastatic pancreatic cancer",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-08-19-garetosmab-grts",
+  "source": "FDA (US)",
+  "name": "Pasatru",
+  "ingredient": "garetosmab-grts",
+  "date": "2026-08-19",
+  "use": "To reduce new heterotopic ossification and clinician-assessed disease flare-ups in adults with fibrodysplasia ossificans progressiva",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-08-13-iberdomide",
+  "source": "FDA (US)",
+  "name": "Zenbexus",
+  "ingredient": "iberdomide",
+  "date": "2026-08-13",
+  "use": "To be used in combination with daratumumab and hyaluronidase-fihj and dexamethasone for adults with multiple myeloma who have received at least one prior line of therapy, including a proteasome inhibitor and an immunomodulatory agent",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-08-13-florquinitau-f-18",
+  "source": "FDA (US)",
+  "name": "Tauklarify",
+  "ingredient": "florquinitau F 18",
+  "date": "2026-08-13",
+  "use": "To be used for positron emission tomography of the brain in adults with cognitive impairment who are being evaluated for Alzheimer disease to identify patients with tau neurofibrillary tangle pathology",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-08-05-oveporexton",
+  "source": "FDA (US)",
+  "name": "Orzeyful",
+  "ingredient": "oveporexton",
+  "date": "2026-08-05",
+  "use": "To treat narcolepsy type 1",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-07-24-centanafadine",
+  "source": "FDA (US)",
+  "name": "Simtriyo",
+  "ingredient": "centanafadine",
+  "date": "2026-07-24",
+  "use": "To treat attention-deficit hyperactivity disorder",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-07-24-bevacizumab-vikg",
+  "source": "FDA (US)",
+  "name": "Lytenava",
+  "ingredient": "bevacizumab-vikg",
+  "date": "2026-07-24",
+  "use": "To treat patients with neovascular (wet) age-related macular degeneration",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-07-22-zidesamtinib",
+  "source": "FDA (US)",
+  "name": "Jideytro",
+  "ingredient": "zidesamtinib",
+  "date": "2026-07-22",
+  "use": "To treat adults with locally advanced or metastatic ROS1-positive non-small cell lung cancer after receiving a ROS1 kinase inhibitor",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-07-15-enlicitide-decanoate",
+  "source": "FDA (US)",
+  "name": "Lipfendra",
+  "ingredient": "enlicitide decanoate",
+  "date": "2026-07-15",
+  "use": "To reduce low-density lipoprotein cholesterol",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-07-14-gedatolisib",
+  "source": "FDA (US)",
+  "name": "Revtorpyk",
+  "ingredient": "gedatolisib",
+  "date": "2026-07-14",
+  "use": "In combination with fulvestran, to treat hormone receptor-positive, human epidermal growth factor receptor 2-negative, locally advanced or metastatic breast cancer without a PIK3CA mutation detected following progression on or after treatment with at least one line of endocrine therapy in the metastatic setting",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-07-07-atacicept-vymj",
+  "source": "FDA (US)",
+  "name": "Trutakna",
+  "ingredient": "atacicept-vymj",
+  "date": "2026-07-07",
+  "use": "To reduce proteinuria in adults with primary immunoglobulin A nephropathy at risk for disease progression",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-06-26-veligrotug-vvze",
+  "source": "FDA (US)",
+  "name": "Lumvoa",
+  "ingredient": "veligrotug-vvze",
+  "date": "2026-06-26",
+  "use": "To treat thyroid eye disease",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-06-17-tebipenem-pivoxil",
+  "source": "FDA (US)",
+  "name": "Utebzi",
+  "ingredient": "tebipenem pivoxil",
+  "date": "2026-06-17",
+  "use": "To treat complicated urinary tract infections, including pyelonephritis, caused by several susceptible microorganisms in adults who have limited or no alternative oral treatment options",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-06-12-gadoquatrane",
+  "source": "FDA (US)",
+  "name": "Ambelvist",
+  "ingredient": "gadoquatrane",
+  "date": "2026-06-12",
+  "use": "To detect and visualize lesions with abnormal vascularity, in conjunction with MRI",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-05-29-cipepofol",
+  "source": "FDA (US)",
+  "name": "Cypsedo",
+  "ingredient": "cipepofol",
+  "date": "2026-05-29",
+  "use": "To induce general anesthesia in adults undergoing surgery",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-05-29-ensitrelvir",
+  "source": "FDA (US)",
+  "name": "Xocova",
+  "ingredient": "ensitrelvir",
+  "date": "2026-05-29",
+  "use": "To use as post-exposure prophylaxis of coronavirus disease 2019 (COVID-19) following contact with an individual who has COVID-19",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-05-29-cefepime-and-zidebactam",
+  "source": "FDA (US)",
+  "name": "Zaynich",
+  "ingredient": "cefepime and zidebactam",
+  "date": "2026-05-29",
+  "use": "To treat complicated urinary tract infections, including pyelonephritis, caused by designated susceptible microorganisms",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-05-27-pivekimab-sunirine-pvzy",
+  "source": "FDA (US)",
+  "name": "Decnupaz",
+  "ingredient": "pivekimab sunirine-pvzy",
+  "date": "2026-05-27",
+  "use": "To treat adults with blastic plasmacytoid dendritic cell neoplasm Drug Trials Snapshot",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-05-22-bulevirtide-gmod",
+  "source": "FDA (US)",
+  "name": "Hepcludex",
+  "ingredient": "bulevirtide-gmod",
+  "date": "2026-05-22",
+  "use": "To treat chronic hepatitis delta virus infection in adults without cirrhosis or with compensated cirrhosis",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-05-15-baxdrostat",
+  "source": "FDA (US)",
+  "name": "Baxfendy",
+  "ingredient": "baxdrostat",
+  "date": "2026-05-15",
+  "use": "To treat hypertension in combination with other antihypertensive drugs",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-05-13-sonrotoclax",
+  "source": "FDA (US)",
+  "name": "Beqalzi",
+  "ingredient": "sonrotoclax",
+  "date": "2026-05-13",
+  "use": "To treat adults with relapsed or refractory mantle cell lymphoma after at least two lines of systemic therapy, including a Bruton’s tyrosine kinase inhibitor",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-05-01-vepdegestrant",
+  "source": "FDA (US)",
+  "name": "Veppanu",
+  "ingredient": "vepdegestrant",
+  "date": "2026-05-01",
+  "use": "To treat estrogen receptor-positive, human epidermal growth factor receptor 2-negative, ESR1-mutated advanced or metastatic breast cancer with disease progression following at least one line of endocrine therapy",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-04-20-doravirine-and-islatravir",
+  "source": "FDA (US)",
+  "name": "Idvynso",
+  "ingredient": "doravirine and islatravir",
+  "date": "2026-04-20",
+  "use": "To treat HIV-1 infection (as a complete regimen) in adults to replace the current antiretroviral regimen in those who are virologically-suppressed on a stable antiretroviral regimen with no history of virologic treatment failure and no known substitutions associated with resistance to doravirine",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-04-01-orforglipron",
+  "source": "FDA (US)",
+  "name": "Foundayo",
+  "ingredient": "orforglipron",
+  "date": "2026-04-01",
+  "use": "To reduce excess body weight and maintain weight reduction long term in adults with obesity or adults with overweight in the presence of at least one weight-related comorbid condition, in combination with a reduced-calorie diet and increased physical activity",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-03-26-insulin-icodec-abae",
+  "source": "FDA (US)",
+  "name": "Awiqli",
+  "ingredient": "insulin icodec-abae",
+  "date": "2026-03-26",
+  "use": "To improve glycemic control in adults with type 2 diabetes mellitus",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-03-25-relacorilant",
+  "source": "FDA (US)",
+  "name": "Lifyorli",
+  "ingredient": "relacorilant",
+  "date": "2026-03-25",
+  "use": "To treat platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer after one to three prior systemic treatment regimens, at least one of which included bevacizumab",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-03-24-tividenofusp-alfa-eknm",
+  "source": "FDA (US)",
+  "name": "Avlayah",
+  "ingredient": "tividenofusp alfa-eknm",
+  "date": "2026-03-24",
+  "use": "To treat certain individuals with Hunter syndrome (Mucopolysaccharidosis type II or MPS II)",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-03-17-icotrokinra",
+  "source": "FDA (US)",
+  "name": "Icotyde",
+  "ingredient": "icotrokinra",
+  "date": "2026-03-17",
+  "use": "To treat moderate-to-severe plaque psoriasis in patients 12 years and older who weigh at least 40 kg and who are candidates for systemic therapy or phototherapy Drug Trials Snapshot",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-03-17-linerixibat",
+  "source": "FDA (US)",
+  "name": "Lynavoy",
+  "ingredient": "linerixibat",
+  "date": "2026-03-17",
+  "use": "To treat cholestatic pruritus associated with primary biliary cholangitis",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-02-27-navepegritide",
+  "source": "FDA (US)",
+  "name": "Yuviwel",
+  "ingredient": "navepegritide",
+  "date": "2026-02-27",
+  "use": "To increase linear growth in pediatric patients 2 years and older with achondroplasia with open epiphyses",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-02-23-pegzilarginase-nbln",
+  "source": "FDA (US)",
+  "name": "Loargys",
+  "ingredient": "pegzilarginase-nbln",
+  "date": "2026-02-23",
+  "use": "To treat hyperarginemia in adults and pediatric patients two years and older with Arginase 1 Deficiency, in conjunction with dietary protein restriction",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-02-20-milsaperidone",
+  "source": "FDA (US)",
+  "name": "Bysanti",
+  "ingredient": "milsaperidone",
+  "date": "2026-02-20",
+  "use": "To treat schizophrenia and to treat manic or mixed episodes associated with bipolar I disorder",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-02-12-difamilast",
+  "source": "FDA (US)",
+  "name": "Adquey",
+  "ingredient": "difamilast",
+  "date": "2026-02-12",
+  "use": "To treat mild to moderate atopic dermatitis",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
+ },
+ {
+  "id": "fda-2026-01-12-copper-histidinate",
+  "source": "FDA (US)",
+  "name": "Zycubo",
+  "ingredient": "copper histidinate",
+  "date": "2026-01-12",
+  "use": "To treat Menkes disease Drug Trials Snapshot",
+  "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "status": "draft"
  }
 ]
