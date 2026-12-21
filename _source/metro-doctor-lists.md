@@ -298,3 +298,24 @@ Not done: Fortis Kangra (not on the Fortis site).
 - Delhi: complete Apollo, Max Saket, Manipal Dwarka; Medanta Gurugram, Fortis Memorial Gurugram, Max Patparganj, RML, LNJP.
 - Bengaluru, Chennai, Hyderabad: fill partial lists with a browser later (Apollo, MIOT, Manipal, AIG, CARE).
 - Then: retry IGIMS, PMCH, AIIMS Bhubaneswar, AIIMS Bhopal, SMS Jaipur; Renai Kochi and Ganga Coimbatore need a browser.
+
+## Done (part 19, 21 Dec 2026)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| JIPMER (Jawaharlal Institute of Postgraduate Medical Education and Research), Dhanvantri Nagar, Puducherry | h21260, h21287, aHOSP37G62592, or16127659 | 168 |
+| Pondicherry Institute of Medical Sciences (PIMS), Ganapathichettikulam, Kalapet, Puducherry | aHOSP34P126760, k1151 | 133 |
+| All India Institute of Medical Sciences (AIIMS), Virbhadra Road, Rishikesh | h30658, aHOSP5G07688 | 140 |
+| All India Institute of Medical Sciences (AIIMS), Basni Industrial Area Phase-2, Jodhpur | h23423, aHOSP8G135179, aHOSP37G36989 | 154 |
+| All India Institute of Medical Sciences (AIIMS), Tatibandh, G E Road, Raipur | h3100 | 89 |
+| Aster MIMS Hospital, Govindapuram, Kozhikode | ow176640500, h14290, j2581 | 204 |
+| Baby Memorial Hospital, Indira Gandhi Road, Kozhikode | h14275, j2578 | 107 |
+| Amala Institute of Medical Sciences, Amala Nagar, Thrissur | h14632, ow937534343 | 221 |
+| All India Institute of Medical Sciences (AIIMS) Gorakhpur, Kunraghat, Gorakhpur | aHOSP9G198193 | 77 |
+| All India Institute of Medical Sciences (AIIMS) Mangalagiri, Guntur district | aHOSP28G162034N, aHOSP28G162034 | 146 |
+| All India Institute of Medical Sciences (AIIMS) Bilaspur, Bilaspur (HP) | aHOSP2G146204 | 65 |
+| Manipal Hospital Goa, Dr. E. Borges Road, Dona Paula, Panaji | h4919, h4930, i549, j1208 | 83 |
+| Kauvery Hospital, Royal Road, Cantonment, Tiruchirappalli | h25637 | 59 |
+| Kauvery Hospital, K.C. Road, Tennur, Tiruchirappalli | h25679, aHOSP33P26178259, aHOSP33P19465 | 71 |
+| Kauvery Heartcity, Alexandria Road, Cantonment, Tiruchirappalli | aHOSP33P170514 | 22 |
+| Manipal Hospital, Dalmia Board, Salem-Bangalore Highway, Salem | h24579, h25468, aHOSP33P84713 | 33 |
