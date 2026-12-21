@@ -109,7 +109,7 @@ Every city still in `todo` of `_source/city-queue.json` has no card yet. Done so
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-(no active claims)
+21 Dec 2026 23:25 IST | doctor lists | AIIMS Bathinda, Deoghar, Kalyani, Bibinagar, Guwahati; Jubilee Mission Thrissur; Caritas Kottayam | nightly round
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
