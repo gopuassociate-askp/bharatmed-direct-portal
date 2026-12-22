@@ -1,5 +1,5 @@
 // Draft banner for knowledge pages: version, last update, and a button to load the newest copy.
-(()=>{const V='Draft v12 · 21 Dec 2026, 09:00';
+(()=>{const V='Draft v13 · 22 Dec 2026, 09:30';
 const d=document.createElement('div');d.className='notranslate';
 d.style.cssText='background:#fff7ed;border-bottom:1px solid #fed7aa;color:#7c2d12;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between';
 d.innerHTML='<span><b>Draft, under review by doctors.</b> General information only. '+V+'</span>';
