@@ -6,8 +6,8 @@ android {
         applicationId 'in.bharatmed.app'
         minSdk 29
         targetSdk 34
-        versionCode 1
-        versionName '1.0'
+        versionCode 2
+        versionName '1.1'
     }
     // A fixed key, so a newer APK installs over an older one. It is public: replace it before any Play Store release.
     signingConfigs { fixed { storeFile file('bharatmed-test.keystore'); storePassword 'bharatmed'; keyAlias 'bharatmed'; keyPassword 'bharatmed' } }

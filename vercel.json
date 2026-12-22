@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
+  "regions": ["bom1"],
   "trailingSlash": false,
   "rewrites": [
     {
@@ -33,6 +34,14 @@
     }
   ],
   "headers": [
+    {
+      "source": "/india/(doctors|city-hospitals|hospital-facilities).json",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=600, stale-while-revalidate=86400" }]
+    },
+    {
+      "source": "/india/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
     {
       "source": "/(.*)",
       "headers": [

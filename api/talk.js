@@ -15,13 +15,15 @@ function limited(ip) {
   if (a.length >= 40) return true;
   a.push(now); hits.set(ip, a); return false;
 }
+// Logging to the server must never hold up the patient's next question: wait at most a moment for it.
+const soon = p => Promise.race([p.catch(() => {}), new Promise(r => setTimeout(r, 250))]);
 function bankFor(text) {
   const t = text.toLowerCase();
   const words = t.split(/[^a-z\u0900-\u097f]+/).filter(w => w.length > 3);
   const score = c => c.keywords.split(',').reduce((n, k) => { k = k.trim(); return n + (k.length > 2 && t.includes(k) ? 2 : 0); }, 0) + words.filter(w => c.title.toLowerCase().includes(w)).length;
   const ranked = BANK.map(c => [score(c), c]).filter(x => x[0] > 0).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => x[1]);
   const full = c => `[${c.id}] ${c.title}. Questions in order: ${c.qs.map(q => q[0] + (q[1].length ? ' (' + q[1].join(' / ') + ')' : '')).join(' | ')}. Emergency signs: ${c.red || 'none listed'}`;
-  const titles = BANK.filter(c => !ranked.includes(c)).map(c => `[${c.id}] ${c.title}`).join('; ');
+  const titles = ranked.length ? '(others left out to keep the answer fast; if none of these fits, use topic "new: <short name>")' : BANK.map(c => `[${c.id}] ${c.title}`).join('; ');
   return (ranked.length ? 'Closest complaints in the bank, with their questions:\n' + ranked.map(full).join('\n') + '\n\nOther complaints (titles only): ' : 'No complaint matched by words. All complaint titles in the bank (choose the closest id for topic, but ask your own questions): ') + titles;
 }
 // Fixed emergency filter: runs before any AI, so urgent cases get an answer instantly, even if every AI is down.
@@ -94,7 +96,7 @@ module.exports = async (req, res) => {
     .filter(h => h && typeof h.q === 'string' && typeof h.a === 'string').map(h => ({ q: h.q.slice(0, 300), a: h.a.slice(0, 300) }));
   const urgent = URGENT.find(u => u.re.test(text));
   if (urgent && (b.lang === 'hi' || b.lang === 'en' || !b.lang)) {
-    await save('urgent-filter', [], 'emergency', false, 'rules');
+    await soon(save('urgent-filter', [], 'emergency', false, 'rules'));
     return res.status(200).json({ action: 'emergency', picture: '', question: '', options: [], message: b.lang === 'en' ? urgent.en : urgent.hi, phone: urgent.phone });
   }
   if (!key && !gemKeys().length) return res.status(503).json({ error: 'off' });
@@ -105,7 +107,7 @@ module.exports = async (req, res) => {
     let i = null;
     let brain = 'claude';
     if (gemKeys().length) {
-      try { const g = await askGemini(SYSTEM(lang, bankFor(text)), transcript, TOOL.input_schema); i = g.out; await usage({ provider: 'gemini', model: GEM_MODEL, task: 'interview', inTok: g.usage.inTok, outTok: g.usage.outTok }); } catch (e) { console.error('talk gemini failed', e.message); }
+      try { const g = await askGemini(SYSTEM(lang, bankFor(text)), transcript, TOOL.input_schema, { think: 0, timeout: 9000 }); i = g.out; await soon(usage({ provider: 'gemini', model: GEM_MODEL, task: 'interview', inTok: g.usage.inTok, outTok: g.usage.outTok })); } catch (e) { console.error('talk gemini failed', e.message); }
       if (i && !['ask', 'emergency', 'ready', 'offtopic'].includes(i.action)) i = null;
       if (i) brain = 'gemini';
     }
@@ -115,18 +117,18 @@ module.exports = async (req, res) => {
         method: 'POST',
         headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
         body: JSON.stringify({ model: MODEL, max_tokens: 700, system: SYSTEM(lang, bankFor(text)), tools: [TOOL], tool_choice: { type: 'tool', name: 'step' }, messages: [{ role: 'user', content: transcript }] }),
-        signal: AbortSignal.timeout(25000)
+        signal: AbortSignal.timeout(12000)
       });
       if (!r.ok) { console.error('talk upstream', r.status); return res.status(502).json({ error: 'ai' }); }
       const cj = await r.json();
       const out = (cj.content || []).find(x => x.type === 'tool_use');
       i = out && out.input;
-      await usage({ provider: 'claude', model: MODEL, task: 'interview', inTok: ((cj.usage || {}).input_tokens) || 0, outTok: ((cj.usage || {}).output_tokens) || 0 });
+      await soon(usage({ provider: 'claude', model: MODEL, task: 'interview', inTok: ((cj.usage || {}).input_tokens) || 0, outTok: ((cj.usage || {}).output_tokens) || 0 }));
     }
     if (!i || !['ask', 'emergency', 'ready', 'offtopic'].includes(i.action)) return res.status(502).json({ error: 'ai' });
     let action = i.action;
     if (action === 'ask' && (hist.length >= MAXQ || !String(i.question || '').trim())) action = 'ready';
-    if (action !== 'ask' && action !== 'offtopic') await save(i.topic || 'unknown', hist, action, /^new/i.test(String(i.topic || '')), brain);
+    if (action !== 'ask' && action !== 'offtopic') await soon(save(i.topic || 'unknown', hist, action, /^new/i.test(String(i.topic || '')), brain));
     return res.status(200).json({
       action,
       picture: String(i.picture || '').slice(0, 400),
