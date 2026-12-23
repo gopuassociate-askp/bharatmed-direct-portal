@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 62 cities, 207 hospitals with doctor lists, 22382 doctors.
+Totals: 70 cities, 216 hospitals with doctor lists, 23904 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -81,6 +81,14 @@ Totals: 62 cities, 207 hospitals with doctor lists, 22382 doctors.
 | Kottayam | 1 | 142 | no |
 | Shimla | 1 | 139 | no |
 | Dharwad | 1 | 168 | no |
+| Manipal | 1 | 152 | no |
+| Wardha | 2 | 408 | no |
+| Karad | 1 | 197 | no |
+| Tirupati | 1 | 319 | no |
+| Imphal | 1 | 141 | no |
+| Shillong | 1 | 60 | no |
+| Aligarh | 1 | 183 | no |
+| Udaipur | 1 | 62 | no |
 <!-- COUNTS-END -->
 
 ## Cities with no doctor list yet (start here, nightly round)
@@ -101,6 +109,7 @@ Updated 20 Dec 2026. Partial lists and left-out hospitals to complete (add only 
 
 - Added 21 Dec, still partial (add only missing doctors): JIPMER Puducherry (about 16 clinical departments not read), PIMS Puducherry (10 departments), AIIMS Raipur (9 departments), AIIMS Rishikesh (Endocrinology, Trauma), Aster MIMS Kozhikode (list pages after 41), Baby Memorial Kozhikode (about 33 speciality pages), Amala Thrissur (6 departments), Manipal Goa and Manipal Salem (sitemap lists end in "View more").
 - Also partial: AIIMS Guwahati (Neurosurgery, Urology, Eye, Radiology, Plastic, Chest, Psychiatry, Dental, Neonatology not read), AIIMS Bathinda (some departments from the OPD roster only), Jubilee Mission Thrissur (27 of 48 department pages not read), Caritas Kottayam (anaesthesia, emergency, critical care, radiology, neonatology not read).
+- Added 23 Dec, still partial: Kasturba Manipal (about 20 of 43 speciality pages not read), NEIGRIHMS Shillong (some department pages not read), Geetanjali Udaipur (college faculty list not readable; hospital list only).
 - Not done yet: MGMCRI Puducherry and AIIMS Kalyani (names load by script only), AIIMS Bibinagar and PGIMS Rohtak (sites refuse readers), KLE Prabhakar Kore Belagavi (list loads by script; about 300 profile pages across all KLE units), SDM Narayana Heart Centre Dharwad (only 7 doctors shown), Maa Kauvery and Kauvery Cancer Institute Trichy (no directory id).
 
 Full lists with reasons are in the two detail records above. Move an item out of this list only when its doctors are in `india/doctors.json`.
@@ -114,7 +123,6 @@ Every city still in `todo` of `_source/city-queue.json` has no card yet. Done so
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-23 Dec 2026 22:50 IST | doctor lists | Manipal (Kasturba), Wardha (MGIMS Sevagram, Sawangi), Karad (Krishna); Tirupati SVIMS, Imphal RIMS, Shillong NEIGRIHMS; Aligarh JNMC, Udaipur Geetanjali | nightly round
 23 Dec 2026 22:50 IST | doctors abroad (abroad/doctors.json, new) | existing hospitals-abroad.json entries in Bangladesh, Kenya, Nigeria, Iraq, Uzbekistan | nightly round
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
@@ -123,7 +131,7 @@ Doctor lists in `india/doctors.json` show in the app by themselves (the pages re
 Status 22 Dec 2026: all 63 city names in doctors.json are in the table (v13). If a run adds a city that is not in this list, write its name here and the main chat adds it next time. Do not edit guide.html in a data run.
 Also keep `_source/swasthya-map/frontend/public/doctors.json` equal to `india/doctors.json` (copied on 21 Dec 2026), so a rebuild of the /india app cannot bring back an old list.
 
-New cities waiting for the app table (added 21 Dec 2026): Puducherry, Rishikesh, Jodhpur, Kozhikode, Thrissur, Gorakhpur, Mangalagiri, Bilaspur (HP), Panaji, Tiruchirappalli, Salem, Deoghar, Kottayam, Shimla, Dharwad.
+New cities waiting for the app table (added 23 Dec 2026): Manipal, Wardha, Karad, Tirupati, Imphal, Shillong, Aligarh, Udaipur.
 
 ## Rules
 
