@@ -114,7 +114,8 @@ Every city still in `todo` of `_source/city-queue.json` has no card yet. Done so
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-(no active claims)
+23 Dec 2026 22:50 IST | doctor lists | Manipal (Kasturba), Wardha (MGIMS Sevagram, Sawangi), Karad (Krishna); Tirupati SVIMS, Imphal RIMS, Shillong NEIGRIHMS; Aligarh JNMC, Udaipur Geetanjali | nightly round
+23 Dec 2026 22:50 IST | doctors abroad (abroad/doctors.json, new) | existing hospitals-abroad.json entries in Bangladesh, Kenya, Nigeria, Iraq, Uzbekistan | nightly round
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
