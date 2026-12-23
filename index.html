@@ -321,13 +321,21 @@ ready.then(()=>fetch('/hospitals-india.json')).then(r=>r.json()).then(l=>{
 }).catch(()=>{$('inCount').textContent=T('The list could not load. Please refresh the page.')});
 $('inSpec').onchange=$('inType').onchange=renderIndia;
 
-let abroad=[];
+let abroad=[],abDocs={};
+function abDoctors(h){
+  const d=abDocs[h.country+'|'+h.name];if(!d||!d.doctors.length)return'';
+  const g={};d.doctors.forEach(x=>{(g[x.dept]=g[x.dept]||[]).push(x.name)});
+  const rows=Object.keys(g).sort().map(k=>`<div style="margin-top:8px"><strong>${esc(k)}</strong><br>${g[k].map(esc).join('<br>')}</div>`).join('');
+  const src=d.source?`<p style="margin-top:8px"><small>${T('Doctor names from the hospital\'s own website.')} <a href="${esc(d.source)}" target="_blank" rel="noopener">${T('Source')}</a>${d.checked?' · '+esc(d.checked):''}</small></p>`:'';
+  return`<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">${T('Doctors')} (${d.doctors.length})</summary>${rows}${src}</details>`;
+}
+fetch('/abroad/doctors.json').then(r=>r.ok?r.json():{}).then(j=>{(j.hospitals||[]).forEach(x=>{x.checked=j.checked;abDocs[x.country+'|'+x.name]=x});if(abroad.length)renderAbroad(false)}).catch(()=>{});
 function renderAbroad(changed){
   const c=$('abCountry').value, inC=abroad.filter(h=>!c||h.country==c);
   if(changed)$('abCity').innerHTML=opts('All cities',[...new Set(inC.map(h=>h.city))],x=>x);
   const shown=inC.filter(h=>!$('abCity').value||h.city==$('abCity').value);
   $('abCount').textContent=L=='en'?shown.length+(shown.length==1?' hospital':' hospitals'):T('hospitals: {}').replace('{}',shown.length);
-  $('abGrid').innerHTML=shown.map(h=>`<div class="card"><h3>${esc(h.name)}</h3><small>${esc(h.city)}, ${esc(CNn(h.country))} · ${esc(T(h.type))}</small><div style="margin-top:8px">${T('Postal / PIN code:')} <strong>${h.postal?esc(h.postal):T('not found')}</strong><br>${T('Phone:')} <a href="tel:${esc(h.phone.replace(/[^+\d]/g,''))}">${esc(h.phone)}</a><br>${T('Email:')} ${h.email?`<a href="mailto:${esc(h.email)}">${esc(h.email)}</a>`:T('not found')}<br>${T('Price:')} ${h.price?esc(h.price):T('awaiting hospital quote')}</div>${h.verified?'':`<div class="warn">${T('From a directory or older list. Confirm before use.')}</div>`}</div>`).join('');
+  $('abGrid').innerHTML=shown.map(h=>`<div class="card"><h3>${esc(h.name)}</h3><small>${esc(h.city)}, ${esc(CNn(h.country))} · ${esc(T(h.type))}</small><div style="margin-top:8px">${T('Postal / PIN code:')} <strong>${h.postal?esc(h.postal):T('not found')}</strong><br>${T('Phone:')} <a href="tel:${esc(h.phone.replace(/[^+\d]/g,''))}">${esc(h.phone)}</a><br>${T('Email:')} ${h.email?`<a href="mailto:${esc(h.email)}">${esc(h.email)}</a>`:T('not found')}<br>${T('Price:')} ${h.price?esc(h.price):T('awaiting hospital quote')}</div>${h.verified?'':`<div class="warn">${T('From a directory or older list. Confirm before use.')}</div>`}${abDoctors(h)}</div>`).join('');
 }
 Promise.all([ready,fetch('/countries.json').then(r=>r.json()).then(l=>{countries=l}).catch(()=>{})]).then(()=>fetch('/hospitals-abroad.json')).then(r=>r.json()).then(l=>{
   abroad=l;$('abCountry').innerHTML=opts('All countries',[...new Set(l.map(h=>h.country))],CNn);
