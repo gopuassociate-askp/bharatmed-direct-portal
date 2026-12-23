@@ -1,0 +1,2291 @@
+{
+ "checked": "23 December 2026",
+ "hospitals": [
+  {
+   "country": "Bangladesh",
+   "city": "Dhaka",
+   "name": "Evercare Hospital",
+   "book": "https://www.evercarebd.com/find-doctors",
+   "source": "https://www.evercarebd.com/en/dhaka/doctors/all",
+   "note": "Full A-Z consultant list from Evercare Dhaka own site (one page, about 146 cards). Doctors listed under two departments are merged into one line; counsellors and dietitian left out; Dr. Abdullah Al Mamun may be two different doctors (Rheumatology, Internal Medicine) and is kept as one line.",
+   "doctors": [
+    {
+     "name": "Dr. A. T. M. Zulfiqur Rahman",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. A.Q.M. Reza",
+     "dept": "Cardiology Care Centre"
+    },
+    {
+     "name": "Dr. Abdul Kader Shaikh",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Md. Abdul Karim (Mithu)",
+     "dept": "Thyroid and Head-Neck Oncosurgery"
+    },
+    {
+     "name": "Dr. Abdul Mannan Sarker",
+     "dept": "Diabetology & Endocrinology"
+    },
+    {
+     "name": "Dr. Abdullah Al Mamun",
+     "dept": "Rheumatology, Internal Medicine"
+    },
+    {
+     "name": "Dr. Abu Jafar Mohammed Saleh",
+     "dept": "Hematology & Stem Cell Transplant"
+    },
+    {
+     "name": "Dr. Abu Naser Muhammad Badruddoza",
+     "dept": "Anesthesia and Pain Medicine"
+    },
+    {
+     "name": "Dr. Abu Sayeed Mohammad Iqbal",
+     "dept": "Paediatrics, Neonatology"
+    },
+    {
+     "name": "Dr. Afsana Yasmin",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ahmed Khaled",
+     "dept": "Lab Medicine"
+    },
+    {
+     "name": "Dr. Ahsanul Haq Amin",
+     "dept": "Diabetology & Endocrinology"
+    },
+    {
+     "name": "Dr. Md. Aliuzzaman Joarder",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. (Col.) Dr. Md. Aminul Islam",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Anita Marium Islam",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Anwar Israil",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Arman Reza Chowdhury",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Md. Atahar Ali",
+     "dept": "Cardiology Care Centre"
+    },
+    {
+     "name": "Dr. Md. Atiar Rahman",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. ATM Mowladad Chowdhury",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Md. Azharul Islam",
+     "dept": "Anesthesia and Pain Medicine"
+    },
+    {
+     "name": "Dr. Azmeri Sultana",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. B. K. Das (Bijoy)",
+     "dept": "Paediatric Surgery & Paediatric Urology"
+    },
+    {
+     "name": "Dr. Biswajit Bhattacharjee",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Biva Shrestha Khan",
+     "dept": "Diagnostic & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Borhan Uddin Ahmad",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Brig. Gen. Prof. Dr. Md. Ataur Rahman Siddiqui",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Chanchal Kumar Devnath",
+     "dept": "Anesthesia and Pain Medicine"
+    },
+    {
+     "name": "Dr. Debashish Saha",
+     "dept": "Lab Medicine"
+    },
+    {
+     "name": "Dr. Ebadur Rahman",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. essor Dr. Md. Ezharul Haque",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Fahmida Begum",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Fahmida Ferdousi",
+     "dept": "Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Fahmida Zabeen",
+     "dept": "Paediatrics, Neonatology"
+    },
+    {
+     "name": "Dr. Farzana Islam",
+     "dept": "Child Development Centre"
+    },
+    {
+     "name": "Dr. Farzana Rahman",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Farzana Shumy",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Ferdous Shahriar Sayed",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. (Major Gen.) Dr. Golam Mohiuddin Chowdhury",
+     "dept": "Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Md. Golam Rubby",
+     "dept": "Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Gulshan Ara",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Hasib Rahman",
+     "dept": "Plastic, Reconstructive & Cosmetic Surgery"
+    },
+    {
+     "name": "Dr. Hasina Akhter",
+     "dept": "Anesthesia and Pain Medicine"
+    },
+    {
+     "name": "Dr. M. Istiaque Hossain",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Mohammed Istiaque Hossain",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Jasmin Manzoor",
+     "dept": "Dermatology & Venereology"
+    },
+    {
+     "name": "Dr. K.F.M. Ayaz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kazi Abdullah Arman",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Kazi Atiqur Rahman",
+     "dept": "Cardiology Care Centre"
+    },
+    {
+     "name": "Dr. Kazi Hasinur Rahman",
+     "dept": "Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Khandker Mahbubar Rahman",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. lqbal Murshed Kabir",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Lutful Aziz",
+     "dept": "Anesthesia and Pain Medicine"
+    },
+    {
+     "name": "Dr. Lutful L. Chowdhury",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. M. Ali",
+     "dept": "Joint Care & Wellness Centre, Orthopaedics"
+    },
+    {
+     "name": "Dr. M. Zahid Hasan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Brig Gen (Retd) Dr. Md Mahbub Noor",
+     "dept": "Critical Care Units"
+    },
+    {
+     "name": "Dr. Brig Gen (Retd) Dr. S. M. Mahbubul Alam",
+     "dept": "Lab Medicine"
+    },
+    {
+     "name": "Dr. (Brig. Gen.) Dr. Masroor Hasan",
+     "dept": "Plastic, Reconstructive & Cosmetic Surgery"
+    },
+    {
+     "name": "Dr. Md. Masum Kamal Khan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Maj Gen (Retd) Prof. Dr. Md. Anisur Rahman Howlader",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. (Brig. Gen.) Dr. Mir Mahmud Hossain",
+     "dept": "Critical Care Units"
+    },
+    {
+     "name": "Dr. Md. Mizanur Rahman",
+     "dept": "Lab Medicine"
+    },
+    {
+     "name": "Dr. Mohammad Asaduzzaman Rasel",
+     "dept": "ENT & Head Neck Surgery"
+    },
+    {
+     "name": "Dr. Assoc. Prof. Dr. Mohammad Farid Hossein",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Mohammed Fazlul Kabir",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Mohiuddin Araf",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Moinul Hoque Chowdhury",
+     "dept": "Anesthesia and Pain Medicine"
+    },
+    {
+     "name": "Dr. Monowara Begum",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mrinal Kumar Sarker",
+     "dept": "Fertility Centre, Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Muhammad Hasan Andalib",
+     "dept": "Accident & Emergency"
+    },
+    {
+     "name": "Dr. Naheed Nabi",
+     "dept": "Child Development Centre"
+    },
+    {
+     "name": "Dr. Lt. Col. (Dr.) Nargis Nahar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nasrin Zulfiqar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Brig. Gen. Prof. Dr. Nazma Siddiquee",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nazmul Islam",
+     "dept": "Diabetology & Endocrinology"
+    },
+    {
+     "name": "Dr. Nazmun Nahar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Niaz Ahmed",
+     "dept": "Cardiothoracic Anaesthesia"
+    },
+    {
+     "name": "Dr. Nigar Sultana",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Nighat Islam",
+     "dept": "Cardiology Care Centre"
+    },
+    {
+     "name": "Dr. Nikhat Ara",
+     "dept": "Lab Medicine"
+    },
+    {
+     "name": "Dr. Nikhat Shahla Afsar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nurun Naher",
+     "dept": "Critical Care Units, Paediatrics"
+    },
+    {
+     "name": "Dr. Nusrat Farooq",
+     "dept": "Neonatology, Paediatrics"
+    },
+    {
+     "name": "Dr. Hasibur Rahman",
+     "dept": "Dermatology & Venereology"
+    },
+    {
+     "name": "Dr. Lt. Col. (Retd.) Dr. Q.M. Mahabub Ullah",
+     "dept": "Dermatology & Venereology"
+    },
+    {
+     "name": "Dr. M. Quamrul Hassan",
+     "dept": "Neonatology, Paediatrics & Neonatology, Paediatrics"
+    },
+    {
+     "name": "Dr. Quazi Smita Haq",
+     "dept": "Hematology & Stem Cell Transplant"
+    },
+    {
+     "name": "Dr. Md Rabiul Alam",
+     "dept": "Anesthesia and Pain Medicine"
+    },
+    {
+     "name": "Dr. Raihan Hussain",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Rowshne Jahan",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Rubaiya Ali",
+     "dept": "Dermatology & Venereology"
+    },
+    {
+     "name": "Dr. (Dr.) S. M. Abu Zafar",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. S.M. Hasan Shahriar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sabina Sultana",
+     "dept": "Neonatology, Paediatrics"
+    },
+    {
+     "name": "Dr. Md. Sadiqul Islam",
+     "dept": "Internal Medicine, Rheumatology"
+    },
+    {
+     "name": "Dr. Brig. Gen. (Retd.) Md. Saiful Islam",
+     "dept": "Diagnostic & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Saiful Islam Khan",
+     "dept": "Cardiothoracic Anaesthesia"
+    },
+    {
+     "name": "Dr. (Dr.) Salim Mohammad Jahangir",
+     "dept": "Critical Care Units"
+    },
+    {
+     "name": "Dr. Sania Ahsan",
+     "dept": "Diagnostic & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Sarwar Jahan Bhuiyan",
+     "dept": "Paediatrics & Neonatology, Paediatrics"
+    },
+    {
+     "name": "Dr. Sayada Sanjid Ara Nupur",
+     "dept": "Obstetrics and Gynaecology, Fertility Centre"
+    },
+    {
+     "name": "Dr. Sayeda Rahim",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. (Dr.) Md. Shahabuddin Talukder",
+     "dept": "Cardiology Care Centre"
+    },
+    {
+     "name": "Dr. Md. Shahid Karim",
+     "dept": "Paediatric Surgery & Paediatric Urology"
+    },
+    {
+     "name": "Dr. (Brig Gen) Dr. Md Shahinur Rahman",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Shahpar Nahrir",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Shaila Perveen",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Shakila Parveen",
+     "dept": "Diagnostic & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Shams Munwar",
+     "dept": "Cardiology Care Centre"
+    },
+    {
+     "name": "Dr. essor Dr. Sheikh Mahbub-Us Sobhan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shyama Prosad Mitra",
+     "dept": "Anesthesia and Pain Medicine"
+    },
+    {
+     "name": "Dr. SM Abdullah Al Mamun",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Brig. Gen. Dr. SM Shameem Waheed",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sohail Ahmed",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Swati Munshi",
+     "dept": "Diagnostic & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Syed Khalequezzaman",
+     "dept": "Diagnostic & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Brig. Gen. Syed Zoherul Alam",
+     "dept": "Diagnostic & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Tabassum Samad",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Tahera Nazrin",
+     "dept": "Paediatrics, Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Tamzeed Ahmed",
+     "dept": "Cardiology Care Centre"
+    },
+    {
+     "name": "Dr. Md. Zafor Iqbal",
+     "dept": "Critical Care Units"
+    },
+    {
+     "name": "Dr. Ziaul Huq",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Md. Zillur Rahman",
+     "dept": "ENT & Head Neck Surgery, Neurosurgery"
+    },
+    {
+     "name": "Dr. Md. Zulfiqur Haider",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. (Dr.) Md. Zulfiqur Rahman Khan",
+     "dept": "Hepatobiliary, Pancreatic and Liver Transplant"
+    }
+   ]
+  },
+  {
+   "country": "Bangladesh",
+   "city": "Dhaka",
+   "name": "Square Hospital",
+   "book": "https://www.squarehospital.com/doctors",
+   "source": "https://www.squarehospital.com/doctors/department/INTERNAL%20MEDICINE",
+   "note": "Partial: the site lists doctors per department (44 departments); only 10 were read (internal medicine, interventional cardiology, cardiac and vascular surgery, orthopedics, oncology, neurosurgery, neuromedicine, IVF, dental and maxillofacial, plastic surgery). Department names are the site own words; some pages were stored copies from Oct 2026.",
+   "doctors": [
+    {
+     "name": "Dr. Ahmad Mursel Anam",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Deepankar Kumar Basak",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Jahangir Alam",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Lutfun Nahar Nizhu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mahbuba Yesmin",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Pratik Dewan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Raihan Rabbani",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Raziuddin Ahmed",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shihan Mahmud Redwanul Huq",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tasnova Mahin",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Major General Professor Md. Shameem Haidar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Md. Abu Bakar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Asif Manwar",
+     "dept": "Cardiology (Interventional)"
+    },
+    {
+     "name": "Dr. Bijoy Dutta",
+     "dept": "Cardiology (Interventional)"
+    },
+    {
+     "name": "Dr. Khondoker Asaduzzaman",
+     "dept": "Cardiology (Interventional)"
+    },
+    {
+     "name": "Dr. Mahbub Mansur",
+     "dept": "Cardiology (Interventional)"
+    },
+    {
+     "name": "Dr. Md. Towhiduzzaman",
+     "dept": "Cardiology (Interventional)"
+    },
+    {
+     "name": "Dr. S. M. Shahedul Amin Robin",
+     "dept": "Cardiology (Interventional)"
+    },
+    {
+     "name": "Dr. Md. Akhtanur Rahman Joarder",
+     "dept": "Cardiac & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Md. Ashraful Islam",
+     "dept": "Cardiac & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Md. Mesbah Uddin",
+     "dept": "Cardiac & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Md. Sultan Sarwar Parvez",
+     "dept": "Cardiac & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Prasanta K Chanda",
+     "dept": "Cardiac & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Saikat Das Gupta",
+     "dept": "Cardiac & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Brig. Gen. Prof. Dr. Moklesur Rahman (Retd.)",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Arif Reza",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Md. Fazlul Hoque",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Md. O.F.G Kibria",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Mesbah Uddin Ahmed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Col. Dr. S M Rokonuzzaman",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Arunangshu Das",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Fariah Sharmeen",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Md. Salim Reza",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Syed Md. Akram Hussain",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. A. M. Rejaus Satter",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Md. Sirazul Haque Ershad",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Mamunur Rashid Khan",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Mofizur Rahman",
+     "dept": "Neuromedicine"
+    },
+    {
+     "name": "Dr. Mohammed Wahidur Rahman",
+     "dept": "Neuromedicine"
+    },
+    {
+     "name": "Dr. Rama Biswas",
+     "dept": "Neuromedicine"
+    },
+    {
+     "name": "Dr. Brig (Rtd.) Gen. Dr. Md. Ismail Chowdhury",
+     "dept": "Neuromedicine"
+    },
+    {
+     "name": "Dr. Sk. Mahbub Alam",
+     "dept": "Neuromedicine"
+    },
+    {
+     "name": "Dr. Farzana Rashid",
+     "dept": "Obstetrics & Gynecology and IVF"
+    },
+    {
+     "name": "Dr. Rehnuma Jahan",
+     "dept": "Obstetrics & Gynecology and IVF"
+    },
+    {
+     "name": "Dr. Brig Gen Prof. Dr. Md Abdul Bari Mollick",
+     "dept": "Dental Care, Orthodontics & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Subrata Kumar Barai",
+     "dept": "Dental Care, Orthodontics & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Brig. Gen. Md. Liakat Ali Hyder",
+     "dept": "Dental Care, Orthodontics & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. essor Dr. S. M. Anwar Sadat",
+     "dept": "Dental Care, Orthodontics & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. essor Dr. Sufia Nasrin Rita",
+     "dept": "Dental Care, Orthodontics & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Mahbub Hasan",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Shafquat Hussain Khundkar",
+     "dept": "Plastic Surgery"
+    }
+   ]
+  },
+  {
+   "country": "Bangladesh",
+   "city": "Dhaka",
+   "name": "United Hospital (now Continental Hospital)",
+   "book": "https://continental.health/find-doctor",
+   "source": "https://continental.health/find-doctor",
+   "note": "Full Find a Doctor list (158 specialists) from the hospital own site continental.health, renamed from United Hospital in 2026; stored copy of Oct 2026. Psychologist, dietitian and child development staff (Ms.) left out; doctors under two departments merged; S. M. Shakhwat Hossain appears with two spellings and is kept as written.",
+   "doctors": [
+    {
+     "name": "Dr. Jahangir Kabir",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Md. Sayedur Rahman Khan",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Mirza Abul Kalam Mohiuddin",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Rezaul Hassan",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Arif Ahmed Mohiuddin",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Mohammad Arman Hossain",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Shahid Ahmed Chowdhury",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Md. Shadequl Islam",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. N. A. M. Momenuzzaman",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Kaisar Nasrullah Khan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Fatema Begum",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Reyan Anis",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Abu Mohammed Shafique",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Md. Afzalur Rahman",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Samsun Nahar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Afreed Jahan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Md. Helal Uddin",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Muhammad Sohel Rana",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Brig. Gen. (Retd) Prof. Dr. Md. Ferdousur Rahman Sarker",
+     "dept": "Pediatric Cardiology, Paediatrics"
+    },
+    {
+     "name": "Dr. Rezoana Rima",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Brig. Gen.(Retd.) Prof. Dr. Reza-ul Karim, SUP.",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. AMINUL HASHAN",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Abu Mohammad Sayem",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Masum Billah",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Mohammad Arshadullah",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Major Mohammad Al-Amin",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Asif Mujtaba Mahmud",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Md. Tarek Alam",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Syed Rezaul Huq",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Md. Anarul Islam",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Arjuman Sharmin",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Rehnuma Taher Fariha",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Dibanur Rashid Siddiqua",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Haridash Saha",
+     "dept": "Hepatobiliary Pancreatic Surgery and Liver Transplant"
+    },
+    {
+     "name": "Dr. Brig. Gen. (Prof.) S. M. Shakhwat Hossain(Retd)",
+     "dept": "Hepatobiliary Pancreatic Surgery and Liver Transplant"
+    },
+    {
+     "name": "Dr. Tajkia Haque",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Mahboob Rahman Khan",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Md. Nurul Islam",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Sufi Muhammad Suhail",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Tanveer Bin Latif",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Salina Akter",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Elena Haque",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. ALIM AKHTAR BHUIYAN",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. SHAHRUKH AHMED",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Aminur Rahman",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. S.M. Sadlee",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Noor-E- Jabeen",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Md. Rashid Un Nabi",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Ashim Kumar Sengupta",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Abul Farah Md. Kamal Uddin",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Sharif Ahmed",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Israt Jahan Dowel",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Lubna Mariam",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Mostafa Aziz Sumon",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Asma Siddique",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Nasrin Hossain",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Sadeka Sultana Ahmed",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Brig. Gen. (Retd) Dr. Md.Sayedur Rahman",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Samiha Mahbub",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Taimor Nawaz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Afsana Begum",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohammad Jahangir Talukder",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Md. Iqbal Hossain",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Pradip Ranjan Saha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Syeda Fahmida Hossain",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nusrat Jahan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Zeenat Sultana",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. (Brig Gen) Md. Humayun Kabir",
+     "dept": "Vascular & Endovascular Surgery"
+    },
+    {
+     "name": "Dr. Rajib Banik",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Md. Ali Zulkifl",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Maj. Gen. Md. Shahidul Islam, Sgp (Retd)",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Abul Bashar Shahriar Ahmed",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Humayun Kabir Kallol",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mohsin Ali Shah",
+     "dept": "Psychiatry & Behavioural Science"
+    },
+    {
+     "name": "Dr. M.S. Kabir Jewel",
+     "dept": "Psychiatry & Behavioural Science"
+    },
+    {
+     "name": "Dr. Fatima Begum",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Jan Mohammad",
+     "dept": "Radiology And Imaging"
+    },
+    {
+     "name": "Dr. A T M Samdani",
+     "dept": "Radiology And Imaging"
+    },
+    {
+     "name": "Dr. Atiya Huda",
+     "dept": "Radiology And Imaging"
+    },
+    {
+     "name": "Dr. Brig. Gen. (Retd) Md. Abdus Samad",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Ashia Ali",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Md Shahidullah",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Munshi Kalamur Rahman",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Md. Hosne Mobarak",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Col. Khondker Iqbal Karim (Retd)",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. SYED SAYED AHMED",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. M AL AMIN SALEK",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Isma Azam Zico",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Md. Sharif Bhuiyan",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Md. Golam Kibria",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohammad Mahmuduzzaman",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. essor (Dr.) Mir Jakib Hossain",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Iftekhar Imam",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Farid Ahmed Titu",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Parisa Marjan",
+     "dept": "Gastroenterology, Paediatrics"
+    },
+    {
+     "name": "Dr. Md. Salim Shakur",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mohammad Moshiur Rahman",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Nargis Ara Begum",
+     "dept": "Paediatrics, Neonatology"
+    },
+    {
+     "name": "Dr. Major Taslima Ferdous (Retd.)",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ashraf A. Sheikh",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Runa Laila",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Md. Atiar Rahman",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Suraiya Begum",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Gulshan Nigar Chaudhury",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Shahnaz Parvin Siddiqua",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Chowdhury Mohammad Ali",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Nur-Us-Sama Loba",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Nubayra Tasneem",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sinthia Alam",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Md. Rezaul Islam",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Musrat Rahman (Deeba)",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Abdul Hanif (Tablu)",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Mohammad Rabiul Karim Khan",
+     "dept": "Plastic, Reconstructive, Cosmetic Surgery & Burn"
+    },
+    {
+     "name": "Dr. Md. Omar Ali",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Abul Bashar Mohammad Khurshid Alam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Brig Gen Dr. S M Shakhwat Hossain (Retd)",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sarkar Kamrun Jahan Jhinuk",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Minhaj Bhuiyan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Farhana Salam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Brig. Gen. Anjuman Ara Beauty (Retd.)",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Nazmul Haque",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Saira khan",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Kazi Ali Hassan",
+     "dept": "Diabetes & Endocrinology"
+    },
+    {
+     "name": "Dr. Muhammad Hafizur Rahman",
+     "dept": "Diabetes & Endocrinology"
+    },
+    {
+     "name": "Dr. Prashanta Prasun Dey",
+     "dept": "Diabetes & Endocrinology"
+    },
+    {
+     "name": "Dr. Nusrat Sultana",
+     "dept": "Diabetes & Endocrinology"
+    },
+    {
+     "name": "Dr. Md. Monwar Hossain",
+     "dept": "ENT (Ear, Nose, Throat)"
+    },
+    {
+     "name": "Dr. Mesbah Uddin Ahmed",
+     "dept": "ENT (Ear, Nose, Throat)"
+    },
+    {
+     "name": "Dr. Md. Rakib Hossain",
+     "dept": "ENT (Ear, Nose, Throat)"
+    },
+    {
+     "name": "Dr. Lt Col Mohammad Misbah -Al-Kabir Sumon",
+     "dept": "ENT (Ear, Nose, Throat)"
+    },
+    {
+     "name": "Dr. Nusrat Zaman",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Naseem Mahmud",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Hazera Khatun",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nilufar Sultana",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Farjana Yasmin (Luna)",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Afsari Ahmad",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Polly Ahmed",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sohana Siddique",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Mahfuza Khanam",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Mir Saaduddin Ahmad",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Md. Marwan Kabir",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Amina Sultana",
+     "dept": "Critical Care - ICU"
+    },
+    {
+     "name": "Dr. Brig Gen Zahid Mahmud (Retd)",
+     "dept": "Lab Medicine"
+    },
+    {
+     "name": "Dr. Brig Gen (Retd) A. F. S. A. Wasey",
+     "dept": "Lab Medicine"
+    },
+    {
+     "name": "Dr. Anisa Khanam",
+     "dept": "Lab Medicine"
+    },
+    {
+     "name": "Dr. Naima Siddiquee",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Tangia Muquith",
+     "dept": "Hematology and Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Md. Nazrul Islam",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Lutfun Nahar",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Spina Luna Biswas",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Mostaque Hassan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. S. M. Forhad arefin",
+     "dept": "Dentistry"
+    }
+   ]
+  },
+  {
+   "country": "Kenya",
+   "city": "Nairobi",
+   "name": "Aga Khan University Hospital",
+   "book": "https://hospitals.aku.edu/nairobi/ForPatientAndVisitors/Pages/Tele-consultation.aspx",
+   "source": "https://hospitals.aku.edu/nairobi/Documents/MEET%20OUR%20DOCTORS%20AT%20AGA%20KHAN%20UNIVERSITY%20HOSPITAL.pdf",
+   "note": "Faculty physicians from the hospital own Faculty Physician Referral Guide PDF (Meet our doctors); names are written there without Dr. The PDF has no date, so some may have left; it covers faculty doctors only, not visiting consultants.",
+   "doctors": [
+    {
+     "name": "Dr. Angela Ongewe",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. David Misango",
+     "dept": "Anaesthesia & Critical Care"
+    },
+    {
+     "name": "Dr. David Nekyon",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. David Odaba",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Dorothy Kamya",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Gilbert Mwaka",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Rajpreet Bal",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Samina Mir",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Thikra Sharif",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Vitalis Mungayi",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Wangari Waweru-Siika",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Wangui Thangá",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Benjamin Wachira",
+     "dept": "Emergency Medicine, Family Medicine"
+    },
+    {
+     "name": "Dr. Fleur de Meijer",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Catherine Gathu",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Grace Rwamba",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Jacob Shabani",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Margarita Mwai",
+     "dept": "Family Medicine, Accident and Emergency"
+    },
+    {
+     "name": "Dr. Momin Rizwan Butt",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Njeri Nyanja",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Sam Mucheru",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Bob Otieno Achila",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Charles Muteshi",
+     "dept": "Obstetrics and Gynaecology, Fertility"
+    },
+    {
+     "name": "Dr. Claire G. Kinuthia",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Felix Oindi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ingrid Helweg Gichere",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Johnstone Shabaya Miheso",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Joseph Wangira Musana",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Khadija Warfa",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Marleen Temmerman",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mukaindo A. Mwaniki",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Patricia Muthaura",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sikolia Wanyonyi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Steve Mutiso",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Timona Obura",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mohamed Hasham Varwani",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohamed Jeilan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mzee Ngunga",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Martin Musumbi",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Salim Hassanali",
+     "dept": "Pulmonology & Critical Care"
+    },
+    {
+     "name": "Dr. Erick Njenga",
+     "dept": "Diabetology and Endocrinology"
+    },
+    {
+     "name": "Dr. Nancy Kunyiha",
+     "dept": "Diabetology and Endocrinology"
+    },
+    {
+     "name": "Dr. Allan Rajula",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Felix Riunga",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Reena Shah",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Rod Adam",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Sokwala",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Dilraj Singh Sokhi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Herman Ekea",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sylvia Mbugua",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Alphonce Nabiswa",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Lukoye Atwoli",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Fredrick Otieno Owuor",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Mansoor Saleh M.D.",
+     "dept": "Haematology-Oncology"
+    },
+    {
+     "name": "Dr. Anne Nkirote Mwirigi",
+     "dept": "Haematology and Haemato-Oncology"
+    },
+    {
+     "name": "Dr. Malkit Riyat",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Laura Chebet Kirui",
+     "dept": "Haematology and Haemato-oncology"
+    },
+    {
+     "name": "Dr. Angela Waweru",
+     "dept": "Haematology-Oncology"
+    },
+    {
+     "name": "Dr. Asim Jamal Shaikh",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Farrok Karsan",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Sitna Mwanzi",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. John Weru",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Angela N. Migowa",
+     "dept": "Paediatric Rheumatology"
+    },
+    {
+     "name": "Dr. Elizabeth Kiragu",
+     "dept": "Paediatric Allergy"
+    },
+    {
+     "name": "Dr. Grace Mbatia",
+     "dept": "Paediatric Haemato-oncology"
+    },
+    {
+     "name": "Dr. Isaac Kihurani",
+     "dept": "Paediatric Critical Care"
+    },
+    {
+     "name": "Dr. Katherine Oyieke",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Mary Slessor Limbe",
+     "dept": "Paediatric Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Pauline Samia",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Rose Kamenwa",
+     "dept": "Paediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Roseline Ochieng Atieno",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Sean Del-Rossi Quadros",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Susan Wamithi",
+     "dept": "Developmental Paediatrics"
+    },
+    {
+     "name": "Dr. Syama Sinuff",
+     "dept": "Paediatric Casualty"
+    },
+    {
+     "name": "Dr. Waceke Ng'ang'a Kombe",
+     "dept": "Paediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Wahu Gitakah",
+     "dept": "Paediatric Infectious Diseases"
+    },
+    {
+     "name": "Dr. William Macharia",
+     "dept": "Paediatric Haemato-oncology"
+    },
+    {
+     "name": "Dr. Allan Njau",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Anderson Mutuiri",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Daniel W. Maina",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Elizabeth Kagotho",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Geoffrey Omuse",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Gunturu Revathi",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Jonathan Wawire",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Nancy Okinda",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Patricia Okiro",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Samuel Mukono Gakinya",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Shahin Sayed",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Zahir Moloo",
+     "dept": "Pathology and Laboratory Medicine"
+    },
+    {
+     "name": "Dr. Edward Chege Nganga",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Jacqueline Mavuti",
+     "dept": "Radiology, Head and Neck Imaging"
+    },
+    {
+     "name": "Dr. Khalid Makhdomi",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Ravjit Singh Sagoo",
+     "dept": "Vascular & Interventional Radiology"
+    },
+    {
+     "name": "Dr. Rose Ndumia",
+     "dept": "Radiology, Breast Imaging"
+    },
+    {
+     "name": "Dr. Samuel Nguku Gitau",
+     "dept": "Radiology, CT and Body Imaging"
+    },
+    {
+     "name": "Dr. Sheila Waa",
+     "dept": "Neuroradiology"
+    },
+    {
+     "name": "Dr. Sudhir Vinayak",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Miriam Mutebi",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Ronald Wasike",
+     "dept": "Breast Surgery, General Surgery"
+    },
+    {
+     "name": "Dr. Peter D. Ogutu",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Sunil Basavaraj",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Abdulkarim Abdallah",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Asad Raja",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mukuhi Ng'ang'a",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. David Mutiso Musyoka",
+     "dept": "Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Edwin Mogere",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Alain Zindamoyen M'bongo",
+     "dept": "Eye Surgery (Ophthalmology)"
+    },
+    {
+     "name": "Dr. Hatem Mohammad Abdelakher Abdelhamid",
+     "dept": "Eye Surgery (Ophthalmology)"
+    },
+    {
+     "name": "Dr. Mordicai Atinga",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Njalalle Baraza",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Parmenas Oroko",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Shamshudin Mohammedali",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Fariha Akil Fazal",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Stanley Mugambi",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Radovan Boca",
+     "dept": "Plastic Surgery"
+    }
+   ]
+  },
+  {
+   "country": "Uzbekistan",
+   "city": "Tashkent",
+   "name": "AKFA Medline",
+   "book": "https://akfamedline.uz/en/doctors/all/1",
+   "source": "https://akfamedline.uz/en/doctors/all/1",
+   "note": "Full list from the English all-doctors pages 1 to 6 of the hospital own site (115 doctors kept); names in the site Latin spelling. A dietitian and two physiotherapists were left out.",
+   "doctors": [
+    {
+     "name": "Dr. Kovalev Yuriy Anatolyevich",
+     "dept": "Interventional Cardiologist"
+    },
+    {
+     "name": "Dr. Djafarov Saidamir Muradovich",
+     "dept": "Interventional Cardiologist"
+    },
+    {
+     "name": "Dr. Nasretdinova Sayyora Batirovna",
+     "dept": "Pediatrician"
+    },
+    {
+     "name": "Dr. Tursunova Nigora Turgunovna",
+     "dept": "Physician"
+    },
+    {
+     "name": "Dr. Fayziyev Bunyod Raxmatullayevich",
+     "dept": "Ultrasound Specialist"
+    },
+    {
+     "name": "Dr. Rasuleva Taxmina Abdualiyevna",
+     "dept": "Endocrinologist"
+    },
+    {
+     "name": "Dr. Alimov Ilhom Alimjanovich",
+     "dept": "Vascular Surgeon"
+    },
+    {
+     "name": "Dr. Usmanova Nilufar Abdusaidovna",
+     "dept": "Otorhinolaryngologist"
+    },
+    {
+     "name": "Dr. Axmedova Dilafruz Shovkatovna",
+     "dept": "Ultrasound Specialist"
+    },
+    {
+     "name": "Dr. Shaumarov Zavkiy Faxriddinovich",
+     "dept": "Pulmonologist"
+    },
+    {
+     "name": "Dr. Kamalova Dilbar Kabilovna",
+     "dept": "Rheumatologist"
+    },
+    {
+     "name": "Dr. Valiyeva Fotima Alisherovna",
+     "dept": "Ophthalmologist"
+    },
+    {
+     "name": "Dr. Madrimov Mansurbek Ibragimovich",
+     "dept": "Anesthesiologist"
+    },
+    {
+     "name": "Dr. Mannonov Shaxzod Shavkatovich",
+     "dept": "Dentist"
+    },
+    {
+     "name": "Dr. Maxmudova Kristina Adiljanova",
+     "dept": "Allergist"
+    },
+    {
+     "name": "Dr. Abdusattorova Oqila Mansurovna",
+     "dept": "Oncologist-Mammologist"
+    },
+    {
+     "name": "Dr. Azimov Aziz Ulugbekovich",
+     "dept": "Cardiologist"
+    },
+    {
+     "name": "Dr. Vahidova Surayyo Burievna",
+     "dept": "Physician"
+    },
+    {
+     "name": "Dr. Romanova Elena Sergeyevna",
+     "dept": "Anesthesiologist"
+    },
+    {
+     "name": "Dr. Kuralina Elena Aleksandrovna",
+     "dept": "Gynecologist"
+    },
+    {
+     "name": "Dr. Haybatillayev Dilshodbek Shavkatbekovich",
+     "dept": "Clinical Laboratory Doctor"
+    },
+    {
+     "name": "Dr. Azimova Gulnora Shakirovna",
+     "dept": "Gastroenterologist"
+    },
+    {
+     "name": "Dr. Karim Moxir Ravshanovich",
+     "dept": "Urologist"
+    },
+    {
+     "name": "Dr. Uzakov Aziz Dilshadovich",
+     "dept": "Otorhinolaryngologist"
+    },
+    {
+     "name": "Dr. Muradov Maksud Marufovich",
+     "dept": "Cardiac Surgeon"
+    },
+    {
+     "name": "Dr. Alieva Zuhra Hamidovna",
+     "dept": "Cardiologist"
+    },
+    {
+     "name": "Dr. Nuredinov Kamoliddin Jamaloddinovich",
+     "dept": "Physician"
+    },
+    {
+     "name": "Dr. Xadjimuxamedov Shaxzod Baxtiyorovich",
+     "dept": "Otorhinolaryngologist"
+    },
+    {
+     "name": "Dr. Alimov Axror Abdurasulovich",
+     "dept": "Pediatrician"
+    },
+    {
+     "name": "Dr. Kambarov Alisher Mahmudovich",
+     "dept": "Spinal Neurosurgeon"
+    },
+    {
+     "name": "Dr. Kelmakov Vladislav Vladimirovich",
+     "dept": "Spinal Neurosurgeon"
+    },
+    {
+     "name": "Dr. Zirov Konstantin Yuriyevich",
+     "dept": "Oncologist-Mammologist"
+    },
+    {
+     "name": "Dr. Sabirov Asqar O‘ktamovich",
+     "dept": "Pediatric Cardiac Surgeon"
+    },
+    {
+     "name": "Dr. G’aybullaev Odilbek Asilbekovich",
+     "dept": "Urologist"
+    },
+    {
+     "name": "Dr. Asattulayev Akrom Baxodirovich",
+     "dept": "Urologist"
+    },
+    {
+     "name": "Dr. Yunusov Dilmurod Samixovich",
+     "dept": "Urologist"
+    },
+    {
+     "name": "Dr. Mamurova Sanoat Maxsudaliyevna",
+     "dept": "Gastroenterologist"
+    },
+    {
+     "name": "Dr. Sadiqova Saida Inomjonovna",
+     "dept": "Hepatologist"
+    },
+    {
+     "name": "Dr. Toshxo‘jayev Davron Abdumannapovich",
+     "dept": "Endoscopist"
+    },
+    {
+     "name": "Dr. Mirzayev Akbarjon Bahromovich",
+     "dept": "Orthopedic Traumatologist"
+    },
+    {
+     "name": "Dr. Tursunov Vosit Hakimbayevich",
+     "dept": "Orthopedic Traumatologist"
+    },
+    {
+     "name": "Dr. Babakulov Abduaziz Shadievich",
+     "dept": "Orthopedic Traumatologist"
+    },
+    {
+     "name": "Dr. Sadikov Rustam Anvarovich",
+     "dept": "Neurologist"
+    },
+    {
+     "name": "Dr. Tashmatova Sevara Rashidovna",
+     "dept": "Pediatric Neurologist"
+    },
+    {
+     "name": "Dr. Hikmatova Noiba Abdufattohovna",
+     "dept": "Neurologist"
+    },
+    {
+     "name": "Dr. Rahimova Nozima Mirzaatxamovna",
+     "dept": "Endocrinologist"
+    },
+    {
+     "name": "Dr. Bahodirov Said Kamolovich",
+     "dept": "Endocrinologist"
+    },
+    {
+     "name": "Dr. Shukurov Davron Abdumajidovich",
+     "dept": "Otorhinolaryngologist"
+    },
+    {
+     "name": "Dr. Umarova Gulnora Qosimovna",
+     "dept": "Rheumatologist"
+    },
+    {
+     "name": "Dr. Saydaliev Muzaffar Oybekovich",
+     "dept": "Interventional Cardiologist"
+    },
+    {
+     "name": "Dr. Sabirov Sardor Ilxombayevich",
+     "dept": "Interventional Cardiologist"
+    },
+    {
+     "name": "Dr. Tojikulov Bobir Hasanovich",
+     "dept": "Cardiologist"
+    },
+    {
+     "name": "Dr. Aminov Sanjar Abduazimovich",
+     "dept": "Cardiologist"
+    },
+    {
+     "name": "Dr. Abidova Zuxra Murodova",
+     "dept": "Dermatologist"
+    },
+    {
+     "name": "Dr. Azizova Gulnoza Kamoliddinovna",
+     "dept": "Pediatrician"
+    },
+    {
+     "name": "Dr. Abdurahmonov Otabek Baxtiyorovich",
+     "dept": "Head and Neck Oncologist"
+    },
+    {
+     "name": "Dr. Fozilbekov Ro‘ziqul Anarqulovich",
+     "dept": "Gynecologist"
+    },
+    {
+     "name": "Dr. Li Georgiy Aleksandrovich",
+     "dept": "Cardiac Surgeon"
+    },
+    {
+     "name": "Dr. Xudoyarov Murod Sarvarovich",
+     "dept": "Head and Neck Oncologist"
+    },
+    {
+     "name": "Dr. Alieva Maxiryam Tohirovna",
+     "dept": "Ophthalmologist"
+    },
+    {
+     "name": "Dr. Nabiyeva Dildora Ibragimovna",
+     "dept": "Ophthalmologist"
+    },
+    {
+     "name": "Dr. Mamatov Jamshid Furqatovich",
+     "dept": "Ophthalmologist"
+    },
+    {
+     "name": "Dr. G‘aniyev Dilmurod Abdurahmonovich",
+     "dept": "Vascular Surgeon"
+    },
+    {
+     "name": "Dr. Ashrapov Akromxo‘ja Burxonovich",
+     "dept": "Vascular Surgeon"
+    },
+    {
+     "name": "Dr. Mirzayeva Lola Ilhamovna",
+     "dept": "Proctologist"
+    },
+    {
+     "name": "Dr. Muratov Aziz Asqarovich",
+     "dept": "General Surgeon"
+    },
+    {
+     "name": "Dr. Rustamov Akmalxo‘ja Abrolovich",
+     "dept": "General Surgeon-Proctologist"
+    },
+    {
+     "name": "Dr. Razzakov Shuhrat Rabbimovich",
+     "dept": "General Surgeon"
+    },
+    {
+     "name": "Dr. Qurbonova Saida Baxtiyorovna",
+     "dept": "Medical Oncologist"
+    },
+    {
+     "name": "Dr. Kadyrkhodjayeva Nigora Saidg‘aniyevna",
+     "dept": "Neurologist"
+    },
+    {
+     "name": "Dr. Abdullayev Maxsur Maqsudovich",
+     "dept": "Orthopedic Traumatologist"
+    },
+    {
+     "name": "Dr. Sharobiddinov Biloliddin Baxtiyorovich",
+     "dept": "Gynecologic Oncologist"
+    },
+    {
+     "name": "Dr. Abdusattorov Ravshan Abduraufovich",
+     "dept": "Surgical Oncologist"
+    },
+    {
+     "name": "Dr. Hakimova Dildora Yuldashevna",
+     "dept": "Gynecologist"
+    },
+    {
+     "name": "Dr. Boltayev Yakhshimurod Ollaberganovich",
+     "dept": "Pediatric Echocardiographer"
+    },
+    {
+     "name": "Dr. Zokirova Durdona Raximjonovna",
+     "dept": "Pediatric Cardiac Surgeon"
+    },
+    {
+     "name": "Dr. Pirnazarov Jamshid Tulkinovich",
+     "dept": "Pediatric Cardiac Surgeon"
+    },
+    {
+     "name": "Dr. Burtseff Igor",
+     "dept": "Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Ubaydullayev Zahid Shavkatovich",
+     "dept": "Anesthesiologist"
+    },
+    {
+     "name": "Dr. Qodirova Feruza G‘ulomjonovna",
+     "dept": "Anesthesiologist"
+    },
+    {
+     "name": "Dr. Yoqubov Dilshod Tolibovich",
+     "dept": "Anesthesiologist"
+    },
+    {
+     "name": "Dr. Nurmuhamedova Matluba Mo‘minovna",
+     "dept": "Neurologist"
+    },
+    {
+     "name": "Dr. Yusupova Dilfuza Muzaffarovna",
+     "dept": "Radiologist"
+    },
+    {
+     "name": "Dr. Nazarov Xusniddin Muhiddinovich",
+     "dept": "Radiologist"
+    },
+    {
+     "name": "Dr. Raximov Akmal Abdullayevich",
+     "dept": "Radiologist"
+    },
+    {
+     "name": "Dr. Ibrohimova Dildora Muhiddinovna",
+     "dept": "Echocardiographer"
+    },
+    {
+     "name": "Dr. Mirzayeva Nigora Talatovna",
+     "dept": "Ultrasound Specialist"
+    },
+    {
+     "name": "Dr. Musirov Sherzod Pulatovich",
+     "dept": "Anesthesiologist"
+    },
+    {
+     "name": "Dr. Saparov Maxmud Erkinovich",
+     "dept": "Cardiac Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Abdullayev Farrux Ilhomovich",
+     "dept": "Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Isamuxamedova Saida Salixovna",
+     "dept": "Dermatocosmetologist"
+    },
+    {
+     "name": "Dr. Averyanova Anna Aleksandrovna",
+     "dept": "Clinical Laboratory Doctor"
+    },
+    {
+     "name": "Dr. Sharipov Shahriyor Baxtiyorovich",
+     "dept": "Clinical Laboratory Doctor"
+    },
+    {
+     "name": "Dr. MUSAYEVA MALIKA BOSITOVNA",
+     "dept": "Clinical Laboratory Doctor"
+    },
+    {
+     "name": "Dr. Alimjanov Jamshid Axmadjanovich",
+     "dept": "Dermatologist-Cosmetologist and Trichologist"
+    },
+    {
+     "name": "Dr. Abduraxmanova Nigora Abdurasulovna",
+     "dept": "Dermatologist-Cosmetologist and Trichologist"
+    },
+    {
+     "name": "Dr. Nuritdinova Gulbahor Anvarovna",
+     "dept": "Dermatocosmetologist"
+    },
+    {
+     "name": "Dr. Arifjonova Malohat Abdug‘afforovna",
+     "dept": "Acupuncturist"
+    },
+    {
+     "name": "Dr. Minich Aleksandr Anatolyevich",
+     "dept": "Urologic Oncologist"
+    },
+    {
+     "name": "Dr. Matnazarov Rustam Kilichboyevich",
+     "dept": "Anesthesiologist"
+    },
+    {
+     "name": "Dr. Mirahmedov Gayrat Mirahmedovich",
+     "dept": "Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Sadikova Nigora Ahmadjanovna",
+     "dept": "Cardiac Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Tuymurodov Tukhtamurod Toshpulatovich",
+     "dept": "Cardiac Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Ahmedov Dilshod Rustamovich",
+     "dept": "Cardiac Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Askarov Ravshan Tahirovich",
+     "dept": "Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Rustamov Bahrom Rustamovich",
+     "dept": "Andrologist"
+    },
+    {
+     "name": "Dr. Sametdinov Narxuja Yo‘ldashevich",
+     "dept": "General Surgeon"
+    },
+    {
+     "name": "Dr. Alimov Jamshid Mahmudjonovich",
+     "dept": "Radiation Oncologist"
+    },
+    {
+     "name": "Dr. Tursunkulov Azimdjon Nazirjonovich",
+     "dept": "Endourologist"
+    },
+    {
+     "name": "Dr. Husanxo‘jayev Jasur O‘lmasovich",
+     "dept": "Radiologist"
+    },
+    {
+     "name": "Dr. Zokirov Jurat Fotixovich",
+     "dept": "Nephrologist"
+    },
+    {
+     "name": "Dr. Nosirov Hasanjan Yusufjonovich",
+     "dept": "Cardiac Anesthesiologist-Intensivist"
+    },
+    {
+     "name": "Dr. Sunnatov Ravshan Jalilovich",
+     "dept": "Vascular Surgeon"
+    },
+    {
+     "name": "Dr. Azimov Faxriddin Zuxriddinovich",
+     "dept": "Neurologist"
+    },
+    {
+     "name": "Dr. Babadjanov Kalandar Babadjanovich",
+     "dept": "Pediatric Cardiac Surgeon"
+    }
+   ]
+  }
+ ]
+}

@@ -118,12 +118,18 @@ Full lists with reasons are in the two detail records above. Move an item out of
 
 Every city still in `todo` of `_source/city-queue.json` has no card yet. Done so far: Nagpur, Jabalpur, Bhopal, Indore.
 
+## Doctors abroad (started 23 Dec 2026, his approval: "Yes, separate file")
+
+Doctor lists for hospitals abroad go only to `abroad/doctors.json` (same shape as the India file, matched to `hospitals-abroad.json` by country and name). The international page shows them under each hospital card with a "Doctors (N)" button. A new foreign hospital needs its entry in `hospitals-abroad.json` too. Finding list: WDOMS; names only from each hospital's own site.
+Done 23 Dec: Evercare Dhaka, Square Dhaka (partial, 10 of 44 departments), United/Continental Dhaka, Aga Khan Nairobi, AKFA Medline Tashkent.
+Not done: Evercare Lekki and Faruk Medical City (no readable list on their own sites), Reddington Lagos (only 11 doctors shown).
+
 ## Claims (so two runs never take the same item)
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-23 Dec 2026 22:50 IST | doctors abroad (abroad/doctors.json, new) | existing hospitals-abroad.json entries in Bangladesh, Kenya, Nigeria, Iraq, Uzbekistan | nightly round
+(no active claims)
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
