@@ -336,3 +336,17 @@ Not done: Fortis Kangra (not on the Fortis site).
 |---|---|---|
 | Indira Gandhi Medical College and Hospital (IGMC), Lakkar Bazar, Shimla | h10495, h10740, h10762, aHS02011033 | 139 |
 | SDM College of Medical Sciences and Hospital, Sattur, Dharwad | h13128, or2073088 | 168 |
+
+## Done (part 22, 23 Dec 2026)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Kasturba Hospital, Manipal, Udupi | h13697 | 152 |
+| Kasturba Hospital, Mahatma Gandhi Institute of Medical Sciences, Sevagram, Wardha | aHOSP27G59767 | 70 |
+| Acharya Vinoba Bhave Rural Hospital, Sawangi (Meghe), Wardha | h20326, on7226872233 | 338 |
+| Krishna Hospital & Medical Research Centre, Malkapur, Karad | h19337, aHOSP27P79000, j3326 | 197 |
+| Sri Venkateswara Institute of Medical Sciences (SVIMS), Tirupati | on2450419099 | 319 |
+| Regional Institute of Medical Sciences (RIMS), Lamphelpat, Imphal | h20364 | 141 |
+| North Eastern Indira Gandhi Regional Institute of Health and Medical Sciences (NEIGRIHMS), Mawdiangdiang, Shillong | h20391, h20441 | 60 |
+| Jawaharlal Nehru Medical College Hospital, AMU Campus, Civil Lines, Aligarh | h27556 | 183 |
+| Geetanjali Medical College & Hospital, Hiranmagri Extn, Udaipur | h23696 | 62 |
