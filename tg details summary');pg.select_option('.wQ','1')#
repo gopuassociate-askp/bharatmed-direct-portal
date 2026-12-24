@@ -1,0 +1,1 @@
+    pg.click(';print('danger shown:',pg.is_visible('#wDanger .emergency'))

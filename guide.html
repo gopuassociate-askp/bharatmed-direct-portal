@@ -478,6 +478,128 @@ function finder(a,city){
   };
   const first=$('out').children[1];first?first.after(sec):$('out').appendChild(sec);
 }
+// ---- Where to go: one guided panel. Place first, then best near you, then your state, then all India. Each step loads only its own small files.
+const WT={en:{h:'Where should the patient go?',ask:'Where is the patient now?',gps:'📍 Use my location',or:'Or type the town or city',ph:'Town or city',go:'Show',ds:'Or choose state and district',st:'Choose state',dt:'Choose district',
+ find:'Looking for the right place…',locFail:'We could not get the location. Please type the town instead.',noTown:'We could not find that place. Check the spelling, or choose the state and district.',
+ at:'Places near {p}',chg:'Change place',first:'Our first choice',alts:'Two other good options',all:'All',govf:'Government (free or low cost)',pvf:'Private or trust',
+ more:'Show more near me',moreB:'Show more',stateB:'Best in {s}',indiaB:'Best in India for this problem',sInState:'In {s}',sIndia:'Large referral centres in India',sCur:'Referral centres listed for this speciality',
+ gov:'Government hospital, usually free or low cost',lists:'Lists {n} doctors for this problem',svc:'Offers this service',km:'{k} km away',same:'In your town or district',call:'Call',dir:'Directions',docs:'See doctors',hide:'Hide doctors',
+ none:'We have no listed hospital for this problem near you. Please try the next step below.',noneS:'Nothing is listed for this problem in this state. Please try the next step.',noneI:'No large centre in our list has this speciality yet. Please call a government medical college.',
+ rank:'We order hospitals by distance and by how many matching doctors each lists. This is not a quality rating. Please call before you go.',
+ warn:'Check for warning signs first (1 minute, optional)',stop:'Do not wait. Go to the nearest emergency department now.',nearest:'Nearest big city with a list: {c}, {k} km away.',doing:'Showing',ageo:'Show again'},
+ hi:{h:'मरीज़ को कहाँ जाना चाहिए?',ask:'मरीज़ अभी कहाँ है?',gps:'📍 मेरी लोकेशन इस्तेमाल करें',or:'या अपना शहर या कस्बा लिखें',ph:'शहर या कस्बा',go:'दिखाएँ',ds:'या राज्य और ज़िला चुनें',st:'राज्य चुनें',dt:'ज़िला चुनें',
+ find:'सही जगह खोज रहे हैं…',locFail:'लोकेशन नहीं मिली। कृपया शहर या कस्बा लिखें।',noTown:'यह जगह नहीं मिली। स्पेलिंग जाँचें, या राज्य और ज़िला चुनें।',
+ at:'{p} के पास की जगहें',chg:'जगह बदलें',first:'हमारी पहली पसंद',alts:'दो और अच्छे विकल्प',all:'सभी',govf:'सरकारी (मुफ़्त या कम ख़र्च)',pvf:'निजी या ट्रस्ट',
+ more:'मेरे पास और दिखाएँ',moreB:'और दिखाएँ',stateB:'{s} में सबसे अच्छे',indiaB:'इस समस्या के लिए भारत में सबसे अच्छे',sInState:'{s} में',sIndia:'भारत के बड़े रेफ़रल केंद्र',sCur:'इस विशेषज्ञता के लिए सूचीबद्ध रेफ़रल केंद्र',
+ gov:'सरकारी अस्पताल, आमतौर पर मुफ़्त या कम ख़र्च',lists:'इस समस्या के लिए {n} डॉक्टर सूची में हैं',svc:'यह सेवा उपलब्ध है',km:'{k} किमी दूर',same:'आपके शहर या ज़िले में',call:'फ़ोन करें',dir:'रास्ता देखें',docs:'डॉक्टर देखें',hide:'डॉक्टर छिपाएँ',
+ none:'इस समस्या के लिए आपके पास हमारी सूची में कोई अस्पताल नहीं है। कृपया नीचे अगला क़दम आज़माएँ।',noneS:'इस राज्य में इस समस्या के लिए सूची में कुछ नहीं है। कृपया अगला क़दम आज़माएँ।',noneI:'हमारी सूची के किसी बड़े केंद्र में अभी यह विशेषज्ञता दर्ज नहीं है। कृपया सरकारी मेडिकल कॉलेज में फ़ोन करें।',
+ rank:'हम अस्पतालों को दूरी और सूची में मिलते-जुलते डॉक्टरों की संख्या के हिसाब से लगाते हैं। यह गुणवत्ता की रेटिंग नहीं है। जाने से पहले फ़ोन ज़रूर करें।',
+ warn:'पहले ख़तरे के संकेत जाँचें (1 मिनट, ज़रूरी नहीं)',stop:'देर न करें। अभी नज़दीकी इमरजेंसी में जाएँ।',nearest:'सूची वाला सबसे नज़दीकी बड़ा शहर: {c}, {k} किमी दूर।',doing:'दिखा रहे हैं',ageo:'फिर दिखाएँ'}};
+const slugS=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const nkey=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'').replace(/hospitals?|institute|research|centre|center/g,'').slice(0,18);
+async function wtg(a,city,urgent){
+  const t=WT[L]||WT.en,ET0=ET[L]||ET.en;
+  const sec=document.createElement('section');sec.id='wtg';sec.style.background='var(--soft)';
+  const keys=(a.match||[]).map(s=>String(s).toLowerCase()).filter(s=>s.length>3),rxs=keys.map(k=>new RegExp('(^|[^a-z])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'))),kid=keys.some(k=>/diatr|child|neonat/.test(k));
+  const cnt=h=>{let n=0;for(const [dp,c] of Object.entries(h.d||{})){const x=dp.toLowerCase();if(!kid&&/pa?ediatric|child/.test(x))continue;if(rxs.some(r=>r.test(x)))n+=c}return n};
+  const S={here:null,place:'',near:'',filter:'all',open2:false,open3:false,n1:3,n2:3,n3:3,L1:null,L2:null,L3:null,cur:null,ix:null,st:'',warn:''};
+  const fmt=(s,o)=>String(s).replace(/\{(\w+)\}/g,(m,k)=>o[k]);
+  const dist=h=>S.here&&AT[h.c.toLowerCase()]?roadKm(S.here,AT[h.c.toLowerCase()]):null;
+  async function localRows(here){const ix=await json('/india/phones/index.json');if(!ix)return[];
+    for(const cand of here.names||[]){const k=dkey(cand),sl=ix[k];if(!sl)continue;const slug=sl.find(x=>dkey(x)==dkey(here.state))||(sl.length==1?sl[0]:null);if(!slug)continue;
+      const d=await json('/india/phones/'+slug+'.json');if(!d||!d[k])continue;
+      const kk=AT[cand.toLowerCase()]?roadKm(here,AT[cand.toLowerCase()]):0;return d[k].filter(r=>/hospital|medical|college|institute|clinic|health|centre|center|aiims|nursing|sanatorium|dispensary|infirmary|chc|phc/i.test(r[0])&&(!keys.length||r[4].some(x=>rxs.some(rx=>rx.test(x.toLowerCase()))))).map(r=>({n:r[0],c:cand,g:r[1]?1:0,p:r[2]||'',t:0,d:{},svc:1,loc:kk<15?1:0,k:kk}))}
+    return[]}
+  async function load1(){
+    const ix=S.ix,here=S.here,near=Object.keys(ix.cities).filter(c=>AT[c.toLowerCase()]&&roadKm(here,AT[c.toLowerCase()])<=100);
+    if(!near.length){let best=null;for(const c of Object.keys(ix.cities)){const k=AT[c.toLowerCase()];if(!k)continue;const d=roadKm(here,k);if(!best||d<best[1])best=[c,d]}if(best){near.push(best[0]);S.nearest=best}}
+    const sts=[...new Set(near.map(c=>slugS(ix.cities[c].state)))],files=await Promise.all(sts.map(s=>json('/india/doctors/s-'+s+'.json'))),set=new Set(near.map(c=>c.toLowerCase()));
+    const out=new Map(),add=h=>{const k=nkey(h.n),o=out.get(k);if(o){o.g=o.g||h.g;o.p=o.p||h.p;o.loc=o.loc||h.loc;o.svc=o.svc||h.svc}else out.set(k,{...h})};
+    for(const f of files)for(const h of (f?f.hospitals:[]))if(set.has(h.c.toLowerCase())){const n=cnt(h);if(n>0||!keys.length)add({...h,cnt:n,svc:n>0,cnt0:n})}
+    for(const r of await localRows(here))add({...r,cnt:0});
+    return [...out.values()].map(h=>({...h,cnt:h.cnt0||h.cnt||0,k:h.k!=null?h.k:dist(h)}));
+  }
+  async function load2(){
+    let sl=slugS(S.here.state);if(!S.ix.states[sl]){const c=S.nearest?S.nearest[0]:Object.keys(S.ix.cities).filter(c=>AT[c.toLowerCase()]).sort((x,y)=>roadKm(S.here,AT[x.toLowerCase()])-roadKm(S.here,AT[y.toLowerCase()]))[0];sl=c?slugS(S.ix.cities[c].state):''}
+    S.st=(S.ix.states[sl]||{}).name||S.here.state||'';const f=sl&&await json('/india/doctors/s-'+sl+'.json');
+    return (f?f.hospitals:[]).map(h=>({...h,cnt:cnt(h),k:dist(h)})).filter(h=>h.cnt>0)}
+  async function load3(){const f=await json('/india/doctors/national.json');return (f?f.hospitals:[]).map(h=>({...h,cnt:cnt(h),k:dist(h)})).filter(h=>h.cnt>0)}
+  const pass=h=>S.filter=='all'||(S.filter=='gov'?h.g:!h.g);
+  const order=(l,mode)=>l.filter(pass).sort((x,y)=>{
+    if(mode==1){const bk=z=>z.loc||z.k==null?0:z.k<15?0:z.k<60?1:2,bx=bk(x),by=bk(y);if(bx!=by)return bx-by;if(urgent)return (x.k||0)-(y.k||0)}
+    return (y.cnt-x.cnt)||((x.k??9999)-(y.k??9999))||x.n.localeCompare(y.n)});
+  const card=(h,big)=>{
+    const km=h.loc?t.same:h.k==null?'':h.k<15?fmt(t.km,{k:'0–15'}):fmt(t.km,{k:h.k}),why=[h.g?'🏛️ '+t.gov:'',h.cnt>0?'🩺 '+fmt(t.lists,{n:h.cnt}):h.svc?'🩺 '+t.svc:'',km?'📍 '+km:''].filter(Boolean);
+    const tel=String(h.p||'').replace(/[^+\d]/g,'');
+    return `<div class="wc" data-h="${esc(nkey(h.n))}" style="margin-top:12px;background:#fff;border-radius:14px;padding:14px;border:${big?'2px solid #9a3412':'1px solid var(--line)'}"><b style="font-size:${big?19:16}px">${esc(h.n)}</b><br><small>${esc(h.c)}</small><ul style="margin:8px 0 0;padding-inline-start:18px">${why.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">${tel?`<a class="act" style="margin:0;min-height:44px" href="tel:${esc(tel)}">📞 ${esc(t.call)} ${esc(h.p)}</a>`:''}<a class="act" style="margin:0;min-height:44px" target="_blank" rel="noopener" href="${esc(map(h.n+' '+h.c))}">🗺️ ${esc(t.dir)}</a>${h.cnt>0&&h.t?`<button type="button" class="act" style="margin:0;min-height:44px;font:inherit" data-docs="${esc(h.c)}|${esc(h.n)}">👨‍⚕️ ${esc(t.docs)}</button>`:''}</div><div class="wd"></div></div>`};
+  const block=(title,list,n,moreKey,none)=>{
+    const l=list;let h=`<h3 style="margin-top:22px">${esc(title)}</h3>`;
+    if(!l.length)return h+`<p>${esc(none)}</p>`;
+    if(moreKey=='1'){h+=`<p style="margin:10px 0 0"><b>${esc(t.first)}</b></p>`+card(l[0],true);if(l.length>1)h+=`<p style="margin:16px 0 0"><b>${esc(t.alts)}</b></p>`+l.slice(1,Math.min(3,n)).map(x=>card(x)).join('');if(n>3)h+=l.slice(3,n).map(x=>card(x)).join('')}
+    else h+=l.slice(0,n).map(x=>card(x)).join('');
+    if(l.length>n)h+=`<button type="button" class="act" style="min-height:44px;font:inherit;margin-top:12px" data-more="${moreKey}">${esc(moreKey=='1'?t.more:t.moreB)} (${l.length-n})</button>`;return h};
+  async function paint(){
+    const o=sec.querySelector('#wOut'),seen=new Set();let h='';
+    sec.querySelector('#wStart').hidden=!!S.here;sec.querySelector('#wHead').hidden=!S.here;
+    if(!S.here){o.innerHTML='';return}
+    sec.querySelector('#wPlace').textContent=fmt(t.at,{p:S.place});
+    sec.querySelectorAll('[data-f]').forEach(b=>b.style.outline=b.dataset.f==S.filter?'3px solid #9a3412':'none');
+    const l1=order(S.L1||[],1);l1.slice(0,S.n1).forEach(x=>seen.add(nkey(x.n)));
+    h+=(S.nearest&&!(S.L1||[]).some(x=>x.k!=null&&x.k<=100)?`<p>${esc(fmt(t.nearest,{c:S.nearest[0],k:S.nearest[1]}))}</p>`:'')+block(S.near||S.place,l1,S.n1,'1',t.none);
+    if(S.open2){const l2=order((S.L2||[]).filter(x=>!seen.has(nkey(x.n))),2);l2.slice(0,S.n2).forEach(x=>seen.add(nkey(x.n)));h+=block(fmt(t.sInState,{s:S.st}),l2,S.n2,'2',t.noneS)}
+    if(S.open3){const l3=order((S.L3||[]).filter(x=>!seen.has(nkey(x.n))),3);h+=block(t.sIndia,l3,S.n3,'3',t.noneI)+(S.cur?`<h3 style="margin-top:22px">${esc(t.sCur)}</h3>${S.cur}`:'')}
+    h+=`<div style="display:flex;flex-direction:column;gap:10px;margin-top:20px">${!S.open2?`<button type="button" class="go" style="margin:0" data-step="2">${esc(fmt(t.stateB,{s:S.st||S.here.state||''}).replace(/\s+$/,''))}</button>`:''}${!S.open3?`<button type="button" class="go" style="margin:0" data-step="3">${esc(t.indiaB)}</button>`:''}</div><p style="margin-top:14px"><small>${esc(t.rank)}</small></p>`;
+    o.innerHTML=h;document.querySelectorAll('#acts').forEach(x=>x.remove());actions()}
+  async function start(here,place,near){
+    const o=sec.querySelector('#wOut');o.innerHTML=`<p>${esc(t.find)}</p>`;S.here=here;S.place=place;S.near=near||'';S.L1=null;S.L2=null;S.L3=null;S.open2=false;S.open3=false;S.n1=S.n2=S.n3=3;S.nearest=null;
+    sec.querySelector('#wStart').hidden=true;sec.querySelector('#wHead').hidden=false;sec.querySelector('#wPlace').textContent=fmt(t.at,{p:place});
+    try{S.ix=S.ix||await json('/india/doctors/index.json');if(!S.ix)throw 0;S.L1=await load1()}catch(e){S.L1=[]}
+    S.st=(S.ix&&S.ix.states[slugS(here.state)]||{}).name||here.state||'';
+    await paint()}
+  const resolve=async raw=>{raw=String(raw||'').trim();if(!raw)return;const msg=sec.querySelector('#wMsg');msg.textContent=t.find;
+    let here=null;try{here=await locateTown(raw)}catch(e){}
+    if(!here){msg.textContent=t.noTown;return}msg.textContent='';await start(here,here.names[here.names.length-1]||raw,'')};
+  const gps=()=>{const msg=sec.querySelector('#wMsg');if(!navigator.geolocation){msg.textContent=t.locFail;return}msg.textContent=t.find;
+    navigator.geolocation.getCurrentPosition(async p=>{const pt=[p.coords.latitude,p.coords.longitude];let best=null;for(const [k,v] of Object.entries(AT)){const d=roadKm(pt,v);if(!best||d<best[1])best=[k,d]}
+      if(!best){msg.textContent=t.locFail;return}const nm=best[0].replace(/(^|\s)\S/g,c=>c.toUpperCase());msg.textContent='';
+      await start(Object.assign(pt,{names:[nm],state:AT_STATE[best[0]]}),nm,'')},()=>{msg.textContent=t.locFail},{timeout:10000,maximumAge:600000,enableHighAccuracy:false})};
+  const qs=(Array.isArray(a.questions)?a.questions:[]).filter(x=>x&&typeof x.q=='string'&&Array.isArray(x.options)&&x.options.length>1).slice(0,6);
+  const warnHtml=qs.length?`<details style="margin-top:16px"><summary style="min-height:44px;display:flex;align-items:center;font-weight:600">${esc(t.warn)}</summary>${qs.map((x,i)=>`<label><span>${esc(x.q)}</span><select class="wQ" data-i="${i}"><option value="">${esc(L=='hi'?'चुनें':'Choose')}</option>${x.options.slice(0,5).map((o,j)=>`<option value="${j}">${esc(o.t)}</option>`).join('')}<option value="x">${esc((CT[L]||CT.en).dk)}</option></select></label>`).join('')}<div id="wDanger"></div></details>`:'';
+  sec.innerHTML=`<h2>${esc(t.h)}</h2>
+  <div id="wStart"><p><b>${esc(t.ask)}</b></p><button type="button" class="go" id="wGps" style="margin:8px 0">${esc(t.gps)}</button>
+  <label><span>${esc(t.or)}</span><input type="text" id="wTown" list="wCities" maxlength="60" placeholder="${esc(t.ph)}" autocomplete="off"></label><datalist id="wCities">${Object.keys(AT).map(c=>`<option value="${esc(c.replace(/(^|\s)\S/g,x=>x.toUpperCase()))}">`).join('')}</datalist>
+  <button type="button" class="go" id="wGo">${esc(t.go)}</button>
+  <details style="margin-top:10px"><summary style="min-height:44px;display:flex;align-items:center">${esc(t.ds)}</summary><select id="wSt" aria-label="${esc(t.st)}"><option value="">${esc(t.st)}</option></select><select id="wDs" aria-label="${esc(t.dt)}" disabled><option value="">${esc(t.dt)}</option></select></details></div>
+  <p id="wMsg" role="status" style="margin-top:8px"></p>
+  <div id="wHead" hidden><p style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><b id="wPlace"></b><button type="button" class="act" id="wChg" style="margin:0;min-height:44px;font:inherit">${esc(t.chg)}</button></p>
+  <div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="act" data-f="all" style="margin:0;min-height:44px;font:inherit">${esc(t.all)}</button><button type="button" class="act" data-f="gov" style="margin:0;min-height:44px;font:inherit">🏛️ ${esc(t.govf)}</button><button type="button" class="act" data-f="pv" style="margin:0;min-height:44px;font:inherit">${esc(t.pvf)}</button></div></div>
+  <div id="wOut"></div>${warnHtml}`;
+  const q=id=>sec.querySelector('#'+id);
+  q('wGps').onclick=gps;q('wGo').onclick=()=>resolve(q('wTown').value);q('wTown').addEventListener('keydown',e=>{if(e.key=='Enter'){e.preventDefault();resolve(q('wTown').value)}});
+  q('wChg').onclick=()=>{S.here=null;q('wStart').hidden=false;q('wHead').hidden=true;q('wOut').innerHTML='';q('wTown').focus()};
+  const DD=(await json('/india/districts.json'))||{};Object.entries(DD).sort((x,y)=>x[1].n.localeCompare(y[1].n)).forEach(([k,v])=>q('wSt').add(new Option(v.n,k)));
+  q('wSt').onchange=()=>{q('wDs').length=1;const v=DD[q('wSt').value];q('wDs').disabled=!v;if(v)Object.entries(v.d).forEach(([k,n])=>q('wDs').add(new Option(n,n)))};
+  q('wDs').onchange=()=>{if(q('wDs').value)resolve(q('wDs').value)};
+  sec.addEventListener('change',e=>{if(!e.target.classList.contains('wQ'))return;
+    const said=[...sec.querySelectorAll('.wQ')].filter(s=>s.value!==''&&s.value!='x').map(s=>({q:qs[s.dataset.i].q,...qs[s.dataset.i].options[s.value]})),bad=said.filter(x=>x.danger),d=q('wDanger');
+    d.innerHTML=bad.length?`<div class="lv emergency" style="border-radius:14px;padding:14px;margin-top:10px"><b>${esc(t.stop)}</b><ul>${bad.map(x=>`<li>${esc(x.q)} <b>${esc(x.t)}</b></li>`).join('')}</ul><a class="call" href="tel:108">${esc(ET0.call)} 108</a><a class="call" href="tel:112">${esc(ET0.call)} 112</a></div>`:'';
+    if(bad.length){d.scrollIntoView({block:'center',behavior:'smooth'})}});
+  sec.addEventListener('click',async e=>{
+    const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.f){S.filter=b.dataset.f;S.n1=S.n2=S.n3=3;paint();return}
+    if(b.dataset.more){S['n'+b.dataset.more]+=5;paint();return}
+    if(b.dataset.step=='2'){b.disabled=true;b.textContent=t.find;try{S.L2=await load2()}catch(x){S.L2=[]}S.open2=true;await paint();return}
+    if(b.dataset.step=='3'){b.disabled=true;b.textContent=t.find;try{S.L3=await load3();S.cur=a.category?await centres(a.category,3):''}catch(x){S.L3=[];S.cur=''}S.open3=true;await paint();return}
+    if(b.dataset.docs){const [c,n]=b.dataset.docs.split('|'),box=b.closest('.wc').querySelector('.wd');
+      if(box.innerHTML){box.innerHTML='';b.textContent='👨‍⚕️ '+t.docs;return}
+      b.textContent=t.find;const d=await docsOf([c]),hh=d&&d.hospitals.find(x=>x.name==n);b.textContent='👨‍⚕️ '+t.hide;
+      const rows=hh?hh.doctors.filter(x=>(kid||!/pa?ediatric|child/i.test(x.dept))&&rxs.some(r=>r.test(x.dept.toLowerCase()))).slice(0,8):[];
+      box.innerHTML=rows.map(x=>`<div class="row"><b>${esc(/^dr/i.test(x.name)?x.name:'Dr. '+x.name)}</b> · ${esc(x.dept)}${bookBox(x.name,x.dept,hh.name,hh.city,hh.phone,hh.book)}</div>`).join('')||`<p>${esc(t.none)}</p>`}
+  });
+  const after=$('opinion')||$('out').children[1];after?after.after(sec):$('out').appendChild(sec);
+  if(city){q('wTown').value=city;await resolve(city)}
+}
 // ---- पूरी सलाह: paid detailed guidance (India side, never in an emergency)
 const PT={en:{h:"📋 Full guidance · ₹{p}",b:"Get full guidance · ₹{p}",sub:"Your report explained line by line, which doctor and in what order, tests to discuss, questions for the doctor, danger signs, second opinion and how to keep costs down. Prepared by AI. Not a doctor's advice.",free:"Everything above stays free. Pay only if you want this.",safe:"Money is taken only after your guidance is ready. If we cannot prepare it, Razorpay returns it automatically.",agree:"I agree to the terms and refund policy, and to what I wrote or uploaded being sent to an AI service (Anthropic, outside India).",terms:"Read terms and refunds",tick:"Please tick the box first.",open:"Opening payment…",work:"Payment received. Preparing your guidance, about 30 seconds. Please do not close this page.",fail:"This did not complete. If money left your account and you see no guidance, it will come back automatically. Payment ID: ",retry:"Try again (no new payment)",no:"Payment could not start. Please try again in a minute.",emergency:"This may be an emergency. Do not wait for this guidance: call 108 or go to the nearest emergency now. We have not taken your money; the hold is returned automatically.",unreadable:"We could not read the report clearly, so we have not taken your money. Take the photo again in good light.",notmedical:"This does not look like a health problem or report, so we have not taken your money.",back:" You will not be charged again for this.",s:{report:"What the report says",doctor:"Whom to see, in what order",tests:"Tests to discuss with the doctor",ask:"Ask the doctor",danger:"🔴 Go to emergency if",second:"Second opinion",money:"Keeping the cost down"},save:"Save or print",note:"Prepared by AI for understanding only. AI can be wrong. A doctor who examines the patient decides."},
 hi:{h:"📋 पूरी सलाह · ₹{p}",b:"पूरी सलाह लें · ₹{p}",sub:"रिपोर्ट एक-एक लाइन समझाकर, किस डॉक्टर को किस क्रम में, कौन-सी जाँच पर बात करें, डॉक्टर से क्या पूछें, ख़तरे के निशान, दूसरी राय और ख़र्च कैसे बचे। AI से तैयार। यह डॉक्टरी सलाह नहीं है।",free:"ऊपर सब कुछ मुफ़्त ही है। यह चाहें तभी पैसे दें।",safe:"पैसे तभी कटेंगे जब सलाह तैयार हो जाए। न बन पाए तो Razorpay अपने आप लौटा देता है।",agree:"मैं शर्तों और रिफ़ंड नीति से, और अपनी लिखी या डाली बात AI सेवा (Anthropic, भारत से बाहर) को भेजे जाने से सहमत हूँ।",terms:"शर्तें और रिफ़ंड पढ़ें",tick:"पहले बॉक्स पर टिक करें।",open:"पेमेंट खुल रहा है…",work:"पेमेंट हो गया। आपकी सलाह बन रही है, क़रीब 30 सेकंड। यह पेज बंद न करें।",fail:"पूरा नहीं हो पाया। अगर खाते से पैसे गए और सलाह न दिखे, तो वे अपने आप लौट आएँगे। Payment ID: ",retry:"फिर कोशिश करें (दोबारा पैसे नहीं)",no:"पेमेंट शुरू नहीं हो पाया। एक मिनट बाद फिर करें।",emergency:"यह इमरजेंसी हो सकती है। इस सलाह का इंतज़ार न करें: 108 मिलाएँ या अभी सबसे पास की इमरजेंसी में जाएँ। हमने आपके पैसे नहीं लिए; रोकी हुई रकम अपने आप लौट आएगी।",unreadable:"रिपोर्ट साफ़ नहीं पढ़ी गई, इसलिए हमने पैसे नहीं लिए। अच्छी रोशनी में फ़ोटो दोबारा लें।",notmedical:"यह बीमारी या रिपोर्ट नहीं लगती, इसलिए हमने पैसे नहीं लिए।",back:" इसके लिए दोबारा पैसे नहीं कटेंगे।",s:{report:"रिपोर्ट क्या कहती है",doctor:"किसको, किस क्रम में दिखाएँ",tests:"डॉक्टर से इन जाँचों की बात करें",ask:"डॉक्टर से पूछें",danger:"🔴 ये हो तो इमरजेंसी में जाएँ",second:"दूसरी राय",money:"ख़र्च कैसे बचाएँ"},save:"सेव या प्रिंट करें",note:"सिर्फ़ समझने के लिए, AI से तैयार। AI ग़लत हो सकता है। फ़ैसला वही डॉक्टर करेगा जो मरीज़ को देखेगा।"}};
@@ -545,7 +667,7 @@ async function show(a,city,country){
   }
   $('out').innerHTML=h;
   if(typeof a.opinion=='string'&&a.opinion.trim()){const o=document.createElement('section');o.id='opinion';o.style.cssText='border:2px solid #9a3412';o.innerHTML=`<h2>${esc((CT[L]||CT.en).opinion)}</h2>`+a.opinion.trim().replace(/\\+"/g,'"').split(/\n+/).map(x=>`<p>${esc(x)}</p>`).join('');const f0=$('out').firstElementChild;f0?f0.after(o):$('out').appendChild(o)}
-  if(!world){if(a.level=='emergency'){emergencyOptions(a,city);await cityPicker(a);$('out').appendChild($('cityPick'))}else{await cityPicker(a);finder(a,city)}}actions();$('out').scrollIntoView({behavior:'smooth'});
+  if(!world){if(a.level=='emergency'){emergencyOptions(a,city);await wtg(a,city,true);$('out').appendChild($('wtg'))}else{await wtg(a,city,false)}}actions();$('out').scrollIntoView({behavior:'smooth'});
   if(!world&&a.level!='emergency')paidBox();
 }
 $('f').onsubmit=async e=>{
@@ -676,6 +798,6 @@ $('f').onsubmit=async e=>{e.preventDefault();const t=S[L],text=$('text').value.t
   if(!chosen&&text&&!iv.done){if(!$('consent').checked){$('msg').textContent=t.agree;return}$('msg').textContent='';if(rec)stopMic();startTalk(text);return}
   return origSubmit(e)};
 </script>
-<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v16 · 24 Dec 2026, 14:30</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
+<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v17 · 24 Dec 2026, 16:00</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
 </body>
 </html>
