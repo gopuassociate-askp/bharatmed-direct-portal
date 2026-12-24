@@ -667,7 +667,7 @@ async function show(a,city,country){
   }
   $('out').innerHTML=h;
   if(typeof a.opinion=='string'&&a.opinion.trim()){const o=document.createElement('section');o.id='opinion';o.style.cssText='border:2px solid #9a3412';o.innerHTML=`<h2>${esc((CT[L]||CT.en).opinion)}</h2>`+a.opinion.trim().replace(/\\+"/g,'"').split(/\n+/).map(x=>`<p>${esc(x)}</p>`).join('');const f0=$('out').firstElementChild;f0?f0.after(o):$('out').appendChild(o)}
-  if(!world){if(a.level=='emergency'){emergencyOptions(a,city);await wtg(a,city,true);$('out').appendChild($('wtg'))}else{await wtg(a,city,false)}}actions();$('out').scrollIntoView({behavior:'smooth'});
+  if(!world){if(a.level=='emergency'){emergencyOptions(a,city);await wtg(a,city,true);$('out').appendChild($('wtg'))}else{await wtg(a,city,false)}}document.querySelectorAll('#acts').forEach(x=>x.remove());actions();$('out').scrollIntoView({behavior:'smooth'});
   if(!world&&a.level!='emergency')paidBox();
 }
 $('f').onsubmit=async e=>{
