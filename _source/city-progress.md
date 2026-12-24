@@ -178,6 +178,8 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
+24 Dec 2026 12:20 IST | doctor lists | Davangere, Shivamogga, Tumakuru, Kolar, Bagalkot; Kakinada, Rajahmundry, Karimnagar, Nizamabad, Haldwani | daytime round
+
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
