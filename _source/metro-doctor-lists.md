@@ -398,3 +398,17 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Travancore Medical College Hospital (Travancore Medicity), Umayanalloor, Kollam, Kollam | h14173, j2690 | 216 |
 | Aster MIMS Hospital, Chala East, Kannur, Kannur | j2628 | 108 |
 | Thanjavur Medical College Hospital, Medical College Road, Thanjavur, Thanjavur | aHOSP33G16905 | 101 |
+
+## Done (part 24, 24 Dec 2026)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| S. Nijalingappa Medical College & HSK Hospital and Research Centre, Navanagar, Bagalkot, Bagalkot | h11557, h11556, h11548, aHOSP29P87356 | 423 |
+| R.L. Jalappa Hospital & Research Centre (Sri Devaraj Urs Medical College), Tamaka, Kolar, Kolar | h13351 | 255 |
+| S.S. Institute of Medical Sciences & Research Centre, Jnanashankara, NH-4 Bypass, Davangere, Davangere | h13102, aHOSP29P87350, ow171518644 | 313 |
+| Sri Siddhartha Medical College Hospital & Research Centre, Agalakote, B.H. Road, Tumakuru, Tumakuru | h13658, aHOSP29P115328 | 161 |
+| Subbaiah Medical College Hospital & Research Centre, NH-13, Purle, Shivamogga, Shivamogga | h13602, j2531 | 347 |
+| Government General Hospital (Rangaraya Medical College), Kakinada, Kakinada | aHOSP28G96132 | 167 |
+| KIMS Hospital (Bollineni), Katari Gardens, Rajahmundry, Rajahmundry | aHOSP28P95741, h284 | 28 |
+| Chalmeda Anand Rao Institute of Medical Sciences, Bommakal, Karimnagar, Karimnagar | h26835 | 111 |
+| Government Medical College & Dr. Sushila Tiwari Hospital, Rampur Road, Haldwani, Haldwani | h30733, h30749 | 73 |

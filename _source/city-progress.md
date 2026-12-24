@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 110 cities, 259 hospitals with doctor lists, 28510 doctors.
+Totals: 119 cities, 268 hospitals with doctor lists, 30388 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -129,6 +129,15 @@ Totals: 110 cities, 259 hospitals with doctor lists, 28510 doctors.
 | Kollam | 1 | 216 | no |
 | Kannur | 1 | 108 | no |
 | Thanjavur | 1 | 101 | no |
+| Bagalkot | 1 | 423 | no |
+| Kolar | 1 | 255 | no |
+| Davangere | 1 | 313 | no |
+| Tumakuru | 1 | 161 | no |
+| Shivamogga | 1 | 347 | no |
+| Kakinada | 1 | 167 | no |
+| Rajahmundry | 1 | 28 | no |
+| Karimnagar | 1 | 111 | no |
+| Haldwani | 1 | 73 | no |
 <!-- COUNTS-END -->
 
 ## Order of work (from 24 Dec 2026, the user's words: "Add all the left out major cities than small cities than outside india")
@@ -157,8 +166,8 @@ Updated 20 Dec 2026. Partial lists and left-out hospitals to complete (add only 
 - Added 21 Dec, still partial (add only missing doctors): JIPMER Puducherry (about 16 clinical departments not read), PIMS Puducherry (10 departments), AIIMS Raipur (9 departments), AIIMS Rishikesh (Endocrinology, Trauma), Aster MIMS Kozhikode (list pages after 41), Baby Memorial Kozhikode (about 33 speciality pages), Amala Thrissur (6 departments), Manipal Goa and Manipal Salem (sitemap lists end in "View more").
 - Also partial: AIIMS Guwahati (Neurosurgery, Urology, Eye, Radiology, Plastic, Chest, Psychiatry, Dental, Neonatology not read), AIIMS Bathinda (some departments from the OPD roster only), Jubilee Mission Thrissur (27 of 48 department pages not read), Caritas Kottayam (anaesthesia, emergency, critical care, radiology, neonatology not read).
 - Added 23 Dec, still partial: Kasturba Manipal (about 20 of 43 speciality pages not read), NEIGRIHMS Shillong (some department pages not read), Geetanjali Udaipur (college faculty list not readable; hospital list only).
-- Added 24 Dec, still partial: Medicover Nashik, MGM Aurangabad, CIIGMA Aurangabad, Jupiter Thane, LLRM Meerut, SRN/MLNMC Prayagraj, Sir T. Bhavnagar (cardiology, neurology, oncology, urology, burns, paediatric surgery pages name no staff), GMC Tiruppur (only 3 departments), Medicover Warangal (20 of about 36), Brahmananda Narayana Jamshedpur, Healthworld Durgapur and Asansol (Load more not readable), Narayana Howrah (8 speciality pages), Narayana Nellore (scanned list), Aster Ramesh Guntur, AHPGIC Cuttack, Apollo Bilaspur (CG) (36 of 58), SKMCH Muzaffarpur, Akola GMC (surgery and orthopaedics thin), MIMSR Latur, Nanded GMC (OBG, paediatrics and others missing), Rewa SSMC (surgery, orthopaedics, OBG, anaesthesia pages refused), Aster MIMS Kannur, Thanjavur Medical College (orthopaedics, OBG, paediatrics, neurology, neurosurgery missing).
-- Tried 24 Dec, no usable own-site list yet: Gwalior (GRMC unreliable), Kota (GMC site refuses readers), Saharanpur, Jamnagar (new college site refuses readers), Bikaner and Ajmer (Rajasthan govt education site refuses readers), Siliguri (names load by script), Hubballi (KIMS site refuses readers, KLE pages name no doctors), Kurnool (Medicover loads by script; KIMS only 12), Gaya, Bhagalpur, Sagar (BMC site down), Satna, Dewas (Amaltas site unreadable), Erode (KMCH only 13 names).
+- Added 24 Dec, still partial: Medicover Nashik, MGM Aurangabad, CIIGMA Aurangabad, Jupiter Thane, LLRM Meerut, SRN/MLNMC Prayagraj, Sir T. Bhavnagar (cardiology, neurology, oncology, urology, burns, paediatric surgery pages name no staff), GMC Tiruppur (only 3 departments), Medicover Warangal (20 of about 36), Brahmananda Narayana Jamshedpur, Healthworld Durgapur and Asansol (Load more not readable), Narayana Howrah (8 speciality pages), Narayana Nellore (scanned list), Aster Ramesh Guntur, AHPGIC Cuttack, Apollo Bilaspur (CG) (36 of 58), SKMCH Muzaffarpur, Akola GMC (surgery and orthopaedics thin), MIMSR Latur, Nanded GMC (OBG, paediatrics and others missing), Rewa SSMC (surgery, orthopaedics, OBG, anaesthesia pages refused), Aster MIMS Kannur, Thanjavur Medical College (orthopaedics, OBG, paediatrics, neurology, neurosurgery missing), SSIMS Davangere (no anaesthesia list), Subbaiah Shivamogga (ENT, eye, skin, psychiatry, radiology missing), Sri Siddhartha Tumakuru (newest list 2023-24), KIMS Rajahmundry (9 speciality pages), Chalmeda Karimnagar (9 department PDFs not read), GMC Haldwani (Dec 2024 list may stop after urology).
+- Tried 24 Dec, no usable own-site list yet: Gwalior (GRMC unreliable), Kota (GMC site refuses readers), Saharanpur, Jamnagar (new college site refuses readers), Bikaner and Ajmer (Rajasthan govt education site refuses readers), Siliguri (names load by script), Hubballi (KIMS site refuses readers, KLE pages name no doctors), Kurnool (Medicover loads by script; KIMS only 12), Gaya, Bhagalpur, Sagar (BMC site down), Satna, Dewas (Amaltas site unreadable), Erode (KMCH only 13 names), Nizamabad (GMC has no own site; Medicover loads by script). Not yet tried: JJM/Bapuji Davangere, SIMS Shivamogga, Siddaganga Tumakuru, GSL Rajahmundry, Prathima Karimnagar.
 - Not done yet: MGMCRI Puducherry and AIIMS Kalyani (names load by script only), AIIMS Bibinagar and PGIMS Rohtak (sites refuse readers), KLE Prabhakar Kore Belagavi (list loads by script; about 300 profile pages across all KLE units), SDM Narayana Heart Centre Dharwad (only 7 doctors shown), Maa Kauvery and Kauvery Cancer Institute Trichy (no directory id).
 
 Full lists with reasons are in the two detail records above. Move an item out of this list only when its doctors are in `india/doctors.json`.
@@ -178,7 +187,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-24 Dec 2026 12:20 IST | doctor lists | Davangere, Shivamogga, Tumakuru, Kolar, Bagalkot; Kakinada, Rajahmundry, Karimnagar, Nizamabad, Haldwani | daytime round
 
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
@@ -188,7 +196,7 @@ Status 22 Dec 2026: all 63 city names in doctors.json are in the table (v13). If
 Also keep `_source/swasthya-map/frontend/public/doctors.json` equal to `india/doctors.json` (copied on 21 Dec 2026), so a rebuild of the /india app cannot bring back an old list.
 
 New cities waiting for the app table (added 23 Dec 2026): Manipal, Wardha, Karad, Tirupati, Imphal, Shillong, Aligarh, Udaipur.
-New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Thane, Kolhapur, Solapur, Agra, Meerut, Prayagraj, Rajkot, Ujjain, Bareilly, Moradabad, Jhansi, Bhavnagar, Jalandhar, Kalaburagi, Tirunelveli, Tiruppur, Warangal, Jamshedpur, Dhanbad, Durgapur, Asansol, Howrah, Nellore, Guntur, Cuttack, Bilaspur (CG), Muzaffarpur, Amravati, Akola, Loni, Latur, Miraj, Nanded, Ratlam, Rewa, Kollam, Kannur, Thanjavur.
+New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Thane, Kolhapur, Solapur, Agra, Meerut, Prayagraj, Rajkot, Ujjain, Bareilly, Moradabad, Jhansi, Bhavnagar, Jalandhar, Kalaburagi, Tirunelveli, Tiruppur, Warangal, Jamshedpur, Dhanbad, Durgapur, Asansol, Howrah, Nellore, Guntur, Cuttack, Bilaspur (CG), Muzaffarpur, Amravati, Akola, Loni, Latur, Miraj, Nanded, Ratlam, Rewa, Kollam, Kannur, Thanjavur, Bagalkot, Kolar, Davangere, Tumakuru, Shivamogga, Kakinada, Rajahmundry, Karimnagar, Haldwani.
 
 ## Rules
 
