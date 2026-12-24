@@ -7,10 +7,17 @@ import { useCompareIds } from "../lib/compare";
 import { PROBLEMS } from "../lib/problems";
 import { CityBox, LocateButton } from "../components/Place";
 import { MORE_DEPTS } from "../lib/realData";
-import { loadDoctors, loadHospital, loadIndex, nearPin, search, type Detail, type Doctor, type Index, type Row } from "../lib/realData";
+import { doctorCityFor, indexListeners, loadDoctorIndex, loadDoctors, loadHospital, loadIndex, nearPin, search, type Detail, type Doctor, type Index, type Row } from "../lib/realData";
 import { wordMatches } from "../lib/nameMatch";
+import { StartHere, placeOfPin } from "./StartPages";
 
-const useIndex = () => useQuery({ queryKey: ["real-index"], queryFn: loadIndex, staleTime: Infinity });
+const useIndex = (enabled = true) => {
+  const qc = useQueryClient();
+  const q = useQuery({ queryKey: ["real-index"], queryFn: loadIndex, staleTime: Infinity, enabled });
+  // The doctor lists arrive after the hospital register: show their counts and names as soon as they are in.
+  useEffect(() => { const f = () => qc.setQueryData(["real-index"], (o: Index | undefined) => (o ? { ...o } : o)); indexListeners.add(f); return () => { indexListeners.delete(f); }; }, [qc]);
+  return q;
+};
 export const Loading = ({ error }: { error: boolean }) => (
   <p className="max-w-7xl mx-auto px-4 py-10 text-slate-500">{error ? "Could not load the hospital directory. Check your internet connection and refresh." : "Loading hospital directory..."}</p>
 );
@@ -18,8 +25,8 @@ const box = "border rounded-lg px-3 py-2 text-sm bg-white text-slate-900";
 
 // Hospitals matching what is being typed, shown under a search box.
 export function Suggest({ q }: { q: string }) {
-  const { data: ix } = useIndex();
   const text = useDeferredValue(q.trim());
+  const { data: ix } = useIndex(text.length >= 3); // the big register is read only when someone starts typing
   const rows = useMemo(() => (ix && text.length >= 3 ? search(ix, { q: text }) : []), [ix, text]);
   if (!rows.length) return null;
   return (
@@ -96,15 +103,13 @@ function GuideBanner() {
 export function RealHomePage() {
   const nav = useNavigate();
   const [q, setQ] = useState("");
-  const [pin, setPin] = useState("");
   const [problem, setProblem] = useState("");
-  const [bs, setBs] = useState(""), [bd, setBd] = useState("");
-  const { data: ix } = useIndex();
   return (
     <div>
       <section className="bg-gradient-to-br from-[#7c2d12] via-[#9a3412] to-[#c2410c] text-teal-50 py-14 px-4">
         <div className="max-w-5xl mx-auto space-y-6">
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">Find the right hospital and doctor</h1>
+          <StartHere />
           <GuideBanner />
           <Link to="/urgent" data-testid="urgent-card" className="flex items-center gap-3 rounded-2xl bg-red-700 border-2 border-red-300 p-4 text-left text-white">
             <span className="text-2xl" aria-hidden="true">🩸</span>
@@ -114,7 +119,7 @@ export function RealHomePage() {
             <span className="text-2xl" aria-hidden="true">🩺</span>
             <span><b className="block">Are you a doctor or a hospital?</b><span className="text-sm text-slate-600">Add your name, departments, days and timings yourself. Free.</span></span>
           </a>
-          <p className="text-teal-100">Tell us your problem. {ix ? ix.rows.length.toLocaleString("en-IN") : "1 lakh+"} hospitals across India.</p>
+          <p className="text-teal-100">Tell us your problem. 1 lakh+ hospitals across India.</p>
           <form className="bg-white rounded-2xl p-2 flex gap-2" onSubmit={async (e) => {
             e.preventDefault();
             const ready = await fetch("/api/guide").then((r) => r.json()).then((d) => !!d.ready).catch(() => false);
@@ -128,21 +133,16 @@ export function RealHomePage() {
             <button className="px-5 rounded-xl bg-teal-600 text-white font-semibold text-sm">Find a doctor</button>
           </form>
           <Suggest q={problem} />
-          <p className="text-xs text-teal-200">Or search by hospital name or PIN code:</p>
-          <div className="grid sm:grid-cols-3 gap-3 bg-white/10 p-3 rounded-2xl">
-            <form className="sm:col-span-2 flex bg-white rounded-xl overflow-hidden" onSubmit={(e) => {
+          <p className="text-xs text-teal-200">Or search by hospital name or district:</p>
+          <div className="grid gap-3 bg-white/10 p-3 rounded-2xl">
+            <form className="flex bg-white rounded-xl overflow-hidden" onSubmit={(e) => {
               e.preventDefault();
-              const t = q.trim().toLowerCase();
-              const hits = ix && t.length >= 3 ? ix.states.flatMap((s) => districts(ix, s.name).filter((d) => d.toLowerCase() === t).map((d) => ({ state: s.name, district: d }))) : [];
-              nav(hits.length === 1 ? `/hospitals?${new URLSearchParams(hits[0])}` : `/hospitals?q=${encodeURIComponent(q)}`);
+nav(`/hospitals?q=${encodeURIComponent(q)}`);
             }}>
               <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Hospital name, district, e.g. eye Jabalpur" className="min-w-0 flex-1 px-4 py-3 text-slate-900 text-sm outline-none" />
               <button className="px-5 bg-teal-600 text-white font-semibold text-sm">Search</button>
             </form>
-            <form className="flex bg-white rounded-xl overflow-hidden" onSubmit={(e) => { e.preventDefault(); if (pin.length === 6) nav(`/pincode?pin=${pin}`); }}>
-              <input value={pin} onChange={(e) => setPin(e.target.value.replace(/\D/g, "").slice(0, 6))} placeholder="6-digit PIN" className="min-w-0 flex-1 px-4 py-3 text-slate-900 text-sm outline-none" />
-              <button className="px-4 bg-slate-900 text-white font-semibold text-sm">PIN</button>
-            </form>
+
           </div>
           <Suggest q={q} />
           <div data-testid="home-tiles" className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
@@ -154,31 +154,6 @@ export function RealHomePage() {
               </Link>
             ))}
           </div>
-        </div>
-      </section>
-      <section className="max-w-7xl mx-auto px-4 py-10 space-y-5">
-        <h2 className="text-2xl font-bold">Browse by state</h2>
-        {ix && <div className="bg-white border border-slate-200 rounded-2xl p-4 space-y-3">
-          <div className="grid sm:grid-cols-3 gap-3">
-            <select aria-label="Choose state" value={bs} onChange={(e) => { setBs(e.target.value); setBd(""); }} className={box}>
-              <option value="">Choose a state</option>
-              {ix.states.map((s) => <option key={s.slug}>{s.name}</option>)}
-            </select>
-            <select aria-label="Choose city" value={bd} disabled={!bs} onChange={(e) => setBd(e.target.value)} className={box}>
-              <option value="">{bs ? "Choose your city / district" : "Choose a state first"}</option>
-              {bs && districts(ix, bs).map((d) => <option key={d}>{d}</option>)}
-            </select>
-            <button disabled={!bs} onClick={() => nav(`/hospitals?${new URLSearchParams(bd ? { state: bs, district: bd } : { state: bs })}`)} className="rounded-xl bg-teal-600 disabled:opacity-40 text-white font-semibold text-sm py-3">Search</button>
-          </div>
-          <LocateButton ix={ix} />
-        </div>}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-          {ix?.states.map((s) => (
-            <button key={s.slug} onClick={(e) => { setBs(s.name); setBd(""); e.currentTarget.closest("section")?.scrollIntoView({ behavior: "smooth" }); }} className="text-left bg-white border border-slate-200 rounded-xl p-3 hover:border-teal-500">
-              <div className="font-semibold text-sm">{s.name}</div>
-              <div className="text-xs text-teal-700">{s.count.toLocaleString("en-IN")} {s.count === 1 ? "hospital" : "hospitals"}</div>
-            </button>
-          ))}
         </div>
       </section>
     </div>
@@ -277,7 +252,7 @@ const FIELDS: [keyof Detail, string][] = [
   ["email", "Email"], ["specialties", "Specialties"], ["facilities", "Facilities"], ["beds", "Beds"], ["established", "Established"],
 ];
 
-function DoctorRows({ list, hospital, book }: { list: (Doctor & { hospital?: string; hid?: string; book?: string })[]; hospital?: boolean; book?: string }) {
+export function DoctorRows({ list, hospital, book }: { list: (Doctor & { hospital?: string; hid?: string; book?: string })[]; hospital?: boolean; book?: string }) {
   return (
     <ul className="divide-y divide-slate-100 border border-slate-200 rounded-xl bg-white">
       {list.map((d, i) => (
@@ -296,7 +271,7 @@ function DoctorRows({ list, hospital, book }: { list: (Doctor & { hospital?: str
 }
 
 const SYNONYMS: [RegExp, string][] = [[/\b(ivf|iui|icsi|infertility|fertility)\b/g, "gynaecology"], [/\b(heart)\b/g, "cardio"], [/\b(kidney)\b/g, "nephro"], [/\b(bone|joint|knee)\b/g, "ortho"], [/\b(stomach|pet|liver)\b/g, "gastro"], [/\b(skin)\b/g, "dermato"], [/\b(gyne?ac?|gyne|gynae|gynec)\w*/g, "gynaec"]];
-function matchDoctors<T extends Doctor & { hospital?: string }>(list: T[], q: string) {
+export function matchDoctors<T extends Doctor & { hospital?: string }>(list: T[], q: string) {
   let t = q.toLowerCase();
   for (const [re, to] of SYNONYMS) t = t.replace(re, to);
   const words = t.split(/[\s,.&-]+/).filter((w) => w && !/^(dr|doctors?|in|at|of|hospital)$/.test(w));
@@ -323,8 +298,8 @@ const SPECIALTIES: [string, RegExp][] = [
   ["Lab (Pathology)", /patholog|microbio|biochem|\blab/i], ["Physiotherapy & Rehab", /physio|rehab|physical med/i], ["Pain & Palliative care", /\bpain|palliat/i],
   ["Diet & Nutrition", /nutri|diet/i], ["Transplant", /transplant/i], ["Foot care", /podiat|foot/i],
 ];
-const NOT_GIVEN = "Department not given";
-function specialtiesOf(dept: string): string[] {
+export const NOT_GIVEN = "Department not given";
+export function specialtiesOf(dept: string): string[] {
   const s = SPECIALTIES.filter(([, re]) => re.test(dept)).map(([n]) => n);
   if (s.length) return s;
   return [!dept.trim() || /consultant|not stated|not given/i.test(dept) ? NOT_GIVEN : dept.split(/[(,;]/)[0].trim()];
@@ -527,6 +502,11 @@ export function RealPincodePage() {
   const { data: ix, isError } = useIndex();
   const valid = /^[1-9]\d{5}$/.test(pin);
   const { data: place } = useQuery({ queryKey: ["post-office", pin], queryFn: () => postOffice(pin), enabled: valid });
+  const nav = useNavigate();
+  const { data: di } = useQuery({ queryKey: ["doc-index"], queryFn: loadDoctorIndex, staleTime: Infinity });
+  const { data: pp } = useQuery({ queryKey: ["pin-place", pin], queryFn: () => placeOfPin(pin), enabled: valid, staleTime: Infinity });
+  const viaPin = di && pp ? doctorCityFor(di, pp.state, pp.place) : null;
+  useEffect(() => { if (viaPin && pp) nav(`/city?${new URLSearchParams({ state: pp.state, place: pp.place, pin })}`, { replace: true }); }, [viaPin, pp, pin, nav]);
   if (!ix) return <Loading error={isError} />;
   const near = valid ? nearPin(ix, pin) : null;
   return (

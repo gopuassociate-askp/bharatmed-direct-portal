@@ -41,17 +41,22 @@ async function get(path: string) {
   return res.json();
 }
 
+export const indexListeners = new Set<() => void>();
+function enrich(rows: Row[], doc: Awaited<ReturnType<typeof loadDoctors>>) {
+  const docs = new Map(doc.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.length] as const)));
+  const dnames = new Map(doc.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.map((d) => foldName(d.name.replace(/^dr\.?\s*/i, ""))).join("|")] as const)));
+  const dtext = new Map(doc.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.map((d) => `${d.name} ${d.dept}`).join(" ").toLowerCase().split(/[^a-z]+/).filter(Boolean)] as const)));
+  for (const r of rows) { r.docs = docs.get(r.id) ?? 0; r.dnames = dnames.get(r.id) ?? ""; r.dtext = dtext.get(r.id) ?? []; }
+}
 let indexPromise: Promise<Index> | null = null;
 export function loadIndex(): Promise<Index> {
-  indexPromise ??= Promise.all([get("index.json"), loadDoctors().catch(() => null)]).then(([raw, doc]: [any, Awaited<ReturnType<typeof loadDoctors>> | null]) => {
-    const docs = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.length] as const)) ?? []);
-    const dnames = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.map((d) => foldName(d.name.replace(/^dr\.?\s*/i, ""))).join("|")] as const)) ?? []);
-    const dtext = new Map(doc?.hospitals.flatMap((h) => h.ids.map((id) => [id, h.doctors.map((d) => `${d.name} ${d.dept}`).join(" ").toLowerCase().split(/[^a-z]+/).filter(Boolean)] as const)) ?? []);
+  // The hospital register opens first. The doctor lists are read afterwards, in the background, and added to the rows when they arrive.
+  indexPromise ??= get("index.json").then((raw: any) => {
     const rows: Row[] = raw.rows.filter((r: any[]) => !HIDE.has(r[0])).map((r0: any[]) => {
       const fx = FIX[r0[0]], r = [...r0];
       if (fx) { r[1] = fx.name ?? r[1]; r[5] = fx.type ?? r[5]; r[6] = fx.system ?? r[6]; }
       const s = raw.states[r[2]];
-      return { dtext: dtext.get(r[0]) ?? [], dnames: dnames.get(r[0]) ?? "", docs: docs.get(r[0]) ?? 0, id: r[0], name: r[1], state: s.name, slug: s.slug, district: r[3], pin: r[4], type: r[5], system: r[6],
+      return { dtext: [], dnames: "", docs: 0, id: r[0], name: r[1], state: s.name, slug: s.slug, district: r[3], pin: r[4], type: r[5], system: r[6],
                ayushman: !!r[8], cashless: !!r[10], cghs: !!r[11], depts: (r[9] as number[]).map((i) => raw.departments[i]).filter((d: string) => !deptFix(r[1], r[3])?.includes(d)),
                text: [r[1], s.name, r[3], r[4], r[6], r[7]].join(" ").toLowerCase() };
     });
@@ -60,10 +65,33 @@ export function loadIndex(): Promise<Index> {
       rows.push({ dtext: [], dnames: "", docs: 0, id: x.id, name: x.name, state: x.state, slug: s.slug, district: x.district!, pin: x.pin!, type: x.type!, system: x.system!, ayushman: false, cashless: false, cghs: false, depts: [], text: [x.name, x.state, x.district, x.pin, x.system].join(" ").toLowerCase() });
     }
     rows.sort((a, b) => a.name.localeCompare(b.name));
+    setTimeout(() => loadDoctors().then((doc) => { enrich(rows, doc); indexListeners.forEach((f) => f()); }).catch(() => {}), 300);
     return { departments: raw.departments, pmjaySnapshot: raw.pmjaySnapshot, states: raw.states, rows, byId: new Map(rows.map((x) => [x.id, x])) };
   });
   indexPromise.catch(() => { indexPromise = null; });
   return indexPromise;
+}
+
+// ---- Small files, so the start, state and city screens open at once without the big hospital register.
+const BASE = import.meta.env.BASE_URL;
+const getJson = async (path: string) => { const res = await fetch(BASE + path); if (!res.ok) throw new Error(path); return res.json(); };
+export interface DocIndex { checked: string; cities: Record<string, { file: string; state: string; hospitals: number; doctors: number }>; states: Record<string, { name: string; hospitals: number; doctors: number }> }
+export interface CityHospital extends DoctorList { g?: number }
+export interface StateSummary { states: { name: string; slug: string; count: number }[] }
+const memo = <T,>(f: (k: string) => Promise<T>) => { const m = new Map<string, Promise<T>>(); return (k: string) => { if (!m.has(k)) { const p = f(k); p.catch(() => m.delete(k)); m.set(k, p); } return m.get(k)!; }; };
+export const loadDoctorIndex = (): Promise<DocIndex> => memo<DocIndex>(() => getJson("doctors/index.json"))("x");
+export const loadCityDoctors = memo<{ checked: string; hospitals: CityHospital[] }>((file) => getJson(`doctors/${file}.json`));
+export const loadStateSummary = (): Promise<StateSummary> => memo<StateSummary>(() => getJson("hdata/summary.json"))("x");
+export const loadDistricts = memo<[string, number, number][]>((slug) => getJson(`hdata/districts/${slug}.json`));
+export const loadPin3 = (): Promise<Record<string, [string, string]>> => memo<Record<string, [string, string]>>(() => getJson("hdata/pin3.json"))("x");
+export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export const normPlace = (s: string) => s.toLowerCase().replace(/\(.*?\)/g, "").replace(/\b(district|city|division|urban|rural)\b/g, "").replace(/[^a-z]/g, "");
+/** The city that has doctor lists and belongs to this place (a district, a city, or a PIN's district). */
+export function doctorCityFor(di: DocIndex, state: string, place: string) {
+  const n = normPlace(place), st = slugify(state), entries = Object.entries(di.cities).filter(([, v]) => !state || slugify(v.state) === st);
+  const hit = entries.find(([c]) => normPlace(c) === n) || entries.find(([c]) => n.length >= 4 && normPlace(c).length >= 4 && (n.includes(normPlace(c)) || normPlace(c).includes(n)))
+    || entries.find(([c]) => normPlace(c) === normPlace(state)); // Delhi, Chandigarh, Puducherry: the state is the city
+  return hit ? { name: hit[0], ...hit[1] } : null;
 }
 
 const stateCache = new Map<string, Promise<Detail[]>>();

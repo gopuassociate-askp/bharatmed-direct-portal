@@ -11,6 +11,7 @@ import {
   DonationPage, ResearchPage, InfoPage,
 } from "./pages/SwasthyaPages";
 import { RealHomePage, RealHospitalsPage, RealHospitalDetailPage, RealDoctorsPage, RealPincodePage } from "./pages/RealPages";
+import { CityPage, StatePage } from "./pages/StartPages";
 import { LanguagePicker, WhatsAppButton, ReportButton } from "./components/Help";
 import IvfPage from "./pages/IvfPage";
 import { FindPage, ChooseComparePage, DonationInfoPage, ResearchInfoPage, TreatmentsInfoPage, CostInfoPage, FreeCarePage } from "./pages/GuidePages";
@@ -114,6 +115,8 @@ export default function App() {
           <Route path="/urgent" element={<UrgentPage />} />
           <Route path="/cost-finder" element={STATIC ? <CostInfoPage /> : <CostFinderPage />} />
           <Route path="/compare" element={STATIC ? <ChooseComparePage /> : <ComparePage />} />
+          <Route path="/state/:slug" element={<StatePage />} />
+          <Route path="/city" element={<CityPage />} />
           <Route path="/pincode" element={STATIC ? <RealPincodePage /> : <PincodePage />} />
           {STATIC && <Route path="/find" element={<FindPage />} />}
           {STATIC && <Route path="/free-care" element={<FreeCarePage />} />}

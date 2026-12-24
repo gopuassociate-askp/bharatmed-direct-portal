@@ -204,7 +204,7 @@ New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Th
 
 ## City files (automatic)
 
-The app loads `india/doctors/<city>.json` (one small file per city) and `india/doctors/index.json`, built from `india/doctors.json` by `node _source/build-shards.js`. A GitHub workflow runs it after every push that changes `india/doctors.json`. The same build also writes `s-<state>.json` (hospital summaries per state) and `national.json` (large referral centres), which the guide's "Where should the patient go?" panel uses. Data runs only edit `india/doctors.json`; never edit the city files by hand.
+The app loads `india/doctors/<city>.json` (one small file per city) and `india/doctors/index.json`, built from `india/doctors.json` by `node _source/build-shards.js`. A GitHub workflow runs it after every push that changes `india/doctors.json`. The same build also writes `s-<state>.json` (hospital summaries per state) and `national.json` (large referral centres), which the guide's "Where should the patient go?" panel uses. The /india app (React source in `_source/swasthya-map/frontend`) is rebuilt by hand: `npm ci; npx vite build --mode pages --base /india/ --outDir /tmp/ib`, then copy `/tmp/ib/index.html` and `/tmp/ib/assets/*` into `india/` (never empty `india/`). Data runs do not touch it. Data runs only edit `india/doctors.json`; never edit the city files by hand.
 
 ## Rules
 
