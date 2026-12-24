@@ -196,7 +196,7 @@ Ignore a claim older than 3 hours (that run probably stopped). Format: `date tim
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
 Doctor lists in `india/doctors.json` show in the app by themselves (the pages read that file live). One thing is done by hand: every city needs a line in the distance table `AT` and `AT_STATE` in `guide.html`, or the "find the best place" flow will not offer it.
-Status 22 Dec 2026: all 63 city names in doctors.json are in the table (v13). If a run adds a city that is not in this list, write its name here and the main chat adds it next time. Do not edit guide.html in a data run.
+Status 24 Dec 2026: all 123 city names in doctors.json are in the table (v15, 60 added on 24 Dec).
 Also keep `_source/swasthya-map/frontend/public/doctors.json` equal to `india/doctors.json` (copied on 21 Dec 2026), so a rebuild of the /india app cannot bring back an old list.
 
 New cities waiting for the app table (added 23 Dec 2026): Manipal, Wardha, Karad, Tirupati, Imphal, Shillong, Aligarh, Udaipur.
