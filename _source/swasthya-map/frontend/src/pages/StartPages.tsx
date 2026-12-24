@@ -2,7 +2,7 @@
 import { useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
-import { doctorCityFor, loadCityDoctors, loadDistricts, loadDoctorIndex, loadPin3, loadStateSummary, normPlace, slugify, type CityHospital } from "../lib/realData";
+import { doctorCityFor, loadCityDoctors, loadDistrictHospitals, loadDistricts, loadDoctorIndex, loadPin3, loadStateSummary, normPlace, slugify, type CityHospital } from "../lib/realData";
 import { DoctorRows, matchDoctors, NOT_GIVEN, specialtiesOf } from "./RealPages";
 
 const chip = (on: boolean) => `text-xs font-semibold px-3 py-2 rounded-full border ${on ? "bg-teal-700 text-white border-teal-700" : "bg-white text-teal-900 border-teal-200"}`;
@@ -112,7 +112,8 @@ export function StatePage() {
           {dc.map(([c, v]) => (
             <Link key={c} to={cityUrl(st?.name ?? v.state, c)} className="block bg-white border-2 border-teal-600 rounded-xl p-4 min-h-[56px]">
               <div className="font-bold">{c}</div>
-              <div className="text-sm text-teal-800">{v.hospitals} {v.hospitals === 1 ? "hospital" : "hospitals"} · {lakh(v.doctors)} doctors listed</div>
+              <div className="text-sm text-teal-800">Doctor lists: {v.hospitals} {v.hospitals === 1 ? "hospital" : "hospitals"} · {lakh(v.doctors)} doctors</div>
+              {(() => { const d = dist?.find(([n]) => normPlace(n) === normPlace(c)); return d ? <div className="text-xs text-slate-600">{lakh(d[1])} hospitals in the directory{d[2] ? `, ${lakh(d[2])} government` : ""}</div> : null; })()}
             </Link>
           ))}
         </div>
@@ -138,6 +139,10 @@ export function StatePage() {
 /** One city: the doctors, grouped by hospital, with a specialty choice. If the city has no doctor list yet, it says so and shows the way on. */
 export function CityPage() {
   const [sp] = useSearchParams();
+  return <CityInner key={(sp.get("state") || "") + "|" + (sp.get("place") || "")} />; // a new city starts with no speciality chosen
+}
+function CityInner() {
+  const [sp] = useSearchParams();
   const state = sp.get("state") || "", place = sp.get("place") || "", pin = sp.get("pin") || "";
   const { data: di, isError: diErr } = useDocIndex();
   const city = di ? doctorCityFor(di, state, place) : null;
@@ -155,8 +160,27 @@ export function CityPage() {
     .filter((x) => x.list.length && (!gov || x.h.g)).sort((a, b) => b.list.length - a.list.length), [hospitals, spec, q, gov]);
   const total = rows.reduce((n, x) => n + x.list.length, 0);
   const dirRow = dist?.find(([n]) => normPlace(n) === normPlace(place));
+  const dirName = dirRow ? dirRow[0] : "";
+  const { data: dirList } = useQuery({ queryKey: ["dir-list", stSlug, dirName], queryFn: () => loadDistrictHospitals(`${stSlug}/${slugify(dirName)}`), enabled: !!stSlug && !!dirName, staleTime: Infinity });
+  const [dirN, setDirN] = useState(12);
+  const withList = new Set(hospitals.flatMap((h) => h.ids));
+  const others = (dirList ?? []).filter((h) => !withList.has(h[0]) && (!gov || h[2] === "Government"));
+  const govTotal = (dirList ?? []).filter((h) => h[2] === "Government").length;
   const dirLink = `/hospitals?${new URLSearchParams({ state, district: dirRow ? dirRow[0] : place })}`;
   const near = di ? Object.entries(di.cities).filter(([, v]) => slugify(v.state) === stSlug).sort((a, b) => b[1].doctors - a[1].doctors).slice(0, 6) : [];
+  const dirSection = dirName && (
+                <div className="space-y-2 pt-2">
+                  <h2 className="font-bold">More hospitals in {place} <span className="text-sm font-normal text-slate-600">(official directory, no doctor list yet · {lakh(others.length)}{gov ? " government" : ""})</span></h2>
+                  {!dirList && <p className="text-sm text-slate-500">Loading…</p>}
+                  {others.slice(0, dirN).map((h) => (
+                    <Link key={h[0]} to={`/hospitals/${h[0]}`} className="block bg-white border border-slate-200 rounded-xl p-3 min-h-[56px] hover:border-teal-500">
+                      <div className="font-semibold text-sm">{h[1]}</div>
+                      <div className="text-xs text-slate-600">{h[2] || "Type not given"}{h[3] ? ` · PIN ${h[3]}` : ""}{h[4] ? " · Ayushman listed" : ""}</div>
+                    </Link>
+                  ))}
+                  {others.length > dirN && <button type="button" onClick={() => setDirN(dirN + 20)} className="min-h-[44px] px-5 rounded-xl border border-teal-600 text-teal-800 font-semibold text-sm">Show more ({others.length - dirN})</button>}
+                </div>
+  );
   const phone = (h: CityHospital) => h.phone.replace(/[^\d+]/g, "");
   return (
     <div className="max-w-3xl mx-auto px-4 py-8 space-y-5">
@@ -169,15 +193,15 @@ export function CityPage() {
         <div className="space-y-4">
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-2">
             <p className="font-semibold">We do not have a doctor list for {place} yet.</p>
-            <p className="text-sm text-slate-700">{dirRow ? `The hospital directory has ${lakh(dirRow[1])} ${dirRow[1] === 1 ? "hospital" : "hospitals"} here${dirRow[2] ? `, ${lakh(dirRow[2])} of them government` : ""}. ` : ""}Call the hospital for the doctor's name and time. Doctor lists are added city by city.</p>
-            <Link to={dirLink} className="inline-flex items-center min-h-[48px] px-5 rounded-xl bg-teal-700 text-white font-semibold text-sm">See the hospitals in {place}</Link>
+            <p className="text-sm text-slate-700">{dirRow ? `The hospital directory has ${lakh(dirRow[1])} ${dirRow[1] === 1 ? "hospital" : "hospitals"} here${dirRow[2] ? `, ${lakh(dirRow[2])} of them government` : ""}. ` : ""}The hospitals below are from the official directory, government hospitals first. Call the hospital for the doctor's name and time. Doctor lists are added city by city.</p>
           </div>
+          {dirSection}
           {near.length > 0 && <div className="space-y-2"><h2 className="font-bold">Cities in {state} that have doctor lists</h2><div className="grid sm:grid-cols-2 gap-2">{near.map(([c, v]) => <Link key={c} to={cityUrl(state, c)} className="bg-white border-2 border-teal-600 rounded-xl p-3 min-h-[56px]"><b>{c}</b><div className="text-xs text-teal-800">{v.hospitals} hospitals · {lakh(v.doctors)} doctors</div></Link>)}</div></div>}
         </div>
       )}
       {city && (
         <>
-          <p className="text-sm text-slate-600">{city.hospitals} hospitals · {lakh(city.doctors)} doctors listed from each hospital's own website{shard ? `, checked on ${shard.checked}` : ""}. Call the hospital to confirm the doctor's day and time before you go.</p>
+          <p className="text-sm text-slate-600">Doctor lists so far: {city.hospitals} {city.hospitals === 1 ? "hospital" : "hospitals"}{dirRow ? ` of the ${lakh(dirRow[1])} in the directory` : ""} · {lakh(city.doctors)} doctors, from each hospital's own website{shard ? `, checked on ${shard.checked}` : ""}. We add more hospitals every night. Call the hospital to confirm the doctor's day and time before you go.</p>
           {isError && <p className="text-rose-600 text-sm">Could not load this city. Check your internet connection and refresh.</p>}
           {!shard && !isError && <p className="text-slate-500 text-sm">Loading doctors…</p>}
           {shard && (
@@ -195,7 +219,9 @@ export function CityPage() {
                 <label className="flex items-center gap-2 text-sm min-h-[44px]"><input type="checkbox" checked={gov} onChange={(e) => { setGov(e.target.checked); setLimit(6); }} className="w-5 h-5" /> Government hospitals only (free or low cost)</label>
               </div>
               <p data-testid="city-count" className="text-sm font-semibold text-teal-800">{lakh(total)} {total === 1 ? "doctor" : "doctors"} in {rows.length} {rows.length === 1 ? "hospital" : "hospitals"}{spec ? ` for ${spec}` : ""}</p>
-              {!rows.length && <p className="text-sm text-slate-500">No doctor matches. Try “All”, or switch off “Government only”.</p>}
+              {(spec || q || gov) && <p className="text-sm bg-amber-50 border border-amber-200 rounded-lg p-2">Showing only: {[spec, q && `“${q}”`, gov && "government hospitals"].filter(Boolean).join(" · ")}. <button type="button" onClick={() => { setSpec(""); setQ(""); setGov(false); setLimit(6); }} className="underline font-semibold text-teal-800 min-h-[44px]">Show all doctors</button></p>}
+              {!rows.length && gov && !spec && !q && <p className="text-sm">None of the {city.hospitals} hospitals with doctor lists in {place} is a government hospital yet. {govTotal ? `The directory lists ${govTotal} government ${govTotal === 1 ? "hospital" : "hospitals"} in ${place}; they are below, without doctor names. ` : ""}We are adding government hospital doctor lists next.</p>}
+              {!rows.length && !(gov && !spec && !q) && <p className="text-sm text-slate-500">No doctor matches. Try “Show all doctors”.</p>}
               <div className="space-y-4">
                 {rows.slice(0, limit).map(({ h, i, list }) => (
                   <section key={i} className="bg-white border border-slate-200 rounded-xl p-4 space-y-3">
@@ -216,6 +242,7 @@ export function CityPage() {
                 ))}
               </div>
               {rows.length > limit && <button type="button" onClick={() => setLimit(limit + 6)} className="min-h-[48px] px-6 rounded-xl bg-teal-600 text-white font-semibold text-sm">Show more hospitals ({rows.length - limit})</button>}
+              {dirSection}
               <p className="text-xs text-slate-500">We do not rate doctors or hospitals. Order is by how many matching doctors a hospital lists. <Link to={dirLink} className="underline text-teal-700">All hospitals in {place}, from the official directory</Link></p>
             </>
           )}

@@ -32,7 +32,7 @@ import java.util.Set;
 
 /** Shows the BharatMed website full screen. Photos, PDFs, phone calls, maps and WhatsApp links work. */
 public class MainActivity extends Activity {
-    private static final int REQ_FILE = 1, REQ_MIC = 2, REQ_STT = 3;
+    private static final int REQ_FILE = 1, REQ_MIC = 2, REQ_STT = 3, REQ_LOC = 4;
     // Pages on these hosts open in the phone's own apps or browser instead of inside this app.
     private static final Set<String> EXTERNAL = new HashSet<>(Arrays.asList(
             "wa.me", "api.whatsapp.com", "maps.google.com", "play.google.com", "www.youtube.com", "youtube.com", "youtu.be"));
@@ -45,6 +45,8 @@ public class MainActivity extends Activity {
     private volatile boolean ttsOk = false;
     private SpeechRecognizer sr;
     private String pendingListenLang;
+    private android.webkit.GeolocationPermissions.Callback locCb;
+    private String locOrigin;
 
     @Override
     protected void onCreate(Bundle b) {
@@ -57,6 +59,7 @@ public class MainActivity extends Activity {
         setContentView(web);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
+        s.setGeolocationEnabled(true);
         s.setDomStorageEnabled(true);
         s.setMediaPlaybackRequiresUserGesture(false);
         s.setUserAgentString(s.getUserAgentString() + " BharatMedApp/1");
@@ -113,6 +116,18 @@ public class MainActivity extends Activity {
                     done(null);
                 }
                 return true;
+            }
+            // "Use my location" on the website: ask the phone's own permission, then let the page read the position.
+            @Override public void onGeolocationPermissionsShowPrompt(String origin, android.webkit.GeolocationPermissions.Callback cb) {
+                runOnUiThread(() -> {
+                    if (checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
+                            || checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
+                        cb.invoke(origin, true, false);
+                    } else {
+                        locCb = cb; locOrigin = origin;
+                        requestPermissions(new String[]{Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION}, REQ_LOC);
+                    }
+                });
             }
             @Override public void onPermissionRequest(PermissionRequest r) {
                 runOnUiThread(() -> {
@@ -244,6 +259,13 @@ public class MainActivity extends Activity {
 
     @Override
     public void onRequestPermissionsResult(int req, String[] p, int[] g) {
+        if (req == REQ_LOC) {
+            boolean ok = false;
+            for (int x : g) if (x == PackageManager.PERMISSION_GRANTED) ok = true;
+            if (locCb != null) locCb.invoke(locOrigin, ok, false);
+            locCb = null; locOrigin = null;
+            return;
+        }
         if (req == REQ_STT) {
             String lang = pendingListenLang;
             pendingListenLang = null;

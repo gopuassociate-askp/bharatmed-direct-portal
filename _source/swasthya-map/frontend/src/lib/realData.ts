@@ -83,6 +83,7 @@ export const loadDoctorIndex = (): Promise<DocIndex> => memo<DocIndex>(() => get
 export const loadCityDoctors = memo<{ checked: string; hospitals: CityHospital[] }>((file) => getJson(`doctors/${file}.json`));
 export const loadStateSummary = (): Promise<StateSummary> => memo<StateSummary>(() => getJson("hdata/summary.json"))("x");
 export const loadDistricts = memo<[string, number, number][]>((slug) => getJson(`hdata/districts/${slug}.json`));
+export const loadDistrictHospitals = memo<[string, string, string, string, number][]>((k) => getJson(`hdata/d/${k}.json`));
 export const loadPin3 = (): Promise<Record<string, [string, string]>> => memo<Record<string, [string, string]>>(() => getJson("hdata/pin3.json"))("x");
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 export const normPlace = (s: string) => s.toLowerCase().replace(/\(.*?\)/g, "").replace(/\b(district|city|division|urban|rural)\b/g, "").replace(/[^a-z]/g, "");

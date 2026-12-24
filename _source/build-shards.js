@@ -44,6 +44,10 @@ if (reg) { // small views of the hospital register
     if (r[4] && /^\d{6}$/.test(r[4]) && r[3]) { const k = r[4].slice(0, 3), m = (pin3[k] = pin3[k] || {}), key = st.name + '|' + r[3]; m[key] = (m[key] || 0) + 1; }
   }
   for (const [k, m] of Object.entries(per)) fs.writeFileSync(path.join(dd, k + '.json'), JSON.stringify(Object.entries(m).map(([n, v]) => [n, v[0], v[1]]).sort((a, b) => b[1] - a[1])));
+  const dh = {}; // hospitals of one district, government first
+  for (const r of reg.rows) { const st = reg.states[r[2]]; if (!st || !r[3]) continue; const k = st.slug + '/' + slug(r[3]); (dh[k] = dh[k] || []).push([r[0], r[1], r[5] || '', r[4] || '', r[8] ? 1 : 0]); }
+  const dir = path.join(hd, 'd'); fs.rmSync(dir, { recursive: true, force: true });
+  for (const [k, v] of Object.entries(dh)) { const [s, dn] = k.split('/'); fs.mkdirSync(path.join(dir, s), { recursive: true }); v.sort((a, b) => (b[2] === 'Government') - (a[2] === 'Government') || a[1].localeCompare(b[1])); fs.writeFileSync(path.join(dir, s, dn + '.json'), JSON.stringify(v)); }
   const p3 = {}; for (const [k, m] of Object.entries(pin3)) { const best = Object.entries(m).sort((a, b) => b[1] - a[1])[0][0].split('|'); p3[k] = best; }
   fs.writeFileSync(path.join(hd, 'pin3.json'), JSON.stringify(p3));
 }
