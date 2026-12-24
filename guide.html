@@ -201,7 +201,17 @@ async function prep(file){
 }
 const map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const link=(href,label)=>`<a class="act" href="${esc(href)}"${href.startsWith('http')?' target="_blank" rel="noopener"':''}>${esc(label)}</a>`;
-const JC={};const json=u=>JC[u]||(JC[u]=fetch(u).then(r=>r.ok?r.json():null).catch(()=>null).then(v=>{if(!v)delete JC[u];return v}));// each file is fetched once per visit
+const JC={};const DI=()=>json('/india/doctors/index.json');
+// Doctor lists load one city at a time (small files). If the city index is missing, fall back to the old single file.
+async function docsOf(names){
+  const ix=await DI();
+  if(!ix){const d=await json('/india/doctors.json');if(!d)return null;const w=names&&new Set(names.map(s=>String(s).toLowerCase()));return {checked:d.checked,hospitals:w?d.hospitals.filter(h=>w.has(h.city.toLowerCase())):d.hospitals}}
+  const low={};Object.keys(ix.cities).forEach(c=>low[c.toLowerCase()]=c);
+  const pick=(names?names.map(s=>low[String(s).toLowerCase().trim()]).filter(Boolean):Object.keys(ix.cities));
+  const parts=await Promise.all([...new Set(pick)].map(c=>json('/india/doctors/'+ix.cities[c].file+'.json')));
+  return {checked:ix.checked,hospitals:parts.flatMap(p=>p?p.hospitals:[])};
+}
+const json=u=>JC[u]||(JC[u]=fetch(u).then(r=>r.ok?r.json():null).catch(()=>null).then(v=>{if(!v)delete JC[u];return v}));// each file is fetched once per visit
 async function centres(cat,n){
   const all=(await json('/hospitals-india.json')||[]).filter(h=>!h.status&&h.specialties.includes(cat));
   const out=[];
@@ -253,8 +263,8 @@ async function callList(a,here){
   return'';
 }
 async function known(a,city){
-  const d=await json('/india/doctors.json');if(!d)return'';
-  const keys=(a.match||[]).map(s=>String(s).toLowerCase()).filter(s=>s.length>3),towns=[city,a.bigger_city].filter(Boolean).map(s=>String(s).toLowerCase().trim()),rows=[];
+  const towns=[city,a.bigger_city].filter(Boolean).map(s=>String(s).toLowerCase().trim()),d=await docsOf(towns);if(!d)return'';
+  const keys=(a.match||[]).map(s=>String(s).toLowerCase()).filter(s=>s.length>3),rows=[];
   for(const h of d.hospitals)if(towns.includes(h.city.toLowerCase()))for(const x of h.doctors)
     if(keys.some(k=>new RegExp('(^|[^a-z])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(x.dept.toLowerCase())))
       rows.push(`<div class="row"><b>${esc(x.name)}</b> · ${esc(x.dept)}<small>${esc(h.name)}, ${esc(h.city)}</small>${bookBox(x.name,x.dept,h.name,h.city,h.phone,h.book)}</div>`);
@@ -281,7 +291,7 @@ function gradeOf(h,need){
   return h.has.has('emergency')||h.has.has('icu')||n.some(f=>h.has.has(f))?'C':'D';
 }
 async function cityData(city,a){
-  const [d,c]=await Promise.all([json('/india/doctors.json'),json('/india/city-hospitals.json')]),k=String(city).toLowerCase().trim();
+  const [d,c]=await Promise.all([docsOf([city]),json('/india/city-hospitals.json')]),k=String(city).toLowerCase().trim();
   const out=new Map(),keys=(a.match||[]).map(x=>String(x).toLowerCase()).filter(x=>x.length>3);
   const hit=t=>keys.some(y=>new RegExp('(^|[^a-z])'+y.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(String(t).toLowerCase()));
   for(const h of (d?d.hospitals:[]))if(h.city.toLowerCase()==k){
@@ -302,7 +312,7 @@ function needsOf(a){
 }
 const SLT={en:['Choose your state','Choose your city or district'],hi:['अपना राज्य चुनें','अपना शहर या ज़िला चुनें']};
 async function cityPicker(a){
-  const sl=SLT[L]||SLT.en,u=PICKT[L]||PICKT.en,t=CT[L]||CT.en,lab=f=>FAC[f][1][L]||FAC[f][1].en,d=await json('/india/doctors.json'),need=needsOf(a),FD=((await json('/india/hospital-facilities.json'))||{}).hospitals||{};
+  const sl=SLT[L]||SLT.en,u=PICKT[L]||PICKT.en,t=CT[L]||CT.en,lab=f=>FAC[f][1][L]||FAC[f][1].en,need=needsOf(a),FD=((await json('/india/hospital-facilities.json'))||{}).hospitals||{};
   const sec=document.createElement('section');sec.id='cityPick';
   sec.innerHTML=`<h2>${esc(u[0])}</h2><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px" id="chips"></div><div style="display:flex;flex-direction:column;gap:8px;margin-top:10px"><select id="stSel" aria-label="${esc(sl[0])}" style="margin:0;width:100%"><option value="">${esc(sl[0])}</option></select><select id="dsSel" aria-label="${esc(sl[1])}" style="margin:0;width:100%" disabled><option value="">${esc(sl[1])}</option></select></div><div id="cityOut"></div>`;
   const moreSel=()=>{const rest=Object.keys(FAC).filter(f=>!CORE.has(f)&&!need.has(f));return rest.length?`<select id="moreSp" aria-label="${esc(L=='hi'?'और डॉक्टर चुनें':'More doctor types')}" style="margin-top:8px"><option value="">${esc(L=='hi'?'➕ और डॉक्टर चुनें':'➕ More doctor types')}</option>${rest.map(f=>`<option value="${f}">${esc(lab(f))}</option>`).join('')}</select>`:''};
@@ -351,7 +361,7 @@ async function cityPicker(a){
     $('acts')?.remove();actions()};
   const go=(name,st)=>{const raw=String(name).trim();if(!raw)return;cur={raw,c:CITY_HI[raw]||raw,st:st||''};paint()};
   const cd=await json('/india/city-hospitals.json');
-  const cities=[...new Set([...(d?d.hospitals:[]).map(h=>h.city),...Object.keys(cd?cd.cities:{})])].sort((x,y)=>(y=='Jabalpur')-(x=='Jabalpur')||x.localeCompare(y));
+  const cities=[...new Set([...Object.keys(((await DI())||{}).cities||{}),...Object.keys(cd?cd.cities:{})])].sort((x,y)=>(y=='Jabalpur')-(x=='Jabalpur')||x.localeCompare(y));
   if(a.bigger_city&&!cities.includes(a.bigger_city))cities.unshift(a.bigger_city);
   for(const c of cities){const b=document.createElement('button');b.type='button';b.className='act';b.style.cssText='margin:0;border:1px solid var(--line);font:inherit;font-weight:600';b.textContent=c;b.onclick=()=>go(c);sec.querySelector('#chips').appendChild(b)}
   const stSel=sec.querySelector('#stSel'),dsSel=sec.querySelector('#dsSel'),DD=await json('/india/districts.json')||{};
@@ -386,7 +396,7 @@ Object.assign(ET.hi,{stop:"यह जवाब इमरजेंसी का �
 const erLinks=(t,town)=>`<a class="act" href="tel:108">${esc(t.call)} 108</a>`+link(map('emergency hospital with ICU near '+(town||'me')),t.er)+link(map('ICU ambulance near '+(town||'me')),t.amb);
 // Three rated options. We rate the option for this situation, never the doctor. The family chooses.
 async function optionsHtml(a,town,here,docs,max,emergency){
-  const t=ET[L]||ET.en,[calls,d]=await Promise.all([callList(a,here),json('/india/doctors.json')]);
+  const t=ET[L]||ET.en,[calls,d]=await Promise.all([callList(a,here),DI()]);
   const groups=Object.entries(docs).map(([c,rows])=>({c,rows,d:AT[c.toLowerCase()]?roadKm(here,AT[c.toLowerCase()]):1e9})).filter(x=>x.d<=max).sort((x,y)=>x.d-y.d);
   const dist=x=>x.d<15?'0–15 km':t.km.replace('{d}',x.d)+', '+t.hrs.replace('{h}',Math.max(.5,Math.round(x.d/45*2)/2));
   const city=x=>`<p style="margin-top:16px"><b>📍 ${esc(x.c)}</b> · ${esc(dist(x))}</p>${x.rows.slice(0,6).join('')}`;
@@ -400,7 +410,7 @@ async function optionsHtml(a,town,here,docs,max,emergency){
    +link(map(a.doctor_en+' hospital near '+town),t.map+' '+town)+(d&&d.checked?`<p><small>${esc(t.checked.replace('{d}',d.checked))}</small></p>`:'');
 }
 async function bothWays(a,town,emergency){
-  const [here,docs]=await Promise.all([town?locateTown(town):null,docsFor(a,false)]);
+  const hp=town?locateTown(town):null,[here,docs]=await Promise.all([hp,docsFor(a,false,hp,500)]);
   return here?optionsHtml(a,town,here,docs,500,emergency):null;
 }
 function emergencyOptions(a,city){
@@ -421,11 +431,13 @@ async function locateTown(raw){
   const d=await json('https://geocoding-api.open-meteo.com/v1/search?count=5&countryCode=IN&name='+encodeURIComponent(n));
   const x=d&&d.results&&d.results[0];return x?Object.assign([x.latitude,x.longitude],{names:[x.admin2,x.name].filter(Boolean),state:x.admin1||''}):null;
 }
-async function docsFor(a,child){
+async function docsFor(a,child,hereP,max){
   const keys=(a.match||[]).map(s=>String(s).toLowerCase()).filter(s=>s.length>3),out={};
   const hit=t=>keys.some(k=>new RegExp('(^|[^a-z])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(String(t||'').toLowerCase()));
   const add=(city,name,dept,place,phone,online)=>{if(!hit(dept)||(!child&&/pa?ediatric|child/i.test(dept)))return;const full=/^dr/i.test(name)?name:'Dr. '+name;(out[city]||=[]).push(`<div class="row"><b>${esc(full)}</b> · ${esc(dept)}<small>${esc(place)}</small>${bookBox(full,dept,place,city,phone,online)}</div>`)};
-  const [d,list,names]=await Promise.all([json('/india/doctors.json'),json('/api/found-doctors/bhopal.json'),json('/guide-bhopal.json')]);
+  const ix=(await DI())||{cities:{}},hh=hereP?await hereP:null;
+  const near=hh&&max&&max<99999?Object.keys(ix.cities).filter(c=>AT[c.toLowerCase()]&&roadKm(hh,AT[c.toLowerCase()])<=max):null; // only the cities within reach
+  const [d,list,names]=await Promise.all([docsOf(near),json('/api/found-doctors/bhopal.json'),json('/guide-bhopal.json')]);
   for(const h of (d?d.hospitals:[]))for(const x of h.doctors)add(h.city,x.name,x.dept,h.name,h.phone,h.book);
   if(list&&names)for(const [id,docs] of Object.entries(list))for(const x of docs)add('Bhopal',String(x.name),x.speciality,names[id]||'','');
   return out;
@@ -448,12 +460,12 @@ function finder(a,city){
     sec.querySelector('#fDk')?.remove();
     if(sec.querySelector('.fQ')&&[...sec.querySelectorAll('.fQ')].some(s=>s.value=='x'))o.insertAdjacentHTML('beforebegin',`<p id="fDk" style="margin-top:14px;background:#fef3c7;border-radius:12px;padding:12px">${esc((CT[L]||CT.en).dkNote)}</p>`);
     if(v('fNow')==2||bad.length){o.innerHTML=`<div class="lv emergency" style="border-radius:14px;padding:14px;margin-top:14px"><b>${esc(t.stop)}</b>${bad.length?`<p>${esc(t.why)}</p><ul>${bad.map(x=>`<li>${esc(x.q)} <b>${esc(x.t)}</b></li>`).join('')}</ul>`:''}<a class="call" href="tel:108">${esc(t.call)} 108</a><a class="call" href="tel:112">${esc(t.call)} 112</a><a class="call" target="_blank" rel="noopener" href="${esc(map('emergency hospital with ICU near '+(town||'me')))}">${esc(t.er)}</a><a class="call" target="_blank" rel="noopener" href="${esc(map('ICU ambulance near '+(town||'me')))}">${esc(t.amb)}</a></div>`;$('acts')?.remove();actions();
-      const [at,dd]=await Promise.all([town?locateTown(town):null,docsFor(a,v('fAge')==0)]);
+      const hp=town?locateTown(town):null,[at,dd]=await Promise.all([hp,docsFor(a,v('fAge')==0,hp,500)]);
       if(me!=run||!at)return;
       const more=await optionsHtml(a,town,at,dd,500,true);if(me!=run)return;
       o.insertAdjacentHTML('beforeend',more);$('acts')?.remove();actions();return}
     o.innerHTML=`<p style="margin-top:14px">${esc(t.wait)}</p>`;
-    const [here,docs]=await Promise.all([town?locateTown(town):null,docsFor(a,v('fAge')==0)]);
+    const hp=town?locateTown(town):null,[here,docs]=await Promise.all([hp,docsFor(a,v('fAge')==0,hp,RINGS[v('fFar')])]);
     if(me!=run)return;
     if(!here){o.innerHTML=`<p style="margin-top:14px">${esc(t.noTown)}</p>`;return}
     let h=await optionsHtml(a,town,here,docs,RINGS[v('fFar')],false);if(me!=run)return;
@@ -664,6 +676,6 @@ $('f').onsubmit=async e=>{e.preventDefault();const t=S[L],text=$('text').value.t
   if(!chosen&&text&&!iv.done){if(!$('consent').checked){$('msg').textContent=t.agree;return}$('msg').textContent='';if(rec)stopMic();startTalk(text);return}
   return origSubmit(e)};
 </script>
-<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v15 · 24 Dec 2026, 14:00</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
+<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v16 · 24 Dec 2026, 14:30</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
 </body>
 </html>

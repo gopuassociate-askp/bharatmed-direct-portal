@@ -1,0 +1,20 @@
+name: Split doctor lists by city
+on:
+  push:
+    branches: [main]
+    paths: ['india/doctors.json']
+permissions: { contents: write }
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node _source/build-shards.js
+      - name: Commit the city files
+        run: |
+          git config user.name "bharatmed-bot"; git config user.email "bot@users.noreply.github.com"
+          git add india/doctors
+          git diff --cached --quiet || (git commit -m "Update city doctor files" && git pull --rebase origin main && git push origin HEAD:main)
