@@ -412,3 +412,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 | KIMS Hospital (Bollineni), Katari Gardens, Rajahmundry, Rajahmundry | aHOSP28P95741, h284 | 28 |
 | Chalmeda Anand Rao Institute of Medical Sciences, Bommakal, Karimnagar, Karimnagar | h26835 | 111 |
 | Government Medical College & Dr. Sushila Tiwari Hospital, Rampur Road, Haldwani, Haldwani | h30733, h30749 | 73 |
+
+## Done (part 25, 24 Dec 2026)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| MM Institute of Medical Sciences & Research (MMIMSR) Hospital, Mullana, Ambala, Ambala | i4874, aHOSP6P02104 | 197 |
+| Kalpana Chawla Government Medical College & Hospital, Karnal, Karnal | aHOSP6G03691 | 31 |
+| Muzaffarnagar Medical College & Mahesh Hospital, Begrajpur, Muzaffarnagar, Muzaffarnagar | h30006 | 202 |
