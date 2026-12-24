@@ -143,6 +143,14 @@ Totals: 122 cities, 271 hospitals with doctor lists, 30818 doctors.
 | Muzaffarnagar | 1 | 202 | no |
 <!-- COUNTS-END -->
 
+## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
+
+The user's words: "Priority now: doctor lists of government hospitals. Start with the government medical colleges and district hospitals of cities that already have lists. Examples: NSCB and the district hospital in Jabalpur, Hamidia and AIIMS in Bhopal, MY Hospital in Indore. Then do government hospitals of other state capitals. Use only each hospital's own website, and write to india/doctors.json as before."
+
+1. Government medical colleges and district hospitals in cities that already have lists. Start: NSCB Medical College and the district hospital (Victoria) in Jabalpur; AIIMS Bhopal (Hamidia is already live with 151); MY Hospital / MGM Medical College Indore. Then the other covered cities, using the NMC list to find each government college.
+2. Government hospitals in the other state capitals.
+3. Then back to the order below: left-out cities, towns, abroad.
+
 ## Order of work (from 24 Dec 2026, the user's words: "Add all the left out major cities than small cities than outside india")
 
 1. Major Indian cities with no doctor list yet, in about this order: Nashik, Aurangabad (Chhatrapati Sambhajinagar), Thane, Solapur, Kolhapur, Amravati, Agra, Meerut, Prayagraj, Bareilly, Moradabad, Jhansi, Saharanpur, Gwalior, Ujjain, Rajkot, Jamnagar, Bhavnagar, Kota, Bikaner, Ajmer, Jalandhar, Howrah, Asansol, Durgapur, Siliguri, Dhanbad, Jamshedpur, Hubballi, Belagavi, Kalaburagi, Tiruppur, Tirunelveli, Warangal, Guntur, Nellore, Kurnool, Cuttack, Bilaspur (Chhattisgarh), Gaya, Bhagalpur, Muzaffarpur.
