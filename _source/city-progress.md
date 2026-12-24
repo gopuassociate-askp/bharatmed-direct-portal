@@ -91,6 +91,13 @@ Totals: 70 cities, 216 hospitals with doctor lists, 23904 doctors.
 | Udaipur | 1 | 62 | no |
 <!-- COUNTS-END -->
 
+## Order of work (from 24 Dec 2026, the user's words: "Add all the left out major cities than small cities than outside india")
+
+1. Major Indian cities with no doctor list yet, in about this order: Nashik, Aurangabad (Chhatrapati Sambhajinagar), Thane, Solapur, Kolhapur, Amravati, Agra, Meerut, Prayagraj, Bareilly, Moradabad, Jhansi, Saharanpur, Gwalior, Ujjain, Rajkot, Jamnagar, Bhavnagar, Kota, Bikaner, Ajmer, Jalandhar, Howrah, Asansol, Durgapur, Siliguri, Dhanbad, Jamshedpur, Hubballi, Belagavi, Kalaburagi, Tiruppur, Tirunelveli, Warangal, Guntur, Nellore, Kurnool, Cuttack, Bilaspur (Chhattisgarh), Gaya, Bhagalpur, Muzaffarpur.
+2. Then smaller cities and towns (NMC list of MBBS colleges as the finding list), and partial lists in covered cities.
+3. Then hospitals abroad (`abroad/doctors.json`, WDOMS as the finding list).
+A city moves off list 1 once it is in the counts table. Both jobs read this order.
+
 ## Cities with no doctor list yet (start here, nightly round)
 
 None from the queue (Puducherry added 21 Dec). New cities beyond the queue are listed in the counts table; pick new towns not in it.
