@@ -138,6 +138,7 @@ Ignore a claim older than 3 hours (that run probably stopped). Format: `date tim
 
 24 Dec 2026 11:06 IST | doctor lists | Nashik, Aurangabad, Thane, Kolhapur, Solapur, Agra, Meerut, Prayagraj, Gwalior, Ujjain, Rajkot, Kota | daytime round
 24 Dec 2026 11:20 IST | doctor lists | Bareilly, Moradabad, Jhansi, Saharanpur, Jamnagar, Bhavnagar, Bikaner, Ajmer, Jalandhar, Siliguri, Durgapur, Asansol, Howrah, Dhanbad, Jamshedpur, Hubballi, Kalaburagi, Tiruppur, Tirunelveli, Warangal, Guntur, Nellore, Kurnool, Cuttack, Bilaspur (CG), Gaya, Bhagalpur, Muzaffarpur | daytime round
+24 Dec 2026 11:45 IST | doctor lists | Amravati, Latur, Nanded, Loni (Pravara), Miraj (Sangli), Akola; Sagar, Rewa, Ratlam, Satna, Dewas; Kollam, Kannur, Thanjavur, Erode | daytime round
 
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
