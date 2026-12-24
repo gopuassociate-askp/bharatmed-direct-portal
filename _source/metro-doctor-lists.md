@@ -350,3 +350,51 @@ Not done: Fortis Kangra (not on the Fortis site).
 | North Eastern Indira Gandhi Regional Institute of Health and Medical Sciences (NEIGRIHMS), Mawdiangdiang, Shillong | h20391, h20441 | 60 |
 | Jawaharlal Nehru Medical College Hospital, AMU Campus, Civil Lines, Aligarh | h27556 | 183 |
 | Geetanjali Medical College & Hospital, Hiranmagri Extn, Udaipur | h23696 | 62 |
+
+## Done (part 23, 24 Dec 2026)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Medicover Hospitals (Ashoka Medicover), Parab Nagar, Indira Nagar, Nashik, Nashik | aHOSP27P210515, j3783, s5894 | 38 |
+| MGM Medical College & Hospital, N-6 CIDCO, Aurangabad (Chhatrapati Sambhajinagar), Aurangabad | h15842, aHOSP27P78996 | 113 |
+| United CIIGMA Hospitals (a unit of CARE Hospitals), Dargah Road, Shahnoorwadi, Aurangabad (Chhatrapati Sambhajinagar), Aurangabad | aHOSP27P78959, i5246 | 20 |
+| Jupiter Hospital, Eastern Express Highway, Thane West, Thane, Thane | h17724, h19631, aHOSP27P79037 | 117 |
+| Aster Aadhar Hospital, Shastri Nagar, Kolhapur, Kolhapur | h16252 | 65 |
+| Ashwini Rural Medical College Hospital & Research Centre, Kumbhari, Solapur, Solapur | aHOSP27P79016 | 396 |
+| S.N. Medical College and Hospital (Sarojini Naidu Medical College), M.G. Road, Agra, Agra | h27388, aHOSP9G05636, on3079638249 | 185 |
+| Pushpanjali Hospital and Research Centre, Delhi Gate, Agra, Agra | h27529 | 64 |
+| LLRM Medical College and Sardar Vallabhbhai Patel Hospital, Garh Road, Meerut, Meerut | h29734, aHOSP9G05577, on7488942346 | 156 |
+| Chhatrapati Shivaji Subharti Hospital (Subharti Medical College), Delhi-Haridwar Bypass, Meerut, Meerut | h29703 | 113 |
+| Swaroop Rani Nehru Hospital (Moti Lal Nehru Medical College), M.G. Marg, Prayagraj, Prayagraj | h27675, aHOSP9G06082, on6897674804 | 145 |
+| N.M. Virani Wockhardt Hospital, Kalawad Road, Rajkot, Rajkot | h7573, h7662, aHOSP24P88904 | 41 |
+| R.D. Gardi Medical College & C.R. Gardi Hospital, Surasa, Agar Road, Ujjain, Ujjain | aHOSP23P10745, on3696028482 | 160 |
+| Shri Ram Murti Smarak Institute of Medical Sciences (SRMS IMS) Hospital, Nainital Road, Bareilly, Bareilly | h27988, h27999, h27877 | 130 |
+| Ujala Cygnus Brightstar Hospital, Sector 16A, New Moradabad, Moradabad, Moradabad | aHOSP9P120513, j6983 | 21 |
+| Maharani Laxmi Bai Medical College and Hospital, Kanpur Road, Jhansi, Jhansi | aHOSP9G06022, ow1361487785 | 113 |
+| Government Medical College & Sir Takhtasinhji (Sir T.) General Hospital, Jail Road, Bhavnagar, Bhavnagar | h6583, h6541, aHS24014096, on7935282320 | 288 |
+| Punjab Institute of Medical Sciences (PIMS), Garha Road, Jalandhar, Jalandhar | h21950, h21951, aHOSP3G207165 | 72 |
+| ESIC Medical College and Hospital, Sedam Road, Kalaburagi, Kalaburagi | aHOSP98G112462 | 119 |
+| Kauvery Hospital (formerly Galaxy Hospitals), North Bypass Road, Vannarpettai, Tirunelveli, Tirunelveli | aHOSP33P149948, h25768, aHOSP33P19446 | 75 |
+| Government Medical College and Hospital, Dharapuram Road, Tiruppur, Tiruppur | aHOSP33G16874 | 41 |
+| Medicover Hospitals, Shyampet, Hanamkonda, Warangal, Warangal | aHOSP36P210082 | 20 |
+| Brahmananda Narayana Multispeciality Hospital, Tamolia, Jamshedpur, Jamshedpur | h11211 | 19 |
+| Asarfi Hospital, Baramuri, Dhanbad, Dhanbad | h11163 | 41 |
+| Healthworld Hospitals, City Centre, Durgapur, Durgapur | aHOSP19P26252257, j7155, s9940 | 108 |
+| Healthworld Hospitals, Shristi Nagar, Asansol, Asansol | aHOSP19P26189473 | 47 |
+| Narayana Superspeciality Hospital, Andul Road, Howrah, Howrah | aHOSP19P25149857, s9913 | 53 |
+| Narayana Medical College Hospital (Narayana General & Super Speciality Hospital), Chinthareddypalem, Nellore, Nellore | h1012, aHOSP28P95754 | 262 |
+| Aster Ramesh Hospital (Dr Ramesh Cardiac and Multispeciality Hospital), Nagarampalem, Guntur, Guntur | i171 | 53 |
+| Acharya Harihar Post Graduate Institute of Cancer (AHPGIC), Mangalabag, Cuttack, Cuttack | aHOSP21G25242919 | 38 |
+| Apollo Hospitals, Seepat Road (Lingiyadih), Bilaspur, Bilaspur (CG) | h2745, aHOSP22P26131145 | 38 |
+| Sri Krishna Medical College and Hospital (SKMCH), Umanagar, Muzaffarpur, Muzaffarpur | h2049, h2012, aHOSP10G06343 | 98 |
+| Dr. Panjabrao Deshmukh Memorial Medical College and Hospital, Shivaji Nagar, Amravati, Amravati | aHOSP27P79292 | 212 |
+| Government Medical College and Hospital, Akola, Akola | aHOSP27G16708 | 214 |
+| Dr. Vitthalrao Vikhe Patil Pravara Rural Hospital (Rural Medical College), Loni, Ahmednagar, Loni | aHOSP27P78935 | 165 |
+| MIMSR Medical College and Yashwantrao Chavan Rural Hospital, Ambajogai Road, Latur, Latur | h16439, aHOSP27P78961 | 94 |
+| Government Medical College and Hospital, Miraj, Miraj | aHOSP27G25271965, on7226642418 | 83 |
+| Dr. Shankarrao Chavan Government Medical College and Hospital, Vishnupuri, Nanded, Nanded | aHOSP27G16735 | 52 |
+| Dr. Laxminarayan Pandey Government Medical College Hospital, Sailana Road, Banjali, Ratlam, Ratlam | aHOSP23G111542 | 68 |
+| Shyam Shah Medical College & Sanjay Gandhi Memorial Hospital, Rewa, Rewa | aHOSP23G01370, on5068402076 | 44 |
+| Travancore Medical College Hospital (Travancore Medicity), Umayanalloor, Kollam, Kollam | h14173, j2690 | 216 |
+| Aster MIMS Hospital, Chala East, Kannur, Kannur | j2628 | 108 |
+| Thanjavur Medical College Hospital, Medical College Road, Thanjavur, Thanjavur | aHOSP33G16905 | 101 |
