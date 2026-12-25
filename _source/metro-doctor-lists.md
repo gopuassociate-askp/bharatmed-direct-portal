@@ -463,3 +463,15 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Gauhati Medical College and Hospital (GMCH), Bhangagarh, Guwahati, Guwahati | h1472, h1482, aHOSP18G36467 | 383 |
 | Dr. B.R. Ambedkar Memorial Hospital (Pt. J.N.M. Medical College), Jail Road, Raipur, Raipur | h3101, h3095 | 184 |
 | Government Doon Medical College Hospital (Doon Hospital), near MKP Inter College, Dehradun, Dehradun | aHOSP5G02421, on4254504792, h30551 | 82 |
+
+## Done (part 28, 25 Dec 2026, government hospitals)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Nalanda Medical College and Hospital (NMCH), Kankarbagh, Patna, Patna | h2119 | 117 |
+| Government Medical College Srinagar and SMHS Hospital, Karan Nagar, Srinagar, Srinagar | h11056, aHOSP1G53885 | 220 |
+| Chittaranjan National Cancer Institute (CNCI), Hazra and New Town campuses, Kolkata, Kolkata | h31469, aHOSP19G13567 | 46 |
+| Sri Venkateswara Medical College and SVRR Government General (Ruia) Hospital, Tirupati, Tirupati | aHOSP28G95483 | 146 |
+| Sri Jayadeva Institute of Cardiovascular Sciences and Research, Jayanagar, Bengaluru, Bengaluru | h12812, h12260, j2252 | 117 |
+| Government Kilpauk Medical College and Hospital, Kilpauk, Chennai, Chennai | aHOSP33G16892, aHOSP33G188725 | 130 |
+| Government Omandurar Medical College and Tamil Nadu Government Multi Super Speciality Hospital, Omandurar Government Estate, Chennai, Chennai | aHOSP33G85057, aHOSP33G85072 | 41 |

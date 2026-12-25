@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 125 cities, 302 hospitals with doctor lists, 35426 doctors.
+Totals: 125 cities, 309 hospitals with doctor lists, 36243 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -25,10 +25,10 @@ Totals: 125 cities, 302 hospitals with doctor lists, 35426 doctors.
 | Indore | 5 | 371 | yes |
 | Mumbai | 17 | 3346 | no |
 | Delhi | 19 | 3486 | no |
-| Chennai | 9 | 1241 | no |
-| Bengaluru | 11 | 1122 | no |
+| Chennai | 11 | 1412 | no |
+| Bengaluru | 12 | 1239 | no |
 | Hyderabad | 10 | 1085 | no |
-| Kolkata | 11 | 1103 | no |
+| Kolkata | 12 | 1149 | no |
 | Pune | 5 | 767 | no |
 | Ahmedabad | 5 | 338 | no |
 | Lucknow | 6 | 795 | no |
@@ -36,7 +36,7 @@ Totals: 125 cities, 302 hospitals with doctor lists, 35426 doctors.
 | Chandigarh | 2 | 145 | no |
 | Raipur | 3 | 296 | no |
 | Varanasi | 1 | 82 | no |
-| Patna | 4 | 256 | no |
+| Patna | 5 | 373 | no |
 | Bhubaneswar | 5 | 635 | no |
 | Guwahati | 3 | 445 | no |
 | Surat | 3 | 226 | no |
@@ -53,7 +53,7 @@ Totals: 125 cities, 302 hospitals with doctor lists, 35426 doctors.
 | Dehradun | 3 | 309 | no |
 | Mangaluru | 1 | 16 | no |
 | Mysuru | 2 | 250 | no |
-| Srinagar | 1 | 49 | no |
+| Srinagar | 2 | 269 | no |
 | Jammu | 2 | 65 | no |
 | Vijayawada | 3 | 246 | no |
 | Ranchi | 3 | 303 | no |
@@ -84,7 +84,7 @@ Totals: 125 cities, 302 hospitals with doctor lists, 35426 doctors.
 | Manipal | 1 | 152 | no |
 | Wardha | 2 | 408 | no |
 | Karad | 1 | 197 | no |
-| Tirupati | 1 | 319 | no |
+| Tirupati | 2 | 465 | no |
 | Imphal | 1 | 141 | no |
 | Shillong | 1 | 60 | no |
 | Aligarh | 1 | 183 | no |
@@ -158,6 +158,8 @@ Done 25 Dec 2026 (part 26): MGM/MY Indore, LTMG Sion, Nair, JJ Mumbai (KEM Mumba
 Still partial (add only missing doctors): MGM/MY Indore (radiology and super-specialities; MYH roster PDF is in an old Hindi font), LTMG (pulmonary, paediatric surgery, radiology, surgical gastro, urology), Nair (OBGY onward), JJ (cardiology, nephrology, neurosurgery, plastic, skin, ENT, dental, chest), KEM (dental, transfusion), NRS (11 departments), SSKM (other departments on ipgmer.gov.in), LHMC (surgery onward), Stanley (most departments), BJMC Civil (psychiatry, skin, anaesthesia, radiology, chest, emergency), GMC Surat (only medicine and paediatrics), SSG Vadodara (eye, ENT, psychiatry, skin, chest, anaesthesia, radiology, dental), Osmania (paediatrics, OBG, eye, ENT, psychiatry, chest and cancer units work at other hospitals; names are on the same PDF).
 Done 25 Dec 2026 (part 27): GMC Amritsar, GMC Jammu, PDU Rajkot, GMC Thrissur, GMC Kottayam, Rajaji Madurai, GGH Vijayawada, GMCH Guwahati, Ambedkar/JNM Raipur, Doon Dehradun; state capitals Zoram Aizawl, AGMC Agartala, GMERS Gandhinagar.
 Also partial: GMC Jammu (most department pages did not answer), PDU Rajkot (cardiology, neurology, urology, plastic, emergency say coming soon), GMC Kottayam and Rajaji Madurai (about 15 departments each not read), GGH Vijayawada (ortho, psychiatry, radiology, super-specialities), AGMC Agartala and GMERS Gandhinagar (several pages refused).
+Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ruia Tirupati, Jayadeva Bengaluru, Kilpauk and Omandurar Chennai. Partial: Tirupati (eye, ENT, anaesthesia, radiology, skin, psychiatry, emergency, paediatric surgery), Kilpauk (about 20 departments at kilpaukmedicalcollege.ac.in/departments.php), Omandurar (super-speciality departments not on the college site).
+Not usable (25 Dec afternoon): Goa Medical College (gmc.goa.gov.in refuses readers), IGMCRI Puducherry (no current list), JNIMS Imphal (2022 lists only), Capital Hospital Bhubaneswar (no faculty list), RG Kar Kolkata (rgkmc.edu.in refuses readers), UN Mehta Ahmedabad (no names), NIMHANS (names load by script), Niloufer Hyderabad (no own list).
 Not usable yet: NSCB Jabalpur (current pages empty to the reader; only 2018-19 PDFs, held back), Victoria district hospital Jabalpur (no doctor list on an official site), AIIMS Bhopal (refuses readers), Sassoon Pune (bjgmcpune.org refuses readers), Calcutta Medical College (no list), PMCH Patna (site gives no text), Madras Medical College RGGGH (refuses readers), BMCRI Bengaluru (refuses readers), GMC Thiruvananthapuram (faculty list gives no departments; held back), KGH Visakhapatnam (only a July 2023 heads list readable; held back), Mysore Medical College / KR Hospital (no official site found), GMC Kozhikode (refuses readers), Coimbatore Medical College (no faculty links), TRIHMS Itanagar (site shows no text), STNM Gangtok (no doctor list).
 
 ## Order of work (from 24 Dec 2026, the user's words: "Add all the left out major cities than small cities than outside india")
@@ -207,7 +209,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-25 Dec 2026 13:45 IST | doctor lists, government hospitals | Goa Medical College Panaji, IGMCRI Puducherry, JNIMS Imphal, Capital Hospital Bhubaneswar, NMCH Patna; Kilpauk and Omandurar Chennai, Jayadeva and NIMHANS Bengaluru, Niloufer Hyderabad; RG Kar and CNCI Kolkata, UN Mehta Ahmedabad, GMC Srinagar, SVMC Ruia Tirupati | afternoon round
 
 
 
