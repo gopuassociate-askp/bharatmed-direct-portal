@@ -483,3 +483,12 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Government Kilpauk Medical College and Hospital, Kilpauk, Chennai, Chennai (missing departments) | aHOSP33G16892, aHOSP33G188725 | +88, now 218 |
 | Government Stanley Medical College and Hospital, Old Jail Road, Royapuram, Chennai, Chennai (missing departments) | aHOSP33G16902, aHOSP33G190111, aHOSP33G206399, aHOSP33G188724 | +67, now 132 |
 | Nil Ratan Sircar (NRS) Medical College and Hospital, AJC Bose Road, Sealdah, Kolkata, Kolkata (missing departments) | aHOSP19G26174647, ow1234548390, on5832603585, on5832603385 | +102, now 250 |
+
+## Done (part 30, 25 Dec 2026, missing departments)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| BYL Nair Charitable Hospital (TN Medical College), Mumbai Central, Mumbai, Mumbai (missing departments) | aHOSP27G16732 | +161, now 275 |
+| Grant Government Medical College and Sir JJ Group of Hospitals, Byculla, Mumbai, Mumbai (missing departments) | aHOSP27G16723, ow803325198 | +21, now 178 |
+| Government Rajaji Hospital (Madurai Medical College), Panagal Road, Madurai, Madurai (missing departments) | aHOSP33G16900, aHOSP33G17794, aHOSP33G209882, ow781364732 | +73, now 220 |
+| B.J. Medical College and Civil Hospital, Asarwa, Ahmedabad, Ahmedabad (missing departments) | h5009, h5032, h5046 | +59, now 206 |
