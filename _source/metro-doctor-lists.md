@@ -420,3 +420,28 @@ Not done: Fortis Kangra (not on the Fortis site).
 | MM Institute of Medical Sciences & Research (MMIMSR) Hospital, Mullana, Ambala, Ambala | i4874, aHOSP6P02104 | 197 |
 | Kalpana Chawla Government Medical College & Hospital, Karnal, Karnal | aHOSP6G03691 | 31 |
 | Muzaffarnagar Medical College & Mahesh Hospital, Begrajpur, Muzaffarnagar, Muzaffarnagar | h30006 | 202 |
+
+## Done (part 26, 25 Dec 2026, government hospitals)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| MGM Medical College & Maharaja Yeshwantrao (MY) Hospital, MYH Campus, Indore, Indore | h15094, aHOSP23G01412, ow191800341 | 162 |
+| Rajendra Institute of Medical Sciences (RIMS), Bariatu, Ranchi, Ranchi | h11500, h11342, on7676866181 | 233 |
+| Nil Ratan Sircar (NRS) Medical College and Hospital, AJC Bose Road, Sealdah, Kolkata, Kolkata | aHOSP19G26174647, ow1234548390, on5832603585, on5832603385 | 148 |
+| SSKM Hospital & IPGME&R (Institute of Post Graduate Medical Education & Research), AJC Bose Road, Kolkata, Kolkata | h31450, aHOSP19G26194263, ow52097642 | 287 |
+| Maulana Azad Medical College and Lok Nayak (LNJP) Hospital, Jawaharlal Nehru Marg, New Delhi, New Delhi | aHOSP7G25275061, ow289405081 | 135 |
+| Atal Bihari Vajpayee Institute of Medical Sciences and Dr. Ram Manohar Lohia Hospital, Baba Kharak Singh Marg, New Delhi, New Delhi | aHOSP37G31478 | 158 |
+| Lady Hardinge Medical College and Smt. Sucheta Kriplani Hospital, Shaheed Bhagat Singh Marg, New Delhi, New Delhi | aHOSP37G28616, on7138534287 | 80 |
+| University College of Medical Sciences and Guru Teg Bahadur Hospital, Dilshad Garden, Delhi, Delhi | aHOSP7G25296027 | 101 |
+| Govind Ballabh Pant Institute of Postgraduate Medical Education and Research (GIPMER), Jawaharlal Nehru Marg, New Delhi, New Delhi | aHOSP7G25260655, ow289405076 | 68 |
+| Gandhi Medical College and Hospital, Musheerabad, Secunderabad, Hyderabad, Hyderabad | h26831, aHOSP36G132844 | 193 |
+| Osmania General Hospital (Osmania Medical College), Afzalgunj, Hyderabad, Hyderabad | aHOSP36G132848 | 221 |
+| Government Stanley Medical College and Hospital, Old Jail Road, Royapuram, Chennai, Chennai | aHOSP33G16902, aHOSP33G190111, aHOSP33G206399, aHOSP33G188724 | 65 |
+| B.J. Medical College and Civil Hospital, Asarwa, Ahmedabad, Ahmedabad | h5009, h5032, h5046 | 147 |
+| Government Medical College and New Civil Hospital, Majura Gate, Surat, Surat | h7843, h8025, aHS24022080 | 45 |
+| Medical College Baroda and Sir Sayajirao General (SSG) Hospital, Anandpura, Vadodara, Vadodara | h8235, aHS24019148, on7866687073 | 116 |
+| GSVM Medical College and LLR (Hallett) Hospital, Swaroop Nagar, Kanpur, Kanpur | h29158, h29136, aHOSP9G05703 | 141 |
+| Lokmanya Tilak Municipal General Hospital (LTMGH, Sion Hospital), Sion, Mumbai, Mumbai | aHOSP27G16734 | 184 |
+| BYL Nair Charitable Hospital (TN Medical College), Mumbai Central, Mumbai, Mumbai | aHOSP27G16732 | 114 |
+| Grant Government Medical College and Sir JJ Group of Hospitals, Byculla, Mumbai, Mumbai | aHOSP27G16723, ow803325198 | 157 |
+| KEM Hospital (Seth GS Medical College), Parel, Mumbai, Mumbai | aHOSP27G16731 | 259 |
