@@ -202,6 +202,8 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
+25 Dec 2026 12:45 IST | doctor lists, government hospitals | GMC Kozhikode, GMC Kottayam, GMC Thrissur, Coimbatore Medical College, Madurai Medical College; Andhra Medical College KGH Visakhapatnam, Siddhartha GMC Vijayawada, GMCH Guwahati, Pt JNM Raipur, Doon Medical College Dehradun; GMC Amritsar, GMC Jammu, Mysore Medical College, PDU Rajkot; AGMC Agartala, ZMC Aizawl, TRIHMS Naharlagun, STNM Gangtok, GMERS Gandhinagar | daytime round
+
 
 
 
