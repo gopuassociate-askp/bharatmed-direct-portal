@@ -492,3 +492,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Grant Government Medical College and Sir JJ Group of Hospitals, Byculla, Mumbai, Mumbai (missing departments) | aHOSP27G16723, ow803325198 | +21, now 178 |
 | Government Rajaji Hospital (Madurai Medical College), Panagal Road, Madurai, Madurai (missing departments) | aHOSP33G16900, aHOSP33G17794, aHOSP33G209882, ow781364732 | +73, now 220 |
 | B.J. Medical College and Civil Hospital, Asarwa, Ahmedabad, Ahmedabad (missing departments) | h5009, h5032, h5046 | +59, now 206 |
+
+## Done (part 31, 25 Dec 2026, government hospitals)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| K.A.P. Viswanatham Government Medical College & Mahatma Gandhi Memorial Government Hospital, Periyamilaguparai, Tiruchirappalli, Tiruchirappalli | aHOSP33G16885, ow989173710 | 188 |
+| Government General Hospital (Guntur Medical College), Guntur, Guntur | aHOSP28G96070 | 134 |
+| Chhattisgarh Institute of Medical Sciences (CIMS), Bilaspur, Bilaspur (CG) | h2691, aHS22007144 | 34 |

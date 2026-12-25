@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 125 cities, 309 hospitals with doctor lists, 36814 doctors.
+Totals: 125 cities, 312 hospitals with doctor lists, 37170 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -75,7 +75,7 @@ Totals: 125 cities, 309 hospitals with doctor lists, 36814 doctors.
 | Mangalagiri | 1 | 146 | no |
 | Bilaspur (HP) | 1 | 65 | no |
 | Panaji | 1 | 83 | no |
-| Tiruchirappalli | 3 | 152 | no |
+| Tiruchirappalli | 4 | 340 | no |
 | Salem | 1 | 33 | no |
 | Deoghar | 1 | 66 | no |
 | Kottayam | 2 | 305 | no |
@@ -114,9 +114,9 @@ Totals: 125 cities, 309 hospitals with doctor lists, 36814 doctors.
 | Asansol | 1 | 47 | no |
 | Howrah | 1 | 53 | no |
 | Nellore | 1 | 262 | no |
-| Guntur | 1 | 53 | no |
+| Guntur | 2 | 187 | no |
 | Cuttack | 1 | 38 | no |
-| Bilaspur (CG) | 1 | 38 | no |
+| Bilaspur (CG) | 2 | 72 | no |
 | Muzaffarpur | 1 | 98 | no |
 | Amravati | 1 | 212 | no |
 | Akola | 1 | 214 | no |
@@ -161,6 +161,8 @@ Also partial: GMC Jammu (most department pages did not answer), PDU Rajkot (card
 Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ruia Tirupati, Jayadeva Bengaluru, Kilpauk and Omandurar Chennai. Partial: Tirupati (eye, ENT, anaesthesia, radiology, skin, psychiatry, emergency, paediatric surgery), Kilpauk (about 20 departments at kilpaukmedicalcollege.ac.in/departments.php), Omandurar (super-speciality departments not on the college site).
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
+Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Missing (25 Dec afternoon round 2): GMKMC Salem (no official site found), Tirunelveli Medical College (tvmctvl.tn.gov.in refuses automated reading), ACSR Nellore (no readable faculty index), MGM Jamshedpur (faculty PDFs only behind Download buttons, needs a browser), SNMMCH Dhanbad (no official site found).
 Not usable (25 Dec afternoon): Goa Medical College (gmc.goa.gov.in refuses readers), IGMCRI Puducherry (no current list), JNIMS Imphal (2022 lists only), Capital Hospital Bhubaneswar (no faculty list), RG Kar Kolkata (rgkmc.edu.in refuses readers), UN Mehta Ahmedabad (no names), NIMHANS (names load by script), Niloufer Hyderabad (no own list).
 Not usable yet: NSCB Jabalpur (current pages empty to the reader; only 2018-19 PDFs, held back), Victoria district hospital Jabalpur (no doctor list on an official site), AIIMS Bhopal (refuses readers), Sassoon Pune (bjgmcpune.org refuses readers), Calcutta Medical College (no list), PMCH Patna (site gives no text), Madras Medical College RGGGH (refuses readers), BMCRI Bengaluru (refuses readers), GMC Thiruvananthapuram (faculty list gives no departments; held back), KGH Visakhapatnam (only a July 2023 heads list readable; held back), Mysore Medical College / KR Hospital (no official site found), GMC Kozhikode (refuses readers), Coimbatore Medical College (no faculty links), TRIHMS Itanagar (site shows no text), STNM Gangtok (no doctor list).
 
@@ -211,7 +213,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-25 Dec 2026 14:20 IST | doctor lists, government hospitals | GMKMC Salem, KAPV GMC Tiruchirappalli, GMC Tirunelveli; GMC Guntur, ACSR GMC Nellore, CIMS Bilaspur (CG); MGM Medical College Jamshedpur, SNMMCH Dhanbad | afternoon round 2
 
 
 
