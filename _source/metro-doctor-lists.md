@@ -500,3 +500,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 | K.A.P. Viswanatham Government Medical College & Mahatma Gandhi Memorial Government Hospital, Periyamilaguparai, Tiruchirappalli, Tiruchirappalli | aHOSP33G16885, ow989173710 | 188 |
 | Government General Hospital (Guntur Medical College), Guntur, Guntur | aHOSP28G96070 | 134 |
 | Chhattisgarh Institute of Medical Sciences (CIMS), Bilaspur, Bilaspur (CG) | h2691, aHS22007144 | 34 |
+
+## Done (part 32, 25 Dec 2026 night, government hospitals)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| BRD Medical College and Nehru Hospital, Gulharia, Gorakhpur, Gorakhpur | h28844, aHOSP9G05726 | 141 |
+| Government Medical College Hospital, Parippally, Kollam, Kollam | ow818116984, ow818116985 | 133 |
+| Veer Surendra Sai Institute of Medical Sciences and Research (VIMSAR), Burla, Sambalpur, Burla | h20658, h21230, aHOSP21G26167493, on7062117296 | 133 |
