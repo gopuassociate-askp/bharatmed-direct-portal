@@ -210,6 +210,8 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
+25 Dec 2026 14:40 IST | doctor lists, missing departments only | Nair and JJ Mumbai, Rajaji Madurai, BJMC Civil Ahmedabad | afternoon round
+
 
 
 
