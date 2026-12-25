@@ -15,22 +15,22 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 122 cities, 271 hospitals with doctor lists, 30818 doctors.
+Totals: 122 cities, 289 hospitals with doctor lists, 33378 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
 | Nagpur | 20 | 1128 | yes |
 | Jabalpur | 8 | 186 | yes |
 | Bhopal | 1 | 151 | yes |
-| Indore | 4 | 209 | yes |
-| Mumbai | 14 | 2832 | no |
-| Delhi | 14 | 2944 | no |
-| Chennai | 8 | 1176 | no |
+| Indore | 5 | 371 | yes |
+| Mumbai | 17 | 3346 | no |
+| Delhi | 19 | 3486 | no |
+| Chennai | 9 | 1241 | no |
 | Bengaluru | 11 | 1122 | no |
-| Hyderabad | 8 | 671 | no |
-| Kolkata | 10 | 922 | no |
+| Hyderabad | 10 | 1085 | no |
+| Kolkata | 11 | 1103 | no |
 | Pune | 5 | 767 | no |
-| Ahmedabad | 4 | 191 | no |
+| Ahmedabad | 5 | 338 | no |
 | Lucknow | 6 | 795 | no |
 | Jaipur | 5 | 571 | no |
 | Chandigarh | 2 | 145 | no |
@@ -39,8 +39,8 @@ Totals: 122 cities, 271 hospitals with doctor lists, 30818 doctors.
 | Patna | 4 | 256 | no |
 | Bhubaneswar | 5 | 635 | no |
 | Guwahati | 2 | 62 | no |
-| Surat | 2 | 181 | no |
-| Vadodara | 1 | 46 | no |
+| Surat | 3 | 226 | no |
+| Vadodara | 2 | 162 | no |
 | Visakhapatnam | 3 | 64 | no |
 | Kochi | 5 | 896 | no |
 | Coimbatore | 4 | 570 | no |
@@ -56,12 +56,12 @@ Totals: 122 cities, 271 hospitals with doctor lists, 30818 doctors.
 | Srinagar | 1 | 49 | no |
 | Jammu | 1 | 21 | no |
 | Vijayawada | 2 | 116 | no |
-| Ranchi | 2 | 70 | no |
+| Ranchi | 3 | 303 | no |
 | Gurugram | 4 | 574 | no |
 | Navi Mumbai | 1 | 95 | no |
 | Faridabad | 1 | 38 | no |
 | Bathinda | 2 | 83 | no |
-| Kanpur | 1 | 82 | no |
+| Kanpur | 2 | 223 | no |
 | Noida | 2 | 215 | no |
 | Ghaziabad | 1 | 223 | no |
 | Amritsar | 1 | 40 | no |
@@ -151,6 +151,10 @@ The user's words: "Priority now: doctor lists of government hospitals. Start wit
 2. Government hospitals in the other state capitals.
 3. Then back to the order below: left-out cities, towns, abroad.
 
+Done 25 Dec 2026 (part 26): MGM/MY Indore, LTMG Sion, Nair, JJ Mumbai (KEM Mumbai filled to 259), MAMC/LNJP, RML, LHMC, UCMS-GTB, GIPMER Delhi, NRS Kolkata (SSKM filled to 287), RIMS Ranchi, Gandhi and Osmania Hyderabad, Stanley Chennai, BJMC Civil Ahmedabad, GMC Surat, SSG Vadodara, GSVM Kanpur.
+Still partial (add only missing doctors): MGM/MY Indore (radiology and super-specialities; MYH roster PDF is in an old Hindi font), LTMG (pulmonary, paediatric surgery, radiology, surgical gastro, urology), Nair (OBGY onward), JJ (cardiology, nephrology, neurosurgery, plastic, skin, ENT, dental, chest), KEM (dental, transfusion), NRS (11 departments), SSKM (other departments on ipgmer.gov.in), LHMC (surgery onward), Stanley (most departments), BJMC Civil (psychiatry, skin, anaesthesia, radiology, chest, emergency), GMC Surat (only medicine and paediatrics), SSG Vadodara (eye, ENT, psychiatry, skin, chest, anaesthesia, radiology, dental), Osmania (paediatrics, OBG, eye, ENT, psychiatry, chest and cancer units work at other hospitals; names are on the same PDF).
+Not usable yet: NSCB Jabalpur (current pages empty to the reader; only 2018-19 PDFs, held back), Victoria district hospital Jabalpur (no doctor list on an official site), AIIMS Bhopal (refuses readers), Sassoon Pune (bjgmcpune.org refuses readers), Calcutta Medical College (no list), PMCH Patna (site gives no text), Madras Medical College RGGGH (refuses readers), BMCRI Bengaluru (refuses readers), GMC Thiruvananthapuram (faculty list gives no departments; held back).
+
 ## Order of work (from 24 Dec 2026, the user's words: "Add all the left out major cities than small cities than outside india")
 
 1. Major Indian cities with no doctor list yet, in about this order: Nashik, Aurangabad (Chhatrapati Sambhajinagar), Thane, Solapur, Kolhapur, Amravati, Agra, Meerut, Prayagraj, Bareilly, Moradabad, Jhansi, Saharanpur, Gwalior, Ujjain, Rajkot, Jamnagar, Bhavnagar, Kota, Bikaner, Ajmer, Jalandhar, Howrah, Asansol, Durgapur, Siliguri, Dhanbad, Jamshedpur, Hubballi, Belagavi, Kalaburagi, Tiruppur, Tirunelveli, Warangal, Guntur, Nellore, Kurnool, Cuttack, Bilaspur (Chhattisgarh), Gaya, Bhagalpur, Muzaffarpur.
@@ -198,7 +202,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-25 Dec 2026 12:10 IST | doctor lists, government hospitals | NSCB + Victoria district hospital Jabalpur, AIIMS Bhopal, MGM/MY Indore; KEM, LTMG Sion, Nair, Grant/JJ Mumbai, BJGMC Sassoon Pune; MAMC/LNJP, ABVIMS RML, Lady Hardinge, UCMS-GTB Delhi; IPGMER SSKM, Calcutta Medical College, NRS Kolkata, PMCH Patna, RIMS Ranchi; Madras Medical College RGGGH, Stanley Chennai, Osmania, Gandhi Hyderabad, BMCRI Bengaluru; BJMC Civil Ahmedabad, GMC Surat, BMC SSG Vadodara, GSVM Kanpur, GMC Thiruvananthapuram | daytime round
 
 
 
