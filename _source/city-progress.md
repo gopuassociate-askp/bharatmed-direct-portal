@@ -198,6 +198,8 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
+25 Dec 2026 12:10 IST | doctor lists, government hospitals | NSCB + Victoria district hospital Jabalpur, AIIMS Bhopal, MGM/MY Indore; KEM, LTMG Sion, Nair, Grant/JJ Mumbai, BJGMC Sassoon Pune; MAMC/LNJP, ABVIMS RML, Lady Hardinge, UCMS-GTB Delhi; IPGMER SSKM, Calcutta Medical College, NRS Kolkata, PMCH Patna, RIMS Ranchi; Madras Medical College RGGGH, Stanley Chennai, Osmania, Gandhi Hyderabad, BMCRI Bengaluru; BJMC Civil Ahmedabad, GMC Surat, BMC SSG Vadodara, GSVM Kanpur, GMC Thiruvananthapuram | daytime round
+
 
 
 
