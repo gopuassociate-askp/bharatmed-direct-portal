@@ -445,3 +445,21 @@ Not done: Fortis Kangra (not on the Fortis site).
 | BYL Nair Charitable Hospital (TN Medical College), Mumbai Central, Mumbai, Mumbai | aHOSP27G16732 | 114 |
 | Grant Government Medical College and Sir JJ Group of Hospitals, Byculla, Mumbai, Mumbai | aHOSP27G16723, ow803325198 | 157 |
 | KEM Hospital (Seth GS Medical College), Parel, Mumbai, Mumbai | aHOSP27G16731 | 259 |
+
+## Done (part 27, 25 Dec 2026, government hospitals)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Government Medical College and Guru Nanak Dev Hospital, Majitha Road, Amritsar, Amritsar | h21483 | 118 |
+| Government Medical College Hospital, Bakshi Nagar, Jammu, Jammu | h11023, h10991 | 44 |
+| PDU Government Medical College and Civil Hospital, Jamnagar Road, Rajkot, Rajkot | h5005, aHS24009133 | 98 |
+| Zoram Medical College and State Referral Hospital, Falkawn, Aizawl, Aizawl | aHS15003045, on6909859597 | 66 |
+| Agartala Government Medical College and GBP Hospital, Kunjaban, Agartala, Agartala | h27317, aHS16001016, h27328 | 57 |
+| GMERS Medical College and General Hospital (Civil Hospital campus), Gandhinagar, Gandhinagar | aHS24006056, ow337790124 | 66 |
+| Government Medical College Hospital, Mulamkunnathukavu, Thrissur, Thrissur | h14630 | 510 |
+| Government Medical College Hospital, Gandhinagar, Kottayam, Kottayam | h14260, h14198, aHOSP32G92791 | 163 |
+| Government Rajaji Hospital (Madurai Medical College), Panagal Road, Madurai, Madurai | aHOSP33G16900, aHOSP33G17794, aHOSP33G209882, ow781364732 | 147 |
+| Government General Hospital (Siddhartha Medical College), Gunadala, Vijayawada, Vijayawada | aHOSP28G96137 | 130 |
+| Gauhati Medical College and Hospital (GMCH), Bhangagarh, Guwahati, Guwahati | h1472, h1482, aHOSP18G36467 | 383 |
+| Dr. B.R. Ambedkar Memorial Hospital (Pt. J.N.M. Medical College), Jail Road, Raipur, Raipur | h3101, h3095 | 184 |
+| Government Doon Medical College Hospital (Doon Hospital), near MKP Inter College, Dehradun, Dehradun | aHOSP5G02421, on4254504792, h30551 | 82 |
