@@ -475,3 +475,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Sri Jayadeva Institute of Cardiovascular Sciences and Research, Jayanagar, Bengaluru, Bengaluru | h12812, h12260, j2252 | 117 |
 | Government Kilpauk Medical College and Hospital, Kilpauk, Chennai, Chennai | aHOSP33G16892, aHOSP33G188725 | 130 |
 | Government Omandurar Medical College and Tamil Nadu Government Multi Super Speciality Hospital, Omandurar Government Estate, Chennai, Chennai | aHOSP33G85057, aHOSP33G85072 | 41 |
+
+## Done (part 29, 25 Dec 2026, missing departments)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Government Kilpauk Medical College and Hospital, Kilpauk, Chennai, Chennai (missing departments) | aHOSP33G16892, aHOSP33G188725 | +88, now 218 |
+| Government Stanley Medical College and Hospital, Old Jail Road, Royapuram, Chennai, Chennai (missing departments) | aHOSP33G16902, aHOSP33G190111, aHOSP33G206399, aHOSP33G188724 | +67, now 132 |
+| Nil Ratan Sircar (NRS) Medical College and Hospital, AJC Bose Road, Sealdah, Kolkata, Kolkata (missing departments) | aHOSP19G26174647, ow1234548390, on5832603585, on5832603385 | +102, now 250 |

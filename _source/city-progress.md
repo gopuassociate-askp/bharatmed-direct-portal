@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 125 cities, 309 hospitals with doctor lists, 36243 doctors.
+Totals: 125 cities, 309 hospitals with doctor lists, 36500 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -25,10 +25,10 @@ Totals: 125 cities, 309 hospitals with doctor lists, 36243 doctors.
 | Indore | 5 | 371 | yes |
 | Mumbai | 17 | 3346 | no |
 | Delhi | 19 | 3486 | no |
-| Chennai | 11 | 1412 | no |
+| Chennai | 11 | 1567 | no |
 | Bengaluru | 12 | 1239 | no |
 | Hyderabad | 10 | 1085 | no |
-| Kolkata | 12 | 1149 | no |
+| Kolkata | 12 | 1251 | no |
 | Pune | 5 | 767 | no |
 | Ahmedabad | 5 | 338 | no |
 | Lucknow | 6 | 795 | no |
@@ -159,6 +159,7 @@ Still partial (add only missing doctors): MGM/MY Indore (radiology and super-spe
 Done 25 Dec 2026 (part 27): GMC Amritsar, GMC Jammu, PDU Rajkot, GMC Thrissur, GMC Kottayam, Rajaji Madurai, GGH Vijayawada, GMCH Guwahati, Ambedkar/JNM Raipur, Doon Dehradun; state capitals Zoram Aizawl, AGMC Agartala, GMERS Gandhinagar.
 Also partial: GMC Jammu (most department pages did not answer), PDU Rajkot (cardiology, neurology, urology, plastic, emergency say coming soon), GMC Kottayam and Rajaji Madurai (about 15 departments each not read), GGH Vijayawada (ortho, psychiatry, radiology, super-specialities), AGMC Agartala and GMERS Gandhinagar (several pages refused).
 Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ruia Tirupati, Jayadeva Bengaluru, Kilpauk and Omandurar Chennai. Partial: Tirupati (eye, ENT, anaesthesia, radiology, skin, psychiatry, emergency, paediatric surgery), Kilpauk (about 20 departments at kilpaukmedicalcollege.ac.in/departments.php), Omandurar (super-speciality departments not on the college site).
+Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Not usable (25 Dec afternoon): Goa Medical College (gmc.goa.gov.in refuses readers), IGMCRI Puducherry (no current list), JNIMS Imphal (2022 lists only), Capital Hospital Bhubaneswar (no faculty list), RG Kar Kolkata (rgkmc.edu.in refuses readers), UN Mehta Ahmedabad (no names), NIMHANS (names load by script), Niloufer Hyderabad (no own list).
 Not usable yet: NSCB Jabalpur (current pages empty to the reader; only 2018-19 PDFs, held back), Victoria district hospital Jabalpur (no doctor list on an official site), AIIMS Bhopal (refuses readers), Sassoon Pune (bjgmcpune.org refuses readers), Calcutta Medical College (no list), PMCH Patna (site gives no text), Madras Medical College RGGGH (refuses readers), BMCRI Bengaluru (refuses readers), GMC Thiruvananthapuram (faculty list gives no departments; held back), KGH Visakhapatnam (only a July 2023 heads list readable; held back), Mysore Medical College / KR Hospital (no official site found), GMC Kozhikode (refuses readers), Coimbatore Medical College (no faculty links), TRIHMS Itanagar (site shows no text), STNM Gangtok (no doctor list).
 
@@ -209,7 +210,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-25 Dec 2026 14:15 IST | doctor lists, missing departments only | Kilpauk and Stanley Chennai, NRS Kolkata, GMC Kottayam | afternoon round
 
 
 
