@@ -562,3 +562,14 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Burdwan Medical College and Hospital, Rajbati, Bardhaman, Bardhaman | aHOSP19G26201642 | 68 |
 | Mahamaya Rajkiya Allopathic Medical College, Saddarpur, Ambedkar Nagar, Ambedkar Nagar | aHOSP9G06031 | 47 |
 | Dr. Bhimrao Ramji Ambedkar Government Medical College, Tirwa, Kannauj, Kannauj | aHOSP9G05888 | 45 |
+
+## Done (part 39, 26 Dec 2026, completions and Azamgarh)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Government Medical College & Super Facility Hospital, Chakrapanpur, Azamgarh, Azamgarh | aHOSP9G06498, on7187781318 | 56 |
+| gwalior-grmc (missing departments added) | | +181 |
+| kangra-tanda (missing departments added) | | +107 |
+| jorhat-jmch (missing departments added) | | +7 |
+| agartala-tmc (missing departments added) | | +5 |
+| kohima-nimsr (missing departments added) | | +9 |

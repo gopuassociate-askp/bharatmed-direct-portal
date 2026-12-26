@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 147 cities, 337 hospitals with doctor lists, 39132 doctors.
+Totals: 148 cities, 338 hospitals with doctor lists, 39497 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -142,7 +142,7 @@ Totals: 147 cities, 337 hospitals with doctor lists, 39132 doctors.
 | Karnal | 1 | 31 | no |
 | Muzaffarnagar | 1 | 202 | no |
 | Aizawl | 1 | 66 | no |
-| Agartala | 2 | 96 | no |
+| Agartala | 2 | 101 | no |
 | Gandhinagar | 1 | 66 | no |
 | Burla | 1 | 133 | no |
 | Darbhanga | 1 | 134 | no |
@@ -151,21 +151,22 @@ Totals: 147 cities, 337 hospitals with doctor lists, 39132 doctors.
 | Kokrajhar | 1 | 67 | no |
 | Barpeta | 1 | 85 | no |
 | North Lakhimpur | 1 | 71 | no |
-| Jorhat | 1 | 40 | no |
-| Kohima | 1 | 21 | no |
-| Kangra | 1 | 103 | no |
+| Jorhat | 1 | 47 | no |
+| Kohima | 1 | 30 | no |
+| Kangra | 1 | 210 | no |
 | Srinagar (Garhwal) | 1 | 51 | no |
 | Kathua | 1 | 45 | no |
 | Anantnag | 1 | 44 | no |
 | Chamba | 1 | 38 | no |
 | Balasore | 1 | 74 | no |
-| Gwalior | 1 | 65 | no |
+| Gwalior | 1 | 246 | no |
 | Chhindwara | 1 | 39 | no |
 | Siddipet | 1 | 194 | no |
 | Bankura | 1 | 116 | no |
 | Bardhaman | 1 | 68 | no |
 | Ambedkar Nagar | 1 | 47 | no |
 | Kannauj | 1 | 45 | no |
+| Azamgarh | 1 | 56 | no |
 <!-- COUNTS-END -->
 
 ## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
@@ -184,6 +185,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 26 Dec afternoon (part 39): GMC Azamgarh 56 (department pages plus its 2024 NMC list). Missing departments added: GRMC Gwalior +181 (now 246; nephrology, paediatric surgery, radiotherapy, emergency still not read), RPGMC Tanda +107 (now 210; neurology, radiology, emergency not read, site often does not answer), NIMSR Kohima +9 (radiology, respiratory, dentistry not read), Jorhat MC +7 (paediatrics; other pages failed), Tripura MC +5 (ENT; other page addresses not found). Missing: UPUMS Saifai (department pages load names by script; needs a browser).
 Done 26 Dec afternoon (part 38, group e part 2): GMC Siddipet 196 (Jul 2024 sheet), Bankura Sammilani MC 117, Burdwan MC 68, MRAMC Ambedkar Nagar 47 (page dated 25 Dec 2026), GMC Kannauj 45 (Faculty 2024 sheet). Still partial: Burdwan (most departments show only their head; surgery and obs-gyn full), Bankura (paediatrics only its head, radiotherapy no names), Kannauj (only one medicine teacher on the sheet). Held back: GMC Orai/Jalaun (about 50 names, undated, site's newest item 2023), KMC/MGM Warangal (list from about early 2022), Midnapore MC (undated, out of date). Missing, UP: UPUMS Saifai, GMC Azamgarh, RDMC Banda (only per-department pages, too many to read in one go), ASMC Ayodhya (refuses automated reading), ASMC Basti (2019-21 lists only). Missing, Telangana: RIMS Adilabad (no names), GMC Nizamabad and GMC Suryapet (need a browser), GMC Mahabubnagar (site did not answer). Missing, West Bengal: Malda MC (10 names, no departments), Murshidabad MC (refuses automated reading), North Bengal MC Siliguri (site hosting expired).
 Done 26 Dec afternoon (part 37, group e part 1): FM Medical College Balasore 74 (Jul 2024 list), GRMC Gwalior 65, CIMS Chhindwara 39. Still partial: GRMC Gwalior (only medicine, surgery, obs-gyn, eye read; about 18 department pages left). Held back: PRM Baripada (about 105 names, undated page from about 2023-24). Missing, MP: BMC Sagar and GMC Vidisha (sites refuse automated reading), GMC Shivpuri (needs a browser), GMC Datia (July 2024 list, but its department column is lost in the text; needs reading by eye). Missing, Odisha: SCB Cuttack and BB Bolangir (sites refuse automated reading), MKCG Berhampur (needs a browser), SLN Koraput (no list). Missing, Rajasthan: RNT Udaipur, SN Jodhpur, JLN Ajmer, SP Bikaner (the state education portal refuses automated reading, same as SMS Jaipur), Jhalawar (no own site). Leads for later: GMCH Keonjhar and PMPMCH Talcher pages list doctors.
 Done 26 Dec afternoon (part 36, group d): RPGMC Tanda (Kangra) 103, VCSG GIMSR Srinagar Garhwal 51, GMC Kathua 45 (Jul 2025 list), GMC Anantnag 44 (Apr 2026 list), JLNGMC Chamba 38; SKIMS Soura 30 more. Still partial: Tanda (orthopaedics, ENT, eye, anaesthesia, cardiology, neurology, skin, psychiatry, radiology, emergency pages not read), SKIMS (anaesthesia, paediatrics, nuclear medicine, radiotherapy, obs-gyn, paediatric surgery, emergency not read), GMC Jammu (other departments' pages do not answer). Held back: GMC Rajouri (42 names, undated page that still says Nov 2022), GMC Jammu endocrinology and neurology (4 names, pages undated, newest items 2021), Goa Medical College names on the state transplant page (dated 2021-22). Missing: SLBSGMC Mandi, YSPGMC Nahan, RKGMC Hamirpur, Goa Medical College, SSJGIMSR Almora (sites refuse automated reading); GMC Haridwar (too few doctors per page), GMC Rudrapur (no own list), GMC Baramulla (heads only), GMC Doda (site refuses), SKIMS MC Bemina (no own list).
@@ -242,7 +244,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-26 Dec 2026 17:05 IST | doctor lists, missing departments of today's partial lists, plus UP colleges with per-department pages | GRMC Gwalior, RPGMC Tanda, Jorhat MC, Tripura MC, NIMSR Kohima; UPUMS Saifai, GMC Azamgarh | afternoon round
 
 
 
@@ -264,7 +265,7 @@ Also keep `_source/swasthya-map/frontend/public/doctors.json` equal to `india/do
 New cities waiting for the app table (added 23 Dec 2026): Manipal, Wardha, Karad, Tirupati, Imphal, Shillong, Aligarh, Udaipur.
 New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Thane, Kolhapur, Solapur, Agra, Meerut, Prayagraj, Rajkot, Ujjain, Bareilly, Moradabad, Jhansi, Bhavnagar, Jalandhar, Kalaburagi, Tirunelveli, Tiruppur, Warangal, Jamshedpur, Dhanbad, Durgapur, Asansol, Howrah, Nellore, Guntur, Cuttack, Bilaspur (CG), Muzaffarpur, Amravati, Akola, Loni, Latur, Miraj, Nanded, Ratlam, Rewa, Kollam, Kannur, Thanjavur, Bagalkot, Kolar, Davangere, Tumakuru, Shivamogga, Kakinada, Rajahmundry, Karimnagar, Haldwani, Ambala, Karnal, Muzaffarnagar, Aizawl, Agartala, Gandhinagar.
 New cities waiting for the app table (added 25 Dec 2026): Burla.
-New cities waiting for the app table (added 26 Dec 2026): Darbhanga, Rajnandgaon, Durg, Kokrajhar, Barpeta, North Lakhimpur, Jorhat, Kohima, Kangra, Srinagar (Garhwal), Kathua, Anantnag, Chamba, Balasore, Gwalior, Chhindwara, Siddipet, Bankura, Bardhaman, Ambedkar Nagar, Kannauj.
+New cities waiting for the app table (added 26 Dec 2026): Darbhanga, Rajnandgaon, Durg, Kokrajhar, Barpeta, North Lakhimpur, Jorhat, Kohima, Kangra, Srinagar (Garhwal), Kathua, Anantnag, Chamba, Balasore, Gwalior, Chhindwara, Siddipet, Bankura, Bardhaman, Ambedkar Nagar, Kannauj, Azamgarh.
 
 ## City files (automatic)
 
