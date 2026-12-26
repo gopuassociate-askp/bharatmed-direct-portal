@@ -163215,6 +163215,943 @@
      "dept": "Dentistry"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP21G26182134"
+   ],
+   "name": "Pabitra Mohan Pradhan Medical College and Hospital, Talcher, Angul",
+   "city": "Talcher",
+   "state": "Odisha",
+   "phone": "",
+   "book": "https://pmpmch.odisha.gov.in/academic/faculties-details/",
+   "source": "https://pmpmch.odisha.gov.in/academic/faculties-details/",
+   "note": "Clinical faculty and senior residents from the college's own Faculties page (government site), read 26 Dec 2026; the page shows no date. Pre- and para-clinical departments, tutors and one entry without a department were left out.",
+   "doctors": [
+    {
+     "name": "Dr. Chintamani Mohanta",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Bijaya Kumar Behera",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Siba Shankar Beriha",
+     "dept": "Pediatrics (children)"
+    },
+    {
+     "name": "Dr. Monalisah Nanda",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Krishna Chandra Mallik",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Chitralekha Patra",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bharat Ku. Behera",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Chandra Sekhar Pradhan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shankar Prasad Hatai",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pallabi Sahu",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Madhusmita Hembram",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Lipika Panda",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Laxmi Narayan Dash",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dhabaleswar Meher",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Avijeet Swain",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Asit ku. Mallik",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sujit Kumar Lakra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Tushar Manohari",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Swarnalata Naik",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sonali Prajna Paramita Bhanja",
+     "dept": "Pediatrics (children)"
+    },
+    {
+     "name": "Dr. Snehasisa Dash",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sheshadev Kumbhar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shantanu Das",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Santanu Ku. Swain",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sangeeta Rout",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Raj Kiran Dash",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Priyanaka Jena",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Pritish Kumar Behera",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Prativa Hemrom",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nilesh Sharma",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Krishna Dash",
+     "dept": "Pediatrics (children)"
+    },
+    {
+     "name": "Dr. Itismita Sahu",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Eleena Mohapatra",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Dipali Mohapatra",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Deepak Kumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Barun Ku. Patra",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Avilas Das",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Ashok Pal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ashit Kumar Pradhan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Aniket Dash",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Amiya Ranjan Parida",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bikram Swain",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Subha Sandeep Mohanty",
+     "dept": "Pediatrics (children)"
+    },
+    {
+     "name": "Dr. Tapendra Ku. Satapathy",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Suryakant Sahu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Subrat ku. Sahoo",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Subhashree Prusty",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Subhadra Majhi",
+     "dept": "Pediatrics (children)"
+    },
+    {
+     "name": "Dr. Soumyakanta Sahu",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Soumya Ranjan Behera",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sidharth Sankar Pati",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Satyashree Ratha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sasmita Mohapatra",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Sankar Prasad Mirdha",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Priyanka Biswal",
+     "dept": "Pediatrics (children)"
+    },
+    {
+     "name": "Dr. Pradyumna Mishra",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Paresh Behera",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Lokanath Panda",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kasmalakanta Jena",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Kamalakshya Samal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jharanarani Naik",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Jaydev Behera",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ekta Priyadarshini Sahoo",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Durga Prasanna Mohanty",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Debasis Sahu",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Debashis Nayak",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ananya Dash",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Aditya Samantaray",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Abhilash Pradhan",
+     "dept": "Anaesthesiology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP19G26247261"
+   ],
+   "name": "Coochbehar Government Medical College & Hospital (MJN Medical College & Hospital), Silver Jubilee Road, Cooch Behar",
+   "city": "Cooch Behar",
+   "state": "West Bengal",
+   "phone": "",
+   "book": "https://www.mjnmch.ac.in/hospital/opd",
+   "source": "https://www.mjnmch.ac.in/faculties",
+   "note": "Clinical faculty from the college's own faculty list (undated, site footer 2026); pre-clinical, pathology and microbiology staff left out. The page shows exactly 100 entries with no next page (page 2 returns the same list), so a few faculty may be cut off.",
+   "doctors": [
+    {
+     "name": "Dr. Achintya Narayan Ray",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Soumya Ghatak",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Sabyasachi Mukhopadhyay",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Soumya Ghosh",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shankha Shubra Nag",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Koyel Mandal",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Bhusan Chaki",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Susnata De",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jaydeep Mondal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tanmay Das",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Dilip Paul",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Soumen Roy",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Chanchal Barman",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shyama Prasad Saha",
+     "dept": "Gynaecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Alok Santra",
+     "dept": "Gynaecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Bidyut Bikash Gharami",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Rajdip Hazra",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mehedi Hasan Sarkar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Utpal Barman",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Soumen Nandy",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Joydeep Singha",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Rajeeb Banik",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Debasish Ray",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Debi Sankar Ghosh Hajra",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Nikhilesh Mandal",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Anindita Roy",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Anirban Majumder",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Kalyan Ray Singha",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Barun Kumar Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Amit Kumar Das",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sharmistha Basu",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Swarup Chakraborty",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nabarun Manna",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Arpan Jana",
+     "dept": "Radio Therapy & Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Debabani Biswas",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Manojit Sarkar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sutirtha Halder",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Krishna Pada Das",
+     "dept": "Gynaecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Sayani Das",
+     "dept": "Gynaecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ivy Sai",
+     "dept": "Gynaecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Esita Dutta",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Romit Mitra",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Prasanta Kumar De",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Tanima Garai",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Siladitya Dewasi",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Prasenjit Ghata",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Koustav Biswas",
+     "dept": "Radio Therapy & Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sanskriti Poddar",
+     "dept": "Radio Therapy & Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Himadri Nayek",
+     "dept": "Gynaecology & Obstetrics"
+    },
+    {
+     "name": "Dr. A.N. Akibuddin Halder",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Paradarshi Modak",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rahul Kumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Averee Chakrabarty",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Subhajit Dey Sarkar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Abu Obayed",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sutarthi Kar",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mainak Maitra",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Tapas Kumar Mahata",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mihir Sarkar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sujoy Sarkar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Abhijit Mandal",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Sandip Kumar Sengupta",
+     "dept": "Gynaecology & Obstetrics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP19G26172325",
+    "aHOSP19G26158132"
+   ],
+   "name": "Deben Mahata Government Medical College & Hospital, Ranchi Road, Purulia",
+   "city": "Purulia",
+   "state": "West Bengal",
+   "phone": "",
+   "book": "https://dmgmch.edu.in/",
+   "source": "https://dmgmch.edu.in/assets/uploads/files/Proforma-18-27-05-25.pdf",
+   "note": "Clinical faculty and senior residents from the college's own faculty proforma dated 27 May 2025 (junior residents and pre-clinical, pathology and microbiology staff left out). The proforma covers only some departments (no ENT, eye, psychiatry), so the list is partial; one orthopaedics professor appears twice under two surname spellings with the same registration number and was kept once.",
+   "doctors": [
+    {
+     "name": "Dr. Tarasankar Bag",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Palash Mazumder",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Sibsankar Murmu",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Anita Das",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Susair Hansda",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Rupam Kumar Ta",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Jimmy Barua",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Suvendu Pal",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Somnath Sarkar",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Sudipta Roy",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Ashis Kumar Kundu",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Kunal Bose",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Kuladip Mukhopadhyay",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sabyasachi Santra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Fagu Ram Majhi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Prasanta Mahato",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Krishnaprasad Sardar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Abhishek Chakraborty",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Swarnava Dattagupta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ujjal Ray",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Arup Kundu",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Debasis Deoghuria",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Rajkanta Karmakar",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Sabyasachi Mukherjee",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Nayan Biswas",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Pankaj Pandey",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Sandip Sen",
+     "dept": "Paediatric Medicine (children)"
+    },
+    {
+     "name": "Dr. Banasree Roy",
+     "dept": "Paediatric Medicine (children)"
+    },
+    {
+     "name": "Dr. Khurrum Hayat",
+     "dept": "Paediatric Medicine (children)"
+    },
+    {
+     "name": "Dr. Gargi Mandi",
+     "dept": "Paediatric Medicine (children)"
+    },
+    {
+     "name": "Dr. Tapan Kr. Biswas",
+     "dept": "Paediatric Medicine (children)"
+    },
+    {
+     "name": "Dr. Munshi Safikul Islam",
+     "dept": "Paediatric Medicine (children)"
+    },
+    {
+     "name": "Dr. Sumanta Das",
+     "dept": "Paediatric Medicine (children)"
+    },
+    {
+     "name": "Dr. Gouranga Santra",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tushar Kanti Bandyopadhyay",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Bijay Kumar Murmu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Apurba Bikash Paramanik",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Anirban Roy",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tapobrata Biswas",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Susenjit Mallick",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Amit Dey",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Samik Paramanik",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Subhro Pandey",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mrinal Hembram",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Alapan Paul",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sona Singh Sardar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rabi Murmu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Anupam Roy",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sanjay Maitra",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Mintu Mohan Nandi",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Pankaj Kr. Sarkar",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Ritankar Sengupta",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Somnath Biswas",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Prabal Kanti Mandal",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Joy Roy",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Subhadeep Datta",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Susanta Patra",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Shubhrojyoti Roy",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Sankari Santra",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Joydeep Karmakar",
+     "dept": "Anaesthesiology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP19G26124221"
+   ],
+   "name": "Diamond Harbour Government Medical College & Hospital, Harindanga, Diamond Harbour",
+   "city": "Diamond Harbour",
+   "state": "West Bengal",
+   "phone": "",
+   "book": "https://www.dhgmc.edu.in/all-departments",
+   "source": "https://www.dhgmc.edu.in/all-departments",
+   "note": "Faculty of General Medicine, General Surgery and Gynaecology & Obstetrics from the college's own department pages (teaching experience stated as on June 2025). Partial: the other clinical department pages (orthopaedics, paediatrics, eye, ENT, anaesthesia, psychiatry, skin, chest, radiology and more) were not read within the fetch limit.",
+   "doctors": [
+    {
+     "name": "Dr. Amit Kyal",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Sanjana Halder",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Manas Kr. Saha",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Joyeeta Mondal",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Sunanda Ghosh",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Rizwana Parveen",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Samir Ray",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Srijoni Chowdhury",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Santanu Saha",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sanat Kumar Jatua",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Goutam Lahiri",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Indranil Thakur",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Pradip Kr. Chowdhury",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Souvik Kumar Das",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Moloy Kanti Makhal",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Debabrata Majumder",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ajitava Dutta",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Madhumita Mukhopadhyay",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pabitra Kr. Goswami",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Koustav Mondal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sashanka Paul",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Asik Iquebal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Santanu Maji",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Somesubhra Duttaroy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Raktim Parya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Debraj Mukherjee",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Abdur Rahim Khan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Manotosh Biswas",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Md. Kamal Uddin Khan",
+     "dept": "General Surgery"
+    }
+   ]
   }
  ]
 }

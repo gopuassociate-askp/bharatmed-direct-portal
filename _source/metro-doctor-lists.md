@@ -573,3 +573,12 @@ Not done: Fortis Kangra (not on the Fortis site).
 | jorhat-jmch (missing departments added) | | +7 |
 | agartala-tmc (missing departments added) | | +5 |
 | kohima-nimsr (missing departments added) | | +9 |
+
+## Done (part 40, 26 Dec 2026, Odisha and West Bengal)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Pabitra Mohan Pradhan Medical College and Hospital, Talcher, Angul, Talcher | aHOSP21G26182134 | 69 |
+| Coochbehar Government Medical College & Hospital (MJN Medical College & Hospital), Silver Jubilee Road, Cooch Behar, Cooch Behar | aHOSP19G26247261 | 62 |
+| Deben Mahata Government Medical College & Hospital, Ranchi Road, Purulia, Purulia | aHOSP19G26172325, aHOSP19G26158132 | 60 |
+| Diamond Harbour Government Medical College & Hospital, Harindanga, Diamond Harbour, Diamond Harbour | aHOSP19G26124221 | 29 |
