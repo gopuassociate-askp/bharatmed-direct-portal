@@ -226,6 +226,7 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+26 Dec 2026 15:35 IST | doctor lists, his group d | Himachal government medical colleges (Tanda, Mandi, Nahan, Chamba, Hamirpur); J&K government medical colleges (Anantnag, Baramulla, Kathua, Rajouri, Doda, SKIMS MC Bemina) and missing departments of SKIMS Soura and GMC Jammu; Uttarakhand government medical colleges (Srinagar Garhwal, Almora, Haridwar, Rudrapur); Goa Medical College retry | afternoon round
 
 
 
