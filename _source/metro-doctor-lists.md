@@ -595,3 +595,9 @@ Not done: Fortis Kangra (not on the Fortis site).
 |---|---|---|
 | Government Medical College and Rajindra Hospital, Sangrur Road, Patiala, Patiala | aHOSP3G91629 | 143 |
 | Guru Gobind Singh Medical College and Hospital, Sadiq Road, Faridkot, Faridkot | h21613, aHOSP3G100093 | 110 |
+
+## Done (part 43, 26 Dec 2026, Haryana)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Shaheed Hasan Khan Mewati Government Medical College, Nalhar, Nuh, Nuh | aHOSP6G03688 | 40 |
