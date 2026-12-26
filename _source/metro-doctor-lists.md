@@ -533,3 +533,14 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Tripura Medical College and Dr. B.R. Ambedkar Memorial Teaching Hospital, Hapania, Agartala, Agartala | h27331, aHS16001028 | 39 |
 | Nagaland Institute of Medical Science and Research (NIMSR), Kohima, Kohima | on11577200069 | 21 |
 | NEIGRIHMS, Shillong (missing departments added) | h20391, h20441 | +3 |
+
+## Done (part 36, 26 Dec 2026, Himachal, J&K, Uttarakhand)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Dr. Rajendra Prasad Government Medical College and Hospital, Tanda, Kangra, Kangra | h10609, aHS02002070 | 103 |
+| Veer Chandra Singh Garhwali Government Institute of Medical Science & Research and HNB Base Teaching Hospital, Srikot, Srinagar (Garhwal), Srinagar (Garhwal) | h30779, aHOSP5G01937, ow1046331144 | 51 |
+| Government Medical College & Associated Hospital, Kathua, Kathua | aHOSP1G10281 | 45 |
+| Government Medical College & MMABM Hospital, Anantnag, Anantnag | aHOSP1G16029, ow741783563 | 44 |
+| Pt. Jawahar Lal Nehru Government Medical College and Hospital (Regional Hospital), Chamba, Chamba | aHS02001018, h10525 | 38 |
+| SKIMS Soura, Srinagar (missing departments added) | h11055, aHOSP1G55326 | +30 |
