@@ -242,6 +242,7 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+26 Dec 2026 17:05 IST | doctor lists, missing departments of today's partial lists, plus UP colleges with per-department pages | GRMC Gwalior, RPGMC Tanda, Jorhat MC, Tripura MC, NIMSR Kohima; UPUMS Saifai, GMC Azamgarh | afternoon round
 
 
 
