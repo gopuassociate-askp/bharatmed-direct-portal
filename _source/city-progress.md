@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 152 cities, 342 hospitals with doctor lists, 39785 doctors.
+Totals: 154 cities, 344 hospitals with doctor lists, 40038 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -171,6 +171,8 @@ Totals: 152 cities, 342 hospitals with doctor lists, 39785 doctors.
 | Cooch Behar | 1 | 62 | no |
 | Purulia | 1 | 60 | no |
 | Diamond Harbour | 1 | 97 | no |
+| Patiala | 1 | 143 | no |
+| Faridkot | 1 | 110 | no |
 <!-- COUNTS-END -->
 
 ## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
@@ -189,6 +191,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 26 Dec evening (part 42, his order d): GMC Patiala and Rajindra Hospital 143 (live departments page), GGS MC Faridkot 110 (faculty list as on 29 Nov 2024). Missing: ESIC MC Faridabad (refuses automated reading), SHKM GMC Nuh and BPS GMC Khanpur Kalan (only separate department pages, no combined list; next round), GMC Khandwa (only scanned lists; department pages give counts, no names).
 Done 26 Dec evening (part 41, his 26 Dec 3:56 PM order): Diamond Harbour GMC 68 more doctors (paediatrics, ortho, eye, ENT, psychiatry, skin, radiology, chest, anaesthesia; radiotherapy not read). Held back: VIMS Pawapuri (70 names, staff page undated and the college's faculty page says last updated 2019). Missing, Bihar: GMC Bettiah (college web address now points to an unrelated site), GMCH Purnea (only heads of department named), JNKTMCH Madhepura (needs a browser), ESIC MC Bihta (refuses automated reading), AIIMS Darbhanga (not built yet). Missing, Rajasthan: GMC Alwar, Bharatpur, Kota, Bhilwara, Pali, Barmer, Churu, Dungarpur (no own sites; the state portals refuse automated reading). Missing, MP: GMC Khandwa (Oct and Nov 2025 lists are scanned images; its HTML faculty pages are next to try).
 Done 26 Dec afternoon (part 40, group e part 3): PMPMCH Talcher 69 (live faculty page, undated), MJN MC Cooch Behar 62, DMGMC Purulia 60 (May 2025 pro forma), DHGMC Diamond Harbour 29 (June 2025 pages). Still partial: Cooch Behar (page shows only 100 entries), Purulia (no ENT, eye, psychiatry in the pro forma), Diamond Harbour (only medicine, surgery, obs-gyn read; other department pages exist). Missing, MP: GMC Khandwa (Nov 2025 list found, not yet read), GMC Shahdol and GMC Mandsaur (college domains now show unrelated spam or redirect; not used), GMC Neemuch (refuses automated reading), GMC Satna (no own site). Missing, Odisha: DMCH Keonjhar (committee lists only), JKMCH Jajpur (no own site), SRMMCH Kalahandi (no names). Missing, West Bengal: Raiganj GMC (no own site), Rampurhat GMC (needs a browser).
 Done 26 Dec afternoon (part 39): GMC Azamgarh 56 (department pages plus its 2024 NMC list). Missing departments added: GRMC Gwalior +181 (now 246; nephrology, paediatric surgery, radiotherapy, emergency still not read), RPGMC Tanda +107 (now 210; neurology, radiology, emergency not read, site often does not answer), NIMSR Kohima +9 (radiology, respiratory, dentistry not read), Jorhat MC +7 (paediatrics; other pages failed), Tripura MC +5 (ENT; other page addresses not found). Missing: UPUMS Saifai (department pages load names by script; needs a browser).
@@ -250,7 +253,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-26 Dec 2026 16:40 IST | doctor lists, his newest order d | Punjab and Haryana government colleges (GMC Patiala and Rajindra Hospital, GGS MC Faridkot, ESIC MC Faridabad, SHKM GMC Nalhar, BPS GMC Khanpur Kalan); GMC Khandwa HTML faculty pages | evening round
 
 
 
@@ -272,7 +274,7 @@ Also keep `_source/swasthya-map/frontend/public/doctors.json` equal to `india/do
 New cities waiting for the app table (added 23 Dec 2026): Manipal, Wardha, Karad, Tirupati, Imphal, Shillong, Aligarh, Udaipur.
 New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Thane, Kolhapur, Solapur, Agra, Meerut, Prayagraj, Rajkot, Ujjain, Bareilly, Moradabad, Jhansi, Bhavnagar, Jalandhar, Kalaburagi, Tirunelveli, Tiruppur, Warangal, Jamshedpur, Dhanbad, Durgapur, Asansol, Howrah, Nellore, Guntur, Cuttack, Bilaspur (CG), Muzaffarpur, Amravati, Akola, Loni, Latur, Miraj, Nanded, Ratlam, Rewa, Kollam, Kannur, Thanjavur, Bagalkot, Kolar, Davangere, Tumakuru, Shivamogga, Kakinada, Rajahmundry, Karimnagar, Haldwani, Ambala, Karnal, Muzaffarnagar, Aizawl, Agartala, Gandhinagar.
 New cities waiting for the app table (added 25 Dec 2026): Burla.
-New cities waiting for the app table (added 26 Dec 2026): Darbhanga, Rajnandgaon, Durg, Kokrajhar, Barpeta, North Lakhimpur, Jorhat, Kohima, Kangra, Srinagar (Garhwal), Kathua, Anantnag, Chamba, Balasore, Gwalior, Chhindwara, Siddipet, Bankura, Bardhaman, Ambedkar Nagar, Kannauj, Azamgarh, Talcher, Cooch Behar, Purulia, Diamond Harbour.
+New cities waiting for the app table (added 26 Dec 2026): Darbhanga, Rajnandgaon, Durg, Kokrajhar, Barpeta, North Lakhimpur, Jorhat, Kohima, Kangra, Srinagar (Garhwal), Kathua, Anantnag, Chamba, Balasore, Gwalior, Chhindwara, Siddipet, Bankura, Bardhaman, Ambedkar Nagar, Kannauj, Azamgarh, Talcher, Cooch Behar, Purulia, Diamond Harbour, Patiala, Faridkot.
 
 ## City files (automatic)
 

@@ -588,3 +588,10 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Hospital | ids | Doctors |
 |---|---|---|
 | Diamond Harbour GMC (missing departments added) | aHOSP19G26124221 | +68 (now 97) |
+
+## Done (part 42, 26 Dec 2026, Punjab)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Government Medical College and Rajindra Hospital, Sangrur Road, Patiala, Patiala | aHOSP3G91629 | 143 |
+| Guru Gobind Singh Medical College and Hospital, Sadiq Road, Faridkot, Faridkot | h21613, aHOSP3G100093 | 110 |
