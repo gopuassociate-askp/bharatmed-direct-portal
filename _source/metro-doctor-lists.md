@@ -544,3 +544,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Government Medical College & MMABM Hospital, Anantnag, Anantnag | aHOSP1G16029, ow741783563 | 44 |
 | Pt. Jawahar Lal Nehru Government Medical College and Hospital (Regional Hospital), Chamba, Chamba | aHS02001018, h10525 | 38 |
 | SKIMS Soura, Srinagar (missing departments added) | h11055, aHOSP1G55326 | +30 |
+
+## Done (part 37, 26 Dec 2026, MP and Odisha)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Fakir Mohan Medical College and Hospital, Balasore, Balasore | aHOSP21G26284378, ow1428321142 | 74 |
+| Gajra Raja Medical College and J.A. Group of Hospitals, Lashkar, Gwalior, Gwalior | h14982, on7288957734 | 65 |
+| Chhindwara Institute of Medical Sciences (Government Medical College), Chhindwara, Chhindwara | aHOSP23G139200 | 39 |
