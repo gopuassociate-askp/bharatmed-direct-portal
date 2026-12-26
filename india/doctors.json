@@ -157592,6 +157592,38 @@
     {
      "name": "Dr. Priyam Deka",
      "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Arunima Saikia",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kannauj Swargiri",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jayanta Padun",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vikramjit Baruah",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Manoj Pegu",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Krisha Rani Bordoloi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Syeda Farhin Nahid",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dikshya Gogoi",
+     "dept": "Anaesthesiology"
     }
    ]
   },
@@ -164422,6 +164454,26 @@
     {
      "name": "Dr. Tanay Debnath",
      "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bithi Pal",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Pradip Kumar Ray",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Moumita Nayek",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Alangkar Saha",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sudipto Haldar",
+     "dept": "Physical Medicine"
     }
    ]
   },
@@ -165476,7 +165528,7 @@
    "phone": "01267-282007",
    "book": "https://gmcmewat.ac.in/Find-a-doctor",
    "source": "https://gmcmewat.ac.in/Find-a-doctor",
-   "note": "Doctors from the college's Find a Doctor list plus the department pages for Medicine, Anaesthesiology, Surgery, Obstetrics & Gynae, Paediatrics, Orthopaedics and TB & Respiratory Medicine (pages updated 2024). Partial: Radiodiagnosis page named no one, Psychiatry and some others list only first names, which were left out; ENT, Eye, Skin and Dentistry pages were not read.",
+   "note": "Doctors from the college's Find a Doctor list plus the department pages for Medicine, Anaesthesiology, Surgery, Obstetrics & Gynae, Paediatrics, Orthopaedics and TB & Respiratory Medicine (pages updated 2024). Partial: Radiodiagnosis page named no one, Psychiatry and some others list only first names, which were left out; ENT, Eye, Skin and Dentistry pages were not read. Missing departments added on 26 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Anurag Ambroz Singh",
@@ -165637,6 +165689,38 @@
     {
      "name": "Dr. Yogesh Kumar",
      "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Nikhil Goel",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Vipin Kumar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Neha Adlakha",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Akshay Goyal",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Ravinder Singh",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sunil Kumar",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Himanshu Shekhawat",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Nitesh Chhikara",
+     "dept": "Dentistry"
     }
    ]
   }

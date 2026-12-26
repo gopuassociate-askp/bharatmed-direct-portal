@@ -601,3 +601,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Hospital | ids | Doctors |
 |---|---|---|
 | Shaheed Hasan Khan Mewati Government Medical College, Nalhar, Nuh, Nuh | aHOSP6G03688 | 40 |
+
+## Done (part 44, 26 Dec 2026, missing departments)
+
+| Hospital | Doctors added |
+|---|---|
+| nuh-shkm-missing | +8 (now 48) |
+| diamondharbour-gmc-missing2 | +5 (now 102) |
+| jorhat-jmch-missing2 | +8 (now 55) |

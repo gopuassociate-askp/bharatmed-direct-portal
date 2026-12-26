@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 155 cities, 345 hospitals with doctor lists, 40078 doctors.
+Totals: 155 cities, 345 hospitals with doctor lists, 40099 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -151,7 +151,7 @@ Totals: 155 cities, 345 hospitals with doctor lists, 40078 doctors.
 | Kokrajhar | 1 | 67 | no |
 | Barpeta | 1 | 85 | no |
 | North Lakhimpur | 1 | 71 | no |
-| Jorhat | 1 | 47 | no |
+| Jorhat | 1 | 55 | no |
 | Kohima | 1 | 30 | no |
 | Kangra | 1 | 210 | no |
 | Srinagar (Garhwal) | 1 | 51 | no |
@@ -170,10 +170,10 @@ Totals: 155 cities, 345 hospitals with doctor lists, 40078 doctors.
 | Talcher | 1 | 69 | no |
 | Cooch Behar | 1 | 62 | no |
 | Purulia | 1 | 60 | no |
-| Diamond Harbour | 1 | 97 | no |
+| Diamond Harbour | 1 | 102 | no |
 | Patiala | 1 | 143 | no |
 | Faridkot | 1 | 110 | no |
-| Nuh | 1 | 40 | no |
+| Nuh | 1 | 48 | no |
 <!-- COUNTS-END -->
 
 ## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
@@ -192,6 +192,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 26 Dec evening (part 44, missing departments): SHKM GMC Nuh +8 (psychiatry, eye, skin, dentistry), Diamond Harbour GMC +5 (radiotherapy, dentistry, PMR), Jorhat MC +8 (anaesthesia; ophthalmology page refuses automated reading).
 Done 26 Dec evening (part 43): SHKM GMC Nuh 40 (Find-a-doctor page and department pages updated Aug-Dec 2024). Still partial: Nuh (ENT, eye, skin, psychiatry, dentistry pages not read; radiology names no one). Missing: BPS GMC Khanpur Kalan (only 11 full names read before the site stopped answering; retry later).
 Done 26 Dec evening (part 42, his order d): GMC Patiala and Rajindra Hospital 143 (live departments page), GGS MC Faridkot 110 (faculty list as on 29 Nov 2024). Missing: ESIC MC Faridabad (refuses automated reading), SHKM GMC Nuh and BPS GMC Khanpur Kalan (only separate department pages, no combined list; next round), GMC Khandwa (only scanned lists; department pages give counts, no names).
 Done 26 Dec evening (part 41, his 26 Dec 3:56 PM order): Diamond Harbour GMC 68 more doctors (paediatrics, ortho, eye, ENT, psychiatry, skin, radiology, chest, anaesthesia; radiotherapy not read). Held back: VIMS Pawapuri (70 names, staff page undated and the college's faculty page says last updated 2019). Missing, Bihar: GMC Bettiah (college web address now points to an unrelated site), GMCH Purnea (only heads of department named), JNKTMCH Madhepura (needs a browser), ESIC MC Bihta (refuses automated reading), AIIMS Darbhanga (not built yet). Missing, Rajasthan: GMC Alwar, Bharatpur, Kota, Bhilwara, Pali, Barmer, Churu, Dungarpur (no own sites; the state portals refuse automated reading). Missing, MP: GMC Khandwa (Oct and Nov 2025 lists are scanned images; its HTML faculty pages are next to try).
@@ -255,7 +256,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-26 Dec 2026 17:15 IST | doctor lists, his newest order e (missing departments) | SHKM GMC Nuh, Diamond Harbour GMC, Jorhat MC | evening round
 
 
 
