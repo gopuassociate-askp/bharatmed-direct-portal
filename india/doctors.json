@@ -163811,7 +163811,7 @@
    "phone": "",
    "book": "https://dmgmch.edu.in/",
    "source": "https://dmgmch.edu.in/assets/uploads/files/Proforma-18-27-05-25.pdf",
-   "note": "Clinical faculty and senior residents from the college's own faculty proforma dated 27 May 2025 (junior residents and pre-clinical, pathology and microbiology staff left out). The proforma covers only some departments (no ENT, eye, psychiatry), so the list is partial; one orthopaedics professor appears twice under two surname spellings with the same registration number and was kept once.",
+   "note": "Clinical faculty and senior residents from the college's own faculty proforma dated 27 May 2025 (junior residents and pre-clinical, pathology and microbiology staff left out). The proforma covers only some departments (no ENT, eye, psychiatry), so the list is partial; one orthopaedics professor appears twice under two surname spellings with the same registration number and was kept once. ENT, eye and psychiatry added on 26 Dec 2026 from the college's August 2025 faculty list and department pages.",
    "doctors": [
     {
      "name": "Dr. Tarasankar Bag",
@@ -164052,6 +164052,62 @@
     {
      "name": "Dr. Joydeep Karmakar",
      "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Atish Haldar",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Shoham Banerjee",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Debashis Biswas",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Sandeepan Bhatacharya",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Soumen Chakraborty",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Jayanta Dutta",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ramkrishna Mandal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Dibyendu Dhali",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Debasish Pramanik",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Biswajit Paul",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Soumen Maji",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Manish Kumar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Subir Bhattacharjee",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Subrata Das",
+     "dept": "Psychiatry"
     }
    ]
   },

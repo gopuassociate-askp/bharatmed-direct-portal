@@ -609,3 +609,9 @@ Not done: Fortis Kangra (not on the Fortis site).
 | nuh-shkm-missing | +8 (now 48) |
 | diamondharbour-gmc-missing2 | +5 (now 102) |
 | jorhat-jmch-missing2 | +8 (now 55) |
+
+## Done (part 45, 26 Dec 2026, missing departments)
+
+| Hospital | Doctors added |
+|---|---|
+| DMGMC Purulia | +14 (now 74) |
