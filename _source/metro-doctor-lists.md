@@ -521,3 +521,15 @@ Not done: Fortis Kangra (not on the Fortis site).
 |---|---|---|
 | Bharat Ratna Late Shri Atal Bihari Vajpayee Memorial Government Medical College Hospital, Pendri, Rajnandgaon, Rajnandgaon | aHOSP22G29335 | 47 |
 | Chandulal Chandrakar Memorial Government Medical College and Hospital, Kachandur, Durg, Durg | aHOSP22G158593 | 89 |
+
+## Done (part 35, 26 Dec 2026, Assam and north-east)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Kokrajhar Medical College and Hospital, Kokrajhar, Kokrajhar | aHOSP18G168079 | 67 |
+| Fakhruddin Ali Ahmed Medical College and Hospital, Jotigaon, Barpeta, Barpeta | h1397, aHOSP18G36470 | 85 |
+| Lakhimpur Medical College and Hospital, Chowkham, North Lakhimpur, North Lakhimpur | aHOSP18G67078 | 71 |
+| Jorhat Medical College and Hospital, Barbheta, Jorhat, Jorhat | h1458 | 40 |
+| Tripura Medical College and Dr. B.R. Ambedkar Memorial Teaching Hospital, Hapania, Agartala, Agartala | h27331, aHS16001028 | 39 |
+| Nagaland Institute of Medical Science and Research (NIMSR), Kohima, Kohima | on11577200069 | 21 |
+| NEIGRIHMS, Shillong (missing departments added) | h20391, h20441 | +3 |
