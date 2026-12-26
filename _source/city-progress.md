@@ -236,6 +236,7 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+26 Dec 2026 16:35 IST | doctor lists, his group e (part 2) | UP government colleges (UPUMS Saifai, GMC Kannauj, Azamgarh, Ambedkar Nagar, Banda, Jalaun Orai, Ayodhya, Basti); Telangana (Kakatiya MC/MGM Warangal, RIMS Adilabad, GMC Nizamabad, Mahabubnagar, Siddipet); West Bengal (Burdwan MC, Bankura Sammilani, Midnapore MC, Malda MC, Murshidabad MC, North Bengal MC) | afternoon round
 
 
 
