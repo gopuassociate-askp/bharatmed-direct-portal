@@ -1,5 +1,5 @@
 {
- "checked": "25 December 2026",
+ "checked": "26 December 2026",
  "hospitals": [
   {
    "ids": [
@@ -155201,6 +155201,556 @@
     {
      "name": "Dr. Mahesh Kumar Mandal",
      "dept": "Plastic Surgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h1730"
+   ],
+   "name": "Darbhanga Medical College and Hospital (DMCH), Laheriasarai, Darbhanga",
+   "city": "Darbhanga",
+   "state": "Bihar",
+   "phone": "+91-6272-233228",
+   "book": "https://dmc.edu.in/hospital/opd/",
+   "source": "https://dmc.edu.in/nmc/marb/college-information-pro-forma-of-session-2024-2025/",
+   "note": "Clinical-department faculty from the college's own NMC information pro forma for session 2024-25 (published Jan 2026). Pre-clinical and lab departments, entries without Dr., and first-name-only entries left out; some repeated names (e.g. Dr. Amit Kumar, Dr. Sushil Kumar, Dr. Deepak Kumar) in other departments are different doctors and appear only once.",
+   "doctors": [
+    {
+     "name": "Dr. Hari Damodar Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sushil Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shyam Kishor Thakur",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bhuvneshwar Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ajay Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Janki Nandan Thakur",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kanhaiya Jee Jha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jyoti Prakash Lal Karn",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Praveen Kumar Jha",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sumit Kumar Verma",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Mukesh Kumar Tiwari",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Ashraf Azam",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Kamil Shahnawaz",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Abhijeet Alok",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Dhananjay Kumar",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Swati Sagar",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Md. Ozair",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Rizwan Ahmad",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Shambhu Sharan",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Md. Aale Imran Ansari",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Manoj Kumar",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Priyanka Kumari",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Jay Vardhan",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Md Imran Khan",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Niranjan Kumar Agyat",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Pramod Kumar Bharti",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Sweta Kumari",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Waseem Ahmad",
+     "dept": "ENT (Otorhinolaryngology)"
+    },
+    {
+     "name": "Dr. Asif Shahnawaz",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Randhir Kumar",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Ram Kumar Satyapal",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Nishant Kumar",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Kumari Preeti",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Naresh Rabi Das",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Anunay Narain",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Rashmi Kumari",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Lakhan Kumar",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Renu Kumari",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. V. N. Jha",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. K.K. Jha",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. R.K. Das",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. U.C. Jha",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. P.M. Shrivastava",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Sanjay Nath Jha",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Shobha Kr. Prasad",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Rajesh Kr. Jha",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Prashant kumar",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. A.K. Mishra",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Naween Kumar",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Upendra Kumar Sahani",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Danish Ahmad Khan",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Deepak Kumar",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Ashok Kumar Prasad",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Kumar Durgeshwar",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Kumari Suruchi",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Pradeep Kumar Sharma",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Sneh Kumar Jha",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Prashant Kumar Thakur",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Bhuvanjee Jha",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rajeev Kumar Ranjan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Santosh Kumar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Puja Mahaseth",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Renu Jha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Vasudha Rani",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sagita Singh",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Madhu Sinha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Ruhi Yasmin",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Prashanta Krishna Gupta",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Renu Prabha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Raj Sree Kumari",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Alka Mishra",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Archana Bharti",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Bibha Jha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Rakhi Kumari",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Govind Mohan Jee",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ramashish Yadav",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rahul Ranjan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Amit Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jyoti Krishna",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Kumar Saurav",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Madan Kumar Sharma",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Mohd Asif Ali",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pratyush Parag",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shashank Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shashi Bhushan Mani",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shashi Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sudip Daniel Minz",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vikash Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rizwan Haidar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Krishna Kumar Jha",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Mani Shankar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Vibhas Ranjan",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Chandan Kumar Pathak",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Vimal Kumar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sachin Kumar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Premanshu Arvind",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Navin Kumar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Manish Kumar Singh",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Chikirsha Vijay",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Anchala Kumari",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Manazir Hasan Rahmani",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Vijendra Nath Jha",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Abhishek Sharan",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Sanjay Kumar Jha",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Md. Irfan Ahmad",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Abhinav Kumar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Zeeshanul Haque",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mukesh Kumar Bharti",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Shiva Nand",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Jagdish Chandra",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Bijendra Kr. Mishra",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. G. C. Karn",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Pramod Kumar Sah",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Md. Qumruddin Ansari",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Gunjan Trivedi",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Rajesh Kumar",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Surendra Kumar",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Jay Kant Paswan",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Awadhesh Kumar Jha",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Chandan Kumar",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Kalpana Kumari",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Kamlesh Kumar Sahu",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Md Asjad Karim Bakhteyar",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Mukesh Kumar",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Neeraj Kumar Rajak",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Prince Raj",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Priyanka Yadav",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Sanjay Kumar Singh",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Saroj Kumar",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Uday Kumar Udayan",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Abhishek Kumar",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Bhagya Lakshmi Mala",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Sudhir Kumar Gupta",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Mohan Paswan",
+     "dept": "TB & Chest"
     }
    ]
   }

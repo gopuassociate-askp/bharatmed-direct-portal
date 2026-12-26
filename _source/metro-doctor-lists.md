@@ -508,3 +508,9 @@ Not done: Fortis Kangra (not on the Fortis site).
 | BRD Medical College and Nehru Hospital, Gulharia, Gorakhpur, Gorakhpur | h28844, aHOSP9G05726 | 141 |
 | Government Medical College Hospital, Parippally, Kollam, Kollam | ow818116984, ow818116985 | 133 |
 | Veer Surendra Sai Institute of Medical Sciences and Research (VIMSAR), Burla, Sambalpur, Burla | h20658, h21230, aHOSP21G26167493, on7062117296 | 133 |
+
+## Done (part 33, 26 Dec 2026, Bihar)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Darbhanga Medical College and Hospital (DMCH), Laheriasarai, Darbhanga, Darbhanga | h1730 | 134 |

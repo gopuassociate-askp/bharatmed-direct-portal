@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 126 cities, 315 hospitals with doctor lists, 37577 doctors.
+Totals: 127 cities, 316 hospitals with doctor lists, 37711 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -145,6 +145,7 @@ Totals: 126 cities, 315 hospitals with doctor lists, 37577 doctors.
 | Agartala | 1 | 57 | no |
 | Gandhinagar | 1 | 66 | no |
 | Burla | 1 | 133 | no |
+| Darbhanga | 1 | 134 | no |
 <!-- COUNTS-END -->
 
 ## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
@@ -163,6 +164,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 26 Dec morning (part 33, his Dec 26 order, group a Bihar): Darbhanga Medical College (NMC pro forma 2024-25, published Jan 2026). Bihar still open: IGIMS Patna (refused readers before), PMCH Patna (site gives no text), ANMMC Gaya (no faculty list), JLNMCH Bhagalpur (no official site found); not retried this morning for lack of credit.
 Done 25 Dec night (part 32): BRD Gorakhpur, GMC Kollam (Parippally), VIMSAR Burla (2024 faculty list; newer 2026 lists are spreadsheets that could not be read).
 Missing (25 Dec night): Govt Vellore Medical College (official site has no faculty list), RPGMC Tanda (only undated per-department pages, about 25 of them), AMCH Dibrugarh (held back: the current 2026 staff list has no departments; departments only in the 2023 annual report).
 Missing (25 Dec afternoon round 2): GMKMC Salem (no official site found), Tirunelveli Medical College (tvmctvl.tn.gov.in refuses automated reading), ACSR Nellore (no readable faculty index), MGM Jamshedpur (faculty PDFs only behind Download buttons, needs a browser), SNMMCH Dhanbad (no official site found).
@@ -216,7 +218,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
 
-26 Dec 2026 08:05 IST | doctor lists, Bihar (his group a) | Darbhanga Medical College; retry IGIMS Patna, PMCH Patna, ANMMC Gaya, JLNMCH Bhagalpur | morning round
 
 
 
@@ -237,6 +238,7 @@ Also keep `_source/swasthya-map/frontend/public/doctors.json` equal to `india/do
 New cities waiting for the app table (added 23 Dec 2026): Manipal, Wardha, Karad, Tirupati, Imphal, Shillong, Aligarh, Udaipur.
 New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Thane, Kolhapur, Solapur, Agra, Meerut, Prayagraj, Rajkot, Ujjain, Bareilly, Moradabad, Jhansi, Bhavnagar, Jalandhar, Kalaburagi, Tirunelveli, Tiruppur, Warangal, Jamshedpur, Dhanbad, Durgapur, Asansol, Howrah, Nellore, Guntur, Cuttack, Bilaspur (CG), Muzaffarpur, Amravati, Akola, Loni, Latur, Miraj, Nanded, Ratlam, Rewa, Kollam, Kannur, Thanjavur, Bagalkot, Kolar, Davangere, Tumakuru, Shivamogga, Kakinada, Rajahmundry, Karimnagar, Haldwani, Ambala, Karnal, Muzaffarnagar, Aizawl, Agartala, Gandhinagar.
 New cities waiting for the app table (added 25 Dec 2026): Burla.
+New cities waiting for the app table (added 26 Dec 2026): Darbhanga.
 
 ## City files (automatic)
 
