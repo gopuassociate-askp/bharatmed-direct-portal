@@ -582,3 +582,9 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Coochbehar Government Medical College & Hospital (MJN Medical College & Hospital), Silver Jubilee Road, Cooch Behar, Cooch Behar | aHOSP19G26247261 | 62 |
 | Deben Mahata Government Medical College & Hospital, Ranchi Road, Purulia, Purulia | aHOSP19G26172325, aHOSP19G26158132 | 60 |
 | Diamond Harbour Government Medical College & Hospital, Harindanga, Diamond Harbour, Diamond Harbour | aHOSP19G26124221 | 29 |
+
+## Done (part 41, 26 Dec 2026, completion)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Diamond Harbour GMC (missing departments added) | aHOSP19G26124221 | +68 (now 97) |

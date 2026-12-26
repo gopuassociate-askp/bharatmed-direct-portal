@@ -164033,7 +164033,7 @@
    "phone": "",
    "book": "https://www.dhgmc.edu.in/all-departments",
    "source": "https://www.dhgmc.edu.in/all-departments",
-   "note": "Faculty of General Medicine, General Surgery and Gynaecology & Obstetrics from the college's own department pages (teaching experience stated as on June 2025). Partial: the other clinical department pages (orthopaedics, paediatrics, eye, ENT, anaesthesia, psychiatry, skin, chest, radiology and more) were not read within the fetch limit.",
+   "note": "Faculty of General Medicine, General Surgery and Gynaecology & Obstetrics from the college's own department pages (teaching experience stated as on June 2025). Partial: the other clinical department pages (orthopaedics, paediatrics, eye, ENT, anaesthesia, psychiatry, skin, chest, radiology and more) were not read within the fetch limit. Missing departments added on 26 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Amit Kyal",
@@ -164150,6 +164150,278 @@
     {
      "name": "Dr. Md. Kamal Uddin Khan",
      "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sumantra Sarkar",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Nilanjan Ghosh",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Piyashi Mondal",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Rajsekhar Maity",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Dona Banerjee",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Md. Rahiul Islam",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Imran Khan",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Rajkumar Gayen",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Anurag Mondal",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Aditi Chowdhury",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Sourav Mandal",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Kalimuddin Khan",
+     "dept": "Paediatric Medicine"
+    },
+    {
+     "name": "Dr. Arunanshu Bhattacharya",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Ram Prasad Sinha",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Sambit Acharya",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Sanjay Kumar",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Bibhas Mandal",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Sudip Ghosh",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Subham Mukherjee",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Abhijit Das",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Rakhi Bandapadhay",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Apala Bhattacharya",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Biswajit Sarkar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Britisundar Naiya",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sanjukta Kar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Pritikana Chakraborty",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Medida Mohan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Debdulal Chakraborty",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Ashis Kumar Ghosh",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Tripti Mandal",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. raj Adhikari",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Rudraprasad Acharya",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Surjya Roy",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Amrita Chakraborty",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Somrita Biswas",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Susmita Sarkar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Jayanta Kumar Barua",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mahimanjan Saha",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Saswati Das",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Dhiman Tarafdar",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Saikat Banerjee",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Nilabja Majumdar",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Vaswatee Madhab",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Abhiram Chakraborti",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Kedarnath Pal",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Chiranjib Murmu",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Ayantika Roy",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Bikramjit Barkondaj",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Sujit Kumar Bhattacharya",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Arpita Banerjee",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Rituparna Bose",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. SUMANJIT Chakraborty",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Rita Haldar Dasgupta",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bulurukui Hembram",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jisnu Nayak",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Souvik Saha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Niladri Sekhar Mukhopadhyay",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sagnik Banerjee",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ayan Kumar Ghorui",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Niyazuddin Hussainy",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Arnab Sarkar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Madhurima Banerjee",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Piyali Halder",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Abir Hossain",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Arpan Das",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Abhinaba Das",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sk Nazir Sahani",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tanay Debnath",
+     "dept": "Anaesthesiology"
     }
    ]
   }
