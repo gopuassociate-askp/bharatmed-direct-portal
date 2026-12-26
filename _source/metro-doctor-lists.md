@@ -514,3 +514,10 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Hospital | ids | Doctors |
 |---|---|---|
 | Darbhanga Medical College and Hospital (DMCH), Laheriasarai, Darbhanga, Darbhanga | h1730 | 134 |
+
+## Done (part 34, 26 Dec 2026, Chhattisgarh)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Bharat Ratna Late Shri Atal Bihari Vajpayee Memorial Government Medical College Hospital, Pendri, Rajnandgaon, Rajnandgaon | aHOSP22G29335 | 47 |
+| Chandulal Chandrakar Memorial Government Medical College and Hospital, Kachandur, Durg, Durg | aHOSP22G158593 | 89 |
