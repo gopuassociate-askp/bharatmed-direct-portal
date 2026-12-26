@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 142 cities, 332 hospitals with doctor lists, 38662 doctors.
+Totals: 147 cities, 337 hospitals with doctor lists, 39132 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -161,6 +161,11 @@ Totals: 142 cities, 332 hospitals with doctor lists, 38662 doctors.
 | Balasore | 1 | 74 | no |
 | Gwalior | 1 | 65 | no |
 | Chhindwara | 1 | 39 | no |
+| Siddipet | 1 | 194 | no |
+| Bankura | 1 | 116 | no |
+| Bardhaman | 1 | 68 | no |
+| Ambedkar Nagar | 1 | 47 | no |
+| Kannauj | 1 | 45 | no |
 <!-- COUNTS-END -->
 
 ## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
@@ -179,6 +184,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 26 Dec afternoon (part 38, group e part 2): GMC Siddipet 196 (Jul 2024 sheet), Bankura Sammilani MC 117, Burdwan MC 68, MRAMC Ambedkar Nagar 47 (page dated 25 Dec 2026), GMC Kannauj 45 (Faculty 2024 sheet). Still partial: Burdwan (most departments show only their head; surgery and obs-gyn full), Bankura (paediatrics only its head, radiotherapy no names), Kannauj (only one medicine teacher on the sheet). Held back: GMC Orai/Jalaun (about 50 names, undated, site's newest item 2023), KMC/MGM Warangal (list from about early 2022), Midnapore MC (undated, out of date). Missing, UP: UPUMS Saifai, GMC Azamgarh, RDMC Banda (only per-department pages, too many to read in one go), ASMC Ayodhya (refuses automated reading), ASMC Basti (2019-21 lists only). Missing, Telangana: RIMS Adilabad (no names), GMC Nizamabad and GMC Suryapet (need a browser), GMC Mahabubnagar (site did not answer). Missing, West Bengal: Malda MC (10 names, no departments), Murshidabad MC (refuses automated reading), North Bengal MC Siliguri (site hosting expired).
 Done 26 Dec afternoon (part 37, group e part 1): FM Medical College Balasore 74 (Jul 2024 list), GRMC Gwalior 65, CIMS Chhindwara 39. Still partial: GRMC Gwalior (only medicine, surgery, obs-gyn, eye read; about 18 department pages left). Held back: PRM Baripada (about 105 names, undated page from about 2023-24). Missing, MP: BMC Sagar and GMC Vidisha (sites refuse automated reading), GMC Shivpuri (needs a browser), GMC Datia (July 2024 list, but its department column is lost in the text; needs reading by eye). Missing, Odisha: SCB Cuttack and BB Bolangir (sites refuse automated reading), MKCG Berhampur (needs a browser), SLN Koraput (no list). Missing, Rajasthan: RNT Udaipur, SN Jodhpur, JLN Ajmer, SP Bikaner (the state education portal refuses automated reading, same as SMS Jaipur), Jhalawar (no own site). Leads for later: GMCH Keonjhar and PMPMCH Talcher pages list doctors.
 Done 26 Dec afternoon (part 36, group d): RPGMC Tanda (Kangra) 103, VCSG GIMSR Srinagar Garhwal 51, GMC Kathua 45 (Jul 2025 list), GMC Anantnag 44 (Apr 2026 list), JLNGMC Chamba 38; SKIMS Soura 30 more. Still partial: Tanda (orthopaedics, ENT, eye, anaesthesia, cardiology, neurology, skin, psychiatry, radiology, emergency pages not read), SKIMS (anaesthesia, paediatrics, nuclear medicine, radiotherapy, obs-gyn, paediatric surgery, emergency not read), GMC Jammu (other departments' pages do not answer). Held back: GMC Rajouri (42 names, undated page that still says Nov 2022), GMC Jammu endocrinology and neurology (4 names, pages undated, newest items 2021), Goa Medical College names on the state transplant page (dated 2021-22). Missing: SLBSGMC Mandi, YSPGMC Nahan, RKGMC Hamirpur, Goa Medical College, SSJGIMSR Almora (sites refuse automated reading); GMC Haridwar (too few doctors per page), GMC Rudrapur (no own list), GMC Baramulla (heads only), GMC Doda (site refuses), SKIMS MC Bemina (no own list).
 Done 26 Dec afternoon (part 35, group c): Kokrajhar MC 67 (Jan 2026 list), FAAMC Barpeta 85 (Aug 2025 list), Lakhimpur MC 71 (Jul 2024 list), Jorhat MC 40, Tripura MC Agartala 39, NIMSR Kohima 21; NEIGRIHMS Shillong 3 more. Still partial: Jorhat (only medicine, surgery, obs-gyn, ENT read), Tripura MC (only medicine, surgery, ortho, psychiatry read), NIMSR Kohima (8 department pages not read), NEIGRIHMS (cardiology, neurosurgery, radiology, paediatrics, ENT, eye pages not read). Missing: AMCH Dibrugarh (no list dated 2024 or later), Silchar MC (undated, out-of-date department pages), Tezpur MC (no dated list), Diphu MC (pages from 2020), Dhubri MC (out of date), Nagaon MC (no list), JNIMS Imphal (only 2022 lists), Civil Hospital Aizawl (refuses automated reading), Tripura DME site (refuses automated reading).
@@ -236,7 +242,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-26 Dec 2026 16:35 IST | doctor lists, his group e (part 2) | UP government colleges (UPUMS Saifai, GMC Kannauj, Azamgarh, Ambedkar Nagar, Banda, Jalaun Orai, Ayodhya, Basti); Telangana (Kakatiya MC/MGM Warangal, RIMS Adilabad, GMC Nizamabad, Mahabubnagar, Siddipet); West Bengal (Burdwan MC, Bankura Sammilani, Midnapore MC, Malda MC, Murshidabad MC, North Bengal MC) | afternoon round
 
 
 
@@ -258,7 +263,7 @@ Also keep `_source/swasthya-map/frontend/public/doctors.json` equal to `india/do
 New cities waiting for the app table (added 23 Dec 2026): Manipal, Wardha, Karad, Tirupati, Imphal, Shillong, Aligarh, Udaipur.
 New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Thane, Kolhapur, Solapur, Agra, Meerut, Prayagraj, Rajkot, Ujjain, Bareilly, Moradabad, Jhansi, Bhavnagar, Jalandhar, Kalaburagi, Tirunelveli, Tiruppur, Warangal, Jamshedpur, Dhanbad, Durgapur, Asansol, Howrah, Nellore, Guntur, Cuttack, Bilaspur (CG), Muzaffarpur, Amravati, Akola, Loni, Latur, Miraj, Nanded, Ratlam, Rewa, Kollam, Kannur, Thanjavur, Bagalkot, Kolar, Davangere, Tumakuru, Shivamogga, Kakinada, Rajahmundry, Karimnagar, Haldwani, Ambala, Karnal, Muzaffarnagar, Aizawl, Agartala, Gandhinagar.
 New cities waiting for the app table (added 25 Dec 2026): Burla.
-New cities waiting for the app table (added 26 Dec 2026): Darbhanga, Rajnandgaon, Durg, Kokrajhar, Barpeta, North Lakhimpur, Jorhat, Kohima, Kangra, Srinagar (Garhwal), Kathua, Anantnag, Chamba, Balasore, Gwalior, Chhindwara.
+New cities waiting for the app table (added 26 Dec 2026): Darbhanga, Rajnandgaon, Durg, Kokrajhar, Barpeta, North Lakhimpur, Jorhat, Kohima, Kangra, Srinagar (Garhwal), Kathua, Anantnag, Chamba, Balasore, Gwalior, Chhindwara, Siddipet, Bankura, Bardhaman, Ambedkar Nagar, Kannauj.
 
 ## City files (automatic)
 

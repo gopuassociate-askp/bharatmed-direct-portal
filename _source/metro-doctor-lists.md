@@ -552,3 +552,13 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Fakir Mohan Medical College and Hospital, Balasore, Balasore | aHOSP21G26284378, ow1428321142 | 74 |
 | Gajra Raja Medical College and J.A. Group of Hospitals, Lashkar, Gwalior, Gwalior | h14982, on7288957734 | 65 |
 | Chhindwara Institute of Medical Sciences (Government Medical College), Chhindwara, Chhindwara | aHOSP23G139200 | 39 |
+
+## Done (part 38, 26 Dec 2026, Telangana, West Bengal, UP)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Government Medical College and General Hospital, Ensanpalli, Siddipet, Siddipet | aHOSP36G132877 | 194 |
+| Bankura Sammilani Medical College and Hospital, Gobindanagar, Bankura, Bankura | aHOSP19G26147522 | 116 |
+| Burdwan Medical College and Hospital, Rajbati, Bardhaman, Bardhaman | aHOSP19G26201642 | 68 |
+| Mahamaya Rajkiya Allopathic Medical College, Saddarpur, Ambedkar Nagar, Ambedkar Nagar | aHOSP9G06031 | 47 |
+| Dr. Bhimrao Ramji Ambedkar Government Medical College, Tirwa, Kannauj, Kannauj | aHOSP9G05888 | 45 |
