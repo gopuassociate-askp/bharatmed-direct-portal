@@ -624,3 +624,17 @@ Not done: Fortis Kangra (not on the Fortis site).
 | aiims-jammu-missing (missing departments) | | +23 (now 44) |
 | aiims-guwahati-missing (missing departments) | | +12 (now 49) |
 | rmlims-missing (missing departments) | | +8 (now 43) |
+
+## Done (part 47, 27 Dec 2026, missing departments)
+
+| Hospital | Doctors added |
+|---|---|
+| karnal-kcgmc-missing | +23 (now 54) |
+| aiims-bathinda-missing | +16 (now 69) |
+| aiims-jammu-missing2 | +12 (now 56) |
+| omandurar-missing | +21 (now 62) |
+| surat-gmc-missing | +4 (now 49) |
+| ladyhardinge-missing | +13 (now 93) |
+| bilaspur-cims-missing | +22 (now 56) |
+| agartala-agmc-missing | +86 (now 143) |
+| sctimst-missing | +1 (now 22) |

@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 155 cities, 346 hospitals with doctor lists, 40282 doctors.
+Totals: 155 cities, 346 hospitals with doctor lists, 40480 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -24,8 +24,8 @@ Totals: 155 cities, 346 hospitals with doctor lists, 40282 doctors.
 | Bhopal | 1 | 151 | yes |
 | Indore | 5 | 371 | yes |
 | Mumbai | 17 | 3528 | no |
-| Delhi | 19 | 3486 | no |
-| Chennai | 11 | 1567 | no |
+| Delhi | 19 | 3499 | no |
+| Chennai | 11 | 1588 | no |
 | Bengaluru | 12 | 1239 | no |
 | Hyderabad | 10 | 1085 | no |
 | Kolkata | 12 | 1251 | no |
@@ -39,7 +39,7 @@ Totals: 155 cities, 346 hospitals with doctor lists, 40282 doctors.
 | Patna | 5 | 373 | no |
 | Bhubaneswar | 5 | 635 | no |
 | Guwahati | 3 | 457 | no |
-| Surat | 3 | 226 | no |
+| Surat | 3 | 230 | no |
 | Vadodara | 2 | 162 | no |
 | Visakhapatnam | 3 | 64 | no |
 | Kochi | 5 | 896 | no |
@@ -48,19 +48,19 @@ Totals: 155 cities, 346 hospitals with doctor lists, 40282 doctors.
 | Vellore | 2 | 265 | no |
 | Puducherry | 2 | 301 | no |
 | Mohali | 2 | 228 | no |
-| Thiruvananthapuram | 3 | 226 | no |
+| Thiruvananthapuram | 3 | 227 | no |
 | Ludhiana | 3 | 357 | no |
 | Dehradun | 3 | 309 | no |
 | Mangaluru | 1 | 16 | no |
 | Mysuru | 2 | 250 | no |
 | Srinagar | 2 | 299 | no |
-| Jammu | 2 | 88 | no |
+| Jammu | 2 | 100 | no |
 | Vijayawada | 3 | 246 | no |
 | Ranchi | 3 | 303 | no |
 | Gurugram | 4 | 574 | no |
 | Navi Mumbai | 1 | 95 | no |
 | Faridabad | 1 | 38 | no |
-| Bathinda | 2 | 83 | no |
+| Bathinda | 2 | 99 | no |
 | Kanpur | 2 | 223 | no |
 | Noida | 2 | 215 | no |
 | Ghaziabad | 1 | 223 | no |
@@ -116,7 +116,7 @@ Totals: 155 cities, 346 hospitals with doctor lists, 40282 doctors.
 | Nellore | 1 | 262 | no |
 | Guntur | 2 | 187 | no |
 | Cuttack | 1 | 38 | no |
-| Bilaspur (CG) | 2 | 72 | no |
+| Bilaspur (CG) | 2 | 94 | no |
 | Muzaffarpur | 1 | 98 | no |
 | Amravati | 1 | 212 | no |
 | Akola | 1 | 214 | no |
@@ -139,10 +139,10 @@ Totals: 155 cities, 346 hospitals with doctor lists, 40282 doctors.
 | Karimnagar | 1 | 111 | no |
 | Haldwani | 1 | 73 | no |
 | Ambala | 1 | 197 | no |
-| Karnal | 1 | 31 | no |
+| Karnal | 1 | 54 | no |
 | Muzaffarnagar | 1 | 202 | no |
 | Aizawl | 1 | 66 | no |
-| Agartala | 2 | 101 | no |
+| Agartala | 2 | 187 | no |
 | Gandhinagar | 1 | 66 | no |
 | Burla | 1 | 133 | no |
 | Darbhanga | 1 | 134 | no |
@@ -192,6 +192,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 27 Dec (part 47, missing departments): karnal-kcgmc +23, aiims-bathinda +16, aiims-jammu +12, omandurar +21, surat-gmc +4, ladyhardinge +13, bilaspur-cims +22, agartala-agmc +86, sctimst +1. Agartala GMC from its Aug 2025 faculty list (two doctors moved to ophthalmology to match it). CIMS Bilaspur eye, radiology and ortho names held back (undated older files). Still missing departments: RMLIMS (site now refuses automated reading), GMC Tiruppur (refuses), GMC Nanded (other staff files fail), GMC Surat (other departments not found), Lady Hardinge (charter cut off after paediatrics; surgery, radiology, urology faculty not read), SCTIMST (cardiology, neurosurgery pages need a browser), AIIMS Bathinda (obs-gyn, paediatrics and others: page addresses not found).
 Done 27 Dec (part 46): Sir Sunderlal Hospital, IMS BHU Varanasi 126 (OPD schedule dated 4 Sep 2025; orthopaedics, psychiatry, plastic surgery, radiology not in it). Missing departments added: AIIMS Jammu +23, AIIMS Guwahati +12, RMLIMS Lucknow +8. Still missing: NSCB Jabalpur and KMC/MGM Warangal (current faculty pages load by script; need a browser), PGIMER Chandigarh departments (no current department faculty pages found; only heads listed), SS Rewa departments (department page addresses hidden by script).
 Group d status (his 26 Dec 3:56 PM order), checked 26 Dec 2026 night:
 - Live: BHU Varanasi 126 (added 27 Dec), SGPGI Lucknow 182, KGMU Lucknow 252, AIIMS Gorakhpur 77, LLRM Meerut 156, MLN Prayagraj 145, GSVM Kanpur 141, SN Agra 185, Osmania 221, Gandhi Hyderabad 193, MY Indore 162, SS Rewa 44 (thin, group e), GMCH Chandigarh 100, GMC Patiala 143, GMC Amritsar 118.
@@ -262,7 +263,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-27 Dec 2026 17:30 IST | doctor lists, his order e (missing departments) | KCGMC Karnal, CIMS Bilaspur, AIIMS Bathinda, AIIMS Jammu (rest), RMLIMS (rest), Sree Chitra, Omandurar, GMC Tiruppur, GMC Surat, GMC Nanded, Lady Hardinge, AGMC Agartala | daytime round
 
 
 
