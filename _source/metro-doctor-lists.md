@@ -672,3 +672,16 @@ Not done: Fortis Kangra (not on the Fortis site).
 | kilpauk-missing | +57 (now 275) |
 | nrs-missing | +8 (now 258) |
 | kem-pune-missing | +49 (now 217) |
+
+## Done (part 51, 27 Dec 2026, missing departments)
+
+| Hospital | Doctors added |
+|---|---|
+| aiims-raipur-missing2 | +19 (now 137) |
+| kgmu-missing2 | +24 (now 312) |
+| sgpgi-missing2 | +11 (now 218) |
+| aiims-patna-missing2 | +5 (now 127) |
+| hamidia-missing2 | +7 (now 180) |
+| kem-pune-missing2 | +41 (now 258) |
+| kilpauk-missing2 | +8 (now 283) |
+| guntur-ggh-missing2 | +17 (now 225) |

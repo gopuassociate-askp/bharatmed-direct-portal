@@ -36210,6 +36210,102 @@
     {
      "name": "Dr. Mukta Verma",
      "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Sanjeev Misra",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Arun Chaturvedi",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Sameer Gupta",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Naseem Akhtar",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Shiv Rajan Saini",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Puneet Prakash",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Ved Prakash",
+     "dept": "Pulmonary & Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Sachin Kumar",
+     "dept": "Pulmonary & Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Surya Kant",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. S. K. Verma",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. R.A.S. Kushwaha",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Santosh Kumar",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Rajiv Garg",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Ajay Kumar Verma",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Anand Srivastava",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Darshan K Bajaj",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Jyoti Bajpai",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Ankit Kumar",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Sandeep Tiwari",
+     "dept": "Trauma Surgery"
+    },
+    {
+     "name": "Dr. Samir Misra",
+     "dept": "Trauma Surgery"
+    },
+    {
+     "name": "Dr. Vaibhav Jaiswal",
+     "dept": "Trauma Surgery"
+    },
+    {
+     "name": "Dr. Yadvendra Dheer",
+     "dept": "Trauma Surgery"
+    },
+    {
+     "name": "Dr. Anita Singh",
+     "dept": "Trauma Surgery"
+    },
+    {
+     "name": "Dr. Narendra Kumar",
+     "dept": "Trauma Surgery"
     }
    ]
   },
@@ -37833,6 +37929,50 @@
     {
      "name": "Dr. Satya Sadhan Sarangi",
      "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Ankesh Gupta",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Saurav Sekhar Paul",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. P.K. Pradhan",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Sukanta Barai",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Amitabh Arya",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Manish Dixit",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Manish Ora",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Aftab Hasan Nazar",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. V Bhatia",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Lokesh Sharma",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Archana Kumari",
+     "dept": "Pediatric Endocrinology"
     }
    ]
   },
@@ -39590,6 +39730,170 @@
     {
      "name": "Dr. Shruti Warke",
      "dept": "Opthalmology"
+    },
+    {
+     "name": "Dr. Madhura Fadnis",
+     "dept": "Nephrology (Renal)"
+    },
+    {
+     "name": "Dr. Shams Iqbal",
+     "dept": "Urology, Transplant Surgery"
+    },
+    {
+     "name": "Dr. Sachin Lakade",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Siddhant Lalwani",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Valentine Lobo",
+     "dept": "Nephrology (Renal)"
+    },
+    {
+     "name": "Dr. Rashmi Lohiya",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Arati Lokhande",
+     "dept": "Adult Critical Care"
+    },
+    {
+     "name": "Dr. Nitinkumar Londhe",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Harshal Oswal",
+     "dept": "Adult Critical Care"
+    },
+    {
+     "name": "Dr. Madhumati Otiv",
+     "dept": "Paediatric Intensive Care Unit (PICU), Paediatrics"
+    },
+    {
+     "name": "Dr. Pushpa Otiv",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sunil Otiv",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Dinesh Zirpe",
+     "dept": "Hepatobilliary Surgery, Transplant Surgery"
+    },
+    {
+     "name": "Dr. Abhijit Joshi",
+     "dept": "Diabetology"
+    },
+    {
+     "name": "Dr. Vivek Joshi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Rasika Joshi",
+     "dept": "Department not stated on website"
+    },
+    {
+     "name": "Dr. Nilesh Juvekar",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Ravindra Panse",
+     "dept": "Diabetology"
+    },
+    {
+     "name": "Dr. Ashok Parakh",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Vasudev Paralikar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mugdha Parasnis",
+     "dept": "Obstetrics & Gynaecology, Reproductive Health"
+    },
+    {
+     "name": "Dr. Amit Parasnis",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Tushar Parikh",
+     "dept": "Neonatal Intensive Care Unit (NICU), Paediatrics"
+    },
+    {
+     "name": "Dr. Bhagyashree Parmar-Pandya",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Manish Pathak",
+     "dept": "Anaesthesiology, Transplant Surgery, Hepatobiliary Surgery"
+    },
+    {
+     "name": "Dr. Neha Shah",
+     "dept": "Picu"
+    },
+    {
+     "name": "Dr. Janvi Shah",
+     "dept": "Department not stated on website"
+    },
+    {
+     "name": "Dr. Seemab Shaikh",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Jyoti Sharma",
+     "dept": "Paediatrics, Nephrology (Renal)"
+    },
+    {
+     "name": "Dr. Muddassir Sheikh",
+     "dept": "Adult Critical Care"
+    },
+    {
+     "name": "Dr. Dayanand Shetty",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kalpana Shingane",
+     "dept": "Adult Critical Care, Anaesthesiology"
+    },
+    {
+     "name": "Dr. Santosh Shingote",
+     "dept": "Oral & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Shashank Shrotriya",
+     "dept": "Hepatobilliary Surgery, Transplant Surgery, Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Varsha Sidwadkar",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Jyoti Singhal",
+     "dept": "Paediatrics, Nephrology (Renal)"
+    },
+    {
+     "name": "Dr. Shardul Soman",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Yogesh Sovani",
+     "dept": "Reproductive Health, Urology, Transplant Surgery"
+    },
+    {
+     "name": "Dr. Balasubramanian Srinivasan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Kannan Subramanian",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Pankaj Sugaonkar",
+     "dept": "Paediatrics"
     }
    ]
   },
@@ -49878,6 +50182,34 @@
     {
      "name": "Dr. Animesh Barodiya",
      "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ayush Dubey",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Anna Alex",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Anand Kumar Dubey",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Nitin Kumar Pandya",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rajendra Kumar Ghritlaharey",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Dhirendra Shrivastava",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Saket Jha",
+     "dept": "Paediatric Surgery"
     }
    ]
   },
@@ -49896,7 +50228,7 @@
    "phone": "",
    "book": "https://aiimspatna.edu.in/opd-schedule-general",
    "source": "https://aiimspatna.edu.in/opd-schedule-general",
-   "note": "Doctors taken from AIIMS Patna's own General OPD Schedule, clinical departments only (the site's faculty pages did not load as text). Partial: departments not on that schedule (e.g. medical oncology, endocrinology) are missing; single-word names and a repeated surgical oncology entry were left out, and same-name doctors in two departments (e.g. Dr. Ajeet Kumar, Dr. Manoj Kumar, Dr. Amit Kumar, Dr. Nitish Kumar) appear only once.",
+   "note": "Doctors taken from AIIMS Patna's own General OPD Schedule, clinical departments only (the site's faculty pages did not load as text). Partial: departments not on that schedule (e.g. medical oncology, endocrinology) are missing; single-word names and a repeated surgical oncology entry were left out, and same-name doctors in two departments (e.g. Dr. Ajeet Kumar, Dr. Manoj Kumar, Dr. Amit Kumar, Dr. Nitish Kumar) appear only once. More departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Ajeet Kumar",
@@ -50385,6 +50717,26 @@
     {
      "name": "Dr. Naveen Kumar",
      "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Anil Kumar",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Anurag Kumar",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Majid Anwer",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Rekha Kumari",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Sanjay Kumar",
+     "dept": "Trauma & Emergency"
     }
    ]
   },
@@ -84670,6 +85022,82 @@
     {
      "name": "Dr. Ranganath T G",
      "dept": "Pulmonary Medicine & TB"
+    },
+    {
+     "name": "Dr. Rashmi Bala Patel",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nisha Watti",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sarita Agrawal",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nilajkumar Bagde",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Vinita Singh",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Chandrashekhar Shrivastava",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sarita Rajbhar",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Jiten Kumar Mishra",
+     "dept": "Burns & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Shamendra Anand Sahu",
+     "dept": "Burns & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Roshan Mathew",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Debendra Kumar Tripathy",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Chandan Kumar Dey",
+     "dept": "Trauma & Emergency, Anaesthesiology"
+    },
+    {
+     "name": "Dr. Biraj Majumder",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Santosh Rathia",
+     "dept": "Trauma & Emergency, Pediatrics"
+    },
+    {
+     "name": "Dr. Naman Agrawal",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Pallavi Shende",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Sudarshan Behera",
+     "dept": "Trauma & Emergency"
+    },
+    {
+     "name": "Dr. Shobana Raju",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Mudalsha Ravina",
+     "dept": "Nuclear Medicine"
     }
    ]
   },
@@ -155127,6 +155555,38 @@
     {
      "name": "Dr. M.ganeshmoorthy",
      "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. L.Pushpa",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. J.Nagalakshmi",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. G.Vinodh",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Kanimozhi I.G",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. J.Geetha Kalpana",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. S.Jawahar Rajarathnam",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. B.Thangam Yuvaraj",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. R.Shanmugapriya",
+     "dept": "Physical Medicine & Rehabilitation"
     }
    ]
   },
@@ -157003,6 +157463,74 @@
     {
      "name": "Dr. B.Harshitha",
      "dept": "Dermatology, Venereology and Leprosy"
+    },
+    {
+     "name": "Dr. N.Uma Jyothi",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. V.Venkata Kiran",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. V.Sai Krishna",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. P.Sai Kiran",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. N.Nimeesha",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. K.Ratna Kishy",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. B.Ramya",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. S.Raghu",
+     "dept": "TB & Chest Diseases"
+    },
+    {
+     "name": "Dr. N.Bhaskara Rao",
+     "dept": "TB & Chest Diseases"
+    },
+    {
+     "name": "Dr. D.Sudheer",
+     "dept": "TB & Chest Diseases"
+    },
+    {
+     "name": "Dr. P. V. Kalyan Kumar",
+     "dept": "TB & Chest Diseases"
+    },
+    {
+     "name": "Dr. B.Padmaja",
+     "dept": "TB & Chest Diseases"
+    },
+    {
+     "name": "Dr. P.V.Shylaja",
+     "dept": "TB & Chest Diseases"
+    },
+    {
+     "name": "Dr. D.Praveena Lakshmi",
+     "dept": "TB & Chest Diseases"
+    },
+    {
+     "name": "Dr. Ch.Parvathi",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. B.Pratap Reddy",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. K.Nagasai Reddy",
+     "dept": "Dental Surgery"
     }
    ]
   },
