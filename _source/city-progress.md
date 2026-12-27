@@ -261,6 +261,7 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+27 Dec 2026 17:10 IST | doctor lists, his order d retries and e | NSCB Jabalpur, IMS BHU Varanasi, KMC/MGM Warangal retries; missing departments of PGIMER Chandigarh, RMLIMS Lucknow, SS Rewa, AIIMS Jammu, AIIMS Guwahati | daytime round
 
 
 
