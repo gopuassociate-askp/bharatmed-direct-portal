@@ -22944,7 +22944,7 @@
    "phone": "+91-011 2616 5060",
    "book": "https://vmmc-sjh.mohfw.gov.in/faculty-departmental",
    "source": "https://vmmc-sjh.mohfw.gov.in/faculty-departmental",
-   "note": "Clinical faculty from the hospital's own departmental faculty directory, plus its faculty PDFs for Surgery, Urology and Endocrinology. Partial: Anaesthesia, Critical Care, Medical Oncology and most of Neurology are given only as PDFs that could not be read, so those doctors are missing.",
+   "note": "Clinical faculty from the hospital's own departmental faculty directory, plus its faculty PDFs for Surgery, Urology and Endocrinology. Partial: Anaesthesia, Critical Care, Medical Oncology and most of Neurology are given only as PDFs that could not be read, so those doctors are missing. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr Anjali Sharma",
@@ -24773,6 +24773,26 @@
     {
      "name": "Dr. Bhupender Kr Bajaj",
      "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Kaushal Kalra",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Bhumika Gupta",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Mukesh Nagar",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ashish Kumar",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Saurabh Kumar",
+     "dept": "Medical Oncology (cancer)"
     }
    ]
   },
@@ -102433,7 +102453,7 @@
    "phone": "0121 2760888",
    "book": "https://www.llrmmedicalcollege.edu.in/department/medicine",
    "source": "https://www.llrmmedicalcollege.edu.in/department/medicine",
-   "note": "Teaching staff of 22 clinical departments from each department page on the college's site (Dec 2026); 24 entries listed with one name only were left out. Partial: the Radiodiagnosis page was not read and the Nephrology page lists no staff; two different doctors named Dr. Arvind Kumar (Medicine and Ophthalmology) appear, only the first could be kept.",
+   "note": "Teaching staff of 22 clinical departments from each department page on the college's site (Dec 2026); 24 entries listed with one name only were left out. Partial: the Radiodiagnosis page was not read and the Nephrology page lists no staff; two different doctors named Dr. Arvind Kumar (Medicine and Ophthalmology) appear, only the first could be kept. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Yogesh Kumar Malik",
@@ -103058,6 +103078,26 @@
     {
      "name": "Dr. Navneet Gupta",
      "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Yashmin Ushmani",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Mrigangik Chaudhary",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Aman Bhardwaj",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Vishwa Bandhu Gautam",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Shubham Yadav",
+     "dept": "Surgery"
     }
    ]
   },
@@ -103539,7 +103579,7 @@
    "phone": "0532 2256507",
    "book": "https://mlnmc.edu.in/opd-schedules/",
    "source": "https://mlnmc.edu.in/?p=25958",
-   "note": "Faculty from the college's clinical department pages (Medicine, Surgery, Paediatrics, Obstetrics, Cardiology, CTVS, Neurology, Neurosurgery, Surgical Oncology, Ophthalmology, ENT, Anaesthesia), plus doctors named on the college's January 2026 OPD list for the other departments (Dec 2026). Partial: some department pages could not be found, the OPD list text was partly garbled, and two doctors named Dr. Rahul Singh in Surgery and an Ortho/Dental Dr. Anand Kumar name clash could be kept only once.",
+   "note": "Faculty from the college's clinical department pages (Medicine, Surgery, Paediatrics, Obstetrics, Cardiology, CTVS, Neurology, Neurosurgery, Surgical Oncology, Ophthalmology, ENT, Anaesthesia), plus doctors named on the college's January 2026 OPD list for the other departments (Dec 2026). Partial: some department pages could not be found, the OPD list text was partly garbled, and two doctors named Dr. Rahul Singh in Surgery and an Ortho/Dental Dr. Anand Kumar name clash could be kept only once. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Arvind Gupta",
@@ -104103,23 +104143,51 @@
     },
     {
      "name": "Dr. Radha Kesarwani",
-     "dept": "Radiodiagnosis"
+     "dept": "Radiation Oncology"
     },
     {
      "name": "Dr. Virendra Singh",
-     "dept": "Radiodiagnosis"
+     "dept": "Radiation Oncology"
     },
     {
      "name": "Dr. Dev Kumar",
-     "dept": "Radiodiagnosis"
+     "dept": "Radiation Oncology"
     },
     {
      "name": "Dr. Garima Jaiswal",
-     "dept": "Radiodiagnosis"
+     "dept": "Radiation Oncology"
     },
     {
      "name": "Dr. Vivek Kumar Pandey",
      "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Dilip Kumar Chaurasia",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Shirish Mishra",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Deepak Gupta",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mohit Jain",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Vinayak Siddharth",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Yasharth Sharma",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Vivek Pandey",
+     "dept": "Radiation Oncology"
     }
    ]
   },
@@ -134838,7 +134906,7 @@
    "phone": "",
    "book": "https://stanleymedicalcollege.ac.in/page/super-specialities",
    "source": "https://stanleymedicalcollege.ac.in/page/super-specialities",
-   "note": "Partial: faculty and senior residents of Orthopaedics, General Surgery, Neurosurgery, Plastic Surgery, Urology and Medical Oncology from the college's own department pages and PDFs (2025-26), read 25 Dec 2026. Cardiology, Neurology and Nephrology PDFs have no readable text, the General Medicine page shows another department's table, and other clinical departments were not read yet; four single-name entries in Orthopaedics left out. Missing departments added on 25 Dec 2026 from the same site.",
+   "note": "Partial: faculty and senior residents of Orthopaedics, General Surgery, Neurosurgery, Plastic Surgery, Urology and Medical Oncology from the college's own department pages and PDFs (2025-26), read 25 Dec 2026. Cardiology, Neurology and Nephrology PDFs have no readable text, the General Medicine page shows another department's table, and other clinical departments were not read yet; four single-name entries in Orthopaedics left out. Missing departments added on 25 Dec 2026 from the same site. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. K.mohan Kumar",
@@ -135367,6 +135435,146 @@
     {
      "name": "Dr. M. R. Lawrentia",
      "dept": "Diabetology"
+    },
+    {
+     "name": "Dr. R.Mala",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. R.Sudhakar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. V.J.Karthik",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. P.Sridhar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. D.Niranjan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. R.Padmini",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S.Bhuvana",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. C.Suganthalakshmi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. J.Rajaram",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. N.Anuradha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. T.Renganathan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. R.Punidhavardhani",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. K.Vijayanand",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. J.Saranya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. M.S.Lakshmi Sree",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. K.Senthilkumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. J.Arul",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. M.K.Narasimhan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S.U.Sham Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. A.Govish Kamal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S.Kesava Lakshmi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. G.Monica",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. RM.Somanathan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. V.PremKumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. R.Thendral Arasi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. G.K Aarthi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. A.Gokulkannan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. N.Sankarganesh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. T.Limina Titus",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. V.Gangaparameswari",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. R.Lokesh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. N.Aravindhan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. C.Rajalakshmy Arthi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S.Rajarathinam",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anju V.Gopi",
+     "dept": "Anaesthesiology"
     }
    ]
   },
@@ -136434,7 +136642,7 @@
    "phone": "+91 265 2421594",
    "book": "https://www.medicalcollegebaroda.edu.in/Hospital.asp",
    "source": "https://www.medicalcollegebaroda.edu.in/GSurgery.asp",
-   "note": "Faculty tables from the college's own department pages for General Surgery (with its Plastic Surgery and Neurosurgery units), Medicine, Orthopaedics, Obstetrics and Gynaecology, Paediatrics and Radiation Oncology; residents left out. Partial: Ophthalmology, ENT, Psychiatry, Skin, Pulmonary Medicine, Anaesthesiology, Radiology, Dentistry and Emergency Medicine pages were not read. Some names keep the site's own stray punctuation.",
+   "note": "Faculty tables from the college's own department pages for General Surgery (with its Plastic Surgery and Neurosurgery units), Medicine, Orthopaedics, Obstetrics and Gynaecology, Paediatrics and Radiation Oncology; residents left out. Partial: Ophthalmology, ENT, Psychiatry, Skin, Pulmonary Medicine, Anaesthesiology, Radiology, Dentistry and Emergency Medicine pages were not read. Some names keep the site's own stray punctuation. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Mukesh Pancholi",
@@ -136899,6 +137107,358 @@
     {
      "name": "Dr. Prachi Rana",
      "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kavita Lalchandani",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nimisha Brahmbhatt",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Devyani Desai",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mamta Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Apeksha Patwa",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Darshna Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Divya Srivastav",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kumud S. Ganvit",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Neha Shah",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Afroza Syed",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Komal Modi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kashmira Pander",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Yogita Parmar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jyotsana Maliwad",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jalpa Balat",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pinal Bumiya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Palak Modi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sandip Prajapati",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mitali Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Minal Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Akansha Bansal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dipika Baria",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Reena Gameti",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bhavin Barai",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shreenidhi Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Akshay Dineshbhai Parmar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vishakha Sinsinwal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dhwani P. Jadwani",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anit F Parmar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bansiben Hansaliya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nootan Maru",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Zeal Patwari",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ashish Bhatiya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Gandev Chaudhari",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Keerthana R",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bharat Parmar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. R.G. Aiyer",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Anand Chaudhari",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Rahul Gupta",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Jayman Raval",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Anand Palas",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Ishita Shah",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Pruthviraj Bhonsle",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Hardik Patel",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Sucharita Nag",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Pooja Shah",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Paresh Chauhan",
+     "dept": "Otorhinolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Stuti V. Juneja",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Indravadan G.vasava",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Jayesh Sadhu",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Arpita H. Solanki",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kalpa I. Dave",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Anindita Desai",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Priya Hinngorani",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sejal Thakkar",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Hiral Shah",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Nipul Vara",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Mukesh Rathwa",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Sonal Patel",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Mudra Shah",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Jahnvi Patel",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Nikita Patel",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Sanya Narang",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Vimal Sangam",
+     "dept": "Skin & VD (Dermatology)"
+    },
+    {
+     "name": "Dr. Rakesh Gandhi",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Rajat.M.oswal",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mahesh Suthar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Anu Patel",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Raviraj Khadiya",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Chirag Barot",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Akash Goyal",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Krishna Amin",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ayushi Biswas",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Yashpal Bhati",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Priyank Parmar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Monika Patel",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Jesal Patel",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Chetan Mehta",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bharatn Kharaadee",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bhautik Kapadiya",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kunal Vadwala",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mehal Kamliya",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Himani Patel",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Amisha Patel",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aayush Agrawal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kanishaka Agrawal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Viraj Rathwa",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Pratik Rathod",
+     "dept": "Radiology"
     }
    ]
   },
@@ -139357,7 +139917,7 @@
    "phone": "",
    "book": "https://gmcjjh.edu.in/jj-hospital-opd-information/",
    "source": "https://gmcjjh.edu.in/grant-medical-college-departments/",
-   "note": "Faculty doctors taken from the department faculty sheets (PDFs) on gmcjjh.edu.in for Anaesthesia, CVTS, General Medicine, General Surgery, Neurology, Obstetrics and Gynaecology, Ophthalmology, Orthopaedics, Paediatrics, Paediatric Surgery, Psychiatry, Radiology and Urology; residents and pre-clinical departments left out. Partial: the site's Faculty page did not load, and Cardiology, Nephrology, Neurosurgery, Plastic Surgery, Dermatology, ENT, Dentistry and Respiratory Medicine were not found; the Neurology sheet lists Dr Rakesh K Singh twice under two spellings, kept once. Missing departments added on 25 Dec 2026 from the same site.",
+   "note": "Faculty doctors taken from the department faculty sheets (PDFs) on gmcjjh.edu.in for Anaesthesia, CVTS, General Medicine, General Surgery, Neurology, Obstetrics and Gynaecology, Ophthalmology, Orthopaedics, Paediatrics, Paediatric Surgery, Psychiatry, Radiology and Urology; residents and pre-clinical departments left out. Partial: the site's Faculty page did not load, and Cardiology, Nephrology, Neurosurgery, Plastic Surgery, Dermatology, ENT, Dentistry and Respiratory Medicine were not found; the Neurology sheet lists Dr Rakesh K Singh twice under two spellings, kept once. Missing departments added on 25 Dec 2026 from the same site. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Usha Ramratan Badole",
@@ -140070,6 +140630,86 @@
     {
      "name": "Dr. Lata B. Gangurde",
      "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. L. T. Rawat",
+     "dept": "Geriatric Medicine"
+    },
+    {
+     "name": "Dr. Deepak Jumani",
+     "dept": "Sexual Health"
+    },
+    {
+     "name": "Dr. Girish Bakshi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vijay Kalyankar",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Varsha Bagul",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Samkit Mutha",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Kalyan Munde",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. N. O. Bansal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Anant Munde",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Archana Khan",
+     "dept": "Paediatric Rheumatology"
+    },
+    {
+     "name": "Dr. Aniket Deshmukh",
+     "dept": "Paediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Kiran Sathe",
+     "dept": "Paediatric Nephrology"
+    },
+    {
+     "name": "Dr. Priyanka Dhaytadak",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Shrinivas Chavan",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Smita Nagle",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Akshay Kothari",
+     "dept": "Diabetes"
+    },
+    {
+     "name": "Dr. Lotika Purohit",
+     "dept": "Diabetes"
+    },
+    {
+     "name": "Dr. Kiran Shah",
+     "dept": "Diabetes"
+    },
+    {
+     "name": "Dr. Pralhad Rathod",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Rajesh Kumar",
+     "dept": "Dermatology (skin)"
     }
    ]
   },

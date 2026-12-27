@@ -650,3 +650,14 @@ Not done: Fortis Kangra (not on the Fortis site).
 | sgpgi-missing | +25 (now 207) |
 | kgmu-missing | +36 (now 288) |
 | jipmer-missing | +65 (now 233) |
+
+## Done (part 49, 27 Dec 2026, missing departments)
+
+| Hospital | Doctors added |
+|---|---|
+| stanley-missing | +35 (now 167) |
+| ssg-vadodara-missing | +88 (now 204) |
+| jj-missing | +20 (now 198) |
+| safdarjung-missing | +5 (now 462) |
+| llrm-missing | +5 (now 161) |
+| mln-missing | +7 (now 152) |
