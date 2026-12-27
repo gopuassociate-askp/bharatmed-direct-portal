@@ -720,3 +720,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 |---|---|
 | Shri Mahant Indiresh Hospital, Patel Nagar, Dehradun, Dehradun | 170 |
 | Jay Prabha Medanta Patna (last pages) | +36 (now 143) |
+
+## Done (part 56, 27 Dec 2026, private)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Balco Medical Centre (Vedanta Medical Research Foundation), Sector 36, Atal Nagar (Naya Raipur), Raipur, Raipur | aHOSP22P00544, j824, s1552 | 29 |
+| Suyash Superspeciality Hospital, Kota Gudhiyari Road, Raipur, Raipur | h3077 | 29 |
+| Sri Aurobindo Institute of Medical Sciences (SAIMS) Hospital, MR-10 Crossing, Indore-Ujjain Road, Indore, Indore | h15233, s4289, on6233570000 | 183 |
