@@ -615,3 +615,12 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Hospital | Doctors added |
 |---|---|
 | DMGMC Purulia | +14 (now 74) |
+
+## Done (part 46, 27 Dec 2026)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Sir Sunderlal Hospital, Institute of Medical Sciences, Banaras Hindu University, Varanasi, Varanasi | h30357 | 126 |
+| aiims-jammu-missing (missing departments) | | +23 (now 44) |
+| aiims-guwahati-missing (missing departments) | | +12 (now 49) |
+| rmlims-missing (missing departments) | | +8 (now 43) |
