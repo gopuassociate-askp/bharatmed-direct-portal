@@ -661,3 +661,14 @@ Not done: Fortis Kangra (not on the Fortis site).
 | safdarjung-missing | +5 (now 462) |
 | llrm-missing | +5 (now 161) |
 | mln-missing | +7 (now 152) |
+
+## Done (part 50, 27 Dec 2026, missing departments)
+
+| Hospital | Doctors added |
+|---|---|
+| guntur-ggh-missing | +74 (now 208) |
+| svmc-tirupati-missing | +65 (now 211) |
+| thanjavur-missing | +20 (now 121) |
+| kilpauk-missing | +57 (now 275) |
+| nrs-missing | +8 (now 258) |
+| kem-pune-missing | +49 (now 217) |
