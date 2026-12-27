@@ -728,3 +728,12 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Balco Medical Centre (Vedanta Medical Research Foundation), Sector 36, Atal Nagar (Naya Raipur), Raipur, Raipur | aHOSP22P00544, j824, s1552 | 29 |
 | Suyash Superspeciality Hospital, Kota Gudhiyari Road, Raipur, Raipur | h3077 | 29 |
 | Sri Aurobindo Institute of Medical Sciences (SAIMS) Hospital, MR-10 Crossing, Indore-Ujjain Road, Indore, Indore | h15233, s4289, on6233570000 | 183 |
+
+## Done (part 57, 27 Dec 2026, private)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Vishesh Jupiter Hospital, A.B. Road near Geeta Bhawan, Indore, Indore | h15244 | 48 |
+| Utkal Hospital, Chandrasekharpur, Bhubaneswar, Bhubaneswar | i2663, on7709755738, aHOSP21P110598 | 111 |
+| SUM Ultimate Medicare, Kalinga Nagar, Bhubaneswar, Bhubaneswar | aHOSP21P110592 | 69 |
+| Balco Raipur (more) | | +1 |
