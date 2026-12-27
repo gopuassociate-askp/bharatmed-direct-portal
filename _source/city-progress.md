@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 155 cities, 346 hospitals with doctor lists, 41302 doctors.
+Totals: 155 cities, 351 hospitals with doctor lists, 41537 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -36,9 +36,9 @@ Totals: 155 cities, 346 hospitals with doctor lists, 41302 doctors.
 | Chandigarh | 2 | 145 | no |
 | Raipur | 3 | 344 | no |
 | Varanasi | 2 | 208 | no |
-| Patna | 5 | 378 | no |
+| Patna | 7 | 447 | no |
 | Bhubaneswar | 5 | 635 | no |
-| Guwahati | 3 | 457 | no |
+| Guwahati | 6 | 623 | no |
 | Surat | 3 | 230 | no |
 | Vadodara | 2 | 250 | no |
 | Visakhapatnam | 3 | 64 | no |
@@ -192,6 +192,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 27 Dec (part 53, his order f, private): Jay Prabha Medanta Patna 36 (partial: 4 of 19 list pages), Ford Patna 33, GNRC Dispur Guwahati 53, Down Town Guwahati 94, Nemcare Guwahati 19 (partial). Held back: Chirayu Bhopal (only radiology read; its April 2026 faculty PDF is next). Missing: Bansal Bhopal (doctor search refuses automated reading), Raj Hospital Ranchi (needs a browser), Orchid Ranchi (no own site). Sahara Lucknow is already live as Max Gomti Nagar. Next leads: rest of Medanta Patna, Medanta Ranchi, Chirayu faculty PDF, AJ Mangaluru broad specialities.
 Done 27 Dec (part 52, thin lists): aj-mangaluru +11, brahmananda +2, manipal-saltlake +8, manipal-broadway +14. Thin lists that need a browser (names load by script): Manipal Salt Lake and Broadway, Brahmananda Jamshedpur, Sterling Gurukul, CARE Bhubaneswar, CARE Visakhapatnam, Continental Hyderabad. MIOT Chennai has no doctor directory on its site. AJ Mangaluru's other broad-speciality pages are readable and are next.
 Groups d and e are worked through as of 27 Dec 2026, so private hospitals (group f) start now.
 Group e status, 27 Dec 2026: every government hospital with missing departments has been worked; what is left is recorded above as blocked, scanned, out of date or needing a browser.
@@ -270,7 +271,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-27 Dec 2026 19:55 IST | doctor lists, his order f (private hospitals) | Patna (Jay Prabha Medanta, Ford), Ranchi (Raj, Orchid), Guwahati (GNRC, Nemcare, Down Town), Bhopal (Bansal, Chirayu), Indore (CHL), Lucknow (Sahara) | daytime round
 
 
 

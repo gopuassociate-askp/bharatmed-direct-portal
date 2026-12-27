@@ -694,3 +694,13 @@ Not done: Fortis Kangra (not on the Fortis site).
 | brahmananda-missing | +2 (now 21) |
 | manipal-saltlake-missing | +8 (now 23) |
 | manipal-broadway-missing | +14 (now 32) |
+
+## Done (part 53, 27 Dec 2026, private hospitals)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| Jay Prabha Medanta Super Specialty Hospital, Kankarbagh, Patna, Patna | aHOSP10P25256737, j712 | 36 |
+| Ford Hospital and Research Centre, Khemnichak, New Bypass (NH-30), Patna, Patna | h2123, h2276 | 33 |
+| GNRC Hospital, Dispur, Guwahati, Guwahati | aHOSP18P66451, i4995, k560 | 53 |
+| Down Town Hospital, Dispur, Guwahati, Guwahati | h1491, aHOSP18P69963, j600 | 94 |
+| Nemcare Hospital, Bhangagarh, Guwahati, Guwahati | h1486, aHOSP18P66455, j608, j609 | 19 |
