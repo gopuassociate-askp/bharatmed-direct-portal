@@ -713,3 +713,10 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Medanta Hospital, Irba, Ranchi | 41 |
 | Jay Prabha Medanta Patna (more pages) | +71 |
 | A. J. Hospital Mangaluru (broad specialities) | +50 |
+
+## Done (part 55, 27 Dec 2026, private)
+
+| Hospital | Doctors |
+|---|---|
+| Shri Mahant Indiresh Hospital, Patel Nagar, Dehradun, Dehradun | 170 |
+| Jay Prabha Medanta Patna (last pages) | +36 (now 143) |

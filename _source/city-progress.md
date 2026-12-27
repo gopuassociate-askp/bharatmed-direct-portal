@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 155 cities, 353 hospitals with doctor lists, 42206 doctors.
+Totals: 155 cities, 354 hospitals with doctor lists, 42412 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Totals: 155 cities, 353 hospitals with doctor lists, 42206 doctors.
 | Chandigarh | 2 | 145 | no |
 | Raipur | 3 | 344 | no |
 | Varanasi | 2 | 208 | no |
-| Patna | 7 | 518 | no |
+| Patna | 7 | 554 | no |
 | Bhubaneswar | 5 | 635 | no |
 | Guwahati | 6 | 623 | no |
 | Surat | 3 | 230 | no |
@@ -50,7 +50,7 @@ Totals: 155 cities, 353 hospitals with doctor lists, 42206 doctors.
 | Mohali | 2 | 228 | no |
 | Thiruvananthapuram | 3 | 227 | no |
 | Ludhiana | 3 | 357 | no |
-| Dehradun | 3 | 309 | no |
+| Dehradun | 4 | 479 | no |
 | Mangaluru | 1 | 77 | no |
 | Mysuru | 2 | 250 | no |
 | Srinagar | 2 | 299 | no |
@@ -192,6 +192,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 27 Dec (part 55, private): Shri Mahant Indiresh Hospital Dehradun 170 (SGRRIM&HS faculty list, Oct 2025); Medanta Patna +36, now complete at 143. Missing: Synergy Dehradun and Shree Narayana Raipur (lists load by script; need a browser), Balco Medical Centre Raipur (names spread over 16 speciality pages; next round).
 Done 27 Dec (part 54, private): Chirayu MC Bhopal 507 (college faculty list, about Apr 2026), Medanta Ranchi 41; Medanta Patna +71 (pages 14-19 still to read), AJ Mangaluru +50 (no obs-gyn or paediatrics pages on its site).
 Done 27 Dec (part 53, his order f, private): Jay Prabha Medanta Patna 36 (partial: 4 of 19 list pages), Ford Patna 33, GNRC Dispur Guwahati 53, Down Town Guwahati 94, Nemcare Guwahati 19 (partial). Held back: Chirayu Bhopal (only radiology read; its April 2026 faculty PDF is next). Missing: Bansal Bhopal (doctor search refuses automated reading), Raj Hospital Ranchi (needs a browser), Orchid Ranchi (no own site). Sahara Lucknow is already live as Max Gomti Nagar. Next leads: rest of Medanta Patna, Medanta Ranchi, Chirayu faculty PDF, AJ Mangaluru broad specialities.
 Done 27 Dec (part 52, thin lists): aj-mangaluru +11, brahmananda +2, manipal-saltlake +8, manipal-broadway +14. Thin lists that need a browser (names load by script): Manipal Salt Lake and Broadway, Brahmananda Jamshedpur, Sterling Gurukul, CARE Bhubaneswar, CARE Visakhapatnam, Continental Hyderabad. MIOT Chennai has no doctor directory on its site. AJ Mangaluru's other broad-speciality pages are readable and are next.
@@ -272,7 +273,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-27 Dec 2026 20:45 IST | doctor lists, his order f (private) | rest of Medanta Patna; Dehradun (Synergy, Shri Mahant Indiresh); Raipur (Shree Narayana, Balco Medical Centre) | daytime round
 
 
 
