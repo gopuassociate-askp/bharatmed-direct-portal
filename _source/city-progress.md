@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 155 cities, 346 hospitals with doctor lists, 41267 doctors.
+Totals: 155 cities, 346 hospitals with doctor lists, 41302 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Totals: 155 cities, 346 hospitals with doctor lists, 41267 doctors.
 | Chennai | 11 | 1688 | no |
 | Bengaluru | 12 | 1239 | no |
 | Hyderabad | 10 | 1085 | no |
-| Kolkata | 12 | 1259 | no |
+| Kolkata | 12 | 1281 | no |
 | Pune | 5 | 857 | no |
 | Ahmedabad | 5 | 397 | no |
 | Lucknow | 6 | 899 | no |
@@ -51,7 +51,7 @@ Totals: 155 cities, 346 hospitals with doctor lists, 41267 doctors.
 | Thiruvananthapuram | 3 | 227 | no |
 | Ludhiana | 3 | 357 | no |
 | Dehradun | 3 | 309 | no |
-| Mangaluru | 1 | 16 | no |
+| Mangaluru | 1 | 27 | no |
 | Mysuru | 2 | 250 | no |
 | Srinagar | 2 | 299 | no |
 | Jammu | 2 | 100 | no |
@@ -108,7 +108,7 @@ Totals: 155 cities, 346 hospitals with doctor lists, 41267 doctors.
 | Tirunelveli | 1 | 75 | no |
 | Tiruppur | 1 | 41 | no |
 | Warangal | 1 | 20 | no |
-| Jamshedpur | 1 | 19 | no |
+| Jamshedpur | 1 | 21 | no |
 | Dhanbad | 1 | 41 | no |
 | Durgapur | 1 | 108 | no |
 | Asansol | 1 | 47 | no |
@@ -192,6 +192,8 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 27 Dec (part 52, thin lists): aj-mangaluru +11, brahmananda +2, manipal-saltlake +8, manipal-broadway +14. Thin lists that need a browser (names load by script): Manipal Salt Lake and Broadway, Brahmananda Jamshedpur, Sterling Gurukul, CARE Bhubaneswar, CARE Visakhapatnam, Continental Hyderabad. MIOT Chennai has no doctor directory on its site. AJ Mangaluru's other broad-speciality pages are readable and are next.
+Group e status, 27 Dec 2026: every government hospital with missing departments has been worked; what is left is recorded above as blocked, scanned, out of date or needing a browser.
 Done 27 Dec (part 51, missing departments): aiims-raipur +19, kgmu +24, sgpgi +11, aiims-patna +5, hamidia +7, kem-pune +41, kilpauk +8, guntur-ggh +17. Held back: JIPMER clinical immunology and nuclear medicine (pages last updated June 2022), AIIMS Patna nuclear medicine (named only in department history). Still missing departments: AIIMS Raipur (neonatology, haematology), KGMU (PMR, paediatric ortho, dental), SGPGI (paediatric gastro), JIPMER (radiodiagnosis, PMR), Hamidia (nephrology, urology, CTVS, gastro, plastic surgery; neurosurgery refuses), Kilpauk (medical oncology).
 Done 27 Dec (part 50, missing departments): guntur-ggh +74, svmc-tirupati +65, thanjavur +20, kilpauk +57, nrs +8, kem-pune +49. Held back: BYL Nair radiation oncology, psychiatry and radiology (6 names, only on a list dated 15 Jan 2022). Still missing departments: Guntur (psychiatry, chest, dental), SVMC Tirupati (emergency, paediatric surgery), Thanjavur (obs-gyn, paediatrics, ortho, eye, psychiatry, plastic surgery: no readable links), Kilpauk (urology, plastic surgery, medical oncology, ENT, dental), NRS (anaesthesia, eye, haematology, paediatric surgery not re-read), KEM Pune (letters F, I, L, O, Z and later pages of J, P, S), Nair (rheumatology has no names).
 Done 27 Dec (part 49, missing departments): stanley +35, ssg-vadodara +88, jj +20, safdarjung +5, llrm +5, mln +7. Stanley medicine names held back (the table on that page is headed Forensic Medicine). MLN: four radiation oncology doctors moved out of radiology to match the college's site. Still missing departments: Stanley (obs-gyn, cardiology, nephrology, gastro, neurology files are scans), Sion (faculty page cut off after neurosurgery; urology shown as images), JJ (faculty pages show a loading error), Safdarjung (anaesthesia, critical care, neurology only as scanned files), BJMC Ahmedabad (no super-speciality pages), GMC Kottayam (department pages say last updated June 2023; 59 names held back).
@@ -267,7 +269,6 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-27 Dec 2026 19:35 IST | doctor lists, his order e (very few doctors) | MIOT Chennai, Sterling Gurukul Ahmedabad, CARE Bhubaneswar, Continental Hyderabad, Manipal Salt Lake, CARE Visakhapatnam, AJ Mangaluru, Manipal Broadway Kolkata, Brahmananda Jamshedpur | daytime round
 
 
 

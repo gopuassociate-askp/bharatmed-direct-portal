@@ -685,3 +685,12 @@ Not done: Fortis Kangra (not on the Fortis site).
 | kem-pune-missing2 | +41 (now 258) |
 | kilpauk-missing2 | +8 (now 283) |
 | guntur-ggh-missing2 | +17 (now 225) |
+
+## Done (part 52, 27 Dec 2026, thin lists)
+
+| Hospital | Doctors added |
+|---|---|
+| aj-mangaluru-missing | +11 (now 27) |
+| brahmananda-missing | +2 (now 21) |
+| manipal-saltlake-missing | +8 (now 23) |
+| manipal-broadway-missing | +14 (now 32) |

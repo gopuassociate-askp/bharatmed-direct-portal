@@ -41714,7 +41714,7 @@
    "phone": "033 6907 0001",
    "book": "https://www.manipalhospitals.com/broadway/doctors-list/",
    "source": "https://www.manipalhospitals.com/broadway/doctors-list/orthopaedics/",
-   "note": "Partial: AMRI Salt Lake is now Manipal Hospitals Broadway. Its doctor lists load only in a browser, so this holds only the stored orthopaedics page and one stored page of the main list; the cardiology, neurology, oncology and other pages came back empty.",
+   "note": "Partial: AMRI Salt Lake is now Manipal Hospitals Broadway. Its doctor lists load only in a browser, so this holds only the stored orthopaedics page and one stored page of the main list; the cardiology, neurology, oncology and other pages came back empty. More doctors added on 27 Dec 2026 from the same site's speciality pages.",
    "doctors": [
     {
      "name": "Dr. Abhishek N K Saha",
@@ -41787,6 +41787,62 @@
     {
      "name": "Dr. Kajal Ganguly",
      "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Arijit Ghosh",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Alok Mazumdar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Anindya Sarkar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Arnab Roy",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Bappaditya Kumar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Debopom Goswami",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Mainak Mukhopadhyay",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Anirvan Jaiswal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Debasis Saha",
+     "dept": "Internal Medicine and Diabetology"
+    },
+    {
+     "name": "Dr. Lalit Kumar Muskara",
+     "dept": "General and Internal Medicine"
+    },
+    {
+     "name": "Dr. Mukul Kumar Saha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Partha Sarathi Bhattacharjee",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Prasenjit Sarkar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rituparna Das",
+     "dept": "Internal Medicine"
     }
    ]
   },
@@ -41802,7 +41858,7 @@
    "phone": "033 6907 0001",
    "book": "https://www.manipalhospitals.com/saltlake/doctors-list/",
    "source": "https://www.manipalhospitals.com/saltlake/doctors-list/",
-   "note": "Partial: Columbia Asia Salt Lake is now Manipal Hospitals Salt Lake. Its doctor lists load only in a browser, so this holds only one stored page of the main list and the stored urology page; the other department pages came back empty.",
+   "note": "Partial: Columbia Asia Salt Lake is now Manipal Hospitals Salt Lake. Its doctor lists load only in a browser, so this holds only one stored page of the main list and the stored urology page; the other department pages came back empty. More doctors added on 27 Dec 2026 from the same site's speciality pages.",
    "doctors": [
     {
      "name": "Dr. Arunava Roy",
@@ -41863,6 +41919,38 @@
     {
      "name": "Dr. Sandip Kumar Manna",
      "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Arijit Ghosh",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Abhinay Tibdewal",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Alok Mazumdar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Dilip Kumar",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Partha Sarathi Banerjee",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rabindra Nath Chakraborty",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Raja Nag",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Ranjan Kr Sharma",
+     "dept": "Cardiology"
     }
    ]
   },
@@ -68570,7 +68658,7 @@
    "phone": "",
    "book": "https://www.ajhospital.in/find-doctor",
    "source": "https://ajhospital.in/departments/super-speciality",
-   "note": "Partial: doctors from the hospital's own department pages for cardiology, cardiac surgery, medical and radiation oncology, neurology, neurosurgery and nephrology. The Find a Doctor page loads by script and showed no names; the orthopaedics, surgical oncology and plastic surgery pages name no doctors, and the other departments were not read. One entry with only a first name was left out.",
+   "note": "Partial: doctors from the hospital's own department pages for cardiology, cardiac surgery, medical and radiation oncology, neurology, neurosurgery and nephrology. The Find a Doctor page loads by script and showed no names; the orthopaedics, surgical oncology and plastic surgery pages name no doctors, and the other departments were not read. One entry with only a first name was left out. More doctors added on 27 Dec 2026 from the same site's speciality pages.",
    "doctors": [
     {
      "name": "Dr. Manjunath B V",
@@ -68635,6 +68723,50 @@
     {
      "name": "Dr. Aditya Shetty H",
      "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Ramesh Pai",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. E V S Maben",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ganesh Kandige",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nagraj Shetty",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Balachandra A Shetty",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nithish M Bhandary",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Swathi S",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Alaka K S",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ashwin M",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Varsha N Shetty",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Adhikari Prabha M. R",
+     "dept": "General Medicine"
     }
    ]
   },
@@ -109313,7 +109445,7 @@
    "phone": "1800 309 0309",
    "book": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur?hospital=181",
    "source": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur?hospital=181",
-   "note": "Doctors listed for this hospital on Narayana Health's own Find a Doctor pages (main hospital list plus speciality pages), 24 Dec 2026. The list loads on scroll, so it may be partial.",
+   "note": "Doctors listed for this hospital on Narayana Health's own Find a Doctor pages (main hospital list plus speciality pages), 24 Dec 2026. The list loads on scroll, so it may be partial. More doctors added on 27 Dec 2026 from the same site's speciality pages.",
    "doctors": [
     {
      "name": "Dr. Rajesh Singh",
@@ -109390,6 +109522,14 @@
     {
      "name": "Dr. Rajiv Maharshi",
      "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rahul Deb Das",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mullah Layaque Ali",
+     "dept": "General Medicine"
     }
    ]
   },
