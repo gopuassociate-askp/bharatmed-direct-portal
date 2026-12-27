@@ -1,0 +1,10 @@
+{
+ "checked": "27 December 2026",
+ "cities": {},
+ "missing": {
+  "Nagpur": "Official list found but not read: 'List of empanelled hospital dated 25.06.2025' (PDF on cghs.mohfw.gov.in); the official CGHS sites (cghs.mohfw.gov.in and cghs.gov.in) refuse automated reading, and the cloud browser times out on them",
+  "Jabalpur": "Official list found but not read: 'List of Empanelled HCOs Jabalpur (5 August 2024)' (PDF on cghs.mohfw.gov.in); the official CGHS sites (cghs.mohfw.gov.in and cghs.gov.in) refuse automated reading, and the cloud browser times out on them",
+  "Bhopal": "Official city page found (cghs.gov.in), newest list not read; the official CGHS sites (cghs.mohfw.gov.in and cghs.gov.in) refuse automated reading, and the cloud browser times out on them",
+  "Indore": "Official city page found (cghs.gov.in), list not read; the official CGHS sites (cghs.mohfw.gov.in and cghs.gov.in) refuse automated reading, and the cloud browser times out on them"
+ }
+}

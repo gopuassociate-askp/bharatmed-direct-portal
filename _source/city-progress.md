@@ -269,11 +269,15 @@ Doctor lists for hospitals abroad go only to `abroad/doctors.json` (same shape a
 Done 23 Dec: Evercare Dhaka, Square Dhaka (partial, 10 of 44 departments), United/Continental Dhaka, Aga Khan Nairobi, AKFA Medline Tashkent.
 Not done: Evercare Lekki and Faruk Medical City (no readable list on their own sites), Reddington Lagos (only 11 doctors shown).
 
+## CGHS empanelled hospitals (his task of 27 Dec 2026, file india/cghs.json)
+
+Order: Nagpur, Jabalpur, Bhopal, Indore, Pune, Mumbai, Thane, Navi Mumbai, Nashik, Chhatrapati Sambhajinagar, Delhi, Lucknow, Kolkata, Chennai, Bengaluru, Hyderabad, Ahmedabad, Patna, Jaipur, Chandigarh, Dehradun, then every other CGHS city. Official CGHS pages and their PDFs only.
+- 27 Dec 2026: no city done. Both official CGHS sites (cghs.mohfw.gov.in, cghs.gov.in) refuse automated reading (robots.txt unreachable), and the cloud browser times out on them. Chrome on the user's computer was not connected. Official list addresses found for later: Nagpur 'List of empanelled hospital dated 25.06.2025' and Jabalpur 'List of Empanelled HCOs Jabalpur (5 August 2024)', both PDFs on cghs.mohfw.gov.in; Bhopal and Indore city pages on cghs.gov.in. Next try: the user's Chrome once it is connected.
+
 ## Claims (so two runs never take the same item)
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-27 Dec 2026 18:55 IST | CGHS empanelled list (his new task) | Nagpur; Jabalpur, Bhopal, Indore | CGHS round
 
 
 
