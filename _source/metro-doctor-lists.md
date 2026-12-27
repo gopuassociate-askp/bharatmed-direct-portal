@@ -737,3 +737,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Utkal Hospital, Chandrasekharpur, Bhubaneswar, Bhubaneswar | i2663, on7709755738, aHOSP21P110598 | 111 |
 | SUM Ultimate Medicare, Kalinga Nagar, Bhubaneswar, Bhubaneswar | aHOSP21P110592 | 69 |
 | Balco Raipur (more) | | +1 |
+
+## Done (part 58, 27 Dec 2026, private)
+
+| Hospital | ids | Doctors |
+|---|---|---|
+| CK Birla Hospital (Rukmani Birla Hospital), Gopalpura Bypass, Jaipur, Jaipur | j5130, s6770 | 59 |
+| Bhagwan Mahaveer Cancer Hospital and Research Centre, JLN Marg, Jaipur, Jaipur | h23076, aHOSP8P122999 | 46 |
+| Vishesh Jupiter Indore (more) | h15244 | +9 |

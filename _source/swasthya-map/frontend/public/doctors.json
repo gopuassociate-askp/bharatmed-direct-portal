@@ -176330,6 +176330,42 @@
     {
      "name": "Dr. Milind Baldi",
      "dept": "Respiratory Medicine & Critical Care"
+    },
+    {
+     "name": "Dr. Amitabh Goel",
+     "dept": "Laparoscopic Surgery & General Surgery"
+    },
+    {
+     "name": "Dr. Vandana Bansal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Akshay Sharma",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Reena Arora",
+     "dept": "ENT (Micro Ear Surgery, Endoscopic Sinus Surgery, Head, Neck and LASER Surgery, Vertigo Management And Rehabilitation)"
+    },
+    {
+     "name": "Dr. Jayesh Kothari",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Siddharth Rakhe",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Sanjay Kucheria",
+     "dept": "Plastic & Cosmetic Surgery"
+    },
+    {
+     "name": "Dr. Geetika Paliwal",
+     "dept": "Plastic & Cosmetic Surgery"
+    },
+    {
+     "name": "Dr. Nosheen Lokhandwala",
+     "dept": "Plastic & Reconstructive Surgery"
     }
    ]
   },
@@ -177080,6 +177116,456 @@
     {
      "name": "Dr. Shiva Prasad Sahoo",
      "dept": "Urology (urinary tract)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "j5130",
+    "s6770"
+   ],
+   "name": "CK Birla Hospital (Rukmani Birla Hospital), Gopalpura Bypass, Jaipur",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "phone": "08062136530",
+   "book": "https://ckbirlahospitals.com/rbh/doctors",
+   "source": "https://ckbirlahospitals.com/rbh/doctors",
+   "note": "All doctors on the hospital's own RBH Jaipur doctors page (one page, read 27 Dec 2026). Dietitians, the physiotherapist and the osteopath on that page are left out.",
+   "doctors": [
+    {
+     "name": "Dr. Sanjeeb Roy",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Alok Mathur",
+     "dept": "CTVS"
+    },
+    {
+     "name": "Dr. Rahul Sharma",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Ashwani Kumar Sharma",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Shabbar H. K. Joad",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Asma Akhlaq",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Anuroop Rai",
+     "dept": "Dental Sciences"
+    },
+    {
+     "name": "Dr. Divyaroop Rai",
+     "dept": "Dental Sciences"
+    },
+    {
+     "name": "Dr. Gaurav Bhargava",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Ankur Gahlot",
+     "dept": "Diabetes & Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Hetashvi Gondaliya",
+     "dept": "Diabetes & Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Anukriti Sood",
+     "dept": "Breast & Endocrine Surgeon"
+    },
+    {
+     "name": "Dr. Amit Nahata",
+     "dept": "ENT - Otolaryngology"
+    },
+    {
+     "name": "Dr. Vijay Kumar Sharma",
+     "dept": "ENT- Otolaryngology"
+    },
+    {
+     "name": "Dr. Abhinav Sharma",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Anil Kumar Jangid",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Rajesh Sharma",
+     "dept": "General Surgery, Minimal Access & Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Mansimrat P Singh",
+     "dept": "General and Minimal Access Surgery"
+    },
+    {
+     "name": "Dr. Saurabh Kalia",
+     "dept": "GastroIntestinal Surgery"
+    },
+    {
+     "name": "Dr. B D Soni",
+     "dept": "GastroIntestinal Surgery"
+    },
+    {
+     "name": "Dr. Sushil Kalra",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Niranjan Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rajpal Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sheel Bhadra Jain",
+     "dept": "Nephrology & Renal Transplant (kidney)"
+    },
+    {
+     "name": "Dr. Ashwini Sharma",
+     "dept": "Nephrology & Renal Transplant (kidney)"
+    },
+    {
+     "name": "Dr. Anjani Kumar Sharma",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Pushkar Gupta",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Kapil Khandelwal",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Nishtha Jain",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Pranjal Sharma",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Shivi Kataria",
+     "dept": "Psychiatry (Mental Health & Behavioral Sciences)"
+    },
+    {
+     "name": "Dr. Amit Chakrabarty",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sanjeev Singh",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. C. P. Dadhich",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Tripti Dadhich",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Namrata Gupta",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Aseem Kumar Samar",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ruchir Bhandari",
+     "dept": "Radiation Oncology & Radiosurgery (cancer)"
+    },
+    {
+     "name": "Dr. Anand Mohan",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Manu Gupta",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Shubhnav Jain",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Aashish K. Sharma",
+     "dept": "Ortho & Joint replacement"
+    },
+    {
+     "name": "Dr. Arun Partani",
+     "dept": "Orthopaedics & Joint Replacement"
+    },
+    {
+     "name": "Dr. Lalit Modi",
+     "dept": "Ortho & Joint replacement"
+    },
+    {
+     "name": "Dr. Ekshit Agarwal",
+     "dept": "Orthopedics & Joint Replacement"
+    },
+    {
+     "name": "Dr. Hitesh Joshi",
+     "dept": "Ortho & Joint replacement"
+    },
+    {
+     "name": "Dr. Lalita Kanojiya",
+     "dept": "Pediatrics (children)"
+    },
+    {
+     "name": "Dr. Vivek Gupta",
+     "dept": "Paediatrics and Neonatology (children)"
+    },
+    {
+     "name": "Dr. Ambrish Gupta",
+     "dept": "Plastic, Cosmetic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Rakesh Godara",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Shivani Swami",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Bharat K Singh",
+     "dept": "Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Devendra K. Sharma",
+     "dept": "Urology & Renal Transplant (urinary tract)"
+    },
+    {
+     "name": "Dr. Ashish Airen",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Lokesh Sharma",
+     "dept": "Urology and Renal Transplant (urinary tract)"
+    },
+    {
+     "name": "Dr. Prateek Koolwal",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Yogesh Gupta",
+     "dept": "Laboratory Services"
+    },
+    {
+     "name": "Dr. Sunit Mathur",
+     "dept": "Preventive Health and Adult vaccination"
+    },
+    {
+     "name": "Dr. Ritanshu Solanki",
+     "dept": "Nuclear Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h23076",
+    "aHOSP8P122999"
+   ],
+   "name": "Bhagwan Mahaveer Cancer Hospital and Research Centre, JLN Marg, Jaipur",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "phone": "+91-8440049999",
+   "book": "https://bmchrc.org/find-a-doctor",
+   "source": "https://bmchrc.org/find-a-doctor",
+   "note": "All doctors on the hospital's own Find a Doctor list (2 pages; page 3 was empty), read 27 Dec 2026.",
+   "doctors": [
+    {
+     "name": "Dr. Ajay Bapna",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Deepak Gupta",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Pawan Agarwal",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Tara Chand Gupta",
+     "dept": "Medical Oncology & Geriatric Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Priti Agarwal",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Upendra Sharma",
+     "dept": "Hemato Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Prakash Singh Shekhawat",
+     "dept": "Hemato Oncology & Bone Marrow Transplant (cancer)"
+    },
+    {
+     "name": "Dr. Shivani Mathur",
+     "dept": "Pediatric Hemato Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sanjeev Patni",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Anil Kumar Gupta",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Shashikant Saini",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Naresh Ledwani",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Shikha Tewari",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Prashant Sharma",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Arvind Thakuriya",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Mitesh Chandra Kaushik",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Pradeep Tanwar",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sourabh Rawat",
+     "dept": "Centre for Adv. Reconstruction"
+    },
+    {
+     "name": "Dr. Anurag Sharma",
+     "dept": "Centre for Adv. Reconstruction"
+    },
+    {
+     "name": "Dr. Aakansha Bhardwaj",
+     "dept": "Centre for Advanced Reconstruction"
+    },
+    {
+     "name": "Dr. Bhagwat Swaroop Mathur",
+     "dept": "Centre for Adv. Reconstruction"
+    },
+    {
+     "name": "Dr. Deepak Vangani",
+     "dept": "Neuro- Oncosurgery"
+    },
+    {
+     "name": "Dr. Praveen Gupta",
+     "dept": "Bone & Soft Tissue"
+    },
+    {
+     "name": "Dr. Sheh Rawat",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Tej Prakash Soni",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Naresh Jakhotia",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Tapan Kapoor",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sanjay Guglia",
+     "dept": "Internal Medicine & Critical Care"
+    },
+    {
+     "name": "Dr. Ravi Shankar Sharma",
+     "dept": "Internal Medicine & Critical Care"
+    },
+    {
+     "name": "Dr. Diwanshu Khatana",
+     "dept": "Internal Medicine & Critical Care"
+    },
+    {
+     "name": "Dr. Anjum S. Khan Joad",
+     "dept": "Anaesthesia & Palliative Care"
+    },
+    {
+     "name": "Dr. Pushplata Gupta",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Manisha Hemrajani",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Anita Bansal",
+     "dept": "Anaesthesia & Palliative Care"
+    },
+    {
+     "name": "Dr. Garima Dixit",
+     "dept": "Pain & Palliative Care"
+    },
+    {
+     "name": "Dr. Sachin Bansal",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Soumi Hazra Chaudhary",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Deepshikha Jain",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Akanksha Dutt",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Sushma Mahajan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Meena Suthar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Madhur Saxena",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sudhir Vasistha",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. BRIG J K Bhagat Retd",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Naveen Yadav",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Harshul Sharma",
+     "dept": "Nuclear Medicine"
     }
    ]
   }
