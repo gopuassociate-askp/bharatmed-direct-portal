@@ -278,6 +278,7 @@ Order: Nagpur, Jabalpur, Bhopal, Indore, Pune, Mumbai, Thane, Navi Mumbai, Nashi
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+27 Dec 2026 22:50 IST | doctor lists, his order f (private) | Balco Medical Centre Raipur; Indore private (Choithram, Vishesh Jupiter, SAIMS); Raipur private (Suyash, Ramkrishna CARE rest) | nightly round
 
 
 
