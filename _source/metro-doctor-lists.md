@@ -638,3 +638,15 @@ Not done: Fortis Kangra (not on the Fortis site).
 | bilaspur-cims-missing | +22 (now 56) |
 | agartala-agmc-missing | +86 (now 143) |
 | sctimst-missing | +1 (now 22) |
+
+## Done (part 48, 27 Dec 2026, missing departments)
+
+| Hospital | Doctors added |
+|---|---|
+| skmch-missing | +0 (now 98) |
+| aiims-raipur-missing | +29 (now 118) |
+| hamidia-missing | +22 (now 173) |
+| my-indore-missing | +45 (now 207) |
+| sgpgi-missing | +25 (now 207) |
+| kgmu-missing | +36 (now 288) |
+| jipmer-missing | +65 (now 233) |

@@ -35037,7 +35037,7 @@
    "phone": "",
    "book": "https://www.kgmu.org/department.php?dept_type=2&department=Faculty-of-Medicine",
    "source": "https://www.kgmu.org/allfaculty.php",
-   "note": "Partial: clinical faculty from the university's All Faculty page (cut off after Neuro Surgery) plus its department faculty pages for OBG, ophthalmology, ENT, surgery, urology, psychiatry, paediatric surgery, radiation oncology, neurology and paediatrics. Orthopaedics (head only), respiratory and pulmonary medicine, radiodiagnosis, surgical gastroenterology and oncology, plastic, trauma, vascular and some other departments could not be read; pre-clinical, lab and research faculty, psychologists, medical physicists and single-name entries were left out. Two different faculty are both named Dr. Sudhir Singh (Pediatric Surgery and Radiation Oncology); only one is kept.",
+   "note": "Partial: clinical faculty from the university's All Faculty page (cut off after Neuro Surgery) plus its department faculty pages for OBG, ophthalmology, ENT, surgery, urology, psychiatry, paediatric surgery, radiation oncology, neurology and paediatrics. Orthopaedics (head only), respiratory and pulmonary medicine, radiodiagnosis, surgical gastroenterology and oncology, plastic, trauma, vascular and some other departments could not be read; pre-clinical, lab and research faculty, psychologists, medical physicists and single-name entries were left out. Two different faculty are both named Dr. Sudhir Singh (Pediatric Surgery and Radiation Oncology); only one is kept. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Monica Kohli",
@@ -36046,6 +36046,150 @@
     {
      "name": "Dr. Himanshu Gupta",
      "dept": "Pediatrics (children)"
+    },
+    {
+     "name": "Dr. Vineet Sharma",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Narendra Singh Kushwaha",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Kumar Shantanu",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Dharmendra Kumar",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Shah Waliullah",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Shailendra Singh",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Deepak Kumar",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Devarshi Rastogi",
+     "dept": "Orthopedic Surgery, Trauma"
+    },
+    {
+     "name": "Dr. Arpit Singh",
+     "dept": "Orthopedic Surgery, Trauma"
+    },
+    {
+     "name": "Dr. Sanjiv Kumar",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mayank Mahendra",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ravindra Mohan",
+     "dept": "Orthopedic Surgery, Trauma"
+    },
+    {
+     "name": "Dr. Madhusudan Mishra",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Brij Mohan Patel",
+     "dept": "Orthopedic Surgery, Trauma"
+    },
+    {
+     "name": "Dr. Nitin Manral",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Anit Parihar",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Sukriti Kumar",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Anil Rawat",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Priyanka Yadav",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Saurabh Kumar",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Siddharth Mishra",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Nitin Arun Dikshit",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Surya Pratap Singh",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Priya Singh",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Shubhi Agarwal",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Srishti Singh",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Vijay Kumar",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Brijesh Mishra",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Veerendra Prasad",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Divya Narain Upadhyay",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Harsha Vardhan",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Bhavya Naithani",
+     "dept": "Plastic & Reconstructive Surgery, Critical Care"
+    },
+    {
+     "name": "Dr. Anshu Singh",
+     "dept": "Plastic & Reconstructive Surgery, Critical Care"
+    },
+    {
+     "name": "Dr. Ravi Kumar",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Sandhya Pandey",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Mukta Verma",
+     "dept": "Plastic & Reconstructive Surgery"
     }
    ]
   },
@@ -36840,7 +36984,7 @@
    "phone": "",
    "book": "https://sgpgims.org.in/Home/Departments.html",
    "source": "https://sgpgims.org.in/Home/Departments.html",
-   "note": "Faculty from the institute's own department Faculty pages for 26 clinical departments (cardiology, nephrology, neurology, gastro, urology, surgery, anaesthesia and others). Partial: critical care, infectious disease, medical oncology, radiology, nuclear medicine, paediatric endocrinology, paediatric CVTS, paediatric urology and lab departments were not fetched; entries with only a first name and faculty serving elsewhere were left out; two different faculty are both named Dr. Shalini Singh (Hematology and Radiotherapy), only one is kept.",
+   "note": "Faculty from the institute's own department Faculty pages for 26 clinical departments (cardiology, nephrology, neurology, gastro, urology, surgery, anaesthesia and others). Partial: critical care, infectious disease, medical oncology, radiology, nuclear medicine, paediatric endocrinology, paediatric CVTS, paediatric urology and lab departments were not fetched; entries with only a first name and faculty serving elsewhere were left out; two different faculty are both named Dr. Shalini Singh (Hematology and Radiotherapy), only one is kept. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Awadhesh Jaiswal",
@@ -37569,6 +37713,106 @@
     {
      "name": "Dr Rudra Prakash",
      "dept": "Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Banani Poddar",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Afzal Azim",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Mohan Gurjar",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. P.V. Sai Saran",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Jitendra Singh Chahar",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Sangam Yadav",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Sachin B Wali",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Amit Srivastava",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Rungmei S. K. Marak",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Archana Gupta",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Heera Lal",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Sheo Kumar",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Zafar Niyaz",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Namita Mohendra",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Vivek Singh",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Rajnikant R Yadav",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Neeraj Jain",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Anil Kumar Singh",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Anuradha Singh",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Surya Kant",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Avinash D Gautam",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Satyavrat Verma",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Tanya Yadav",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Bhanupriya Singh",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Satya Sadhan Sarangi",
+     "dept": "Medical Oncology"
     }
    ]
   },
@@ -48725,7 +48969,7 @@
    "phone": "",
    "book": "",
    "source": "https://gmcbhopal.net/en/faculty-medicine",
-   "note": "Partial: faculty and senior residents of 11 clinical departments on Gandhi Medical College's own faculty pages (Medicine, Surgery, Cardiology, Obstetrics & Gynaecology, Orthopedics, Paediatrics, Ophthalmology, Psychiatry, TB & Chest, Anaesthesiology, Emergency Medicine); junior residents left out, and other clinical departments not yet taken. The two surgery pages were stored copies of different dates.",
+   "note": "Partial: faculty and senior residents of 11 clinical departments on Gandhi Medical College's own faculty pages (Medicine, Surgery, Cardiology, Obstetrics & Gynaecology, Orthopedics, Paediatrics, Ophthalmology, Psychiatry, TB & Chest, Anaesthesiology, Emergency Medicine); junior residents left out, and other clinical departments not yet taken. The two surgery pages were stored copies of different dates. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Rajeev Gupta",
@@ -49330,6 +49574,94 @@
     {
      "name": "Dr. Kumbha Gopi",
      "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Lovely Kaushal",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Vijay Kumar Verma",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Swati Goyal",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Poornima Maravi",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Pinki Kumari",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Mallika Jain Singhai",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Vivek Soni",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Ajay Khadiya",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Vinod Parmar",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Hameeduzzafar Ghori",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Veenita Yogi",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Suresh Yadav",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Vivek Tiwari",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Manish Kumar Ahirwar",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Jasvinder Singh",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Smita Soni",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Yashveer Jayantha Kedilaya",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Kirti Yashveer",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Ankita Singh",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Neelam Hadke",
+     "dept": "Ent"
+    },
+    {
+     "name": "Dr. Anuj Bhargava",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Animesh Barodiya",
+     "dept": "Dentistry"
     }
    ]
   },
@@ -80949,7 +81281,7 @@
    "phone": "",
    "book": "https://jipmer.edu.in",
    "source": "https://jipmer.edu.in/department/cardiology/faculty-and-staff",
-   "note": "Faculty doctors from the faculty-and-staff pages of 22 clinical departments on jipmer.edu.in (cardiac, ortho, cancer, neuro, plastic, dental, OBG, nephrology, urology, medicine, surgery, paediatrics, gastro, endocrinology, ENT, ophthalmology, pulmonary). Partial: about 16 other clinical departments (e.g. anaesthesiology, dermatology, psychiatry, emergency, radiodiagnosis, paediatric surgery, neonatology) were not fetched; the endocrinology page was last updated in 2022. Medical physicists in Radiation Oncology were left out.",
+   "note": "Faculty doctors from the faculty-and-staff pages of 22 clinical departments on jipmer.edu.in (cardiac, ortho, cancer, neuro, plastic, dental, OBG, nephrology, urology, medicine, surgery, paediatrics, gastro, endocrinology, ENT, ophthalmology, pulmonary). Partial: about 16 other clinical departments (e.g. anaesthesiology, dermatology, psychiatry, emergency, radiodiagnosis, paediatric surgery, neonatology) were not fetched; the endocrinology page was last updated in 2022. Medical physicists in Radiation Oncology were left out. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Santhosh Satheesh",
@@ -81622,6 +81954,266 @@
     {
      "name": "Dr. Pratap Upadhya",
      "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Pankaj Kundra",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. A. Vasudevan",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. E. Lenin Babu",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Sandeep kumar Mishra",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Satyen Parida",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. MVS. Sathya Prakash",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Bidkar Prasanna Udipi",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Suman Lata Gupta",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Anusha Cherian",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Sakthirajan Panneerselvam",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Stalin Vinayagam",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Srinivasan. S",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Chitra Rajeswari T",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Mohan. V.K",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Priya Rudingwa",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Hemanth Kumar V R",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Gayatri Mishra",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. R V Ranjan",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Sivashanmugam T",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Ajay Kumar Jha",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Gnanasekaran. S",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Senthilnathan M",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Aswini Kuberan",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Ranjith Kumar M",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Srinivasan R",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. N.Ramya",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Vishnu Narayanan M R",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Banupriya. R",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Jayanth R Seshan",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Sekar L",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Kandaswamy N",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Nemani Sugandhi",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Suryanarayanan S",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Vivekchandar C",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Chilakapati Sireesha",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Bijaya Laxmi",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Laxmisha Chandrashekar",
+     "dept": "Dermatology & STD (skin)"
+    },
+    {
+     "name": "Dr. Rashmi Kumari",
+     "dept": "Dermatology & STD (skin)"
+    },
+    {
+     "name": "Dr. Malathi Munisamy",
+     "dept": "Dermatology & STD (skin)"
+    },
+    {
+     "name": "Dr. Sheetanshu Kumar",
+     "dept": "Dermatology & STD (skin)"
+    },
+    {
+     "name": "Dr. Sivaranjini Ramassamy",
+     "dept": "Dermatology & STD (skin)"
+    },
+    {
+     "name": "Dr. Moushumi Purkayastha Mukherjee",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Ravi Philip Rajkumar",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Shivanand Kattimani",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Vikas Menon",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Balaji Bharadwaj",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Ragul Ganesh R",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Natarajan Varadharajan",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Ashlyn Tom",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Balamurugan. N",
+     "dept": "Emergency Medicine & Trauma"
+    },
+    {
+     "name": "Dr. Manu Ayyan .S",
+     "dept": "Emergency Medicine & Trauma"
+    },
+    {
+     "name": "Dr. Amrithanand VT",
+     "dept": "Emergency Medicine & Trauma"
+    },
+    {
+     "name": "Dr. Amaravathi. U",
+     "dept": "Emergency Medicine & Trauma"
+    },
+    {
+     "name": "Dr. R Surendar",
+     "dept": "Emergency Medicine & Trauma"
+    },
+    {
+     "name": "Dr. Joseph Alexis",
+     "dept": "Emergency Medicine & Trauma"
+    },
+    {
+     "name": "Dr. Adhisivam B",
+     "dept": "Neonatology (newborn)"
+    },
+    {
+     "name": "Dr. Nishad Plakkal",
+     "dept": "Neonatology (newborn)"
+    },
+    {
+     "name": "Dr. Murugesan A",
+     "dept": "Neonatology (newborn)"
+    },
+    {
+     "name": "Dr. Usha Devi R",
+     "dept": "Neonatology (newborn)"
+    },
+    {
+     "name": "Dr. Chaitra Angadi",
+     "dept": "Neonatology (newborn)"
+    },
+    {
+     "name": "Dr. Bibekanand Jindal",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Kumaravel Sambandan",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Bikash Kumar Naredi",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Krishna Kumar G",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Vidhya Gunasekaran",
+     "dept": "Paediatric Surgery (children)"
     }
    ]
   },
@@ -83389,7 +83981,7 @@
    "phone": "",
    "book": "https://www.aiimsraipur.edu.in/user/faculty-directory.php",
    "source": "https://www.aiimsraipur.edu.in/user/faculty-directory.php",
-   "note": "Clinical faculty from 22 of AIIMS Raipur's own department faculty pages (heart, bone, cancer, neuro, dental, kidney, stomach, medicine, surgery, children, ENT, eye, mind). Partial: the Obstetrics & Gynaecology, Pulmonary Medicine and Burns & Plastic Surgery pages name only the Director, and Anaesthesiology, Radiology, Dermatology, Endocrinology, Haematology, Neonatology, Nuclear Medicine, PMR and Trauma & Emergency were not read; repeated entries (e.g. Jeewan and Jeevan Verma in General Surgery) appear once and one single-name entry was dropped.",
+   "note": "Clinical faculty from 22 of AIIMS Raipur's own department faculty pages (heart, bone, cancer, neuro, dental, kidney, stomach, medicine, surgery, children, ENT, eye, mind). Partial: the Obstetrics & Gynaecology, Pulmonary Medicine and Burns & Plastic Surgery pages name only the Director, and Anaesthesiology, Radiology, Dermatology, Endocrinology, Haematology, Neonatology, Nuclear Medicine, PMR and Trauma & Emergency were not read; repeated entries (e.g. Jeewan and Jeevan Verma in General Surgery) appear once and one single-name entry was dropped. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Satyajit Singh",
@@ -83746,6 +84338,122 @@
     {
      "name": "Dr. Lakshmi Nirisha P",
      "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Satyaki Ganguly",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Namrata Chhabra",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Neel Prabha",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Navneet Kour",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Soumil Khare",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Subrata Kumar Singha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nupur Karan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Monica Khetarpal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Rashmi Dubey",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pooja Chapegadikar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mayank Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sarita Ramchandani",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Rampal Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mamta Sinha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Priyanka Jaiswal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Chinmaya Kumar Panda",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pradeep R. Khobragade",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jitendra V. Kalbande",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ketki Deotale",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Narendra Kuber Bodhey",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Saroj Kumar Pati",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Manish Kumar",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Richa Singh Chauhan",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Nihar Kathrani",
+     "dept": "Radio-Diagnosis"
+    },
+    {
+     "name": "Dr. Praveen Kumar Dubey",
+     "dept": "Pulmonary Medicine & TB"
+    },
+    {
+     "name": "Dr. Dibakar Sahu",
+     "dept": "Pulmonary Medicine & TB"
+    },
+    {
+     "name": "Dr. Sajal De",
+     "dept": "Pulmonary Medicine & TB"
+    },
+    {
+     "name": "Dr. Ajoy K Behera",
+     "dept": "Pulmonary Medicine & TB"
+    },
+    {
+     "name": "Dr. Ranganath T G",
+     "dept": "Pulmonary Medicine & TB"
     }
    ]
   },
@@ -126178,7 +126886,7 @@
    "phone": "0731-2527383",
    "book": "https://mgmmcindore.in/hospitals.aspx?type=maharaja-yeshwant-rao-hospital",
    "source": "https://mgmmcindore.in/faculty-details.aspx",
-   "note": "Teaching doctors of MGM Medical College, which runs MY Hospital, from the college's own faculty pages: clinical departments only (Medicine, Surgery, Obstetrics & Gynaecology, Orthopaedics, Paediatrics, Ophthalmology, ENT, Psychiatry, Dermatology, Respiratory Medicine, Anaesthesia, Emergency Medicine, Radiotherapy). Radiology and the super-speciality units (cardiology, neurology, nephrology and others at the Super Speciality Hospital) are not included, so the list is partial.",
+   "note": "Teaching doctors of MGM Medical College, which runs MY Hospital, from the college's own faculty pages: clinical departments only (Medicine, Surgery, Obstetrics & Gynaecology, Orthopaedics, Paediatrics, Ophthalmology, ENT, Psychiatry, Dermatology, Respiratory Medicine, Anaesthesia, Emergency Medicine, Radiotherapy). Radiology and the super-speciality units (cardiology, neurology, nephrology and others at the Super Speciality Hospital) are not included, so the list is partial. Missing departments added on 27 Dec 2026 from the same site.",
    "doctors": [
     {
      "name": "Dr. Shalini Jain",
@@ -126827,6 +127535,186 @@
     {
      "name": "Dr. Shailesh Agrawal",
      "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Harsh Hardia",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Ashish Malviya",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Gopal Eekwale",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Ishita Saraf",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Kamlesh Meena",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Akanksha Shahwal",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Khushboo Ranpise",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Nivedita Mishra",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Rahul Godara",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Sachin Beohar",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Seema Bamania",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Sudeep Phadke",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Suruchi Sikarwar",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Swati Jhania",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Shaily Gupta",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Shrawan Singh Solanki",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Shubham Thori",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Siddhi Mewara",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Srashti Shah",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Chitra Patidar",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Dharmendra Singh",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Imlimenba Walling",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Praveen Shukla",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Richa Sisodia",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Sourabh Chouhan",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Srishthi Barge",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Suchitra Biswas",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Alka Agrawal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aman Gupta",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Rakesh Vijayvargiya",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Saurabh Atram",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Prem Siddharth Tripathi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Amit Shankhwar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Vivek Yonati",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Archana Bhatnagar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Gaurav Bhandari",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Prachi Shukla",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Suraj Mathur",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Priyal Chouhan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Farid Khan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Chandrajeet Yadav",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ankit Mangal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Akanksha Malviya",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Abhishek Kotwal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Eliza Kapadia",
+     "dept": "Radiology"
     }
    ]
   },
