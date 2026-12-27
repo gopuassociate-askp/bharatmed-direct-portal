@@ -704,3 +704,12 @@ Not done: Fortis Kangra (not on the Fortis site).
 | GNRC Hospital, Dispur, Guwahati, Guwahati | aHOSP18P66451, i4995, k560 | 53 |
 | Down Town Hospital, Dispur, Guwahati, Guwahati | h1491, aHOSP18P69963, j600 | 94 |
 | Nemcare Hospital, Bhangagarh, Guwahati, Guwahati | h1486, aHOSP18P66455, j608, j609 | 19 |
+
+## Done (part 54, 27 Dec 2026, private)
+
+| Hospital | Doctors |
+|---|---|
+| Chirayu Medical College and Hospital, Bhopal | 507 |
+| Medanta Hospital, Irba, Ranchi | 41 |
+| Jay Prabha Medanta Patna (more pages) | +71 |
+| A. J. Hospital Mangaluru (broad specialities) | +50 |
