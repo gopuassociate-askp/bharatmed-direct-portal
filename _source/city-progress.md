@@ -192,6 +192,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Tried 28 Dec 2026 (his Dec 28 brief, Part A, in his Chrome): AIIMS Bhopal still missing. In Chrome the site opens only in Hindi; its Faculty page (संकाय) shows no names, and the department pages under Details?did= give no doctor names in the page text. NSCB Jabalpur not reached this round (budget). Round stopped at $275 used, 5-hour 6%.
 Tried 28 Dec 2026 (private): Sahara Hospital Lucknow is now Max Super Speciality Hospital, Gomti Nagar (same id h29479, already listed). Sahyadri Deccan Gymkhana Pune is missing: its doctor pages need a browser.
 Done 27 Dec night (part 58, private): CK Birla RBH Jaipur 59, Bhagwan Mahaveer Cancer Hospital Jaipur 46; Vishesh Jupiter Indore +9 (still partial). Missing: Santokba Durlabhji Jaipur (doctor list needs a browser).
 Done 27 Dec night (part 57, private): Utkal Hospital Bhubaneswar 111, SUM Ultimate Medicare Bhubaneswar 69, Vishesh Jupiter Indore 48 (partial: 14 of about 36 speciality pages), Balco Raipur +1. Missing: Aditya Care Bhubaneswar (no own list), Hi-Tech MC Bhubaneswar (faculty PDFs fail at the site).
@@ -286,7 +287,6 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-28 Dec 2026 08:50 IST | doctor lists, his Dec 28 brief Part A (Chrome) | AIIMS Bhopal; NSCB Jabalpur | morning round
 
 
 
