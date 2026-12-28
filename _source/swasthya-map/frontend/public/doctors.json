@@ -180440,6 +180440,670 @@
      "dept": "Cancer Care"
     }
    ]
+  },
+  {
+   "ids": [
+    "j4107",
+    "aHOSP27P79005"
+   ],
+   "name": "Dr D Y Patil Medical College Hospital and Research Centre, Pimpri, Pune",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "phone": "",
+   "book": "https://medical.dpu.edu.in/teaching-staff.aspx",
+   "source": "https://medical.dpu.edu.in/teaching-staff.aspx",
+   "note": "Faculty and senior residents of General Medicine and General Surgery from the college's own department faculty pages (details submitted November 2026). Partial: the other 29 clinical departments have their own faculty pages and were not yet read.",
+   "doctors": [
+    {
+     "name": "Dr. Vikram Bhausaheb Vikhe",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shubhangi Abhay Kanitkar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Vijayashree Shrirang Gokhale",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shiddapur Govind Srinivas",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Pradnya Mukund Diggikar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Madhulika Laxmikant Mahashabde",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Bhumika Tadatmya Vaishnav",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Jagannath Shravana Dhadwad",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sangram Suresh Mangudkar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Prakash Sadashiv Shende",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sachin Kisan Shivnitwar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Manasi Vinayak Harale",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tushar Vishnu Tonde",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Gaurav Ashok Choudhary",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rahul Sunil Patil",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Akshay Anant Dhamne",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Pradnya Pramod Muntode",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Swapnil Suresh Patil",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Harshad Layakali Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nilesh Machhindra Jagdale",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Kumar Roushan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Prasad Chandrakant Bagare",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Satbir Kaur Malik",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Priya Baluni",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Prabhanjan Vilas Kulkarni",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Anand Nandkumar Dugad",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ira Ashish Dhere",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Krushna Keshavrao Dalvi",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Akshay Bhujangrao Shinde",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Khaire Priya",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Adheesh Rajesh Phalke",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Surabhi Pujari",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Avinash Dattatraya Mohane",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ajinkya Pradeep Devadkar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Yekkaluru Sreevidya",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Dakshayni Satish Nirhale",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. A Rekha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Iqbal Mohammad Ali",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Virendra Sudhakar Athavale",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Prabhat Bhaskarrao Nichkaode",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Anuradha Santosh Dnyanmote",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vinayak Vishnupant Kshirsagar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mahendra Gurupal Wante",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Amit Shankar Girme",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yogesh Bhupal Langade",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jayesh Shaligram Khadse",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jeughale Kishor Bhiurao",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nilesh Sinha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shama Abdulaziz Surve",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Digvijay Jaideepsingh Jadhav",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pushkar Dileep Galam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Varun Sudarshan Shetty",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kuldip Annasaheb Patil",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pronoti Patil",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pasham Pavan Goud",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Miten Ajitkumar Ranka",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Aparna Venugopal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Banasode Sunil Bhairu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Prashanth I A M",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mathew John Mathai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Devendra Sachchidanand Yadav",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Aniketh Purushothaman",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Chaitanya Rajendra Mahajan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Madhuri Vilas Tribhuvan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Suraj Dinkar Barne",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tarun Gopal Gattani",
+     "dept": "General Surgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "IN0810046896"
+   ],
+   "name": "Eternal Hospital Sanganer, near Airport Circle, Sanganer, Jaipur",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "phone": "0141-3120000",
+   "book": "https://www.eternalhospital.com/sanganer/doctors.php",
+   "source": "https://www.eternalhospital.com/sanganer/",
+   "note": "Doctors shown on the Sanganer unit's own home page and its Sanganer campaign page on eternalhospital.com. Partial: the unit's full Find a Doctor page was not read. This is a separate unit from Eternal Hospital at Jawahar Circle, which is already listed. No entry in the hospital directory; the id is its Health Facility Registry id from the CGHS list.",
+   "doctors": [
+    {
+     "name": "Dr. Abhishek Goyal",
+     "dept": "Paediatrics and Neonatology (children)"
+    },
+    {
+     "name": "Dr. Alok Mathur",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Anurag Sihag",
+     "dept": "Neurosurgery & Neuro Intervention"
+    },
+    {
+     "name": "Dr. Apoorva Jetwani",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Diwanshu Khatana",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Jalaj Kumar Rathi",
+     "dept": "GI Surgery"
+    },
+    {
+     "name": "Dr. Kapileshwar Vijay",
+     "dept": "GI Surgery, Minimally Invasive Surgery, Bariatric Surgery and Liver"
+    },
+    {
+     "name": "Dr. Luvdeep Dogra",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Mahatab Singh Rajawat",
+     "dept": "Urology (urinary tract), Andrology"
+    },
+    {
+     "name": "Dr. Mahendra Gupta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Mukul Gupta",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Navneet Garg",
+     "dept": "Cardiac Anaesthesia (heart)"
+    },
+    {
+     "name": "Dr. Nisha Gaur",
+     "dept": "Nephrology & Renal Transplant (kidney)"
+    },
+    {
+     "name": "Dr. Prateek Jain",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Rahul Mathur",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ravindra K Sharma",
+     "dept": "CTVS"
+    },
+    {
+     "name": "Dr. Rohan Tambi",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Rohan Jain",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Roopam Sharma",
+     "dept": "Emergency, Preventive Cardiology & Wellness Center"
+    },
+    {
+     "name": "Dr. Satyamvada Pandey",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Shilpa Agarwal",
+     "dept": "OT Anaesthesia"
+    },
+    {
+     "name": "Dr. Supriy Jain",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Surendra Khosya",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Suresh Kumar Saini",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bhanu Kaushik",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Mehul Agarwal",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Vikram Goyal",
+     "dept": "Cardiac Surgery (heart)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP8P105225",
+    "j5082",
+    "s6712"
+   ],
+   "name": "Indus Jaipur Hospital, Shipra Path, Mansarovar, Jaipur",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "phone": "+91 141 272 0971",
+   "book": "https://indusjh.com/doctors/",
+   "source": "https://indusjh.com/doctors/",
+   "note": "All doctors on the hospital's own Doctors page (single page). One entry with only a first name (Anaesthesia) was left out.",
+   "doctors": [
+    {
+     "name": "Dr. Shailendra Kumar Sharma",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Karan Sharma",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ashish Mathur",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Neeraj Choudhary",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Nitin Goyal",
+     "dept": "Spine Surgery"
+    },
+    {
+     "name": "Dr. D.K. Garg",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Mukesh Verma",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Deepak Gupta",
+     "dept": "Cardiac Surgery (CTVS)"
+    },
+    {
+     "name": "Dr. Rajkumar Yadav",
+     "dept": "Cardiac Surgery (CTVS)"
+    },
+    {
+     "name": "Dr. Vaibhav Kumar Somvanshi",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Samya Singh",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Nalini Joshi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jaideep Mathur",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Krishna Hari Sharma",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sushil Kumar Jain",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Ashish Kumar Jangir",
+     "dept": "Diabetes & Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Kaushal Goyal",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Preeti Arora",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Dolly Gupta",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Kavita Sharma",
+     "dept": "Pediatrics & Neonatology (children)"
+    },
+    {
+     "name": "Dr. Shubhra Sharma",
+     "dept": "Oral & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Lubhesh Goyal",
+     "dept": "ENT & Cosmetic Facial Surgery"
+    },
+    {
+     "name": "Dr. Kush Verma",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Sandeep Arora",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tarun Prakash Parashar",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Tarun Goklani",
+     "dept": "Non-Invasive Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Ramesh Gupta",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Saurabh Gupta",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Poornima Gupta",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Rekha Gupta",
+     "dept": "Interventional Pain Management"
+    },
+    {
+     "name": "Dr. Sunil Kuldeep",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Bhawani Shankar",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Ravi Saxena",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ankit Singhvi",
+     "dept": "Interventional Radiology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h22962",
+    "aHOSP8P104930"
+   ],
+   "name": "Marudhar Hospital, Singh Bhoomi, Khatipura, Jaipur",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "phone": "+91-963-6180222",
+   "book": "https://marudharhospital.com/team.html",
+   "source": "https://marudharhospital.com/team.html",
+   "note": "All consultants on the hospital's own Team page (28 shown). Left out two first-name-only entries (Neurology, Plastic Surgery), one physiotherapist, and a repeated Nephrology entry for the same name.",
+   "doctors": [
+    {
+     "name": "Dr. Shivraj Singh",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Ramesh Gupta",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. R.K. Bhel",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. R.K. Jethwani",
+     "dept": "Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Varun Saboo",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Harinder Singh",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Pankaj Joshi",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Kadir Khan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Apexa Dixit",
+     "dept": "Dental Sciences"
+    },
+    {
+     "name": "Dr. Abhay Choudhary",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Kushmendra Parashar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Jitender Kumar Nagar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Alok Chhabra",
+     "dept": "Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Suman Saini",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ravi Kumar",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Arjun Singh Shekhawat",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. G.D. Natani",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. S.K. Joshi",
+     "dept": "Homeopathy"
+    },
+    {
+     "name": "Dr. Peeyush Chanchal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ashwini Bali",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shantanu Vyas",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Inderjeet Godara",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Babita Bahl",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Abhinav Gupta",
+     "dept": "Gastroenterology (stomach and liver)"
+    }
+   ]
   }
  ]
 }

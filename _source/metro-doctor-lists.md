@@ -762,3 +762,12 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Bharati Hospital and Research Centre, Dhankawadi, Pune | 379 |
 | Era's Lucknow Medical College and Hospital, Sarfarazganj, Hardoi Road, Lucknow | 147 |
 | Virinchi Hospitals, Road No. 1, Banjara Hills, Hyderabad | 42 |
+
+## Done (part 61, 28 Dec 2026, Dec 28 brief Part B)
+
+| Hospital | Doctors |
+|---|---|
+| Dr D Y Patil Medical College Hospital and Research Centre, Pimpri, Pune | 66 |
+| Eternal Hospital Sanganer, near Airport Circle, Sanganer, Jaipur | 27 |
+| Indus Jaipur Hospital, Shipra Path, Mansarovar, Jaipur | 34 |
+| Marudhar Hospital, Singh Bhoomi, Khatipura, Jaipur | 24 |
