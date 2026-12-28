@@ -291,6 +291,7 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+29 Dec 2026 00:30 IST | doctor lists, Dec 28 brief Part B and C | Hyderabad: Basavatarakam Indo American Cancer Hospital, Kamineni King Koti, Omega Hospitals, Renova Century; completing DY Patil Pimpri | nightly round
 
 
 
