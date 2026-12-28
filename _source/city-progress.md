@@ -277,6 +277,8 @@ Not done: Evercare Lekki and Faruk Medical City (no readable list on their own s
 Order: Nagpur, Jabalpur, Bhopal, Indore, Pune, Mumbai, Thane, Navi Mumbai, Nashik, Chhatrapati Sambhajinagar, Delhi, Lucknow, Kolkata, Chennai, Bengaluru, Hyderabad, Ahmedabad, Patna, Jaipur, Chandigarh, Dehradun, then every other CGHS city. Official CGHS pages and their PDFs only.
 - 27 Dec 2026: no city done. Both official CGHS sites (cghs.mohfw.gov.in, cghs.gov.in) refuse automated reading (robots.txt unreachable), and the cloud browser times out on them. Chrome on the user's computer was not connected. Official list addresses found for later: Nagpur 'List of empanelled hospital dated 25.06.2025' and Jabalpur 'List of Empanelled HCOs Jabalpur (5 August 2024)', both PDFs on cghs.mohfw.gov.in; Bhopal and Indore city pages on cghs.gov.in. Next try: the user's Chrome once it is connected.
 
+Done 28 Dec 2026 (Chrome on his computer, official PDF): Nagpur, list dated 25.06.2025, 122 facilities (71 hospitals, 32 eye, 11 dental, 8 diagnostic; 23 marked NABH in the list). The list also holds Raipur and Chandrapur facilities under CGHS Nagpur. Arihant Multispeciality Hospital, Rambagh Road, is in it (no. 60). The one physiotherapy clinic (CPWD Grih Kalyan Kendra) is left out, since the file's types don't cover it. recommended_for holds the clinical services as printed; diagnostic, lab and support lines are left out. 17 facilities carry a merge name from india/doctors.json.
+
 ## Claims (so two runs never take the same item)
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
