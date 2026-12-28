@@ -181613,6 +181613,318 @@
     {
      "name": "Dr. Prateek Harsh",
      "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Charan B B",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Atul Dattatreya Sajgure",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Pavan Shripati Wakhare",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Vivek Baliram Biradar",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. V Vigneshram",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Anuja Pradeepkumar Makan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Mahajan Ojas Amul",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Vilas Pandurang Sabale",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Deepakkumar Anandrao Mane",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sunil Madhaorao Mhaske",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Suraj Tukaram Bhondave",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Bhavesh Sanjeev Mahajan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Adarsh Gowda M R",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ashish Purshottam Chugh",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sarang Shirish Gotecha",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Prashant Punia",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ishant Shekhar Rege",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Jayant Arun Gaud",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Addagada Avinash",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Shubham Jaiswal",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Debabrata Banerjee",
+     "dept": "Medical Gastroenterology"
+    },
+    {
+     "name": "Dr. Amol Sonyabapu Dahale",
+     "dept": "Medical Gastroenterology"
+    },
+    {
+     "name": "Dr. Yogesh Bade",
+     "dept": "Medical Gastroenterology"
+    },
+    {
+     "name": "Dr. Vikas Rajaram Bharti",
+     "dept": "Medical Gastroenterology"
+    },
+    {
+     "name": "Dr. Abhijeet Sugriv Ghodke",
+     "dept": "Medical Gastroenterology"
+    },
+    {
+     "name": "Dr. Shantanu Anant Shahane",
+     "dept": "Medical Gastroenterology"
+    },
+    {
+     "name": "Dr. Mahesh Madhavrao Thombare",
+     "dept": "Surgical Gastroenterology"
+    },
+    {
+     "name": "Dr. Nikhil Jayprakash jillawar",
+     "dept": "Surgical Gastroenterology"
+    },
+    {
+     "name": "Dr. Vidyachandra Vijaykumar Gandhi",
+     "dept": "Surgical Gastroenterology"
+    },
+    {
+     "name": "Dr. Aditya Atul Kulkarni",
+     "dept": "Surgical Gastroenterology"
+    },
+    {
+     "name": "Dr. Ajay Changdeo Vane",
+     "dept": "Surgical Gastroenterology"
+    },
+    {
+     "name": "Dr. Pravin Shahaji Mane",
+     "dept": "Surgical Gastroenterology"
+    },
+    {
+     "name": "Dr. Mangesh Ashok Mekha",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Reshma Nitin Puranik",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Pankaj Pandurang Kshirsagar",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Manoj Mohan Dongare",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Benod Kumar Kondapavuluri",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Ashish Shahurao Bangar",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Tushar Vijay Kulkarni",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Kaivalya Rajendra Saoji",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Sadre Aishini Abhay",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Aniruddha Dattatraya Bhagwat",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Pranav Balnath Jadhav",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Dhananjay Dilip Vaze",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Rashmi Atmaram Patil",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Manish Kumar Kashyap",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Apoorva Pradeepkumar Makan",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Guruswamy Vishwanath",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Alok Sharma",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Bhushan Ramesh Patil",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Jyotica Jagdish Chawaria",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Puja Bhaurao Dandekar",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Harsha Mahesh Chawla",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Bijwe Aarushi Nitin",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Anurag Ashok Garg",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Ashish Rameshwar Dolas",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Ranjit Dinkar Pawar",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Tanushree kar",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Thakkar Konark Chiragkumar",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Sarbari Swaika",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Varsha Sambhaji Shinde",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sanyogita Vijay Naik",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Arjun H M",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Minakshee Jagdish Patil",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Bhavana Shankar Nadoni",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Rajat P Naik",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Thakkar Dhruvkumar Jagdishkumar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Krishna Asokan Nambiar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Joshua Daniel Birru",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Arif Abdul Salam",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Shifana M Khader",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Shyam Dattatray Gaikwad",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Prachee Sathe",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Tamboli Asir Amin",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Attarde Viren Bhaskar",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Riddhi Kundu",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Kashinath S Tennalli",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Bhagyashri Bharat Lahane",
+     "dept": "Critical Care Medicine"
     }
    ]
   },
@@ -183148,6 +183460,217 @@
     {
      "name": "Dr. Rahul Arya",
      "dept": "ERCP, Endoscopic Procedures, Inflammatory Bowel Disease"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP36P172560",
+    "IN3610023511"
+   ],
+   "name": "Omega Hospitals, Seven Hills Colony, Gachibowli, Hyderabad",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "phone": "040 2555 2555",
+   "book": "https://www.omegahospitals.com/omega-hospitals-gachibowli/doctors",
+   "source": "https://www.omegahospitals.com/omega-hospitals-gachibowli/doctors",
+   "note": "Doctors listed on the hospital's own Gachibowli page; two diet experts left out. The second id is its Health Facility Registry id from the CGHS list, which gives the same Sy. No. 18p address.",
+   "doctors": [
+    {
+     "name": "Dr. Mohana Vamsy",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sushila Narayan",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sharan Shetty",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kaushal G Vira",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. S S Nirni",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ch Shyny Reddy",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Vindhya Vasini A",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kripa Bajaj",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sravya B",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Esther Praisy",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. N Madhavi",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ram Mohan Reddy",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. B Sirisha",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ch Padmaja",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Lavanya Korabandi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nikhil Immadi",
+     "dept": "General Medicine, Diabetology"
+    },
+    {
+     "name": "Dr. Rama Phaneendra Jasti",
+     "dept": "General Medicine, Diabetology"
+    },
+    {
+     "name": "Dr. Samragni Vasireddy",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nagur A",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Vikas Reddy Maddali",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Suma Kandukuri",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Asha Subbalakshmi Musunuri",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Rakesh Chava",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Venkataramana V",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Aditya Kapoor",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Manoj Kumar Gudluru",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Manideep Reddy Makthal",
+     "dept": "Orthopaedics, Trauma Surgery"
+    },
+    {
+     "name": "Dr. Sangeeta Devarapalli",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Subramanya Sai Naraparaju",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Rajesh Vunnamatla",
+     "dept": "Surgical Gastroenterology (stomach and liver), Bariatric & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Prateek Bhatnagar",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Shubhi Bhatnagar",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Vennela Devarakonda",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sudeep Gandra",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Meghana Reddy S",
+     "dept": "Interventional Pulmonology"
+    },
+    {
+     "name": "Dr. Raghu Vamsi Misala",
+     "dept": "Interventional Pulmonology"
+    },
+    {
+     "name": "Dr. Santosh Hedau",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Vikram Sharma",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Pravallika Dutta",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sandeep Joshi",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Ananth Egoor",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. G.P.V Subbaiah",
+     "dept": "Orthopaedic Spine Surgery"
+    },
+    {
+     "name": "Dr. Srinagesh Vadrevu",
+     "dept": "Plastic & Cosmetic Surgery"
+    },
+    {
+     "name": "Dr. Prathyusha Mikkilineni",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Mohd Hidayath Hussain",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Rajesh Kanumuri",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Himaja Mandalapu",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. A Sai Kiran Reddy",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. L V Siva Kumar",
+     "dept": "Vascular Surgery"
     }
    ]
   }

@@ -781,3 +781,10 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Sri Balaji Action Medical Institute, Paschim Vihar, New Delhi | 122 |
 | DY Patil Pimpri (more) | +216 |
 | Apollo Sage Bhopal (more) | +8 |
+
+## Done (part 63, 29 Dec 2026)
+
+| Hospital | Doctors |
+|---|---|
+| Omega Hospitals, Seven Hills Colony, Gachibowli, Hyderabad | 49 |
+| DY Patil Pimpri (more) | +78 |

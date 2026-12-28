@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 155 cities, 376 hospitals with doctor lists, 44340 doctors.
+Totals: 155 cities, 377 hospitals with doctor lists, 44467 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -27,9 +27,9 @@ Totals: 155 cities, 376 hospitals with doctor lists, 44340 doctors.
 | Delhi | 22 | 3780 | no |
 | Chennai | 11 | 1688 | no |
 | Bengaluru | 12 | 1239 | no |
-| Hyderabad | 11 | 1127 | no |
+| Hyderabad | 12 | 1176 | no |
 | Kolkata | 12 | 1281 | no |
-| Pune | 7 | 1518 | no |
+| Pune | 7 | 1596 | no |
 | Ahmedabad | 5 | 397 | no |
 | Lucknow | 7 | 1046 | no |
 | Jaipur | 10 | 761 | no |
@@ -192,6 +192,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 29 Dec night (part 63): Omega Hospitals Gachibowli Hyderabad 49; DY Patil Pimpri +78 (now 360; only Endocrinology page left). Missing: Kamineni King Koti (Load More needs a browser), Omega Banjara Hills (only 9 doctors), Renova Century (group list of 19 pages with no branch split).
 Done 29 Dec night (part 62): Hamdard Institute (HIMSR / HAHC Hospital) Delhi 98 (July 2026 and June 2025 faculty PDFs), Action Cancer Hospital Delhi 56, Sri Balaji Action Medical Institute Delhi 122; DY Patil Pimpri +216 (still left: nephrology, urology, neurosurgery, gastro, oncology, CTVS and other super-speciality pages), Apollo Sage Bhopal +8 (about 11 still missing). Eternal Sanganer is complete. Missing in Delhi: Holy Family, Aakash Dwarka, Venkateshwar Dwarka (lists need a browser), Moolchand (names without departments).
 Done 28 Dec night (part 61, Part B): DY Patil Pimpri Pune 66 (partial: only General Medicine and General Surgery pages read; 29 clinical department pages left on medical.dpu.edu.in), Eternal Hospital Sanganer Jaipur 27 (partial; not in the hospital directory, so its id is the HFR id IN0810046896 from the CGHS list; full list at eternalhospital.com/sanganer/doctors.php not read yet), Indus Jaipur Hospital 34, Marudhar Hospital Jaipur 24.
 Done 28 Dec night (part 60, Part B): Bharati Hospital Pune 379 (college faculty list of 27 Feb 2026; partial: no neurosurgery, nephrology or oncology in it), Era's Lucknow Medical College 147 (faculty list of 5 Feb 2026; partial: no super-speciality departments), Virinchi Hospitals Hyderabad 42. Missing: DY Patil Pimpri (one more fetch: medical.dpu.edu.in teaching-staff page), Medicover Pune, Chandan Lucknow, Star Hospitals and Medicover Hitec City Hyderabad (lists need a browser), Charak Lucknow (no own website found). Already on the site: Gleneagles Chennai, Kauvery Chennai.
@@ -291,7 +292,6 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-29 Dec 2026 00:30 IST | doctor lists, Dec 28 brief Part B and C | Hyderabad: Basavatarakam Indo American Cancer Hospital, Kamineni King Koti, Omega Hospitals, Renova Century; completing DY Patil Pimpri | nightly round
 
 
 
