@@ -754,3 +754,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Hope Hospital, Teka Naka, Kamptee Road, Nagpur | 23 |
 | Asha Hospital, Lekha Nagar, Kamptee, Nagpur | 39 |
 | Apollo Sage Hospitals, Bawadiya Kalan, Bhopal | 39 |
+
+## Done (part 60, 28 Dec 2026, Dec 28 brief Part B)
+
+| Hospital | Doctors |
+|---|---|
+| Bharati Hospital and Research Centre, Dhankawadi, Pune | 379 |
+| Era's Lucknow Medical College and Hospital, Sarfarazganj, Hardoi Road, Lucknow | 147 |
+| Virinchi Hospitals, Road No. 1, Banjara Hills, Hyderabad | 42 |

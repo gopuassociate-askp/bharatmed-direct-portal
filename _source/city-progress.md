@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 155 cities, 366 hospitals with doctor lists, 43121 doctors.
+Totals: 155 cities, 369 hospitals with doctor lists, 43689 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -27,11 +27,11 @@ Totals: 155 cities, 366 hospitals with doctor lists, 43121 doctors.
 | Delhi | 19 | 3504 | no |
 | Chennai | 11 | 1688 | no |
 | Bengaluru | 12 | 1239 | no |
-| Hyderabad | 10 | 1085 | no |
+| Hyderabad | 11 | 1127 | no |
 | Kolkata | 12 | 1281 | no |
-| Pune | 5 | 857 | no |
+| Pune | 6 | 1236 | no |
 | Ahmedabad | 5 | 397 | no |
-| Lucknow | 6 | 899 | no |
+| Lucknow | 7 | 1046 | no |
 | Jaipur | 7 | 676 | no |
 | Chandigarh | 2 | 145 | no |
 | Raipur | 5 | 403 | no |
@@ -192,6 +192,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 28 Dec night (part 60, Part B): Bharati Hospital Pune 379 (college faculty list of 27 Feb 2026; partial: no neurosurgery, nephrology or oncology in it), Era's Lucknow Medical College 147 (faculty list of 5 Feb 2026; partial: no super-speciality departments), Virinchi Hospitals Hyderabad 42. Missing: DY Patil Pimpri (one more fetch: medical.dpu.edu.in teaching-staff page), Medicover Pune, Chandan Lucknow, Star Hospitals and Medicover Hitec City Hyderabad (lists need a browser), Charak Lucknow (no own website found). Already on the site: Gleneagles Chennai, Kauvery Chennai.
 Done 28 Dec night (part 59, Part B, CGHS NABH hospitals): Arihant Multispeciality Hospital Nagpur 24 (not in the hospital directory, so its id is the HFR id IN2710025057 from the CGHS list), Hope Hospital Nagpur 23, Asha Hospital Kamptee Nagpur 39, Apollo Sage Bhopal 39 (partial: about 58 on the site, page 2 not read). Missing, no doctor list on an own website: Kunal, Shri Radhakrishna (Nagpur); Aditya, Galaxy, Life Medicity, Ashish (Jabalpur); Bhandari, V One (Indore); Noble, Sagar Multi Speciality, Synergy (Bhopal). Orange City Nagpur: own site could not be read. Shalby Indore: list needs a browser. Siddhanta Bhopal: only 7 doctors listed.
 Tried 28 Dec 2026 (his Dec 28 brief, Part A, in his Chrome): AIIMS Bhopal still missing. In Chrome the site opens only in Hindi; its Faculty page (संकाय) shows no names, and the department pages under Details?did= give no doctor names in the page text. NSCB Jabalpur not reached this round (budget). Round stopped at $275 used, 5-hour 6%.
 Tried 28 Dec 2026 (private): Sahara Hospital Lucknow is now Max Super Speciality Hospital, Gomti Nagar (same id h29479, already listed). Sahyadri Deccan Gymkhana Pune is missing: its doctor pages need a browser.
@@ -288,7 +289,6 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-28 Dec 2026 23:20 IST | doctor lists, Dec 28 brief Part B (CGHS NABH hospitals) | Pune: Bharati Hospital, DY Patil Pimpri, Medicover; Lucknow: Charak, Chandan, Eras; Hyderabad: Star Hospitals, Virinchi, Medicover; Chennai: Gleneagles, Kauvery Cancer Institute | nightly round
 
 
 
