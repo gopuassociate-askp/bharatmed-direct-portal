@@ -486,7 +486,7 @@ const WT={en:{h:'Where should the patient go?',ask:'Where is the patient now?',g
  gov:'Government hospital, usually free or low cost',lists:'Lists {n} doctors for this problem',svc:'Offers this service',km:'{k} km away',same:'In your town or district',call:'Call',dir:'Directions',docs:'See doctors',hide:'Hide doctors',
  none:'We have no listed hospital for this problem near you. Please try the next step below.',noneS:'Nothing is listed for this problem in this state. Please try the next step.',noneI:'No large centre in our list has this speciality yet. Please call a government medical college.',
  rank:'We order hospitals by distance and by how many matching doctors each lists. This is not a quality rating. Please call before you go.',
- warn:'Check for warning signs first (1 minute, optional)',stop:'Do not wait. Go to the nearest emergency department now.',nearest:'Nearest big city with a list: {c}, {k} km away.',doing:'Showing',ageo:'Show again'},
+ warn:'Check for warning signs first (1 minute, optional)',cg:'Central government employee or pensioner? See CGHS hospitals',stop:'Do not wait. Go to the nearest emergency department now.',nearest:'Nearest big city with a list: {c}, {k} km away.',doing:'Showing',ageo:'Show again'},
  hi:{h:'मरीज़ को कहाँ जाना चाहिए?',ask:'मरीज़ अभी कहाँ है?',gps:'📍 मेरी लोकेशन इस्तेमाल करें',or:'या अपना शहर या कस्बा लिखें',ph:'शहर या कस्बा',go:'दिखाएँ',ds:'या राज्य और ज़िला चुनें',st:'राज्य चुनें',dt:'ज़िला चुनें',
  find:'सही जगह खोज रहे हैं…',locFail:'लोकेशन नहीं मिली। कृपया शहर या कस्बा लिखें।',noTown:'यह जगह नहीं मिली। स्पेलिंग जाँचें, या राज्य और ज़िला चुनें।',
  at:'{p} के पास की जगहें',chg:'जगह बदलें',first:'हमारी पहली पसंद',alts:'दो और अच्छे विकल्प',all:'सभी',govf:'सरकारी (मुफ़्त या कम ख़र्च)',pvf:'निजी या ट्रस्ट',
@@ -494,7 +494,7 @@ const WT={en:{h:'Where should the patient go?',ask:'Where is the patient now?',g
  gov:'सरकारी अस्पताल, आमतौर पर मुफ़्त या कम ख़र्च',lists:'इस समस्या के लिए {n} डॉक्टर सूची में हैं',svc:'यह सेवा उपलब्ध है',km:'{k} किमी दूर',same:'आपके शहर या ज़िले में',call:'फ़ोन करें',dir:'रास्ता देखें',docs:'डॉक्टर देखें',hide:'डॉक्टर छिपाएँ',
  none:'इस समस्या के लिए आपके पास हमारी सूची में कोई अस्पताल नहीं है। कृपया नीचे अगला क़दम आज़माएँ।',noneS:'इस राज्य में इस समस्या के लिए सूची में कुछ नहीं है। कृपया अगला क़दम आज़माएँ।',noneI:'हमारी सूची के किसी बड़े केंद्र में अभी यह विशेषज्ञता दर्ज नहीं है। कृपया सरकारी मेडिकल कॉलेज में फ़ोन करें।',
  rank:'हम अस्पतालों को दूरी और सूची में मिलते-जुलते डॉक्टरों की संख्या के हिसाब से लगाते हैं। यह गुणवत्ता की रेटिंग नहीं है। जाने से पहले फ़ोन ज़रूर करें।',
- warn:'पहले ख़तरे के संकेत जाँचें (1 मिनट, ज़रूरी नहीं)',stop:'देर न करें। अभी नज़दीकी इमरजेंसी में जाएँ।',nearest:'सूची वाला सबसे नज़दीकी बड़ा शहर: {c}, {k} किमी दूर।',doing:'दिखा रहे हैं',ageo:'फिर दिखाएँ'}};
+ warn:'पहले ख़तरे के संकेत जाँचें (1 मिनट, ज़रूरी नहीं)',cg:'केंद्र सरकार के कर्मचारी या पेंशनर? CGHS अस्पताल देखें',stop:'देर न करें। अभी नज़दीकी इमरजेंसी में जाएँ।',nearest:'सूची वाला सबसे नज़दीकी बड़ा शहर: {c}, {k} किमी दूर।',doing:'दिखा रहे हैं',ageo:'फिर दिखाएँ'}};
 const slugS=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const nkey=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'').replace(/hospitals?|institute|research|centre|center/g,'').slice(0,18);
 async function wtg(a,city,urgent){
@@ -574,9 +574,10 @@ async function wtg(a,city,urgent){
   <p id="wMsg" role="status" style="margin-top:8px"></p>
   <div id="wHead" hidden><p style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><b id="wPlace"></b><button type="button" class="act" id="wChg" style="margin:0;min-height:44px;font:inherit">${esc(t.chg)}</button></p>
   <div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="act" data-f="all" style="margin:0;min-height:44px;font:inherit">${esc(t.all)}</button><button type="button" class="act" data-f="gov" style="margin:0;min-height:44px;font:inherit">🏛️ ${esc(t.govf)}</button><button type="button" class="act" data-f="pv" style="margin:0;min-height:44px;font:inherit">${esc(t.pvf)}</button></div></div>
-  <div id="wOut"></div>${warnHtml}`;
+  <div id="wOut"></div><p><a id="wCghs" class="act" style="min-height:44px;display:inline-flex;align-items:center;margin:8px 0 0" href="/india/#/cghs">🏥 ${esc(t.cg)}</a></p>${warnHtml}`;
   const q=id=>sec.querySelector('#'+id);
   q('wGps').onclick=gps;q('wGo').onclick=()=>resolve(q('wTown').value);q('wTown').addEventListener('keydown',e=>{if(e.key=='Enter'){e.preventDefault();resolve(q('wTown').value)}});
+  q('wCghs').addEventListener('click',e=>{try{const pl=String(S.place||'');const st=AT_STATE[pl.toLowerCase()];if(pl&&st){e.preventDefault();location.href='/india/#/cghs?state='+slugS(st)+'&place='+encodeURIComponent(pl)}}catch(_){}});
   q('wChg').onclick=()=>{S.here=null;q('wStart').hidden=false;q('wHead').hidden=true;q('wOut').innerHTML='';q('wTown').focus()};
   const DD=(await json('/india/districts.json'))||{};Object.entries(DD).sort((x,y)=>x[1].n.localeCompare(y[1].n)).forEach(([k,v])=>q('wSt').add(new Option(v.n,k)));
   q('wSt').onchange=()=>{q('wDs').length=1;const v=DD[q('wSt').value];q('wDs').disabled=!v;if(v)Object.entries(v.d).forEach(([k,n])=>q('wDs').add(new Option(n,n)))};
@@ -798,6 +799,6 @@ $('f').onsubmit=async e=>{e.preventDefault();const t=S[L],text=$('text').value.t
   if(!chosen&&text&&!iv.done){if(!$('consent').checked){$('msg').textContent=t.agree;return}$('msg').textContent='';if(rec)stopMic();startTalk(text);return}
   return origSubmit(e)};
 </script>
-<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v24 · 26 Dec 2026, 20:30</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
+<p style="text-align:center;margin:16px 0"><button type="button" id="bmUpd" style="border:1px solid #9a3412;background:#fff;color:#9a3412;border-radius:12px;padding:10px 16px;font:600 15px system-ui,sans-serif">↻ Update to the newest version</button> <small id="bmVer" style="display:block;color:#57534e;margin-top:4px">Draft v25 · 28 Dec 2026, 09:30</small></p><script>document.getElementById("bmUpd").onclick=async()=>{try{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister();for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.href=location.pathname+"?v="+Date.now()}</script>
 </body>
 </html>

@@ -12,6 +12,7 @@ import {
 } from "./pages/SwasthyaPages";
 import { RealHomePage, RealHospitalsPage, RealHospitalDetailPage, RealDoctorsPage, RealPincodePage } from "./pages/RealPages";
 import { CityPage, StatePage } from "./pages/StartPages";
+import { CghsPage } from "./pages/CghsPage";
 import { LanguagePicker, WhatsAppButton, ReportButton } from "./components/Help";
 import IvfPage from "./pages/IvfPage";
 import { FindPage, ChooseComparePage, DonationInfoPage, ResearchInfoPage, TreatmentsInfoPage, CostInfoPage, FreeCarePage } from "./pages/GuidePages";
@@ -117,6 +118,7 @@ export default function App() {
           <Route path="/compare" element={STATIC ? <ChooseComparePage /> : <ComparePage />} />
           <Route path="/state/:slug" element={<StatePage />} />
           <Route path="/city" element={<CityPage />} />
+          <Route path="/cghs" element={<CghsPage />} />
           <Route path="/pincode" element={STATIC ? <RealPincodePage /> : <PincodePage />} />
           {STATIC && <Route path="/find" element={<FindPage />} />}
           {STATIC && <Route path="/free-care" element={<FreeCarePage />} />}

@@ -318,3 +318,7 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 2. Doctor names only from the hospital's own website. Never a listing site, no stored ratings, no invented doctors.
 3. After every batch of about 3 hospitals or cities: validate the JSON, update this file, commit, push, check the Vercel status.
 4. If a step is refused or needs approval, write `WAITING FOR APPROVAL: ...` in the detail record and carry on.
+
+## CGHS empanelled facilities (done by the main chat, 28 Dec 2026)
+
+`india/cghs/` (index, one file per state, names.json) is built from the official CGHS directory CSV (cghs.mohfw.gov.in, Empanelled Hospitals, CSV button) kept in `_source/cghs-source/`. Rebuild: `python3 _source/build-cghs.py _source/cghs-source/<file>.csv "<date>"`. The nightly and Tuesday runs do not touch these files, and Duet must not collect CGHS lists (the earlier `india/cghs.json` placeholder was removed). The app pages are `/india/#/cghs`, the CGHS link on the home page, on each city page and in the guide's "Where should the patient go?" panel. To refresh: press CSV on the official page with the status filter on Empanelled and ask the main chat to rebuild.

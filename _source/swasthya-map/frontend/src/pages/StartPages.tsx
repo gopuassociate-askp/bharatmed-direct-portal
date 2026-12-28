@@ -3,6 +3,7 @@ import { useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { doctorCityFor, loadCityDoctors, loadDistrictHospitals, loadDistricts, loadDoctorIndex, loadPin3, loadStateSummary, normPlace, slugify, type CityHospital } from "../lib/realData";
+import { cghsUrl } from "./CghsPage";
 import { DoctorRows, matchDoctors, NOT_GIVEN, specialtiesOf } from "./RealPages";
 
 const chip = (on: boolean) => `text-xs font-semibold px-3 py-2 rounded-full border ${on ? "bg-teal-700 text-white border-teal-700" : "bg-white text-teal-900 border-teal-200"}`;
@@ -66,6 +67,7 @@ export function StartHere() {
         </form>
       </div>
       {msg && <p role="status" className="text-sm rounded-lg bg-teal-50 text-teal-900 p-2">{msg}</p>}
+      <Link to="/cghs" data-testid="cghs-link" className="block min-h-[48px] rounded-xl border-2 border-teal-600 p-3 text-sm"><b>Central government employee or pensioner?</b><br /><span className="text-slate-700">See CGHS hospitals, eye, dental and test centres, or search a hospital by name.</span></Link>
       <div>
         <p className="font-semibold text-sm mb-2">Or choose a state</p>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2">
@@ -187,6 +189,7 @@ function CityInner() {
       <p className="text-sm"><Link to="/" className="text-teal-700 underline">Home</Link> › {stSlug ? <Link to={`/state/${stSlug}`} className="text-teal-700 underline">{state}</Link> : state} › {place}</p>
       <h1 className="text-3xl font-bold">{city ? city.name : place}{state && <span className="text-slate-500 text-xl font-semibold">, {state}</span>}</h1>
       {pin && <p className="text-xs text-slate-500">Opened from PIN code {pin}.</p>}
+      {stSlug && <Link to={cghsUrl(state, place)} className="inline-block text-sm text-teal-700 underline">CGHS hospitals in {place}</Link>}
       {!di && !diErr && <p className="text-slate-500 text-sm">Loading…</p>}
       {diErr && <p className="text-rose-600 text-sm">Could not load. Check your internet connection and refresh.</p>}
       {di && !city && (
