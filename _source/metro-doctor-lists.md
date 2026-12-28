@@ -771,3 +771,13 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Eternal Hospital Sanganer, near Airport Circle, Sanganer, Jaipur | 27 |
 | Indus Jaipur Hospital, Shipra Path, Mansarovar, Jaipur | 34 |
 | Marudhar Hospital, Singh Bhoomi, Khatipura, Jaipur | 24 |
+
+## Done (part 62, 29 Dec 2026, Dec 28 brief Part B and C)
+
+| Hospital | Doctors |
+|---|---|
+| Hakeem Abdul Hameed Centenary Hospital (HIMSR, Jamia Hamdard), Hamdard Nagar, New Delhi | 98 |
+| Action Cancer Hospital, Paschim Vihar, New Delhi | 56 |
+| Sri Balaji Action Medical Institute, Paschim Vihar, New Delhi | 122 |
+| DY Patil Pimpri (more) | +216 |
+| Apollo Sage Bhopal (more) | +8 |
