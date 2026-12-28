@@ -287,6 +287,7 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+28 Dec 2026 22:55 IST | doctor lists, Dec 28 brief Part B (CGHS NABH hospitals) | Nagpur: Arihant, Kunal, Orange City, Shri Radhakrishna, Hope, Asha; Jabalpur: Aditya, Galaxy, Life Medicity, Ashish; Bhopal: Apollo Sage, Noble, Sagar Multi Speciality, Siddhanta Red Cross, Synergy; Indore: Shalby, Bhandari, V One | nightly round
 
 
 
