@@ -788,3 +788,11 @@ Not done: Fortis Kangra (not on the Fortis site).
 |---|---|
 | Omega Hospitals, Seven Hills Colony, Gachibowli, Hyderabad | 49 |
 | DY Patil Pimpri (more) | +78 |
+
+## Done (part 64, 29 Dec 2026, Dec 28 brief Part B)
+
+| Hospital | Doctors |
+|---|---|
+| GCS Medical College, Hospital and Research Centre, Naroda Road (opp. DRM Office), Ahmedabad | 173 |
+| SAL Hospital & Medical Institute, Drive-in Road (opp. Doordarshan), Ahmedabad | 44 |
+| Narayana Multispeciality Hospital, Rakhial (Ex Monogram Mill Compound), Ahmedabad | 20 |
