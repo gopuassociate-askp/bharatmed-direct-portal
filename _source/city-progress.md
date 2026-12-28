@@ -279,11 +279,12 @@ Order: Nagpur, Jabalpur, Bhopal, Indore, Pune, Mumbai, Thane, Navi Mumbai, Nashi
 
 Done 28 Dec 2026 (Chrome on his computer, official PDF): Nagpur, list dated 25.06.2025, 122 facilities (71 hospitals, 32 eye, 11 dental, 8 diagnostic; 23 marked NABH in the list). The list also holds Raipur and Chandrapur facilities under CGHS Nagpur. Arihant Multispeciality Hospital, Rambagh Road, is in it (no. 60). The one physiotherapy clinic (CPWD Grih Kalyan Kendra) is left out, since the file's types don't cover it. recommended_for holds the clinical services as printed; diagnostic, lab and support lines are left out. 17 facilities carry a merge name from india/doctors.json.
 
+Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05.08.2024, 49 facilities (27 hospitals, 9 eye, 3 diagnostic, 10 dental). Several NABH validity dates printed in it have passed; nabh copies the list's status. Where the list gives a 'not recommended' scope, it is kept after the recommended one. 6 facilities carry a merge name.
+
 ## Claims (so two runs never take the same item)
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-28 Dec 2026 08:30 IST | CGHS, his order | Nagpur; Jabalpur | CGHS round
 
 
 
