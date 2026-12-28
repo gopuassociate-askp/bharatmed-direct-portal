@@ -745,3 +745,12 @@ Not done: Fortis Kangra (not on the Fortis site).
 | CK Birla Hospital (Rukmani Birla Hospital), Gopalpura Bypass, Jaipur, Jaipur | j5130, s6770 | 59 |
 | Bhagwan Mahaveer Cancer Hospital and Research Centre, JLN Marg, Jaipur, Jaipur | h23076, aHOSP8P122999 | 46 |
 | Vishesh Jupiter Indore (more) | h15244 | +9 |
+
+## Done (part 59, 28 Dec 2026, Dec 28 brief Part B: CGHS NABH hospitals)
+
+| Hospital | Doctors |
+|---|---|
+| Arihant Multispeciality Hospital, Rambagh Road, near Baidyanath Square, Nagpur | 24 |
+| Hope Hospital, Teka Naka, Kamptee Road, Nagpur | 23 |
+| Asha Hospital, Lekha Nagar, Kamptee, Nagpur | 39 |
+| Apollo Sage Hospitals, Bawadiya Kalan, Bhopal | 39 |
