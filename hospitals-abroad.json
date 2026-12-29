@@ -1197,5 +1197,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Saudi Arabia",
+  "name": "Saudi German Hospital Riyadh",
+  "city": "Riyadh",
+  "type": "Private",
+  "postal": "13321",
+  "phone": "+966 9200 07997",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
