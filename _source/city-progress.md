@@ -352,3 +352,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 
 - 29 Dec 2026 night (main chat): Apollo Hospitals' own all-doctors list added for 27 hospitals (Noida, Guwahati, Chennai x9, Navi Mumbai, Hyderabad x3, Bengaluru x2, Nellore, Rourkela, Kochi, Nashik, Karur, Warangal, Karimnagar, Kakinada, Aragonda). New cities added to the guide table: Karur, Rourkela, Aragonda.
 - Abroad this night: Durdans (Sri Lanka, 655), Canadian Specialist Hospital (Dubai, 123), Zulekha Dubai (95) and Sharjah (96). Not readable: Asiri (site search only), Lanka Hospitals (site error), Rainbow Hospitals India (list stops at about 30).
+- 2026-12-29T20:21:09Z NMC UAE (nmc.ae/en/doctors) list shows only 11 doctors, Load More adds none: skipped. Cleveland Clinic Abu Dhabi already present. Added Royal Marsden London consultants (231) from its own directory.

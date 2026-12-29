@@ -1164,5 +1164,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Kingdom",
+  "name": "The Royal Marsden Hospital",
+  "city": "London",
+  "type": "Private",
+  "postal": "SW3 6JJ",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

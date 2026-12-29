@@ -49564,6 +49564,940 @@
      "dept": "Family Medicine"
     }
    ]
+  },
+  {
+   "country": "United Kingdom",
+   "city": "London",
+   "name": "The Royal Marsden Hospital",
+   "book": "",
+   "source": "https://www.royalmarsden.nhs.uk/our-consultants-units-and-wards/consultant-directory",
+   "note": "Consultant names and specialisms from the hospital's own consultant directory",
+   "doctors": [
+    {
+     "name": "Dr. Hoda Abdel-Aty",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Shraddha Adamane",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Silvia Aguilar-Duran",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Merina Ahmed",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Katharine Aitken",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Assunta Albanese",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Steve Allen",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. William Allum",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Anna-Karenia Anderson",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Chloe Anthias",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Avani Athauda",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Gerhardt Attard",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ayoma Attygalle",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Mihaela Alina Balint",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Susana Banerjee",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Udai Banerji",
+     "dept": "Drug Development"
+    },
+    {
+     "name": "Dr. Peter Barry",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Desmond Barton",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Nicolò Matteo Luca Battisti",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Charlotte Benson",
+     "dept": "Sarcoma"
+    },
+    {
+     "name": "Dr. Torsten Beutlhauser",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Basrull Bhaludin",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Shreerang Bhide",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Ricky Harminder Bhogal",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Jaishree Bhosle",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Kevin Boyd",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Matthew Brown",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. John Butler",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Declan Cahill",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Fernando Carceller",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Francesca Castagnoli",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Walter Cazzaniga",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Philip Charlesworth",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Thomas Charlton",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Ian Chau",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. M Asif Chaudry",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Louis Chesler",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Vivek Chhaya",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. David Chisholm",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Julia Chisholm",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Irene Chong",
+     "dept": "Drug Development"
+    },
+    {
+     "name": "Dr. Samantha Coulson",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Antonia Creak",
+     "dept": "Neuro-oncology"
+    },
+    {
+     "name": "Dr. David Cunningham",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Derfel Ap Dafydd",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Michael Davidson",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Johann Sebastian De Bono",
+     "dept": "Drug Development"
+    },
+    {
+     "name": "Dr. Claire Dearden",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Kate Downey",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Robin Dowse",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Alina Dragan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Brent Drake",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Joanne Droney",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Yong Du",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Sandra Easdale",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Lesley Edwards",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Rosalind Eeles",
+     "dept": "Cancer Genetics"
+    },
+    {
+     "name": "Dr. Dima El-Sharkawi",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Mark Ethell",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Paul Farquhar-Smith",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Nicos Fotiadis",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Charlotte Fribbens",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Alastair Fry",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Andrew Furness",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Tanja Gagliardi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sameer Ganatra",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Angela George",
+     "dept": "Cancer Genetics"
+    },
+    {
+     "name": "Dr. Clare Gilson",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Amy R Godden",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Richard Gordon-Williams",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Vimal Grover",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Pascale Gruber",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Gerald Gui",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Shaista Hafeez",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Angela Halley",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Kevin Harrington",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Andrew Hayes",
+     "dept": "Sarcoma"
+    },
+    {
+     "name": "Dr. Owen Heath",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Kara Heelan",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Brian Ng Cheng Hin",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Robert A Huddart",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Arabella Hunt",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Steve Hyer",
+     "dept": "Thyroid"
+    },
+    {
+     "name": "Dr. Praveena Idaikkadar",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Thomas Ind",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Sunil Iyengar",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Armita Jamali",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Shaman Jhanji",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Long Jiao",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Edward Johnston",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Stephen Johnston",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Robin Jones",
+     "dept": "Sarcoma"
+    },
+    {
+     "name": "Dr. Martin Kaiser",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Ramanathan Kasivisvanathan",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Zoe Kemp",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Nasir Khan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aadil Khan",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Vincent Khoo",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Dae Kim",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Emma Kipps",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Anna Kirby",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Dow-Mu Koh",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Darina Kohoutova",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Pardeep Kumar",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sacheen Kumar",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Susan Lalondrelle",
+     "dept": "Drug Development"
+    },
+    {
+     "name": "Dr. Donna Lancaster",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. James Larkin",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Helen Lawrence",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Richard Lee",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Daniel Levine",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Queenie Lo",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Imogen Locke",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Juanita Suzanne Lopez",
+     "dept": "Drug Development"
+    },
+    {
+     "name": "Dr. Hazel Lote",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Dione Lother",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aislinn Macklin-Doherty",
+     "dept": "Lymphoma"
+    },
+    {
+     "name": "Dr. David Macvicar",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Anjalina Majumder",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Sharmin Malekout",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Henry Mandeville",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Lynley Marshall",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Jakob Mathiszig-Lee",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Erik Mayer",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Francesca Mazzola",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Fiona McDonald",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Sophie McGrath",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Andrew McLeod",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Terri McVeigh",
+     "dept": "Cancer Genetics"
+    },
+    {
+     "name": "Dr. Justin Mencel",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Christina Messiou",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aisha Miah",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Anna Minchom",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Daniel Morganstein",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Julia Murray",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Theodore Nanidis",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Andrea Napolitano",
+     "dept": "Sarcoma"
+    },
+    {
+     "name": "Dr. Ashutosh Nerurkar",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Eleanor Moskovic",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kate Newbold",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Nicholas James",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Emma Nicholson",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. David Nicol",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Samantha Nimalasena",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Marielle Nobbenhuis",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Jillian Noble",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Christopher Nutting",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Mary O'Brien",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Simon O'Connor",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Rachel O'Connell",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Elizabeth O'Flynn",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Ben O'Leary",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Uwe Oelfke",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Alicia Okines",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Alex Oliver",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Andri Orrason",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Peter Osin",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Vinidh Paleri",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Chris Parker",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Marina Parton",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Pranav H Patel",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Charlotte Pawlyn",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Maria Rita Peralta",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Nick Perry",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Lisa Pickering",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Sanjay Popat",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Romney Pope",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kieran Power",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Kelvin Ramsey",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Alison Ranger",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Sheela Rao",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Shahnawaz Rasheed",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Jonathan Ratoff",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Rao Baikady Ravishankar",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Stefania Redana",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Alison Reid",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Angela Riddell",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Alistair Ring",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Justin Roe",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Martin Rooms",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Nicola Rosenfelder",
+     "dept": "Neuro-oncology"
+    },
+    {
+     "name": "Dr. Jennifer Rusby",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Richard Scawn",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Robert Self",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Adam Sharp",
+     "dept": "Drug Development"
+    },
+    {
+     "name": "Dr. Scott Shepherd",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Joshua Shur",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Francesca Sillito",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Myles Smith",
+     "dept": "Sarcoma"
+    },
+    {
+     "name": "Dr. Aslam Sohaib",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Navita Somaiah",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Neil Soneji",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Susannah Stanway",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Naureen Starling",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. James Stewart",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Dirk C Strauss",
+     "dept": "Sarcoma"
+    },
+    {
+     "name": "Dr. Yae-Eun Suh",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Diana Tait",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Mary Taj",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Marios Konstantinos Tasoulis",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. David Taussig",
+     "dept": "Haemato-oncology"
+    },
+    {
+     "name": "Dr. Alexandra Taylor",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Paris Tekkis",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Sanjay Tewari",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Alan Thompson",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Khin Thway",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Nadza Tokaca",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Alison Tree",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Nina Tunariu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nick Turner",
+     "dept": "Breast"
+    },
+    {
+     "name": "Dr. Sophie Uren",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Nicholas Van As",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Elsje Van Rijswijk",
+     "dept": "Children And Young People"
+    },
+    {
+     "name": "Dr. Panagiotis Vlavianos",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Katherine Vroobel",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Susanna Walker",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Gary M Wares",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Edward Watson",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Liam Welsh",
+     "dept": "Neuro-oncology"
+    },
+    {
+     "name": "Dr. Tim Wigmore",
+     "dept": "Anaesthetics"
+    },
+    {
+     "name": "Dr. Michelle Wilkinson",
+     "dept": "Sarcoma"
+    },
+    {
+     "name": "Dr. John E Williams",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Sam Withey",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kee Howe Wong",
+     "dept": "Head And Neck"
+    },
+    {
+     "name": "Dr. Jayne Wood",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Andrew Wotherspoon",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Kai Tai Derek Yeung",
+     "dept": "Gastrointestinal"
+    },
+    {
+     "name": "Dr. Kate Young",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Nadia Yousaf",
+     "dept": "Lung"
+    },
+    {
+     "name": "Dr. Shane Zaidi",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Sameer Zar",
+     "dept": "Gastrointestinal"
+    }
+   ]
   }
  ]
 }
