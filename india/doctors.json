@@ -176013,7 +176013,7 @@
    "phone": "",
    "book": "https://sgrrmc.com/faculty.aspx?depid=65",
    "source": "https://sgrrmc.com/upload/b11/Faculty details NMC Oct 2025.pdf",
-   "note": "Clinical and para-clinical faculty from the faculty list (NMC, Oct 2025) on the website of Shri Guru Ram Rai Institute of Medical & Health Sciences, whose teaching hospital is Shri Mahant Indiresh Hospital. Pre-clinical departments and residents left out.",
+   "note": "Clinical and para-clinical faculty from the faculty list (NMC, Oct 2025) on the website of Shri Guru Ram Rai Institute of Medical & Health Sciences, whose teaching hospital is Shri Mahant Indiresh Hospital. Pre-clinical departments and residents left out. Names added from the college NMC faculty list (Oct 2025) on sgrrmc.com.",
    "doctors": [
     {
      "name": "Dr. Narayan Jeet Singh",
@@ -176694,6 +176694,26 @@
     {
      "name": "Dr. Nihit Kharkwal",
      "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Shreyanshi",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sampurananand",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Manali",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nardeep Naithani",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Anil Malik",
+     "dept": "Plastic Surgery"
     }
    ]
   },
