@@ -17,4 +17,4 @@ Work list, in order
 - India: government medical colleges and thin states (Goa, Meghalaya, Mizoram, Nagaland, Tripura, Himachal, Uttarakhand, Jharkhand, Haryana, Chhattisgarh, Bihar, Assam), hospital phone numbers, then CGHS hospitals from the end of the city order.
 
 ## Ping interval (29 Dec 19:00 IST)
-The user wants the keep-going ping every 10 minutes (not 15), starting 19:05 IST, until 07:00 IST.
+Final decision (29 Dec 19:05 IST): keep the 15-minute ping, and make each work turn one continuous ~15 minutes of directory work (many tool calls) before ending. The 10-minute task could not be created.
