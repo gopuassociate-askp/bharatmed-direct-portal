@@ -364,3 +364,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-29 Sri Lanka: Asiri Health group consultant lists (cardiology, gynaecology, neuro, eye, ENT, ortho, paediatrics, plastic, dental, diabetes; ~360) from asirihealth.com service pages. Grande Nepal already existed (checked, no change).
 - 2026-12-29 BLOCKED: mountelizabeth.com.sg (human check page); nawaloka.com consultants page lists only ~10 resident consultants (skipped).
 - 2026-12-29 Skipped: thenairobihosp.org/doctors (about 20 doctors, paged 6 at a time), mpshahhospital.org/doctors (Show more button loads nothing, only 6 visible). Both are small; revisit only if time is left.
+- 2026-12-29 India: Assam Medical College and Hospital Dibrugarh (77 faculty from amch-dibrugarh.assam.gov.in; general surgery, paediatrics, nephrology, dentistry, plastic pages gave no readable faculty table).
