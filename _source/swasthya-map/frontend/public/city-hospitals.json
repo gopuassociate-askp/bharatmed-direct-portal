@@ -300,6 +300,231 @@
     ],
     "source": "https://choithramhospital.com/patient-resources/international-patients/"
    }
+  ],
+  "Mumbai": [
+   {
+    "name": "Kokilaben Dhirubhai Ambani Hospital, Andheri West, Mumbai",
+    "merge": "Kokilaben Dhirubhai Ambani Hospital, Andheri West, Mumbai",
+    "gov": 0,
+    "phone": "+91 22 4269 6969",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "cancer",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://portal.nabh.co/Documents/AccreditedList/Hospitals/H-2021-0766_5th Edition.pdf"
+   },
+   {
+    "name": "Lilavati Hospital and Research Centre, Bandra West, Mumbai",
+    "merge": "Lilavati Hospital and Research Centre, Bandra West, Mumbai",
+    "gov": 0,
+    "phone": "022-69318000",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "stomach",
+     "bones",
+     "women",
+     "children",
+     "emergency"
+    ],
+    "source": "https://www.lilavatihospital.com/centres-of-excellence"
+   },
+   {
+    "name": "Sir H. N. Reliance Foundation Hospital and Research Centre, Girgaon, Mumbai",
+    "merge": "Sir H. N. Reliance Foundation Hospital and Research Centre, Girgaon, Mumbai",
+    "gov": 0,
+    "phone": "",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "cancer",
+     "urine",
+     "stomach",
+     "women",
+     "children",
+     "emergency",
+     "transplant",
+     "icu"
+    ],
+    "source": "https://www.rfhospital.org/about-us/awards"
+   },
+   {
+    "name": "Nanavati Max Super Speciality Hospital, Vile Parle West, Mumbai",
+    "merge": "Nanavati Max Super Speciality Hospital, Vile Parle West, Mumbai",
+    "gov": 0,
+    "phone": "+91 22 6836 0000",
+    "has": [
+     "kidney",
+     "transplant",
+     "heart",
+     "brain",
+     "cancer",
+     "emergency"
+    ],
+    "source": "https://www.nanavatimaxhospital.org/international/india/"
+   },
+   {
+    "name": "Tata Memorial Hospital, Parel, Mumbai",
+    "merge": "Tata Memorial Hospital, Parel, Mumbai",
+    "gov": 1,
+    "phone": "022 24177000",
+    "has": [
+     "cancer"
+    ],
+    "source": "https://www.tatamemorialhospital.org"
+   }
+  ],
+  "Delhi": [
+   {
+    "name": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+    "merge": "All India Institute of Medical Sciences (AIIMS), Ansari Nagar, New Delhi",
+    "gov": 1,
+    "phone": "+91 11 2658 8500",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "cancer",
+     "urine",
+     "stomach",
+     "women",
+     "emergency",
+     "icu"
+    ],
+    "source": "https://aiims.edu/index.php/en/rti?id=114"
+   },
+   {
+    "name": "Sir Ganga Ram Hospital, Rajinder Nagar, New Delhi",
+    "merge": "Sir Ganga Ram Hospital, Rajinder Nagar, New Delhi",
+    "gov": 0,
+    "phone": "+91 11 4225 4000",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "stomach",
+     "bones",
+     "urine",
+     "emergency"
+    ],
+    "source": "https://sgrh.com/departments/emergency"
+   },
+   {
+    "name": "Max Smart Super Speciality Hospital, Saket, New Delhi",
+    "merge": "Max Smart Super Speciality Hospital, Saket, New Delhi",
+    "gov": 0,
+    "phone": "+91 92688 80303",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "bones",
+     "urine",
+     "women",
+     "children",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://www.maxhealthcare.in/international/en/hospital/max-smart-hospital-saket-new-delhi-india"
+   },
+   {
+    "name": "Indraprastha Apollo Hospitals, Sarita Vihar, Delhi",
+    "merge": "Indraprastha Apollo Hospitals, Sarita Vihar, Delhi",
+    "gov": 0,
+    "phone": "",
+    "has": [
+     "kidney",
+     "dialysis",
+     "icu"
+    ],
+    "source": "https://apollohospitals.com/hospital/delhi"
+   }
+  ],
+  "Chennai": [
+   {
+    "name": "Apollo Hospitals, Greams Road, Chennai",
+    "merge": "Apollo Main Hospital, Greams Road, Chennai",
+    "gov": 0,
+    "phone": "",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "cancer",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://apollohospitals.com/hospitals/apollo-hospitals-greams-road-chennai"
+   },
+   {
+    "name": "Rajiv Gandhi Government General Hospital, Chennai",
+    "merge": "",
+    "gov": 1,
+    "phone": "",
+    "has": [
+     "kidney",
+     "dialysis",
+     "heart",
+     "brain",
+     "cancer",
+     "urine",
+     "icu",
+     "emergency"
+    ],
+    "source": "https://mmc.xenovex.com/en/aboutus/citizen-charter"
+   },
+   {
+    "name": "Kauvery Hospital, Alwarpet, Chennai",
+    "merge": "Kauvery Hospital, Alwarpet, Chennai",
+    "gov": 0,
+    "phone": "044 4000 6000",
+    "has": [
+     "kidney",
+     "heart",
+     "brain",
+     "cancer",
+     "bones",
+     "emergency",
+     "icu"
+    ],
+    "source": "https://www.logintohealth.com/amp/hospital/chennai/kauvery-hospital-alwarpet/overview"
+   },
+   {
+    "name": "Sri Ramachandra Medical Centre, Porur, Chennai",
+    "merge": "Sri Ramachandra Medical Centre, Porur, Chennai",
+    "gov": 0,
+    "phone": "044 45928844",
+    "has": [
+     "kidney",
+     "dialysis",
+     "transplant",
+     "heart",
+     "brain",
+     "cancer",
+     "urine",
+     "stomach",
+     "bones",
+     "women",
+     "children"
+    ],
+    "source": "https://www.inventiva.co.in/trends/top-10-best-hospitals-in-chennai-in-2027/"
+   }
   ]
  }
 }
