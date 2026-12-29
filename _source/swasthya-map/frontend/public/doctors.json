@@ -198026,6 +198026,267 @@
      "dept": "Cardiac Sciences"
     }
    ]
+  },
+  {
+   "ids": [
+    "i3637"
+   ],
+   "name": "Apollo Hospitals, Hyderguda",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Gavvala Manmohan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. G Ramesh Babu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. G Srinivasa Reddy",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Moksha Prasuna",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Rajeev Garg",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. M Hari Sharma",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. N Manohar Reddy",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. D S Sai Babu",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. V Mukhesh Rao",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Prof Sanjay Sinha",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. S Srinivasa Reddy",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. S Mallikarjun Rao",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. B Prabhakar",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. NITIN KULKARNI",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Krupan Kumar B",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Preshith Gaddam",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. ASHWIN TUMKUR",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. NARENDRA TEJA GOGIREDDY",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Deepika Sirineni",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Antharvedi Santhi",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Syamala Aiyangar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. DEEPIKA MACHA",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rikin Hasnani",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Sowmya Korukonda",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Vamsee Priya Marina",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. M Shridharan",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Shaeq Mirza",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. S R K Dikshith",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Prashanta Chihnara",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Kartik Valipay",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. M N Amarnath",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Keshavan V",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Naga Aparna Peri",
+     "dept": "Vascular and Endovascular Surgery"
+    },
+    {
+     "name": "Dr. Bhanu Prasad K",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Kapil Challawar",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Vinay Praveen Ayyla",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. A Santosh Sriram",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Siddharth Potluri",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. KARTHIK MARIPEDDI",
+     "dept": "Urology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i2564",
+    "j3781"
+   ],
+   "name": "Apollo Hospitals, Nashik",
+   "city": "Nashik",
+   "state": "Maharashtra",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Rajendra Kulkarni",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Milind Shah",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Anil Jadav",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Prashant Patil",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Abhaysingh Walia",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Uma Modgi",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Prakash Pandharinath Ugale",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Sagar Bhalerao",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Priyanka Patil",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Pravin Tajane",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Pravin Govardhane",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Niraj Patil",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ambarish Chatterjee",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Bhushan Deshmukh",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Bhushan Tile",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Soham Doshi",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Jitendra Shukla",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Siddhant Milind Dahale",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Smita Gujarathi",
+     "dept": "Ophthalmology"
+    }
+   ]
   }
  ]
 }
