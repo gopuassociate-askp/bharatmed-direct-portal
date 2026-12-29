@@ -359,3 +359,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-29T21:16:26Z Added Saudi German Hospital Jeddah (79; unclear-specialty entries skipped).
 - 2026-12-29T21:18:08Z Added Saudi German Hospital Madinah (10). Dammam page lists only 11 usable.
 - 2026-12-29T21:31:32Z India: added Sankara Nethralaya Chennai (79) and Kolkata (28) from its own Find a Doctor page. India now 432 hospitals / 48,422 doctors / 162 cities.
+- 2026-12-29T21:47:47Z India: added Goa Medical College (132 clinical faculty) from gmcgoa.edu.in department pages. India now 433 hospitals / 48,554 doctors / 162 cities.
