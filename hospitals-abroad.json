@@ -614,5 +614,27 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Malaysia",
+  "name": "Gleneagles Hospital Kuala Lumpur",
+  "city": "Kuala Lumpur",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "Malaysia",
+  "name": "Pantai Hospital Kuala Lumpur",
+  "city": "Kuala Lumpur",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
