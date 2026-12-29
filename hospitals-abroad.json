@@ -1219,5 +1219,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Saudi Arabia",
+  "name": "Saudi German Hospital Madinah",
+  "city": "Madinah",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

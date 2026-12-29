@@ -52582,6 +52582,56 @@
      "dept": "Gastroenterology"
     }
    ]
+  },
+  {
+   "country": "Saudi Arabia",
+   "city": "Madinah",
+   "name": "Saudi German Hospital Madinah",
+   "book": "",
+   "source": "https://madinah.saudigermanhealth.com/en/doctors",
+   "note": "Doctor names and specialties from the hospital's own Doctors page (a part of the list)",
+   "doctors": [
+    {
+     "name": "Dr. Afnan Abdullah Alamoudi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Bilal Moufin Al-Mawled",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Deemah Alhamawi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Maamon Aljonaid",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Abu Al Hassan Sheikh",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Tamadur Al-Zarqa",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Obai Abdulaziz Kheder",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Abeer Awad Alharbi",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Muhammad Salman Ghazni",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmad Zaitouni",
+     "dept": "Endocrinology"
+    }
+   ]
   }
  ]
 }
