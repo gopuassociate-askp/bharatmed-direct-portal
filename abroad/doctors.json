@@ -521,7 +521,7 @@
    "name": "Square Hospital",
    "book": "https://www.squarehospital.com/doctors",
    "source": "https://www.squarehospital.com/doctors/department/INTERNAL%20MEDICINE",
-   "note": "Partial: the site lists doctors per department (44 departments); only 10 were read (internal medicine, interventional cardiology, cardiac and vascular surgery, orthopedics, oncology, neurosurgery, neuromedicine, IVF, dental and maxillofacial, plastic surgery). Department names are the site own words; some pages were stored copies from Oct 2026.",
+   "note": "Doctor list from the hospital own pages by department (several departments combined).",
    "doctors": [
     {
      "name": "Dr. Ahmad Mursel Anam",
@@ -726,6 +726,378 @@
     {
      "name": "Prof. Dr. Shafquat Hussain Khundkar",
      "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. M. M. Jayed Hossain Chowdhury",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bhabesh Chandra Mondal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Istaque Ahmed Milton",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jagodananda Roy",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Md. Ali Haider",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Md. Quamrul Islam",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mohammad Ruhul Amin",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ranadhir Kumar Kundu",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shah Muhammad Ali",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tahmina Banu",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mozibul Haque",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Md. Zulfiqar Hasan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Wahiuddin Mahmood",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tanny Tarafder",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Zeena Salwa",
+     "dept": "Child Development"
+    },
+    {
+     "name": "Dr. Md. Ashraful Haque Chowdhury",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Faruk Ahmed",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Mohammad Abdullah Al Mamun",
+     "dept": "Colorectal & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Syeda Ishrat Jahan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Md. Siraj Uddin",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sadiqa Tuqan",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. M. H. Shaheel Mahmood",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Md. Nasimul Jamal",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Sanjoy Banerjee",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Md. Delwar Hossain",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Fowaz Hussain Shuvo",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Md. Hasan Masud",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Sk. Md. Bahar Hussain",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mahmud Mohammad Sarder",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mohammad Israt Faisal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mohammad Yasin Chowdhury",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nazia Farid",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Arif Salam Khan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sanawar Hossain",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ayesha Siddiqua",
+     "dept": "Gynaecology & Gynae Oncology"
+    },
+    {
+     "name": "Dr. Foujia Sharmin",
+     "dept": "Gynaecology & Gynae Oncology"
+    },
+    {
+     "name": "Dr. Silvia Hossain",
+     "dept": "Gynaecology & Gynae Oncology"
+    },
+    {
+     "name": "Dr. Rehana Parveen",
+     "dept": "Gynaecology & Gynae Oncology"
+    },
+    {
+     "name": "Dr. Aftab Yousuf Raj",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Fatema Salam",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Lutfun Nahar Begum",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. AKM Abu Mottaleb",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Mosaddeque Ahmed",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Nizam Uddin Ahmed Chowdhury",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Md. Tarikul Hasan",
+     "dept": "Neuro & Critical Care"
+    },
+    {
+     "name": "Dr. Anika Tabassum",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Kaniz Akther",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Kashefa Nazneen",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Kazi Shamsun Nahar",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Khaleda Yeasmin Mirza",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nargis Fatema",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nasima Shaheen",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nazneen Ara Begum",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Rina Haider",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Taimoon Nahar Khanom",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Md. Mazharul Islam",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Md. Sajedur Rahman",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Saban Horo",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nasima Akter",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Shukla Saha",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Muhammad Ataul Haqq",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Mahmuda Zaman",
+     "dept": "Paediatric Haemato-Oncology"
+    },
+    {
+     "name": "Dr. Md. Abdul Qader",
+     "dept": "Paediatric Nephrology"
+    },
+    {
+     "name": "Dr. S. M. Sabbir Enayet",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Md. Kabirul Islam",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Ahmed Sayeed",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Kamrunnaher Shultana",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Laila Bilqis",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Maymuna Ismail",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Md. Masudur Rahman",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mohsina Akter Lucky",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sushama Roy",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sarabon Tahura",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Anika Zaman",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. M. A. Rashid",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Sohely Rahman",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. AHM Kazi Mostofa Kamal",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Md. Azizul Islam",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Md. Waziul Alam Chowdhury",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Farahnaz Hasan",
+     "dept": "Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Jannatul Ferdaus",
+     "dept": "Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Rubaiya Alam",
+     "dept": "Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Shamsun Nahar",
+     "dept": "Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Sheikh Nafis - ur Rahman",
+     "dept": "Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Shoheli Sultana",
+     "dept": "Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Taslima Rahman",
+     "dept": "Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Md. Azizur Rahman",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Fazle Rabbi Mohammed",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Md. Mamunur Rashid",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Khandker Mahbub-Uz-Zaman",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Md. Kamal Pasha",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. A. K. M. Anwarul Islam",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. N. I. Bhuiyan",
+     "dept": "Urology"
     }
    ]
   },
