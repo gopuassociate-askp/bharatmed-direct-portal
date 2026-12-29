@@ -3106,6 +3106,396 @@
      "dept": "Department not listed"
     }
    ]
+  },
+  {
+   "country": "Nepal",
+   "city": "Kathmandu",
+   "name": "Norvic International Hospital",
+   "book": "https://norvichospital.com/find-a-doctor",
+   "source": "https://norvichospital.com/find-a-doctor",
+   "note": "Doctor list from the hospital own Find a Doctor page (95 listed).",
+   "doctors": [
+    {
+     "name": "Dr. Abhay Yadav",
+     "dept": "Orthopaedic & Spine Surgeon"
+    },
+    {
+     "name": "Dr. Abhilasha Shah",
+     "dept": "Internal Medicine & Rheumatology"
+    },
+    {
+     "name": "Dr. Achala Vaidya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Achyut Bhakta Acharya",
+     "dept": "Pulmonary Care & Sleep Medicine"
+    },
+    {
+     "name": "Dr. Alok Dhungel",
+     "dept": "Physician"
+    },
+    {
+     "name": "Dr. Amrit Rijal",
+     "dept": "Endocrinology and Metabolism"
+    },
+    {
+     "name": "Dr. Amrita Giri Tuladhar",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Anjali Bagaria (Ghiraiya)",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Anshu Kumar Thakur",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Anupama Karki Kunwar",
+     "dept": "Dermatology & Venereology"
+    },
+    {
+     "name": "Dr. Arati Thapa",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Arpana Risal Neopane",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Arun Kumar Gupta",
+     "dept": "Rheumatology & Clinical Immunology"
+    },
+    {
+     "name": "Dr. Ashish Satyal",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Banira Karki",
+     "dept": "Breast Oncosurgery"
+    },
+    {
+     "name": "Dr. Bharat Bahadur Bhandari",
+     "dept": "Urosurgery"
+    },
+    {
+     "name": "Dr. Bina Bhandari",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Binaya Raj Bhandari",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Bindu Pandey KC",
+     "dept": "Geriatric Care"
+    },
+    {
+     "name": "Dr. Brajendra Srivastav",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Deepak Mishra",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Deepak Regmi",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Dina Shrestha",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Eliza Shrestha",
+     "dept": "Gynaecologic Oncology"
+    },
+    {
+     "name": "Dr. Ganesh Shah",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Indira Upadhyaya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Inku Shrestha Basnet",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. J.P. Jaiswal",
+     "dept": "Cardiology & Physician"
+    },
+    {
+     "name": "Dr. Jasmine Ma",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Junu Bajracharya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Jyoti Agrawal",
+     "dept": "Reproductive Medicine & IVF"
+    },
+    {
+     "name": "Dr. Kamakshya Shah",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Kiran Acharya",
+     "dept": "Diabetes and Thyroid"
+    },
+    {
+     "name": "Dr. Kiran Rai",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Krishna Manandhar",
+     "dept": "Plastic, Aesthetic & Hand Surgery"
+    },
+    {
+     "name": "Dr. Kumkum Jha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Kundu Yangzom",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Laxman Rijal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Madhu Pandey",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Manish Pokhrel",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Manu Basnet",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Meera Bista",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Mukund R. Joshi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nagma Shrestha",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Namrata Khadka",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Neyaz Kausar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nidesh Sapkota",
+     "dept": "Neuropsychiatry & Dementia"
+    },
+    {
+     "name": "Dr. Ninadini Shrestha",
+     "dept": "Pain Management & Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nira Singh Shrestha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Niva Rajbhandari Shrestha",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ohmar Man Pradhan",
+     "dept": "General Practice & Emergency Medicine"
+    },
+    {
+     "name": "Dr. Paawan Bahadur Bhandari",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Pankaj Jalan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Parag Karki",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Pradeep Gupta",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Pradeep Vaidya",
+     "dept": "Hepatobiliary, Pancreatic & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Prakash Chaudhary",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pravin Nepal",
+     "dept": "Orthopaedics & Spine Surgery"
+    },
+    {
+     "name": "Dr. Pukar Thapa",
+     "dept": "Hepatology & Physician"
+    },
+    {
+     "name": "Dr. R.P. Baral",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Raj Kiran Shrestha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rajan Acharya",
+     "dept": "Orthopaedics & Trauma"
+    },
+    {
+     "name": "Dr. Rajendra Kumar Agrawal",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Rajib Pande",
+     "dept": "Cardiology & Physician"
+    },
+    {
+     "name": "Dr. Rajiv Jha",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rangina Laikangbam",
+     "dept": "IVF, Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Robin Joshi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sagun Kumar Joshi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sandeep Raj Kunwar",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Sandeep Raj Pandey",
+     "dept": "Cardiothoracic & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Sanjaya Poudyal",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Sanjeeb Bhakta Bista",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Saroj Kumar Jha",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Shailendra P Kushwaha",
+     "dept": "Cardiology & Physician"
+    },
+    {
+     "name": "Dr. Shashi Kumar Thapa",
+     "dept": "Gastroenterology & Hepatobiliary"
+    },
+    {
+     "name": "Dr. Shekhar Poudel",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Shekhar Rajbhandari",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shirapa Bajracharya",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Shivaji Bikram Silwal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shreya Shrestha",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Suman Nepal",
+     "dept": "Dermatology & Hair Transplant"
+    },
+    {
+     "name": "Dr. Sumit Acharya",
+     "dept": "Nephrology & Renal Transplant"
+    },
+    {
+     "name": "Dr. Sumit Agrawal",
+     "dept": "Paediatric Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Sundar Dhungana",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Sunil Shrestha",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sunita Bishwokarma",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Suraj Kumar Gupta",
+     "dept": "Chest Medicine & Physician"
+    },
+    {
+     "name": "Dr. Sushil Mohan Bhattarai",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sushila Shrestha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Tanka Prasad Bohara",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Udita Mishra",
+     "dept": "Urosurgery"
+    },
+    {
+     "name": "Dr. Yadab Dhakal",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Yadav Bista",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Yadav Kumar Deo Bhatta",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yuba Raj Sharma",
+     "dept": "Gastroenterology & Hepatology"
+    }
+   ]
   }
  ]
 }

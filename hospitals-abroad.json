@@ -317,5 +317,16 @@
   "email": "",
   "verified": false,
   "price": ""
+ },
+ {
+  "country": "Nepal",
+  "name": "Norvic International Hospital",
+  "city": "Kathmandu",
+  "type": "Private",
+  "postal": "",
+  "phone": "+977 1 5970032",
+  "email": "info@norvichospital.com",
+  "verified": true,
+  "price": ""
  }
 ]
