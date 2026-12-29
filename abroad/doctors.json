@@ -42090,6 +42090,396 @@
      "dept": "Specialist Dermatology"
     }
    ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "Zulekha Hospital Dubai",
+   "book": "https://www.zulekhahospitals.com/dubai/doctors/",
+   "source": "https://www.zulekhahospitals.com/dubai/doctors/",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Afzal V. Purath",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ahmed Fawaz Moursy",
+     "dept": "Orthopedic"
+    },
+    {
+     "name": "Dr. Ahmed Javid",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Salah",
+     "dept": "Orthopedic"
+    },
+    {
+     "name": "Dr. Ajay Raj Gupta",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Akshay Kumar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Alaa Ashi",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Alan Haso",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Amal Abdulkader Thaikkattil",
+     "dept": "Emergency"
+    },
+    {
+     "name": "Dr. Amarendra Narayan Prasad",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Amina Noor Muhammad",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Amit Kailas Kasliwal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Amitabha Das",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Anuja Anna Varghese",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Anurag Ayachit",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ashok Lodha",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Bernard Faraj",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Bharadwaj Ponnada",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Bindhu Pillai Puliyempetta",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Chanchal Kumar",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Deepa Ramchand Paryani",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Deepak Jadhav",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Deepak Kalia",
+     "dept": "Plastic + Reconstruction Surgery"
+    },
+    {
+     "name": "Dr. Devika Ramesh",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. Dhiraj Sidagonda Shedabale",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Diwakar Nagaraj",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Eiman Alkhatib",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Ensiyeh Rahimi",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Entesar Al Hammadi",
+     "dept": "Paediatric Nephrology"
+    },
+    {
+     "name": "Dr. Fatima Bibi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Fayaz Shawl",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ganesh Somasundaram",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ghassan Kaddour",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Harish Eshwarappa",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Hassan Hassan Eliwa Hassan Razein",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Himanshu Jatania",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Humera Bint Raees",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. James Zachariah Pulimuttil",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Janani Manoharan",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. Jaya Geetha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Karan Shah",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Karthik Balachandran",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Krishi Gowdra Revannasiddappa",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. Lina Kouachi",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Linet Joy",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Magdy Mohamed Allam",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Marwa Gad",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. Megha Mathur",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. Mohamed Ahmed Abouelyazed Elshafei",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mohamed Ahmed Helmy",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Aly Mahmoud Abdel Hamid",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Shehata",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohammed Hashmat Faheem",
+     "dept": "Emergency"
+    },
+    {
+     "name": "Dr. Mohammed Moinuddin Nawazi",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Mounika Reddy Y",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Murtaza Pithawala",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Mustafa Alqaysi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Pavan Tayde",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Pradheep K. Rachakonda",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Pradip Somabhai Limbochiya",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Priya M. Nair",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Pushpangathan V S",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Rabia Bashir Natash",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. Radwa Hassan Mohamed Ibrahim",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Raga Sandhya Gandi",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Raghavendra Kunebelakere Siddappa",
+     "dept": "Orthopedic"
+    },
+    {
+     "name": "Dr. Raj Kumar Arora",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Rajan Maruthanayagam",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ramandeep Singh",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Rekha Patidar",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. Rim Jaber Kutini",
+     "dept": "Obstetrics + Gynecology"
+    },
+    {
+     "name": "Dr. Romelie G. Cangayda",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sadia Asif",
+     "dept": "Rheumatology, Internal Medicine"
+    },
+    {
+     "name": "Dr. Salah Eldin Elghote",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Sameh Hamdi Abdelhamid Ibrahim Seyam",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Samir Issa",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Saranya Devi",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sathish Kandasamy",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Shailesh Uniyal",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Shalini Dadu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sharan Malipatil",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shareej S",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Sherif Mohamed Mosaad Kamel",
+     "dept": "Neonatology, Pediatrics"
+    },
+    {
+     "name": "Dr. Shoeb Ansari",
+     "dept": "Oral And Maxillofacial Surgery, Dental"
+    },
+    {
+     "name": "Dr. Shruti Gupta",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Shyam Babu Chandran",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Srikanth Varma Racherla",
+     "dept": "Orthopedic"
+    },
+    {
+     "name": "Dr. Suaad Hitalani",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Suni K Akbar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Swapnil Nagvekar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tamer Farouk Ahmed Abobakr",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Vandana Thareja",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Waseem Ur Rahman",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Yuvaraj Karthick Rajaji",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Zafaerah Sultana",
+     "dept": "Dental"
+    }
+   ]
   }
  ]
 }
