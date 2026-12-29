@@ -199746,6 +199746,103 @@
      "dept": "General Surgery"
     }
    ]
+  },
+  {
+   "ids": [
+    "h26833"
+   ],
+   "name": "Apollo Reach Hospital, Karimnagar",
+   "city": "Karimnagar",
+   "state": "Telangana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Annam Harikrishna",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Chandrashekar Sattineni",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Iftekar Ali Mohammed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Dangeti Santhosh Kumar",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Marupudi Krishna Chaithanya",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. K Goutham Roy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Subrat Kumar Soren",
+     "dept": "Neurosciences"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h218",
+    "j179"
+   ],
+   "name": "Apollo Samudra Hospitals, Kakinada",
+   "city": "Kakinada",
+   "state": "Andhra Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Sarmishta Panigrahi",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Raju Pampana",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Grandhi Sri Harshitha",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Naina Narasimhadevara",
+     "dept": "ENT"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h60",
+    "h88",
+    "aHOSP28P96091"
+   ],
+   "name": "Apollo Hospitals, Aragonda",
+   "city": "Aragonda",
+   "state": "Andhra Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. V Sukaveni",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. B Sreedhar",
+     "dept": "Orthopedics"
+    }
+   ]
   }
  ]
 }
