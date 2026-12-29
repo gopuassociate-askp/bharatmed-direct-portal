@@ -328,5 +328,16 @@
   "email": "info@norvichospital.com",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Nepal",
+  "name": "Grande International Hospital",
+  "city": "Kathmandu",
+  "type": "Private",
+  "postal": "",
+  "phone": "+977 9801202550",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

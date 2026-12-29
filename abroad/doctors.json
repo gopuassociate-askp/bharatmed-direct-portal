@@ -3496,6 +3496,480 @@
      "dept": "Gastroenterology & Hepatology"
     }
    ]
+  },
+  {
+   "country": "Nepal",
+   "city": "Kathmandu",
+   "name": "Grande International Hospital",
+   "book": "https://www.grandehospital.com/en/find-a-doctor",
+   "source": "https://www.grandehospital.com/en/find-a-doctor",
+   "note": "Doctor list from the hospital own Find a Doctor page. Laboratory and pathology doctors left out.",
+   "doctors": [
+    {
+     "name": "Dr. Archan Adhikari",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Avinash Gurung",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sujata Niroula",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Binaya Lamichhane",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Navin Chandra Gautam",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Nivesh Rajbhandari",
+     "dept": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Nishes Basnet",
+     "dept": "Cardiovascular & Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Milan Prakash Shrestha",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Naresh Maharjan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Chandra Mani Adhikari",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Bhawani Manandhar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Surya Devkota",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Prakash Sayami",
+     "dept": "Thoracic, Breast & Thyroid Surgery"
+    },
+    {
+     "name": "Dr. Uttam Krishna Shrestha",
+     "dept": "Vascular & Endovascular Surgery"
+    },
+    {
+     "name": "Dr. Ranjan Sapkota",
+     "dept": "Thoracic, Breast & Thyroid Surgery"
+    },
+    {
+     "name": "Dr. Ankit Rimal",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Amit Rana Magar",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Rajswee Rana",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Amit Khanal",
+     "dept": "Oral & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Bandana Shah (Thapa)",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Sheetal Shrestha",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Madhya Bhandari",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Sumi Malla",
+     "dept": "Prosthodontics & Implantology"
+    },
+    {
+     "name": "Dr. Alka Gupta",
+     "dept": "Orthodontics"
+    },
+    {
+     "name": "Dr. Sagar Mani Jha",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Utsav Sharma",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rajeeb Raj Thapaliya",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Anil Shrestha",
+     "dept": "Interventional Pain Medicine"
+    },
+    {
+     "name": "Dr. Shree Ram Shrestha",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Suraj Gyawali",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Prasanna Rajbhandari",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Olita Shilpakar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sandesh Panthi",
+     "dept": "Endocrinology & Diabetes"
+    },
+    {
+     "name": "Dr. Subarna Dhoj Thapa",
+     "dept": "Endocrinology & Diabetes"
+    },
+    {
+     "name": "Dr. Anand Ghimire",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Bimal Kumar Sinha",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Prakash Kumar Kafle",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Kunjan Acharya",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Neeta Shakya Malla",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Jenu Suwal Dongol",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Bigyan Raj Gyawali",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Deepak Regmi",
+     "dept": "ENT, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Bishwa Raj Dawadi",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Vivek Sharma",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Akhilesh Kumar Kasyap",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Rabin Hamal",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Prabin Bikram Thapa",
+     "dept": "GI & Hepato-Pancreato-Biliary Surgery"
+    },
+    {
+     "name": "Dr. Dhiresh Kumar Maharjan",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Roshan Ghimire",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Santosh Shrestha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bidur Prasad Acharya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rinku Joshi",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Amar Narayan Shrestha",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Rakesh Kumar Sah",
+     "dept": "Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. Rameshor Bhandari",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Binaya Kumar Regmi",
+     "dept": "Internal Medicine & Rheumatology"
+    },
+    {
+     "name": "Dr. Amit Gauli",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Prashant Tripathi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mukti Nath Sankhi",
+     "dept": "Physician"
+    },
+    {
+     "name": "Dr. Bikash Shrestha",
+     "dept": "General Practice"
+    },
+    {
+     "name": "Dr. Dibya Singh Shah",
+     "dept": "Nephrology & Renal Transplant"
+    },
+    {
+     "name": "Dr. Bishnu Pahari",
+     "dept": "Nephrology & Renal Transplant"
+    },
+    {
+     "name": "Dr. Upendra Joshi",
+     "dept": "Nephrology & Renal Transplant"
+    },
+    {
+     "name": "Dr. Raju Paudel",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Rupendra Bahadur Adhikari",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ram Chandra Subedi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Padam Raj Pant",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Abha Shakya Shrestha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Samira Shafi Khan",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Bandana Shrestha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nilam Subedi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Irina Kansakar (Tuladhar)",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Paras Panjiyar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Prerana Kansakar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Binod Bijukachhe",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Byapak Paudel",
+     "dept": "Orthopaedics & Spine"
+    },
+    {
+     "name": "Dr. Bibhuti Nath Mishra",
+     "dept": "Arthroscopy, Sports & Joint Replacement"
+    },
+    {
+     "name": "Dr. Rabindra Regmi",
+     "dept": "Orthopaedics & Arthroplasty"
+    },
+    {
+     "name": "Dr. Shilu Shrestha",
+     "dept": "Orthopaedics, Hand & Reconstructive Microsurgery"
+    },
+    {
+     "name": "Dr. Ramkrishna Dahal",
+     "dept": "Orthopaedics & Spine"
+    },
+    {
+     "name": "Dr. Aayush Shrestha",
+     "dept": "Orthopaedics & Spine"
+    },
+    {
+     "name": "Dr. Suman Bikram Adhikari",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Prashant Prasad Rijal",
+     "dept": "Paediatric Pulmonology"
+    },
+    {
+     "name": "Dr. Sanjay Raj Thapa",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Amrit Ghimire",
+     "dept": "Paediatric Pulmonology"
+    },
+    {
+     "name": "Dr. Anju Dangol",
+     "dept": "Paediatrics & Neonatology"
+    },
+    {
+     "name": "Dr. Ramita Shrestha",
+     "dept": "Paediatrics & Neonatology"
+    },
+    {
+     "name": "Dr. Neema Shrestha",
+     "dept": "Paediatrics & Neonatology"
+    },
+    {
+     "name": "Dr. Rachana Sharma Basnet",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Nikeshmani Rajbhandari",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Rojan Pokharel",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Utkarsh Karki",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Prajowl Shrestha",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Ravi Mahat",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Sharma Paudel",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Prakash Kayastha",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Saurav Krishna Malla",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Anamika Jha Kasyap",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Subash Phuyal",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Ashish Shrestha",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Gaurab Shrestha",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kapil Dawadi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bhoj Raj Luitel",
+     "dept": "Urology & Kidney Transplant"
+    },
+    {
+     "name": "Dr. Prem Raj Gyawali",
+     "dept": "Urology & Kidney Transplant"
+    },
+    {
+     "name": "Dr. Surendra Bikram Adhikari",
+     "dept": "Urology & Kidney Transplant"
+    },
+    {
+     "name": "Dr. Binti Shah",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Manali Bhatta",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Rajeeb Kumar Deo",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Sunil Shrestha",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Rashi Tamrakar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Anoj Rajkarnikar",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Ashok Rai",
+     "dept": "Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Prakash Phuyal",
+     "dept": "Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Subash Kharel",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Asmita Ghimire",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nitesh Siwal",
+     "dept": "Radiology"
+    }
+   ]
   }
  ]
 }
