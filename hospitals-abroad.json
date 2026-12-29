@@ -350,5 +350,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Al Zahra Hospital Dubai",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "+971 4 378 6666",
+  "email": "info@azhd.ae",
+  "verified": true,
+  "price": ""
  }
 ]
