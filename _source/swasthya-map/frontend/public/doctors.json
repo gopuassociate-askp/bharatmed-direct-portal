@@ -194591,6 +194591,224 @@
      "dept": "Gastroenterology"
     }
    ]
+  },
+  {
+   "ids": [
+    "mSahyadriSuperSpecial"
+   ],
+   "name": "Sahyadri Super Speciality Hospital, Hadapsar, Pune",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "phone": "",
+   "book": "https://sahyadrihospital.com/hadapsar",
+   "source": "https://sahyadrihospital.com/doctor/hadapsar (doctor list of this branch)",
+   "note": "Only doctors with a speciality shown on the hospital page are included.",
+   "doctors": [
+    {
+     "name": "Dr. Pranay Pratap",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Abhijit Balkrishna Jagdale",
+     "dept": "Liver Transplant, Hepatology"
+    },
+    {
+     "name": "Dr. Amol Bansode",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Amol Tapadia",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Aniket Zarkar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Anup Bende",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Apurv Deshpande",
+     "dept": "HPB Surgery/ GI Surgery, Liver Transplant"
+    },
+    {
+     "name": "Dr. Asma Pathan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Chandrakant Lahane",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Hrushikesh Mehata",
+     "dept": "Spine Surgery, Orthopaedics"
+    },
+    {
+     "name": "Dr. Jagjeet Deshmukh",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Kalpana Raval",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Kalyani V.K.S.",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Kapil Borawake",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Kaurabhi Zade",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Kavita Krishna",
+     "dept": "General Medicine, Rheumatology"
+    },
+    {
+     "name": "Dr. Kiran Shinde",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ksheetij Kothari",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Kusumika Kanak",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Laxmikant Kaotekwar",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Madhav R. Dharme",
+     "dept": "General Medicine, Critical Care"
+    },
+    {
+     "name": "Dr. Mahesh Rokade",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Maheshkumar Lakhe",
+     "dept": "Critical Care, Infectious Disease"
+    },
+    {
+     "name": "Dr. Manan Doshi",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Nana Jare",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Nana Kunjir",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Nidhi Jain",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Niraj K. Deepak",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Parag Gulhane",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Phulchand Pujari",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pravin Bhosale",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rahul Kulkarni",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rahul Magar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rahul Pathade",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Rakshit Ahuja",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Robert Lobo",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sachin Karkamkar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sachin Patil",
+     "dept": "Nephrology, Kidney Transplant"
+    },
+    {
+     "name": "Dr. Sadique Pathan",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sagar More",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sanjay Hunugundmath",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sayantani Mukherjee",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Siraj Basade",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Tushar Patil",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Uday Phadke",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Vaishali Jagtap",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Vini Talwar",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Vinod Gore",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Vishal Rokade",
+     "dept": "Neurosurgery, Spine Surgery"
+    },
+    {
+     "name": "Dr. Vishvesh Agarwal",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Yogesh Kaje",
+     "dept": "Urology (urinary tract)"
+    }
+   ]
   }
  ]
 }
