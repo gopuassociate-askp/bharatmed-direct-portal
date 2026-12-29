@@ -1208,5 +1208,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Saudi Arabia",
+  "name": "Saudi German Hospital Jeddah",
+  "city": "Jeddah",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

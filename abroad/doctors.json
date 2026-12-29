@@ -52256,6 +52256,332 @@
      "dept": "Interventional Cardiology"
     }
    ]
+  },
+  {
+   "country": "Saudi Arabia",
+   "city": "Jeddah",
+   "name": "Saudi German Hospital Jeddah",
+   "book": "",
+   "source": "https://jeddah.saudigermanhealth.com/en/doctors",
+   "note": "Doctor names and specialties from the hospital's own Doctors pages (a part of the list)",
+   "doctors": [
+    {
+     "name": "Dr. Alaa Taher Meer",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hani A. Mahboob",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Abdulkarim Ghassan El Slihem",
+     "dept": "Oral And Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Norah Ghazi Nahhas",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Tarek Ahmed Madani",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Ibrahim Jelaidan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nada Khalid Bashnini",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sondos Mohammed Khezindar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Abdalrahman Abdalla",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Abdullah Faisal Alawi",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Abdulaziz Jameel Ata",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Sultan Alotaibi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmed Alturkistani",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Mona Khamis Awad Alden",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Mutasem Almehayawi",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Mohammad Khojah",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Fatimah Anwar Almalsi",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Marwan Alahmadi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Amjad Ameen Saifaldein",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shadi Salah",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ehab Isameil Abdelall Sultan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Abdulaziz Al-Tuwaim",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Aya Mohamed Abdallah Mohamed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ayman Mostafa Allam Mohamed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Reham Saleh Al-Omari",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Samah Majed Mubark Nawar",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Badr Abdulmohsin Alsayed",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Fatima Ahmed Ali Alkaf",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Fahad Qadi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Musab Mowafaq Alsaqqa",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Mohamed Mohiuddin Malabari",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Ghada Makhdoum",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Abdulrahman Bouges",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Hattan A. Alghamdi",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Sadeen Essam Abdulsamed Ezzat",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Elham Fawzi Shabanah",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Huda Hamdan Alhunaiti",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Eyad Zayed Albenayan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nezar Bahabri",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Baroum",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Mohammed Ahmad Nashawi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hanan Adam",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohamed Ismat Mutwali",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Awad Yasir Awad Ahmed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Abdulrahman Gamal Hameed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Tarek Mahrous",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Shihab Ahmad Bostaji",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Maya Albezreh",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Yaser Abdullah Babgi",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Khadega Gafar Omar Abubakar",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Elshewy",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Eman Abdulbari Mazi",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Maie Aljawi",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Tushker Abdulhakim",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Mona Nabil",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Reham Yousif",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mamoon Shaheen",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mahmoud Abdul-Muhdi",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Abdullah Baothman",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Yasser Aboelatta",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Maged Fayyad",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ehab Naqour",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Gad Behairy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Eesa",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mohammed Aburas",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Amgad Ebeed",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mohamed Omran",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Abdullah Abdul Wahab",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Khaled Saad Osman Allam",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Khaled Abu-El-Azayem",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Adil Alsulami",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Abdulmonem Hasan Alshaikh",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Hany Soliman",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Rajab Alzahrani",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Nawaf Jabr Alsolami",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mohamed Adel Mostafa",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Abdulmajeed Alghamdi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Bader Almutairi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Saad Zahrani",
+     "dept": "Gastroenterology"
+    }
+   ]
   }
  ]
 }

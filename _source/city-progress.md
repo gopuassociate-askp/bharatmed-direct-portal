@@ -356,3 +356,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-29T20:32:12Z Added Sidra Medicine Doha (253). HCA UK finder is search-only: skipped.
 - 2026-12-29T20:47:52Z Added Bahrain Specialist Hospital. Unreadable: Shaukat Khanum (list not rendered), Samitivej, Cleopatra (Arabic, no list), Thumbay (site unreachable).
 - 2026-12-29T21:01:37Z Added Saudi German Hospital Riyadh (97 of ~150 listed; entries with unclear specialty skipped). Other branches (Jeddah, Madinah, Dammam etc.) still open on saudigermanhealth.com.
+- 2026-12-29T21:16:26Z Added Saudi German Hospital Jeddah (79; unclear-specialty entries skipped).
