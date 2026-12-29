@@ -22966,6 +22966,836 @@
      "dept": "Urology"
     }
    ]
+  },
+  {
+   "country": "Nepal",
+   "city": "Kathmandu",
+   "name": "Bir Hospital (NAMS)",
+   "book": "https://birhospital.gov.np/en/department/1",
+   "source": "Bir Hospital official website, department pages",
+   "note": "Doctors named on the department pages of the government hospital's own site (some departments list no names).",
+   "doctors": [
+    {
+     "name": "Dr. Shushil Baral",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Surendra Lal Shrestha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Samrat Shrestha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Satish Gupta",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ananta Bhakta Upreti",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ganesh Lama",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Dhruba Gaire",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Niraj Kumar Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Parimal Koirala",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sukhesh Purush Dhakal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bibhant Shah",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Lochan Karki",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Manen Prasad Gorkhaly",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Binod Pantha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sunny Bajracharya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Soosita Pun",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rushna Shrestha",
+     "dept": "Dermatology and Venereology"
+    },
+    {
+     "name": "Dr. Rashmi Sharma",
+     "dept": "Dermatology and Venereology"
+    },
+    {
+     "name": "Dr. Sudina Shrestha",
+     "dept": "Dermatology and Venereology"
+    },
+    {
+     "name": "Dr. Anjal Bisht",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Ashesh Dhungana",
+     "dept": "Pulmonary, Critical Care, and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Prajowl Shrestha",
+     "dept": "Pulmonary, Critical Care, and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Deepa Kumari Shrestha",
+     "dept": "Pulmonary, Critical Care, and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Ritamvara Oli",
+     "dept": "Pulmonary, Critical Care, and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Sunil Pathak",
+     "dept": "Pulmonary, Critical Care, and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Bhakata Dev Shrestha",
+     "dept": "Pulmonary, Critical Care, and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Bikash Shahani",
+     "dept": "Pulmonary, Critical Care, and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Shyam Dodhani",
+     "dept": "Pulmonary, Critical Care, and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Kunjang Sherpa",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Binayak Gautam",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Prabha Chapagain Koirala",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Deepak Kumar Mishra",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rajendra Bhandari",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Bibek Acharya",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Sandhya Chapagain",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Saugat Poudel",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Kanchan Adhikari",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Sabin Adhikari",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Lokendra Kunwar",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Umesh Thapa",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Sharad Pokherel",
+     "dept": "Gastro Surgery"
+    },
+    {
+     "name": "Dr. Indra Kumar Jha",
+     "dept": "Gastro Surgery"
+    },
+    {
+     "name": "Dr. Nirajan Subedi",
+     "dept": "Gastro Surgery"
+    },
+    {
+     "name": "Dr. Nayandra Maharjan",
+     "dept": "Gastro Surgery"
+    },
+    {
+     "name": "Dr. Rakesh K. Shah",
+     "dept": "Gastro Surgery"
+    },
+    {
+     "name": "Dr. Saras Shrestha",
+     "dept": "Gastro Surgery"
+    },
+    {
+     "name": "Dr. Prabin Shrestha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rakesh Sthapit",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pramod Yadhav",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rishikant Aryal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kishor Deo",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ashis Shrestha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Niliza Shakya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Suresh Maharjan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kishor Manandhar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shree Krishna Shrestha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Anira Baidhya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Isha Dahal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Santosh Duwal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vijaya Babu Shah",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sunil Ram Koirala",
+     "dept": "Neuro Medicine"
+    },
+    {
+     "name": "Dr. Avinash Chandra",
+     "dept": "Neuro Medicine"
+    },
+    {
+     "name": "Dr. Khemraj Adhikari",
+     "dept": "Neuro Medicine"
+    },
+    {
+     "name": "Dr. Sunanda Poudel",
+     "dept": "Neuro Medicine"
+    },
+    {
+     "name": "Dr. Shree Narayan Yadav",
+     "dept": "Neuro Medicine"
+    },
+    {
+     "name": "Dr. Rajiv Jha",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sameer Aryal",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Binit Jha",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Binod Rajbhandari",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rajendra Shrestha",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Anu Bhattarai",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Sagar Maharjan",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Peeyush Dahal",
+     "dept": "Burn & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Apar Lamichane",
+     "dept": "Burn & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Pashupati Babu Pokharel",
+     "dept": "Burn & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Niran Maharjan",
+     "dept": "Burn & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Ajaya Dhakal",
+     "dept": "Burn & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Anurag Singh Thapa",
+     "dept": "Burn & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Buddha Bahadur Karki",
+     "dept": "Diabetes and Endocrine"
+    },
+    {
+     "name": "Dr. Manil Ratna Bajracharya",
+     "dept": "Diabetes and Endocrine"
+    },
+    {
+     "name": "Dr. Dipak Malla",
+     "dept": "Diabetes and Endocrine"
+    },
+    {
+     "name": "Dr. Prajaya Shikhar Shrestha",
+     "dept": "Diabetes and Endocrine"
+    },
+    {
+     "name": "Dr. Nabin Sinjali",
+     "dept": "Diabetes and Endocrine"
+    },
+    {
+     "name": "Dr. Richa Nepal",
+     "dept": "Diabetes and Endocrine"
+    },
+    {
+     "name": "Dr. Kusal Wasti",
+     "dept": "Diabetes and Endocrine"
+    },
+    {
+     "name": "Dr. Anil Baral",
+     "dept": "Nephrology and Kidney Transplant Medicine"
+    },
+    {
+     "name": "Dr. Arun Sedhai",
+     "dept": "Nephrology and Kidney Transplant Medicine"
+    },
+    {
+     "name": "Dr. Albina Piya",
+     "dept": "Nephrology and Kidney Transplant Medicine"
+    },
+    {
+     "name": "Dr. Bikram Bajracharya",
+     "dept": "Nephrology and Kidney Transplant Medicine"
+    },
+    {
+     "name": "Dr. Niraj Dhakal",
+     "dept": "Nephrology and Kidney Transplant Medicine"
+    },
+    {
+     "name": "Dr. Neelam Thakur",
+     "dept": "Genetic"
+    },
+    {
+     "name": "Dr. Anil Shrestha",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Arvind Shah",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Parashmani Shrestha",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Baikuntha Adhikari",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Robin Bahadur Basnet",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Dinesh Chapagain",
+     "dept": "Cardiothoracic Vascular Surgery"
+    },
+    {
+     "name": "Dr. Diksha Joshi",
+     "dept": "Cardiothoracic Vascular Surgery"
+    },
+    {
+     "name": "Dr. Lata Gautam",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ajit Khanal",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Bhupendra Kumar Basnet",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mukesh Sharma Poudel",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Manoj Kumar Shah",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Bhawesh Thapa",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Kiran Khanal",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Nandu Silwal Poudyal",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ramila Shrestha",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Dipendra Gautam",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Tridip Pantha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Om Prakash Yadav",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Shailendra B.K Pokhrel",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rajan Govinda Mulmi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Anand Karn",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Jayendra Pradhananga",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Deependra Shrestha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Narendra Kumar Shrestha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Prakash Bahadur Thapa",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ravi Bhushan Suwal",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Pabitra Limbu",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Reskey Dev",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Anita G C",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rupa Maharjan",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sonika Dhari Shrestha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Kanchan Gautam",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Dhiraj Bishankha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sudha Shahi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Shaili Pradhan",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Ritu Shrestha",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Asha Thapa",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Reema Joshi",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Ranjan Thapaliya",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Perisha Khadka",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Ashish Timilsina",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Bandana Khanal",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Niraj Pokhrel",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Gaurav Karna",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Ranjita Shrestha Gorkhali",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Rashmee Dhakal",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Pragya Shrestha",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Manisha Shrestha",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Manish Bajracharya",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Nisha Shrestha",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Purna Khanal",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Ravi Ram Shrestha",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Pradip Raj Vaidya",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Subha Kalyan Shrestha",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Ritu Pradhan",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Subhash Regmi",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Gaurav Ratna Bajracharya",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Luna Sharma Khanal",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Sandeep Kiran Pradhan",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Aayush Shrestha",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Abhay Pokharel",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Anuj Jung Karki",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Pradip Koirala",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Bimlesh Shah",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Abiral Nidhi",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Bidur Baral",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Nirman Gyawali",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Bindu Laxmi Shah",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Mona Rajbhandari",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Puspa Raj Poudel",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Surendra Bhusal",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Rupesh Gami",
+     "dept": "Anaesthesiology and intensive care"
+    },
+    {
+     "name": "Dr. Saroj Sharma",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bikas Bikram Adhikari",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Subaj Bhattarai",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bishnu Khatiwada",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Prashant Khatiwoda",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Laxman Kunwar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shubhekshya Regmi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Crystal K.C",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Rabin Kumar Ghimire",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Lokendra Thapa",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Subash Pathak",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kamal Adhikari",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ramila Devkota",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Milan Silwal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shree Ram Tiwari",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Mingmar Chhiring Sherpa",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Achyut Raj Karki",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Uttam Pachya",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Manisha Sen",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Khusbu Jha",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Namita Adhikari",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Shruti Silwal",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Umesh Bogati",
+     "dept": "General Practice and Emergency Medicine"
+    },
+    {
+     "name": "Dr. Anuja Bhandari Thapa",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Shraddha Koirala",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Pratibha Bista Roka",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Leesa Gauchan",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sujan Shrestha",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Bandana Joshi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sudhamshu K.C",
+     "dept": "Hepatology"
+    },
+    {
+     "name": "Dr. Dilip Sharma",
+     "dept": "Hepatology"
+    },
+    {
+     "name": "Dr. Bikash Jaishi",
+     "dept": "Hepatology"
+    },
+    {
+     "name": "Dr. Sushil Prajapati",
+     "dept": "Hepatology"
+    },
+    {
+     "name": "Dr. Bhawani Shilpakar",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Sajana Shrestha",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Rakshya Upreti",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Nitu Jha",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Roshani Agrawal",
+     "dept": "Eye"
+    },
+    {
+     "name": "Dr. Arati Karakheti",
+     "dept": "Eye"
+    },
+    {
+     "name": "Dr. Upama Paudel",
+     "dept": "Eye"
+    },
+    {
+     "name": "Dr. Rumi Yadav",
+     "dept": "Eye"
+    }
+   ]
   }
  ]
 }
