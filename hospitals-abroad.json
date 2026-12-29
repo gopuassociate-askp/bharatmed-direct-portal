@@ -900,5 +900,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Pakistan",
+  "name": "National Hospital and Medical Center",
+  "city": "Lahore",
+  "type": "Private",
+  "postal": "",
+  "phone": "+92 42 111 171 819",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

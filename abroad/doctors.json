@@ -35082,6 +35082,504 @@
      "dept": "Ophthalmology"
     }
    ]
+  },
+  {
+   "country": "Pakistan",
+   "city": "Lahore",
+   "name": "National Hospital and Medical Center",
+   "book": "https://nationalhospital.org/Doctors",
+   "source": "National Hospital Lahore Doctors page",
+   "note": "Private hospital in Lahore; list from its own Doctors page.",
+   "doctors": [
+    {
+     "name": "Dr. Mahmood Ayyaz",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Waris Farooka",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Wasim Hayat Khan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Umar Warraich",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Raja Kaiqobad",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ali Hassan",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Najam Un Nasir",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Ali Amjad",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Asma Kazi",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Tariq Salahudin",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Naveed Ashraf",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Syed Shahzad Hussain",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Aftab Ahmed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Rashid Saeed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Ali Raza Hashmi",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. M A Wajid",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Umer Mehmood Butt",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Sikandar Iqbal",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Mehmood Shaukat",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Tayyaba Khawar Butt",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Muhammad Asif Siddiqui",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Muhammad Sarfraz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ambreen Aslam",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Farkhanda Hafeez",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Jaida Manzoor",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Azher Shah",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nida Badar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Anjum Saeed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Muhammad Azeem Ashfaq",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Irsa Iqbal",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abrar Pirzada",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Khalid Butt",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Imran Ul Hasan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Javed Hayat Khan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Salman Ayyaz",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Muhammad Sarwar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Zubair Akram",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Tayyab Mohyuddin",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Arslan Masood",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Asim Saif Ahmad",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shahbaz Sarwar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Syed Tariq Shahab",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmed Muqeet",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Samia Malik",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Maimoona Hafeez",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Saadia Shaukat Ali",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Iffat Naheed",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Ghazala Agha",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Ayesha Azam Khan",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Nargis Waqar",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Nilofar Mustafa",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Nuzhat Khawaja",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Nadia Khurshid",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Nazia Badar",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Sadia Shafiq",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Mahham Janjua",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Ameelia Sadaqat",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Nuzhat Ayesha",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Muniba Tahir",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Saadia Tauqir",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. M R Zaki",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Junaid Habib",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Tahir Mehmood Awan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Kamran Zaidi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Aizaz Mand Ahmad",
+     "dept": "Nephrology and Dialysis"
+    },
+    {
+     "name": "Dr. Mujtaba Chaudhry",
+     "dept": "Nephrology and Dialysis"
+    },
+    {
+     "name": "Dr. Rubab Hasan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Faria Asad",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Afshan K Siddiqui",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Safoora Aamir",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Qazi Hammad Ahmed",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Zubair Qayyum",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ibtesaam Amjad",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Abid Ali",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Waqas Shabbir",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shafqat Rasool",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Asim Iqbal",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sami Mumtaz",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Muhammad Ishaque",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Bakht Aziz",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Muhammad Ather Javed",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Muhammad Shahid Hussain Sial",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Zahid Kamal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Abdul Hamid Awan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Maimoona Tahir",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shahid Ali",
+     "dept": "Dentistry and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Rabia Ijaz Yousaf",
+     "dept": "Dentistry and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Ammar Sarwar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Rabbia Aman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Syed Asif Ali",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Waseem Ul Kareem",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sara Rehman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tahir Abbas",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Fariha Sadaf",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tariq Mahmud Mirza",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Zunair Maqsood",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Jehanzeb Shahid",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hassan Pervez",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Fatima Khanum",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Syed Abbas Raza",
+     "dept": "Endocrinology and Diabetes"
+    },
+    {
+     "name": "Dr. Amna Moazzam Baig",
+     "dept": "Endocrinology and Diabetes"
+    },
+    {
+     "name": "Dr. Ali Raza Naqvi",
+     "dept": "Endocrinology and Diabetes"
+    },
+    {
+     "name": "Dr. Umme Rubab",
+     "dept": "Endocrinology and Diabetes"
+    },
+    {
+     "name": "Dr. Rehma Dar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Faryal Yunus",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Hassan Raza",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Rajia Liaqat",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Arooj Fatima Gillani",
+     "dept": "Nutrition and Dietetics"
+    },
+    {
+     "name": "Dr. Shahida Khawaja",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Arshad Taqi",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Khalid Bashir",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Asiya Taqi Sibtain",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Tanvir Hussain",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Altaf Qadir Khan",
+     "dept": "Psychiatry and Clinical Psychology"
+    },
+    {
+     "name": "Dr. Rizwan Mehmood Mufti",
+     "dept": "Psychiatry and Clinical Psychology"
+    },
+    {
+     "name": "Dr. Azam Khalid",
+     "dept": "Psychiatry and Clinical Psychology"
+    },
+    {
+     "name": "Dr. Nadia Majeed",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Nighat Mir Ahmad",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Sumaira Farman Raja",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Muhammad Ahmed Saeed",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Muhammad Rafiq Zaki",
+     "dept": "Kidney and Renal Transplantation"
+    },
+    {
+     "name": "Dr. Tayyab Pasha",
+     "dept": "Cardiac Surgery"
+    }
+   ]
   }
  ]
 }
