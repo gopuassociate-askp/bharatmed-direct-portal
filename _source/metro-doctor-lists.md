@@ -817,3 +817,5 @@ Not done: Fortis Kangra (not on the Fortis site).
 | SCB Medical College Cuttack | 244 |
 | MKCG Medical College Berhampur | 150 |
 | KMC and MGM Hospital Warangal | 182 |
+| AIIMS Bibinagar | 73 |
+| IGIMS Patna | 180 |

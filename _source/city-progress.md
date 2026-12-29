@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 156 cities, 391 hospitals with doctor lists, 46248 doctors.
+Totals: 157 cities, 393 hospitals with doctor lists, 46501 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Totals: 156 cities, 391 hospitals with doctor lists, 46248 doctors.
 | Chandigarh | 2 | 145 | no |
 | Raipur | 5 | 403 | no |
 | Varanasi | 2 | 208 | no |
-| Patna | 7 | 554 | no |
+| Patna | 8 | 734 | no |
 | Bhubaneswar | 8 | 968 | no |
 | Guwahati | 6 | 623 | no |
 | Surat | 3 | 230 | no |
@@ -175,6 +175,7 @@ Totals: 156 cities, 391 hospitals with doctor lists, 46248 doctors.
 | Faridkot | 1 | 110 | no |
 | Nuh | 1 | 48 | no |
 | Berhampur | 1 | 150 | no |
+| Bibinagar | 1 | 73 | no |
 <!-- COUNTS-END -->
 
 ## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
@@ -193,7 +194,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
-Done 29 Dec day (part 66, Part A in his Chrome): KMC and MGM Hospital Warangal 182 (KMC's Integrated Faculty Directory, a live page, replaces the old 2022 list); MKCG Medical College Berhampur 150 (Faculties Details page on mkcgmch.odisha.gov.in); SCB Medical College Cuttack 244 (each department's faculty page on scbmch.odisha.gov.in); AIIMS Bhubaneswar 153 (each department's faculty page on aiimsbhubaneswar.nic.in); NIMS Hyderabad 186 (each department's Faculty tab on nims.edu.in); NSCB Medical College Jabalpur 180, from the college's own live department pages (current). Dermatology and Paediatric Surgery pages did not load correctly; still to add. Still missing: GMC Sagar (Bundelkhand Medical College), whose own site shows an expired security certificate even in his Chrome, so it was not opened; only listing sites carry its faculty.
+Done 29 Dec day (part 66, Part A in his Chrome): IGIMS Patna 180 (each department's page on igims.org); AIIMS Bibinagar 73 (Faculty page on aiimsbibinagar.edu.in); KMC and MGM Hospital Warangal 182 (KMC's Integrated Faculty Directory, a live page, replaces the old 2022 list); MKCG Medical College Berhampur 150 (Faculties Details page on mkcgmch.odisha.gov.in); SCB Medical College Cuttack 244 (each department's faculty page on scbmch.odisha.gov.in); AIIMS Bhubaneswar 153 (each department's faculty page on aiimsbhubaneswar.nic.in); NIMS Hyderabad 186 (each department's Faculty tab on nims.edu.in); NSCB Medical College Jabalpur 180, from the college's own live department pages (current). Dermatology and Paediatric Surgery pages did not load correctly; still to add. Still missing: GMC Sagar (Bundelkhand Medical College), whose own site shows an expired security certificate even in his Chrome, so it was not opened; only listing sites carry its faculty. AIIMS Kalyani: its new site lists no departments or faculty yet (its own department list is empty). SMS Medical College Jaipur: no working address for its own site was found (the old domains do not resolve) and only listing sites carry its faculty. PGIMS Rohtak not tried this round.
 Done 29 Dec day (part 65, CGHS hospitals, collected just before the CGHS cities were handed to his own Claude): Golden Heart Jabalpur 50, SevenHills Mumbai 97, Zynova Shalby Mumbai 129, Horizon Prime Thane 125, Kaizen Thane 48. Already listed: Fortis Mulund. Tried and missing, so no need to try again: Jabalpur Anant Nursing Home, Bhandari, Nema Heart, Kothari, Laxmi Narayan, Naik, Seth Mannulal, Swastik, Triveni, Adi Shankar (no own website found); Indore Medisquare (only 4 doctors named); Hiranandani Powai (doctors page gives a server error); Apex Mulund (Mulund page refused; group page has no branch); Terna Nerul and MPCT Sanpada (only per-speciality pages, about 20 each). From now on the CGHS cities are his own Claude's; the main chat works Part A, thin states and abroad.
 Done 29 Dec night (part 64, Part B, Ahmedabad): GCS Medical College Hospital 173 (college's live faculty page, undated), SAL Hospital 44 (Load More not opened, maybe a few short), Narayana Multispeciality Ahmedabad 20 (partial: list loads on scrolling, about 140 on the site). Missing: HCG Mithakhali and Marengo CIMS (lists need a browser).
 Done 29 Dec night (part 63): Omega Hospitals Gachibowli Hyderabad 49; DY Patil Pimpri +78 (now 360; only Endocrinology page left). Missing: Kamineni King Koti (Load More needs a browser), Omega Banjara Hills (only 9 doctors), Renova Century (group list of 19 pages with no branch split).
@@ -296,7 +297,6 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-29 Dec 2026 15:40 IST | doctor lists, Part A (blocked sites, in his Chrome) | SMS Medical College Jaipur; IGIMS Patna; AIIMS Kalyani; AIIMS Bibinagar; PGIMS Rohtak | main chat round
 
 
 
@@ -319,7 +319,7 @@ New cities waiting for the app table (added 23 Dec 2026): Manipal, Wardha, Karad
 New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Thane, Kolhapur, Solapur, Agra, Meerut, Prayagraj, Rajkot, Ujjain, Bareilly, Moradabad, Jhansi, Bhavnagar, Jalandhar, Kalaburagi, Tirunelveli, Tiruppur, Warangal, Jamshedpur, Dhanbad, Durgapur, Asansol, Howrah, Nellore, Guntur, Cuttack, Bilaspur (CG), Muzaffarpur, Amravati, Akola, Loni, Latur, Miraj, Nanded, Ratlam, Rewa, Kollam, Kannur, Thanjavur, Bagalkot, Kolar, Davangere, Tumakuru, Shivamogga, Kakinada, Rajahmundry, Karimnagar, Haldwani, Ambala, Karnal, Muzaffarnagar, Aizawl, Agartala, Gandhinagar.
 New cities waiting for the app table (added 25 Dec 2026): Burla.
 New cities waiting for the app table (added 26 Dec 2026): Darbhanga, Rajnandgaon, Durg, Kokrajhar, Barpeta, North Lakhimpur, Jorhat, Kohima, Kangra, Srinagar (Garhwal), Kathua, Anantnag, Chamba, Balasore, Gwalior, Chhindwara, Siddipet, Bankura, Bardhaman, Ambedkar Nagar, Kannauj, Azamgarh, Talcher, Cooch Behar, Purulia, Diamond Harbour, Patiala, Faridkot, Nuh.
-New cities waiting for the app table (added 29 Dec 2026): Berhampur.
+New cities waiting for the app table (added 29 Dec 2026): Berhampur, Bibinagar.
 
 ## City files (automatic)
 
