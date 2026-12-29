@@ -796,3 +796,13 @@ Not done: Fortis Kangra (not on the Fortis site).
 | GCS Medical College, Hospital and Research Centre, Naroda Road (opp. DRM Office), Ahmedabad | 173 |
 | SAL Hospital & Medical Institute, Drive-in Road (opp. Doordarshan), Ahmedabad | 44 |
 | Narayana Multispeciality Hospital, Rakhial (Ex Monogram Mill Compound), Ahmedabad | 20 |
+
+## Done (part 65, 29 Dec 2026, CGHS hospitals)
+
+| Hospital | Doctors |
+|---|---|
+| Golden Heart Hospital, Wright Town Extension, Jabalpur | 50 |
+| SevenHills Hospital, Marol, Andheri East, Mumbai | 97 |
+| Zynova Shalby Hospital, LBS Marg, Ghatkopar West, Mumbai | 129 |
+| Horizon Prime Hospital, Patlipada, Ghodbunder Road, Thane West | 125 |
+| Kaizen Super Speciality Hospital, Ramchandra Nagar, Thane West | 48 |
