@@ -51520,6 +51520,344 @@
      "dept": "Cardiology"
     }
    ]
+  },
+  {
+   "country": "Bahrain",
+   "city": "Manama",
+   "name": "Bahrain Specialist Hospital",
+   "book": "",
+   "source": "https://www.bahrainspecialisthospital.com/doctors",
+   "note": "Doctor names and specialties from the hospital's own Doctors page",
+   "doctors": [
+    {
+     "name": "Dr. Najah Zayyani",
+     "dept": "Gastroenterology & Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Manzoor Ul Haque",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Farina M Hanif",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Raja Taha Yaseen Khan",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Kiran Tabish",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Abdul Azeez Asad Mohammed",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Shaikh Swalehin Bux",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Yazan Abdulnabi Musayeb",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Khalid Bin Thani",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Nabeel S. Alshafai",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sajad Ahmad",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mahmoud Hesham",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Bashar A. Saleh",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Venkata Srinivas G",
+     "dept": "Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. Najeeba Almoosawi",
+     "dept": "General, Breast & Endocrine Surgery"
+    },
+    {
+     "name": "Dr. Chaturbhuj Agrawal",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Farid Fouad Mohamed Khalifa",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Abdul Kareem Al Azzawi",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Akram Al Hasani",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Tauheed Mohammed",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Adel A. Alshaikh",
+     "dept": "Sports Medicine & Orthopedics"
+    },
+    {
+     "name": "Dr. Abdulla Al-Jawder",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Farouq A. Al-Hamdan",
+     "dept": "Orthopedic Spine Surgery"
+    },
+    {
+     "name": "Dr. Hany Abdel Gawwad Soliman",
+     "dept": "Spine Surgery"
+    },
+    {
+     "name": "Dr. Vivek Abraham Chaly",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Hussain Redha Ebrahim",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Jakeer Hussain Shaik",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Shamil Pk",
+     "dept": "Interventional Pulmonology"
+    },
+    {
+     "name": "Dr. Zahra Rabea",
+     "dept": "Rheumatology & Internal Medicine"
+    },
+    {
+     "name": "Dr. Maher Al Shaheen",
+     "dept": "Endocrinology & Internal Medicine"
+    },
+    {
+     "name": "Dr. Ebtihal Alyusuf",
+     "dept": "Endocrinology & Diabetes"
+    },
+    {
+     "name": "Dr. Muhammad Rehan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Faisal Naseeb",
+     "dept": "Rheumatology & Internal Medicine"
+    },
+    {
+     "name": "Dr. Yasmin Kazi",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Rasha Fuad",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Maria Isabel Talay",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Silky Kothiwal",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Aamal Al Tameme",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Syeda Sarwat Fareed",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Kasim Ardati",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohammad Rasheed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Jofrelyn Bistoyong",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Chandramouli Gogada",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Madhusudana Naik Mude",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Anitta Sara Thampi",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Igor Aznauryan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mohamed Salem",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Alaeddin Hatoum",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shakeel Moidin",
+     "dept": "Oral & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Supradeep Kumar Kamisetty",
+     "dept": "Orthodontics"
+    },
+    {
+     "name": "Dr. Fatema Abbas Ali Abbas Mohamed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Kawther Adel Saeed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ghada Saeed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ala'A Azmi Abed Odeh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Husain Alderazi",
+     "dept": "General Practice"
+    },
+    {
+     "name": "Dr. Haifa Hassan Osman Sharif",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Fatema Yusuf Hasan Ebrahim Mohamed",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Safwan Haider",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sangeetha Ranganathan",
+     "dept": "General Practice"
+    },
+    {
+     "name": "Dr. Faiqa Nazlee Jawaid Hayat",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Ashreg Elhaj",
+     "dept": "General Practice"
+    },
+    {
+     "name": "Dr. Munther Sowaileh",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sana Noman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Murhaf Baroudi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Asra Shaikh",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Abid Hussain",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Kifah Imran Suleiman",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Veena Laxmi Shankarappa",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Nada Aly Hassan Mohamed",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ahmed Almahoozi",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Fadi Al Shalak",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Barkha Begum",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Amani Al Zayani",
+     "dept": "Neuro-ophthalmology"
+    },
+    {
+     "name": "Dr. Krishanu Das",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Shabbir Kharodawala",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Hussain Abid",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Heba Jassim Wahedi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Talal Hasan Abdulla",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sawsan Ali Abdulla Kadhem",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sidra Namran",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Ahmed Anwar Aljowder",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Faiza Azam",
+     "dept": "Pathology"
+    }
+   ]
   }
  ]
 }

@@ -354,3 +354,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - Abroad this night: Durdans (Sri Lanka, 655), Canadian Specialist Hospital (Dubai, 123), Zulekha Dubai (95) and Sharjah (96). Not readable: Asiri (site search only), Lanka Hospitals (site error), Rainbow Hospitals India (list stops at about 30).
 - 2026-12-29T20:21:09Z NMC UAE (nmc.ae/en/doctors) list shows only 11 doctors, Load More adds none: skipped. Cleveland Clinic Abu Dhabi already present. Added Royal Marsden London consultants (231) from its own directory.
 - 2026-12-29T20:32:12Z Added Sidra Medicine Doha (253). HCA UK finder is search-only: skipped.
+- 2026-12-29T20:47:52Z Added Bahrain Specialist Hospital. Unreadable: Shaukat Khanum (list not rendered), Samitivej, Cleopatra (Arabic, no list), Thumbay (site unreachable).

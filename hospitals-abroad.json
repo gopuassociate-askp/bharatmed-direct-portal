@@ -1186,5 +1186,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Bahrain",
+  "name": "Bahrain Specialist Hospital",
+  "city": "Manama",
+  "type": "Private",
+  "postal": "",
+  "phone": "+973 3222 1188",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
