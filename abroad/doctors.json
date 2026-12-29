@@ -6292,6 +6292,7830 @@
      "dept": "Consultant Pediatrician"
     }
    ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Bursa",
+   "name": "Acibadem Bursa Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. A. Bülent Oktay",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Abdullah Zorluoğlu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ferda Kahveci",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ali Aydınlar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Bülent Orhan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Erkan Özcan",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ethem Kumbay",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hakan Coşkun",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Levent Erişen",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Lütfi Özkan",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Mehmet Karadağ",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Muammer Doygun",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Murat Şamlı",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Namık Şahin",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ömer Yalçın",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Özkan Kanat",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Reşit Sevimli",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Şahin Zeteroğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Salim Başol Tekin",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Tufan Bilgin",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Yurtkuran Sadıkoğlu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ersoy Hazneci",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Hikmet Aktaş",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. İmam Bakır Batı",
+     "dept": "Liver Transplant Center"
+    },
+    {
+     "name": "Dr. Mehmet Özgür Akkurt",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Murat Saylık",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Nefise Nazlı Yenigül",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Oğuz Kaan Ünal",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Osman Serhat Güner",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Özlem Yörük",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Saim Sağ",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmet Gülen",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Alper Tunga Özbek",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Arzu Ertem Cengiz",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Aslı Saran İkizler",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Ayşegül Coşkun",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Begüm Uzsezer Güler",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Belde Bayramoğlu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Çağrı Çimentepe Sezer",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Cansu Yılmaz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Cem Tangay",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Demet Alagöz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Elif Külahçı Aslan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ercan Biçakci",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Eren Erseven",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ertuğrul Mehmetoğlu",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Fatma Erbay Apaydın",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Ferhat Erdem Uğraş",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ferhat Oto",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Göker Azer Ellergezen",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hakan Özcan",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Hamza Furkan Şen",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Hüseyin Hüsnü Gönençer",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. İlker Özmen",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. İsmail Yavuz Aktuğ",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Kamran Aliyev",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Mahmut Esat Danışoğlu",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mahmut Özyılmaz",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Mehmet Meriç",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mehmet Soner Sarmaşık",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Murat Yıldırım",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Mustafa Uğur Özel",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mutlu Duran",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Nevzat Demirhan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Osman Özdabakoğlu",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Özden Zeki Pınar",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Reşat Gökağaçlı",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Salih Gülten",
+     "dept": "Kidney Transplant Center"
+    },
+    {
+     "name": "Dr. Seher Tutkun",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Şenol Coşkun",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Serdar Değer",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Serdar Korkmaz",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sevda Koska",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tamer Turan",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Tarık Candan",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Tarık Elri",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Uğur Kaya",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Ümit Eren",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Utkan Topçu",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Vildan Alev Sönmez",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Yelda Ertürk",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Yusuf Aktürk",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yusuf İzzet Güngörmüş",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Zeki Yenidünya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Zuhal Başkan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Bahadır Gökberk Yaşar",
+     "dept": "Oral Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Nuray Cordanoğlu Eren",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Yüksel Eren",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Izmir",
+   "name": "Acibadem Kent Hospital (Izmir)",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. A. Çağrı Büke",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Aslı Aslan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ayhan Aşkın",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Alp Demireller",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Altay Bedük",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Alev Gürgün",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Ayşe Yenigün",
+     "dept": "Pediatric Allergy"
+    },
+    {
+     "name": "Dr. Banu Lebe",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Barış Kılıçaslan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Bülent Karabulut",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Cahide Soydaş Çınar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. E. Rıza Çetingöz",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Esen Demir",
+     "dept": "Pediatric Allergy"
+    },
+    {
+     "name": "Dr. Ethem Tankurt",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ferdane Pirinççi Sapmaz",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hayriye Elbi",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. İsmail Mete İtil",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. İsmet Aydoğdu",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Kenan Can Ceylan",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Kenan Hızel",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. M. Sinan Ersin",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mehtap Çakır",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Melih Kaptanoğlu",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Merve Gürsoy Bulut",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mitat Bahçeci",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Murat Kemal Atahan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mustafa Karaçelik",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Mustafa Parıldar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Namık Demir",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ömer Öge",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Özgür Çakmak",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Özgür Fırat",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sarenur Gökben",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Sertaç İşlekel",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Yusuf Serdar Sakin",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ahmet Ifran",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Ahmet Özveren",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Alpay Yılmaz",
+     "dept": "Gynecologic Oncology"
+    },
+    {
+     "name": "Dr. Cenk Şimşek",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Cüneyt Narin",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Ebru Sevinç Ok",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Emine Acar Akkaya",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Ferda Çağavi",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Gökhan Tosun",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gürbüz Görümlü",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Hatice Gamze Demirdağ",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. İlker Özgür Koska",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mehmet Akdemir",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mert Akan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Murat Tümüklü",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mustafa Seçkin",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mustafa Zungur",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Önder Doksöz",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Rüya Ateşli",
+     "dept": "Neonatal Intensive Care Unit"
+    },
+    {
+     "name": "Dr. Sercan Göde",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Serkan Demirkan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Tayfun Yoldaş",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tunç Özdemir",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Abbasgulu Baghirov",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ahmet Gürkan Uzun",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ali Alper Yüksel",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ali Doruk Hacıoğlu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ali Han Pirim",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Alper Çukur",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Anil Chousein",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Arda Bozgül",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Arzu Jalilova",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Atiye Ayral",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Aykut Türken",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Baran Şen",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Barış Bulut",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Berkhan Savaşçın",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Burcu Durmak İşman",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Çağla Su Doğangün Ayduk",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Can Sart",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ceren Hande Seyyar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ceyda Sabancı",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Cezmi Karaca",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Cüneyt Altunay",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Cüneyt Işıker",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Dilek Sınmaz",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Dilşat Çamlı",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Emine Çiğdem Kırçiçeği Çiçekdağ",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Emre Çengelli",
+     "dept": "Oral Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Ergün Kuşku",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Erkam Saka",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Eylül Türsen",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Fidan Zamanova",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. G. Pınar Özeren",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gamze Avcı",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Gökay Karaça",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hacı Balkaya",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hamed Moghanchi Zadeh",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hanside Setenay Ünal",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Hülya Deveci",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hüseyin Soylu",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Işık Hasan Özgü",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Jülide Çeldir Emre",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Kadir Özyılmaz",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Kutluhan Eren Hazır",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Leman Evren Kadıoğlu",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Mehmet Hancıoğlu",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Melekşah Pekel",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mustafa Yalçın",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Nargiz Ibrahimli",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Necdet Yetim",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Necip Güngör Atikeler",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nevin Çokpınar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nihan Akça Gür",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Onur Yiğitaslan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Osman Burak Can",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Osman Bütün",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Özgür Bolat",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Özlem Çakmak Yılmaz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Rahmi Gökhan Ekin",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Rasim Farajov",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Remzi Özgür Özay",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sadettin Dolar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Safiye Küçükgül",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Semra Demirli Atıcı",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Seray Zorlu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Setareh Farrokhnia",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sibel Ertekin",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Sibel Uysal",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Soysal Turhan",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Tarık Zengin",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Tolga Yüksel",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tuğba Çelebi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tuncay Filiz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Uğur Oğul",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Uğur Saraçoğlu",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Yagut Shamistanli",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Yunus Akkeçili",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Yunus Çelik",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Zeycan Hacıoğlu",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Mehmet Baran Ayduk",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Maslak Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. A. Erdem Kılavuz",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Ahmet Akyol",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmet Alanay",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ahmet Cem Batukan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ahmet Öztürk",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Ahmet Ümit Güllü",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Elif Akpek",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ferit Bayram",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ata Can Atalar",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Bora Peynircioğlu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Banu Coşar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ali Rıza Kural",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ayşe Sağduyu Kocaman",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Elif Ilgaz Aydınlar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Arzu Tiftikçi",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Bahattin Çiçek",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Aleks Değirmencioğlu",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Bülent Tıraş",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Burcu Yavuz",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Canan Ayabakan",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Cem Alhan",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Cihan Uras",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Cihangir Tetik",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Demet Etit",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Deniz Can Aliş",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Dilek Güven",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Emel Öztürk Durmaz",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Emine Handan Zeren",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Enis Özyar",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Enver Mahir Gülcan",
+     "dept": "Pediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Ercan Karaarslan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Erkan Kaba",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Erkin Öztaş",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Erkin Sönmez",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Faruk Suat Dede",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gamze Uğurluer Sümer",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Gökhan Demir",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Gökhan Ergene",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Göksel Dikmen",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Gül Esen İçten",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Gülbin Bingöl",
+     "dept": "Pediatric Allergy"
+    },
+    {
+     "name": "Dr. Gülcihan Özkan",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Güler Berkiten",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Gültekin Karakuş",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Güralp Onur Ceyhan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Harzem Özger",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Hasan M. Tanyeri",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Hatem Hakan Selçuk",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hülya Dede",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Hüseyin Hayrı Kertmen",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. İbrahim Bildirici",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. İbrahim Tuncay",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. İlgin Özden",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. İlter Tüfek",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. İnan Anaforoğlu",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. İsmail Ahmet Bilgin",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. İsmail Hamzaoğlu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Javad Parvizi",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Kerem Bilsel",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Koray Güven",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Levent Eralp",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mehmet Cihat Ünlü",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mehmet Zafer Berkman",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Melih Bozkurt",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mete Güngör",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Metin Uzun",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mustafa Çetiner",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Nazım Korkut",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Neslihan Kurtulmuş",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Nur Dilek Bakan",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Nuran Beşe",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Ömer Bayır",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Ömer Fatih Ölmez",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Özgüç Takmaz",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Özgül Altıntaş",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Özlem Aydın",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Özlem Aydoğ",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Özlem Dicle",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Özlem Er",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Özlem Sönmez",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Pınar Yalınay Dikmen",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Remzi Tözün",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Reyhan Çeliker",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Şahin Şenay",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Salih Marangoz",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Sedef Şahin",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Serap Gençer",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Serap Semiz",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Serdar Özgen",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Serhat Çelikel",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Sevgi Şahin",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Sibel Kahraman Aközer",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Süha Göksel",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Taner Korkmaz",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Tansu Küçük",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Tayfun Karahasanoğlu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tevfik Fikret Çermik",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Ümit İnce",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Vahit Emre Özden",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Volkan Özben",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yeşim Eralp",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Zeynep Karaali",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ahmet Yeşilyurt",
+     "dept": "Medical Genetics"
+    },
+    {
+     "name": "Dr. Altuğ Yücekul",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ayşe Ebru Bahadır",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Bahadır Osman Bozkırlı",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Emrah Erdoğan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Erdem Güven",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Fahrettin Kılıç",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Fatma Ölmez",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Fatma Tokat",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Halil Kara",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hande Turan",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. İlke Özer Aslan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Kamer Dere",
+     "dept": "Treatment of Pain (Algology)"
+    },
+    {
+     "name": "Dr. Kayahan Karaytuğ",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Meliha Melin Uygur",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Merve Güner",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muharrem Koçyiğit",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Murat Baştopcu",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Mustafa Bilal Tuna",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Nuri Peker",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Onur Tunalı",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Özge Vural Topuz",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Seden Erten Çelik",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Selçuk Keskin",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Selen Kanar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Selin Özaltın",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Serkan Sürücü",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Sibel Yıldırım Moral",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Yasemin Koyuncu",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Yeşim Sağlıcan",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Zeynep Selen Aslan",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Alper Özdilek",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Ceren Meriç Özgündüz",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Deniz Demircioğlu",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Erkan Acar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Gökhan Arslanhan",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Gonca Saraç",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Güneş Şayan Can",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mert Öztaş",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Müjde Arapoğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Tarkan İkizoğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abdullah Yener İnce",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Akın Kürklü",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Alara Naz Kenir Çelik",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Anıl Karaağaç",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Anıl Yıldız",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Aygun Babayeva",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Aykut Ayyıldız",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ayla Oktay",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Aytekin Ünlükaplan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Bahar Anayurdu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Başak Bolluk Kılıç",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Başak Kumbasar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Begüm Öykü Kesim",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Behram Kaya",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Berna Mercangöz",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Bilge Özge Beyazkılınç",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Buğra Alpan",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Burcu Babaoğlu Karan",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Burcu Mert",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Canan Genim Erdem",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Candemir Güneş",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Caner Ünlüer",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Cenk Şahan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ceren Çetinbay",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Çiğdem Kurt Yavrucu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Deniz Sebzeci",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Dilek Çoban",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Doğa Baysal",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ece Arbabi Cengiz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Eda Balanlı Güngörmüş",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ege Coşkun",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Emre Asım",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Emre Sübay",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ercan Yavuz",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Erdoğan Süleyman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Evis Ertaş",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ezgi Tepençelik",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hadi Verdiyev",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hakan Özbay",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Haluk Mumcuoğlu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hatice Miray Şahin",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Hikmet Çetin",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Işıl Kesimci",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. İsmail Demirel",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Kristine Koyunseven",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Levent Çelik",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mehmet Celal Şen",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Mehmet Ercan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mehmet Erkan Altun",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Melih Can Öner",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Melike Özcan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Melodi Dinçel",
+     "dept": "Pediatric & Adolescent Psychiatry"
+    },
+    {
+     "name": "Dr. Mert Pehlivan Altın",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Müjgan Orman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Muzaffer Ağır",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Necati Ormancı",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Neslihan Korkmaz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nezih Özdemir",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nihat Cem Çelebi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nurana Abduyeva",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Okan Acicbe",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Onur Dursun Tombaz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ozan Başkurt",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Özge Karaosmanoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Özgür Güler",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Özlem Özkalaycı",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Özlem Tetik",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Perissa Seyed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sait İlker Uslu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Savaş Gündoğan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Selin Berk",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Serap Sapmaz Deniz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Sezgi Güllü Erciyestepe",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Şule Turgut",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sünkar Kaya Bayrak",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Tansu Güdelci",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Tarık Yanık",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Tuğçe Özdemir Gültekin",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Tülay Aslan Yayla",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Tünkut Salim Doğanca",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ufuk Bülent Dilek",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ülkü Tuba Parlakkılıç",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ülkü Yılmaz Tıraş",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Yeliz Başar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Yeşfa Şebnem Özbay",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Yılmaz Kılıç",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Yusuf Çelik",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Yusuf Emre Uzun",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Zehra Mutlu",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Zübeyr Kavcar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Deniz Berber",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Miray Günyüz Toklu",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Altunizade Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. A. Taner Usta",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Agop Çıtak",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ahmet Tayyar",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Alper Kaya",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Alp Dinçer",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ayşe Nurdan Tözün",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Dilaver Erşanlı",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Andaç Salman",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ayten Ferahbaş Kesikoğlu",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Dilek Bıyık Özkaya",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Bahattin Tanrıkulu",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Dilaver Kaya",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Aziz Yazar",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Başak Oyan Uluç",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Alper Özkan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ayça Erşen Danyeli",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Aykut Soyder",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ayşenur Özderya",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Baran Bozkurt",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Barış Kocaoğlu",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Belgin Selam",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Bilgi Baca",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bülent Güçyetmez",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Burak Tander",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Çağatay Karşıdağ",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Cem Akbal",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Cem Fıçıcıoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Cengiz Canpolat",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Çetin Kılıççı",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Coşkun Çeltik",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Deniz Konya",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Duhan Fatih Bayrak",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Eda Kepenekli",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Elif Eroğlu Büyüköner",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Erkan Vardareli",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Erkan Yıldırım",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Erkin Arıbal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Evrim Kadriye Tezcanlı",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Fatih Aydoğan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Faysal Dane",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Fevzi Toraman",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Filiz Saçan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Fuat Demirkıran",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gamze Erfan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Gül Başaran",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Gürhan Şişman",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hacer Kuzu Okur",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Hakan Ağır",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Haluk Özkarakaş",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. İldem Deveci",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Ilgaz Doğusoy",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. İlker Yağcı",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Işık Aslay",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Koray Özduman",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Korhan Özkan",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Levent Türkeri",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. M.Özcan Erdemli",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Ufuk Abacıoğlu",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Memet Özek",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Meriç Şengöz",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Metin Türkmen",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Müfit Kalelioğlu",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Müjgan Alikaşifoğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Murat Karaman",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Müslime Akbaba",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mustafa Seyhan",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Muzaffer Olcay Çizmeli",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Necmettin Pamir",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Nesliar Eser Kutsal",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Nigar Baykan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Omar Yusef Kudsi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Önder Us",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Osman Güven",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Oya Gürbüz",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Selim Aksöyek",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Semra Akkaya Turhan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Serkan Erkanlı",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Sinan Dağdelen",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Siret Ratip",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Şükrü Yazar",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Süleyman Alıcı",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Süleyman Özyalçın",
+     "dept": "Treatment of Pain (Algology)"
+    },
+    {
+     "name": "Dr. Türkan Öztürk Topcu",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Uğur Işık",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Uğur Özbek",
+     "dept": "Medical Genetics"
+    },
+    {
+     "name": "Dr. Zehra Serpil Ustalar",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Zeynep Güven",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Adnan Batman",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Afag Aghayeva",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Alpay Medetalibeyoğlu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Baran Cengiz Arcagök",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Betül Mazlum",
+     "dept": "Pediatric & Adolescent Psychiatry"
+    },
+    {
+     "name": "Dr. Bora Özveren",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Burçin Beken",
+     "dept": "Pediatric Allergy"
+    },
+    {
+     "name": "Dr. Ebru Yılmaz",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ece Uysal Çine",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Emre Bozkurt",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ferhat Demir",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Fırat Tülek",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gülcan Seymen",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Günseli Bozdoğan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Halim Ulugöl",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hepsen Mine Serin",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Koray Yalçın",
+     "dept": "Pediatric Hematology"
+    },
+    {
+     "name": "Dr. Korkut Atalan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Köstek",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Müjdat Kara",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Murad Guliyev",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Mustafa Aykut Kural",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nejdet Karşıyakalı",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Nilüfer Aykaç",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Özgür Timurkaynak",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sema Aylan Gelen",
+     "dept": "Pediatric Hematology"
+    },
+    {
+     "name": "Dr. Sena Sert Şekerci",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Serap Aktaş Yıldırım",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Serdar Baylançiçek",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Şule Göncü Ayhan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Tekin Kerem Ülkü",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Zuhal Atan Uçar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ceyda Çaytemel",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ezgi Yakupoğlu",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Harika Bodur Öztürk",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. M. Erkan Ekicibaşı",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mahmut Ozan Fındık",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mehmet Erdem Yıldız",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mehmet Karaarslan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Özer Öztürk",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Özlem Aptı Sengkıoun",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Zeynep Tuğçe Sarıkaya",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. A. Ezgi Sancaklı",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Abdurrahman Yaycı",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ahmet Kurt",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ali Osman Maviş",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Alper Koçak",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Alper Sonkaya",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Alptekin Arifoğlu",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Aylin İlksöz",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ayşe İrem İskenderoğlu",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Ayşe Selçuk Bayram",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Aysel Özkaynak",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ayşenur Özcan Sezgin",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Aysimin Akçakaya Koraman",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Aysun Bozbaş",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Baha Celal Doğan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Bayarmaa Khishigsuren",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Berhan Bayram",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Beril Karakaya Gökçimen",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Berna Yayla Özker",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Betül Toygar",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Bilge Şentürk Çataloğlu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Birsen Köse",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Burak Güler",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Büşra Işık",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Büşra Nükhet Pehlivanoğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Cahide İnci Kurtul",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Cennet Nalan Soyder",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Çiğdem Benlice",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Davit Çukran",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Deniz Usal",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ebru Banu Türk",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ebru Erdoğan",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Ebru İspirgil",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ece Yetiş Eroğlu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Eda Nevra Candaş",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Edip Yılmaz",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Egemen Sezen",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ekin Pasinlioğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Elif Dinçer",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Elmin Imanov",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Elshan Mustafayev",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Emre Mırçık",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Emre Sahillioğlu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Erbil Ulus Duman",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Esra Akbulut",
+     "dept": "Neonatal Intensive Care Unit"
+    },
+    {
+     "name": "Dr. Evrim Ergin",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Evşen Çetin",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Eylem Akar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ezgi Baykal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ezgi Gülüm",
+     "dept": "Oral Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Gonca Gül Atalay",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Gül Sema Can",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gülseren Sağcan",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Habibe Seyisoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Hacer Dönmez",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hamdi Tüfekçi",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hande Simten Demirel Kaya",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hande Tanal",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hasan Cem Güneyli",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hatice Ağan",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Hatice Coşğun",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. İlkay Değerli",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. İlkay Toptan Köne",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. İlksen Özlü",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kadir Yağmuroğlu",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Karim Nabiyev",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Keramettin Şar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Lamiya Aliyeva Javit",
+     "dept": "Medical Genetics"
+    },
+    {
+     "name": "Dr. Lasha Nakashidze",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. M. Tanzer Ölçer",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mahir Bülent Özgen",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mehmet Behram Çam",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mehmet Hacıhanefioğlu",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mehmetzeki Yıldız",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mehpare Yener",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Merve Albayrak Barı",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mete Dalbeler",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Müge Koçak",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Müge Tirali Türkkan",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Mürüvvet Ayten Tüzünalp",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mustafa Engin Çakmakçı",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mustafa Süveran",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Nalan Karadağ",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nazmi Uğur Ünlü",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Nazrin Yusifli",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nesrin Aslan İlkmen",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Nida Özer",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Nilgün Çavdar",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Nisa Pekcan Bölükbaşı",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Özlem Bodur Yalçın",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rehile Zengin",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Samprie Ouzoun",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Seda Aras Gürcan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Selen Burçak Şimşek",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Selin Özcan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Selin Sirkeci",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sema Eryılmaz",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Seyhan Özleme",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Shamkhal Jafarov",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Sinem Altunyuva Usta",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Suat Özdek",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Sultan Gözde Temiz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tayfun Agbulut",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Tolga Birgül",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tuğba Erol Songül",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Tuğçe Atçakan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Tutku Tüfekçi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ulaankhuu Batgerel",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ulambadrakh Khenchbish",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Umut Aziz Göksel",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Yeşim Tasalı",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Zeynep Kuzu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Merve Babacan Özdemir",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Mine Öz",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ahsen Ercan",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Ali Demir",
+     "dept": "Pediatric Rehabilitation"
+    },
+    {
+     "name": "Dr. Fatih Erol",
+     "dept": "Pediatric Rehabilitation"
+    },
+    {
+     "name": "Dr. Feyza Arslan",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Gizem Gürzoğlu",
+     "dept": "Pediatric Rehabilitation"
+    },
+    {
+     "name": "Dr. Gökçen Erol",
+     "dept": "Pediatric Rehabilitation"
+    },
+    {
+     "name": "Dr. Hilal Uslu",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. İlayda Kurtuluş",
+     "dept": "Pediatric Rehabilitation"
+    },
+    {
+     "name": "Dr. Neslihan Yıldızdağı",
+     "dept": "Pediatric Rehabilitation"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Atakent Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. A.Sibel Erdamar Çetin",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ahmet Karabulut",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmet Kaya Bilge",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mutlu Keskin",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Can Çalışkan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ali Tekin",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ali Arıcan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Arzu Akçay",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ayşe Korkmaz Toygar",
+     "dept": "Neonatal Intensive Care Unit"
+    },
+    {
+     "name": "Dr. Aziz Polat",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Deniz Tuna Edizer",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Engin Oral",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ersin Erek",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Fatih Dikici",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Fatih Oğuz Önder",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Fulya Ağaoğlu",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Hakan Yavuzer",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hakan Yıldız",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hamdi Karakayalı",
+     "dept": "Kidney Transplant Center"
+    },
+    {
+     "name": "Dr. İbrahim Kaya",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. İbrahim Yıldız",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. İftahar Köksal",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Irmak Durur Subaşı",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kenan Koç",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Muazzez Çevik",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Murat Aksu",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nadiye Köroğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Nur Aydınlı",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Özlem Çelik",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. S. Sami Kartı",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Salih Serdar Erturan",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Serdar Beken",
+     "dept": "Neonatal Intensive Care Unit"
+    },
+    {
+     "name": "Dr. Turgut Aydın",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Vildan Ertekin",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Yıldız Okuturlar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ali Özer",
+     "dept": "Liver Transplant Center"
+    },
+    {
+     "name": "Dr. Ant Uzay",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Aylin Altan Kuş",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bahar Sevimli Dikicier",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Burak Çıtamak",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Çağlar Ruhi",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Elif Ganime Aygün",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Elif Şenocak Taşçı",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Emir Çapkınoğlu",
+     "dept": "General Surgery & Surgical Oncology"
+    },
+    {
+     "name": "Dr. Emrah Erdal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Erman Çilsal",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Gül Dabak",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Hakan Hasdemir",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Işıl Yıldız",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. İzzet Doğan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Lütfiye Kılıç",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Mahmut Subaşı",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Mehmet Barburoğlu",
+     "dept": "Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Murat Yıldar",
+     "dept": "Liver Transplant Center"
+    },
+    {
+     "name": "Dr. Nezih Ziroğlu",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Onur Dülgeroğlu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Özge Begüm Comba",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Saygın Abalı",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Sebahat Nacar Doğan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Seçkin Satılmış",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Serap Yücel",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Suat Bilici",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Tonguç Utku Yılmaz",
+     "dept": "Kidney Transplant Center"
+    },
+    {
+     "name": "Dr. Ürün Özer Ağırbaş",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Yetkin Zeki Yılmaz",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Yüksel Erdal",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Abdullah Boğa",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ahmad Nejat Ghaffari",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Ahmet Körceğez",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Alaaddin Zirek",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Ali Serkan Kılıç",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Anıl Doğan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Aslı Şener Bozkır",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Aslıhan Sanem Özata",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ayberk Çakır",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. B. Belgin Aktaş",
+     "dept": "Pediatric Allergy"
+    },
+    {
+     "name": "Dr. Bahriye Kılıç",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Barış Sancak",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Behiye Ören",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Bülent Akkaş",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Cem Burak Kalaycı",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ceyda Perçinoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ceyhun Başoğlu",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Deniz Turgut",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Dora Selda Seçim",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Duran Özdemir",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Edis Kahraman",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Elidor Agolli",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ercan Paşaoğlu",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ertuğrul Tekçe",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Fadıl Havas",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Ferah Kuybulu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Gunel Seyidzade",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Güzide Özdil",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hüseyin Coşkun",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. İlayda Uysal",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. İmran Bari",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Kemal Ünal",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Kenan Çekem",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Maher Ali Hussein Al-Janabi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Majd Tarazi",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Mehmet Bilhan Hayırlıoğlu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Çavuş",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Merve Hayretci",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Miraç Ergen",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Muhammet Beyazal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mukhtar Shahgaldiyev",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Münür Selçuk Kendir",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Mustafa Baran Yavuz",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mustafa Bozkurt",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Mustafa Demir",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mustafa Ertuğrul Mercan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mustafa Sungur",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Nigar Aliyeva",
+     "dept": "Pediatric & Adolescent Psychiatry"
+    },
+    {
+     "name": "Dr. Nurgul Naurzvai",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Okan Gültekin",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Önder Şabahat",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Orkhan Jafarli",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Özgür Yaşar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Reza Polat",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Serpil Pırmıt",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Seval Karakaya Atınçer",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sibel Özbek",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Sinem Uzuner",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Songül Özdemir Eğilmez",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Süheyla Yeldan Vatansever",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Tijen Diri",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Tunca Cingöz",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Vedat Çiçek",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yakup Tire",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Yasemin Ballıca Özen",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Zeynep Güral",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Zoljargal Sukhbaatar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Gülşen Aydın",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Kayseri",
+   "name": "Acibadem Kayseri Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Abdullah Büyükçelik",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Ahmet Karaman",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Alper Celal Akcan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Altan Göktaş",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ali Kurtsoy",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Bülent Özçelik",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Bünyamin Kaplan",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Can Küçük",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ergün Seyfeli",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ersin Özaslan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Eser Kaya",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. G. Ertuğrul Mirza",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hüsnü Cemal Kahraman",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Kazım Üzüm",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Kemal Özyurt",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mehmet Akif Somdaş",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Murat Sungur",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mustafa Öztürk",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nergiz Hüseyinoğlu",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sinan Karaoğlu",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Yüksel Ersoy",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Bertan Cengiz",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Bülent Tucer",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Cevat Rıfat Cündübey",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Cüneyt Göçmez",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Filiz Tubaş",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mehmet Fatih Karakaş",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mustafa Taş",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Şafak Yıldırım Dişli",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Semiha Urvay",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Şevket Tolga Tombul",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Türkmen Bahadır Arıkan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yunus Dönder",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Alpaslan Koç",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ayşe Dişli Gürler",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ayşe Özdemir",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Babak Abbasov",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Bakytbek Kazybaev",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Bilal Arık",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Buket Özel Bingöl",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Burak Tanır",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Emel Eskitaşçıoğlu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Emin Ayan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ercan Atilla",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Esra Karakaş",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Evrim Başak Tanır",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Fatih Gürler",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Fatma Kutlusoy Güçlü",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Harun Ayangil",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Hasan Yeşilkaya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hicran Karaca Sönmezer",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hülya Yüksel",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. İsmail Tamer",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kadir Uçar",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Mahmut Baktir",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mahmut Yarımay",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Dolanbay",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mehmet Severcan",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Mehmethan Turan",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Melahat Yeni",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Melis Erciyes Küçük",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muammer Karagöz",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mustafa Asan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mustafa Emi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mustafa Göğebakan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Narmin Ibrahimli",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Nejmiye Tunçay",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nuray Atilla",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nurcan Göğebakan",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Oğuz Aslan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Özge İdem Karadağ",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Savaş Beyaztaş",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sema Karaoğlu",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Suzan Karamete",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tuğçe Baykara",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Tural Safarli",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Uğur Ömer Bayır",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Yalçın Ünlü",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Yusuf Gençten",
+     "dept": "Urology"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Bakirkoy Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ahmet Arnaz",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Baki Erdem",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ülkü Noyan",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Asım Kaytaz",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Ayşe Sarıoğlu",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Aziz Sümer",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Burak Özkan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ender Arıkan",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Enis Rauf Coşkuner",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ferhan Öz",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Hakan Seyisoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Hakan Ümit Ünal",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hanife Altunkaya",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Meliha Nalçacı",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Murat Saruç",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Nadir Kaya",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Özgür Çetik",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Özlem Barutçu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Özlem Pata",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Rıza Türköz",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Solmaz Balcı Akar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Şule Arslan",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Tansu Karaahmet",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Tolga Tüzüner",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Veli Yalçın",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Emel Ur Özçelik",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Hülya Aladağ",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. İlhan İlker Avcı",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Onur Taşar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Talat Cem Ovalıoğlu",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Abdullah Etöz",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Adnan Yüksek",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ahmet Alan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ali Şenol Çelebi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ali Türk",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Alihan Özcan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Alper Canpolat",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Artunç Kaan Turanoğlu",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Arzu Aslan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ayla Sifoğlu",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Aylin Tatlıadım",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ayşe Gökçe Çiçek Çimen",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Belma Bayraktar",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Bensu Buket Yel",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Berkun Koncay",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Berna Türkay",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Bilal Görçin",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Burak Boynuk",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Deniz Selin Kahya",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ece Büyükbaşaran",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Emel Çolakoğlu",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Erdem Uzunoğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Evren Baca",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Funda Aybar Susur",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gülen Nevin Çakıcı",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hatem Doğu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hüseyin Akcan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. İlkay Şamil Beydilli",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Kamuran Mutluay",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Maryam Alizadegan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Ali Sayan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Rifat Yıldırım",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Muhammed Sami Tufan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nazan Kanal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Necat Almalı",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nehir Dumlupınar",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Neslihan Türker",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Özlem Altay Yücel",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Özlem Karaahmet",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Parisa Sadat Hosseini",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Reyhan Şahin",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Salev Zeyrek",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Serkan Güleç",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Siyavuş Muhammedrezai",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Süha Alzafer",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Tamer Çeviker",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ulaş Can",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Vusal Mahmudov",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Yalçın Varnalı",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Yeliz Kantürk",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Zuhal Doğan Bektaş",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ezgi Aksoy",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Kozyatagi Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ahmet Koç",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Dilek Erdoğan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ece Aydoğ",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Can Gönen",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Burak Pamukçu",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ceyda Erel Kırışoğlu",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Çiğdem Kalaycık",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Hakan Özveri",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Hakan Turan Çift",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. İkbal Esen Aydıngöz",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mehmet Uğur Özbaydar",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Metin Ertem",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Okan Kuzhan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Şafak Kızıltaş",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Şenol Polat",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Sevgi Bilgen",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Tevfik Rıfkı Evrenkaya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ahmet Küçükçelebi",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Ali Erhan Kayalar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Burak Özturan",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Dilek Hacer Çeşme",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Elif Meşeci",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Hande Senem Deveci",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Oğuz Durakbaşa",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Özgür Çakıcı",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Zerrin Boyacı",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Murat Tuğrul Eren",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Arzu Ercan",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Aslı Yetgin Yazar",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Aysel Mammadova",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Banu Taybıllı",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Belgin Küçükkaya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Burçak Bozdemir Aral",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. C. Elif Erol",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Cansel Karaali",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Cem Öncüloğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Cem Tekin Baran",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ceren Ulusoy",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Elvan Cevizci Akkılıç",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Emel Özveren",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Emel Özveri",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Fuad Alakbarli",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Gamze Karababa",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. İbrahim Cingöz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. İbrahim Kavak",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. İbrahim Tanyeri",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Jale Dal Ağca",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mahmut Ramiz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Manolya Hüma Şanlı",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mehmet Gürcan",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mehmet Malçok",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mehtap Acar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Meltem Batmacı",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Meryem Necafi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Meryem Samadli",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mustafa Şener Yıldırım",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Mustafa Tanıdır",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nesrin Karakaya",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Nevin Sarıgüzel",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Özcan İnal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Özge Ceren Şeker Katmer",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Özlem Sezgin Meriçliler",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Şaban Selçuk Dinçer",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Serpil Terzioğlu Çelebi",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Sıla Başa",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Sumru Tanju Şen",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tuncer Babür",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vildan Şengöz",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Yasemin Kural",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Yiğit Can Bulut",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Zeynep Arıkan",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Melike Aytekin Baştürk",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Adana",
+   "name": "Acibadem Adana Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ahmet Oytun Baykan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ali Bülent Antmen",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Bülent Soyupak",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Alper Fındıkcıoğlu",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Behice Kurtaran",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Bülent Kısacıkoğlu",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Canan Ersöz",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Emre Toğrul",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Eren Erken",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Erhan Serin",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ertuğrul Seyrek",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hatice İlgen Şaşmaz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mahir Gülşen",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mehmet Ali Vardar",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Meltem Serin",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Mustafa Herdem",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mustafa Kemal Batur",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Öner Gülcan",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Orhan Demircan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Özgür Yağmur",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Saime Paydaş",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Selçuk Sızmaz",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sinan Yavuz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Soner Solmaz",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Süleyman Cansun Demir",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Süleyman Çetinkünar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tansel Erol",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Tuğsan Ballı",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tuna Bilecik",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ülkü Tuncer",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Volkan Noyan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Yaman Sarpel",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Züleyha Çalıkuşu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Alper Eken",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Çağrı Örs",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ertuğrul Emre Güntürk",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sinan Kırım",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Taner Arpacı",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Umut Dişel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Meltem Açıl",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Tuğana Akbaş",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Altuğ Kol",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Asiye Merve Erdoğan",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Aydın Halefoğlu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Aynur Eken",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Bedii Ender Topçu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Burak Can",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Cem Ortaçbayram",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Cemal İncedere",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Cihan Aydeniz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Eda Tokuçcu",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Elif Avşaroğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Emel Koçyiğit Deveci",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Fatih Kaya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Feyha Kahya Aydoğan",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Gamze Uçar",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Hakan Erkman",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Halime Bayram",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Havva Gölalan",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Helin Kuşsever Topçu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. İhsan Güney",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. İlke Karagöz",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. İlkut Özer",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. İrem Hatipoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Kübra Onatoğlu Yapar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Kübra Şaşmaz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Leyla Şen",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Mehmet Can",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mehmet Noyan Zenger",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mohammad Sevimli",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Murat Öksüz",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mustafa Karaboğa",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Nazife Kartal Kara",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Nazlı Özcan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Necati Zincirli",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Neslihan Dokur",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Okay Mehmet Ergenoğlu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pelin Açık",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Şenay Olguner",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Şirin Zeynep Haskalp Arıkan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Süreyya Işık Coşkun",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Tansel Yıldıran",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Taylan Özgür Çetin",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Türker Egesel",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Utku Alemdaroğlu",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Yakup Sabri Arıker",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Yusuf Hakan Abacı",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Zehra Filiz Gündoğan Turan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Zeynep Cansu Aladağ",
+     "dept": "Gynecology & Obstetrics"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Ankara",
+   "name": "Acibadem Ankara Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ahmet Tulga Ulus",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Beril Akman",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bülent Değertekin",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Erkin İsmail",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Lütfi Tunç",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mehmet Serdar Binnet",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Murat Bozkurt",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mustafa Koray Lenk",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Rana Karayalçın",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Selçuk Palaoğlu",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Tuba Ümit Gafuroğlu",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Tuğbay Tuğ",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. U.Emrah Altıparmak",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ufuk Demirkılıç",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Uygur Er",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ali Şahin",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ali Titiz",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Cem Köz",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Emre Özgü",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Akif Aydın Şen",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Asporça Beyza Ateş",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Bahar Öznur",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Basel İsa Terazi",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Bengü Erten",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Duygu Yavuzer Karadeniz",
+     "dept": "Periodontology"
+    },
+    {
+     "name": "Dr. Eda Özdere",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Elif Demir",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Erbil Aydemir",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Erdal Demirel",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Eymen Aslan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. F. Çağla Uyanusta Küçük",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Hakan Kutlu",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Hüdaverdi Kara",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hülya Yıldız Bayar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. İrem Güllerci",
+     "dept": "Oral Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. İrfan Şafak Barlas",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Itır Aydıntuğ Öcal",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Kadir Yavaşoğlu",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mahmut Ercüment Cengiz",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mecit Faruk Sancak",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mehmet Yörübulut",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Memnune Aladağ",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nilay Akagün",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nisa Ildız Çelebioğlu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Nurşat Erdemli",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Özgün Özçelik",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Özgür Canoler",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Rabia Karasu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ramazan Çetin",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sarp Özcan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Sena Arıcı",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Serdar Kara",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Serpil Kılınç",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Uğur Öner",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Yağmur Kuşçu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Yasemin Çakmakçı",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Taksim Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Akın Sabancı",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Cihan Aksoy",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Düzgün Yıldırım",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Haluk Esgin",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Handan Onur Topuzlu",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. İlkkan Dünder",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Köksal Yuca",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mefkür Bakan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Veli Karaaltın",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Tülin Sevim",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Ufuk Kemal Gülsoy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ufuk Topuz",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ata Can",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Beslen Göksoy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. İsmail Yüce",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mustafa Çorum",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Mustafa Emir Tavşanlı",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Onur Açıkgöz",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Salih Tokmak",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Arzu Morçiçek",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ayten Pashazade",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Betül Baş",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Cennet Yıldırım",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Dilara Akman",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Doğaç Çağlar Gürbüz",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ecem Eren",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Edvin Murrja",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Esra Sadık Ozmen",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Filiz Gösterişli Teymur",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Fulya Coşan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Göker Utku Değer",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Göksel Seçkin",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mehmet Kesikminare",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Melda Koyuncu",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Meriç Kabakcı",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mustafa Aydemir",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Onur Öztürk",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Pelin Dülgeroğlu Karamık",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Sardar Fettahzade",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Serkan Ünsal",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Tarcan Topçuoğlu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Veli Çelik",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Yiğitcan Candaner",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Zeynep Ekici Ljama",
+     "dept": "Anesthesiology"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Atasehir Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ayhan Çevik",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Alp Yentür",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Yeliz Çavuşoğlu Yüce",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Çınar Başekim",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Berna Özkan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ayça Özbal Koç",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Ayşen Timurağaoğlu",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Bülent Saçak",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Burak Akan",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Cem Demirel",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Çetin Vural",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. E. Levent Elemen",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Erdal Okur",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Faruk Abike",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Fatma Gümrük",
+     "dept": "Pediatric Hematology"
+    },
+    {
+     "name": "Dr. Fuat Bilgen",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Gökhan Aydemir",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Gülsan Sucak",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Hüseyin Engin",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. İbrahim Berber",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. İlim Irmak",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Işın Doğan Ekici",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. İsmail Cinel",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Kayıhan Uluç",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Kerim Sarıyılmaz",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mehdi S.Öğüt",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mehmet Aytaç Yüksel",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mehmet Temel Yılmaz",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Mert Erkan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mert İlker Hayıroğlu",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mert Şentürk",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Metin Çakmakçı",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Metin Gürsürer",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Muhsin Eraslan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mustafa Karahan",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mustafa Sofikerim",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Nail Suat Ünver",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nefise Çağla Tarhan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Neşe Tuncer",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nihat Yavuz",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Özge Gümüşay",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Pelin Doğan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Refik Erdim",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Safa Gürsoy",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Serap Utaş",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sertaç Arslan",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Süda Tekin",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Tarık Zafer Nursal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tolga Ergin",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ülkem Çakır",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Umut Akgün",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Yaşar Çolak",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Zeynep Yezdan Fırat",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Ziya Akar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Züleyha Akkan Çetinkaya",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ali Harman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Alper Karakuş",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Arzu Yurci",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Aslıhan Demirel",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Aysun Işıklar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bahar Özcabı",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Diğdem Özer",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Emre Günay",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Emrullah Hayta",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Engin Çelik",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. F. Arda Atar",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Işıl Fazilet Kartaloğlu",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. İsmail Selçuk",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Mehmet Sürmeli",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Muhammet Ahmet Karakaya",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mustafa Aytek Şimşek",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nurcan Kızılcık",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Özden Sıla Ulus Buturak",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Pınar Kahraman Koytak",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Rıza Gürhan Işıl",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Seher Tanrıkulu",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Selçuk Görmez",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Selim Aydın",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Serap Şahin Önder",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Tuğçe Apaydın",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Altuğ Özagar",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Berkhan Yılmaz",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Funda Helvacıoğlu",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hamdi Toköz",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Hilal Kurtoğlu Gümüşel",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yiğit Umur Cırdı",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Abdurrahman Şaban",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Ahmet Emre Şan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Alp Er Tunga Bölükbaşı",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Arda Eminzade",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Armağan Özel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Atilla Aslan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aybike Karaüzüm",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ayça Sözen",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Aydın Akçakoca",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ayşe Göbel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ayşe Nur Gümüş",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ayşenur Şam Sarı",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Baris Chousein",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Berrin Arslan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Birgül Karakoç",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Burcu Sena Günaydın Şahin",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Burcu Solmaz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Burcu Yılmaz",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Can Turan",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Damla Akçora",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Danyal Gümüş",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ebru Özdemir",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Elif Gülek",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Emin Gökalp Baş",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Enes Kanay",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Engin Erdemoğlu",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Evrim Abamor",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Ezel Aydoğ",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ezgi Topyıldız",
+     "dept": "Pediatric Allergy"
+    },
+    {
+     "name": "Dr. Feyyaz Kabadayı",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Figen Akın",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Funda Yıldız",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Gülay Beydilli Nacak",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gülçin Doğusal İşgüder",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Güner Esra Kutlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hafsa Hicret Bülbül Göktaş",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Halil Algan",
+     "dept": "Treatment of Pain (Algology)"
+    },
+    {
+     "name": "Dr. Hilal Can",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hüseyin Güney",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hüseyin Maçika",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. İlker Alver",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. İlknur Reyhan Sözenoğlu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. İpek Mehmetoğlu Torun",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Kaan Maşrabacı",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Leyla Isayeva",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. M. Mümtaz Özarar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mehmet Teomete",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Mehtap Selçuk",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Melike Gezer",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Meltem Yücebaş",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Murat Aydın",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Murat Güven",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Murat Şahin",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Mustafa Hurmuzli",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mustafa Şen",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nebahat Bilici",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Neda Zabandan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Neşe Ergül",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nurcan Öztürk Yumuk",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Onur Özdenoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Oya Duran",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Özden Çamurdan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Özge Akgün",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Özge Kaymaz",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Parvana Seyidova",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Rabia Aybala Uslu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Şafak Çakmakçı",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Samir Charkazli",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Seda Erdoğdu",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Seda Saygılı Özaydın",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Seda Şüküroğlu",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Sedenay Oskeroğlu Kaplan",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Sema Demirsoy",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Semra Uğur",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Senem Almaç Deniz",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Sinem Keskin Kayalar",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sırrı Özkan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Soner Dileklen",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tuna Yıldırım",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Turgay Kahraman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Turgut Furkan Kuybulu",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Ümit Şen",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Üzeyir Tırmık",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Zeynep Ezgi Akan",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Zeynep Kavi",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Züleyha Özgen",
+     "dept": "Dermatology"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Dr. Sinasi Can (Kadikoy) Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Halil Koyuncu",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Berrin Karadağ",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Baykal Tülek",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Bülent Evren Erkul",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Cem Aygün",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Fatih Taşkesen",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Fuat Demirci",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Haldun Akgöz",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hilal Ünal",
+     "dept": "Breast Clinic"
+    },
+    {
+     "name": "Dr. K.Fehmi Narter",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Koptagel İlgün",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mahir Mahiroğulları",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mehmet Ali Şehitoğlu",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Murat Yayla",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Nilüfer Ekşi Duran",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Onur Yaman",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Özlem Şahin",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Şafak Yılmaz Baran",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Sefa Müezzinoğlu",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Şefika Burçak Polat",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Selami Çakmak",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Turgay Çelikel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Umut Yavuz",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Çağlar Baysal",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Caner Baran",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Hakan Yardımcı",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sibel Aka",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Suna Yapalı",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. İbrahim Şahbaz",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Adnan Abbasoğlu",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Alen Palancıoğlu",
+     "dept": "Oral Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Ali Osman Çiçek",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Anıl Yavuzyılmaz",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Atilla Damlacık",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ayça Kalkan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ayça Özgen",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Aydoğan Barut",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ayla Haytan Önal",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Bahruz Zamanov",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Bilge Baş",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Bülent Özbilek",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Bülent Özşeker",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Burcu Uprak",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Cavide Ali",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Cem Öz",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Ceyhun Solakoğlu",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Ecem Sevim Akı",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Erkan Kaya",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Ferhat Çetin",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Filiz Candan Topuz",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Funda Güneri",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Gamze Almak",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Gamze Bereket",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hasan Fıstıkçı",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hüseyin Soydan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. İdris Avcı",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. İkbale Yılmaz Can",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. İzlem Kıran",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Khatira Shukurova",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mehmet Fatih Korkmaz",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mehmet Nacak",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mustafa Candan",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Nilüfer Oğuz",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Özkan Kobak",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Reyhan Tamer",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Safiye Sayılır",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Semih Yazla",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Semra Kavas",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Sertaç Uzel",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tülay Uyanık Demirbey",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ünsal Arif Turan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Yaser Süleymanoğlu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Yasin Yener",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Zekai Tarım",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Batuhan Tümen",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Fulya Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Aziz Kaya Alturfan",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Arzu Tatlıpınar",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Emel Güngör",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Bekir Sıtkı Cebeci",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Cihadiye Elif Öztürk",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Deniz Atasoy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Derya Eroğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Dilaver Özturan",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Erol Avşar",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Faruk Buyru",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gül Sağın Saylam",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Gülfer Mehtap Yazıcıoğlu",
+     "dept": "Pediatric Allergy"
+    },
+    {
+     "name": "Dr. Hale Göksever Çelik",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Halit Çavuşoğlu",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Hülya Hamzaoğlu",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hüsnü Görgen",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Kahraman Öztürk",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Leyla Ağaoğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Murat Toprak",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Nazan Bengüdeniz Erda",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ömer Faruk Taşer",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Oya Yönal",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Reha Baran",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Rüştü Serter",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Seyit Ali Gümüştaş",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Simay A.Kara",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Şükrü Aktan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tülin Tuğlular",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Yaman Tokat",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yunus Aydın",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Yusufhan Süoğlu",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Aylin Önder Dirican",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Bahadır Topuz",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Berkin Toker",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Hakan Çakır",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Özlem Karabudak Abuaf",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Songül Meltem Can",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Tunay Erden",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Hülya Kuşoğlu",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Ozan Kocakaya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Akın Banaz",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Arzu Özgeneci Öngün",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Beyza Çitçi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Buket Ayoğlu",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Burcu Aslan",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Canan Akıncı",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Civan Kalafat",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Demet Matben",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Emre Şentürk",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Esin Özlem Atmış",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Evrim Çeliker Yapıcı",
+     "dept": "Neonatal Intensive Care Unit"
+    },
+    {
+     "name": "Dr. Fahri Fatih Tipi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Gansukh Bataa",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Gökhan Töre",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Gülce Uslu Karlıkaya",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Gülgün Atilla",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Gülhan İpek Deniz",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. İffet Ebru Saraç",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. İlkar Aydın",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. İmre Gökyar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. İpek Betül Özçivit Erkan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. İsmail Çalıkoğlu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. İsmet Cengiç",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. İzzet Erol",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Levent Kamacı",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mahir Kenduşim",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mehmet Erem",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Melih Ömür",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Melike Zeynep Çapoğlu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Meltem Yonca Eren",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Murat Saylık",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mustafa Kemal Gürsel",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mustafa Şengün",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mustafa Şevki Ekim",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Olcay İsbir",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Özge Öztürk",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Rıdvan Bayrı",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Selcen Bahadır",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Sercan Başböyük",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Serdar Özdemir",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sinan Aksu",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Sinan Göker",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sırrı Baştürk",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Süreyya Menteş",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Talat Sarıkavak",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Uygar Cenik",
+     "dept": "Pulmonary Medicine"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem International Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ali Akyüz",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ayşenur Meriç Hafız",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Bülent Tutluoğlu",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Celaletdin Camcı",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Çetin Karaca",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Esra Nur Ademoğlu Dilekçi",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Fatih Ata Genç",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Feyzullah Çetinkaya",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Güngör Boztaş",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Lütfi Telci",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Ada",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Metin Keskin",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Moşe Benhabib",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Murat Sezer",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Orhan Baransu",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ramazan Yavuz Akman",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sabahattin Umman",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sezgin Sarban",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Uğur Çınar",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Yasemin Şenyürek",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yılmaz Büyükuncu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Dilek Altun",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Emine Şatır",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mehmet Ferdi Kıncı",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mehmet Rasih Sonsöz",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mert Altınel",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ahmet Arif Ağlar",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Alara Güler",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ali Şahin",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Aylin Çimet Ayyıldız",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Aylin Ogan",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Barış Peker",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Berrin Yalçın",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Bilge Özgür Yüksel",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Bülent Yücel",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Çağlar Yazıcıoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Ceren Güney Güleç",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ece Çetin",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Eda Albayrak",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Elif Ceren Güzelel",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Emrah Turunç",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Emre Orhon Kuybulu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Emre Sarıekiz",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Erkan Adnan Kelebek",
+     "dept": "Coronary Intensive Care Unit"
+    },
+    {
+     "name": "Dr. Esra Kotan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Fikri Halaçoğlu",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Hakkı Süha Özçelik",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Haluk Caneroğlu",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Hande Aygün",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Hüseyin Ercan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. İlknur Çitil",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. İlyas Kavak",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Jirayr Ağazaryan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Lerzan Dogan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Melike Erdener Çalışkan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mithat Ulay",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Nadire Sevda İdil",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Nezail Demirciler",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Nihan Özcan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Nuri Soysal",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Oğuzhan Hakan Özdemir",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Oya Yeşim Hacımustafaoğlu Utkan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Özkan Uysal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Perviz Paşaoğlu",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Recep Yaver",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Rüya Göz",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Şebnem Ersoy",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Şenay Ağırgöl",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Serap Kapcı",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Serkan Gelmez",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Şeyma Cüneydi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Şohre Gasemi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tevfik Ertürk",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Tubahan Kaya",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Tufan Çiftçi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Türkan Subaşıoğlu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Türker Ertürk",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Türker Kundak",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Veysel Özateş",
+     "dept": "Ophthalmology"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Istanbul",
+   "name": "Acibadem Kartal Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Atakan Yeşil",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ekrem Algün",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Emre Karabay",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Eyüp Murat Ökten",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Mehmet Akif Sargın",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Murat Gönenç",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Murat Turfan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Necdet Sağlam",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Özmen Öztürk",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Resul Arısoy",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Samet Yardımcı",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. A. Enes Arıkan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Burak Tanyıldız",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Emel Kabakoğlu Ünsür",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Emre Tokuç",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Esma Kobak Tur",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Fatih Şimşek",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Gökşen Gökşenoğlu",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Halenur Bozdağ",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Hüseyin Ünübol",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Kemal Paksoy",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mehmet Salih Söylemez",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Murat Yassa",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Mustafa Özbayrak",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Selim Ergün",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Umut Kara",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Yaşar Bayri",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ali Elibol",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Asena Selbes",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ayça Aydın Kılavuz",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Aydan Angay",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Aytan Seydaliyeva",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Burak Sercan Erçin",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Destina Suay Sarı",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Dilara Tüysüz",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ekin Saydam",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Emel Can",
+     "dept": "Pediatric Allergy"
+    },
+    {
+     "name": "Dr. Emre Kısa",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Farida Kangarli",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Feride Pınar Doğru",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Fuad Jafarov",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Giray Girgin",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Gökçe Gökkaya",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Hasan Kamburoğlu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Inji Suleymanova",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. İpek Saygılı",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. İrem Bulut Karabay",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Kübra Aycan Tavuz",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Maide Deniz Zincirkıran",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Memiş Ali Mutlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Muhammed Akif Atlan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Murat Seringeç",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mustafa Tolga Ünsür",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ömer Hersek",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Orkhan Bairamov",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Pınar Atılkan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Rafiga Gasimova",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Recep Kavas",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Redwan Seid Busery",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Seyfettin Aslan",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Sinem Bostan Kayaoğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Teoman Şen",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Turaj Aghayeva",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tural Khalilov",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Yelda Başbuğ",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Zeynep Ece Demirbaş",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Çağla Gülhan",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Bodrum",
+   "name": "Acibadem Bodrum Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Kamil Kadir Topalkara",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Arzu Ertürk",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Ertap Akoğlu",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Faik Acar Koç",
+     "dept": "Perinatology & High Risk Pregnancies"
+    },
+    {
+     "name": "Dr. Hakan Murat Göksel",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Kaan Erler",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. M. Nadir Şener",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Mehmet Özkan",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Muhsin Akbaba",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Murat Urkan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nezihe Seden Küçücük",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Sabri Kürşad Erinç",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yusuf Karakaş",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Kemal Öncü",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mehmet Altıparmak",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Serdar Yalçın",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ahmet Hakan Eren",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Ahmet Temizyürek",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ali Muslu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Anıl Ayvat",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Ayda Ünlüer",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Aydın Aksoy",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ayhan Ulusoy",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Ayten Güner Akbıyık",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Berna Poyraz",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Birol Esen",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Buket Karsavuranoğlu Seven",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Can Aksoğan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Caner Çam",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Cemile Alçay",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Cengiz Akbenlioğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Cenk İlham",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Cihan Deniz Keleş",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Derya Uyan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Doğuş Durmuş",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Emre Çakır",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ersen Hürmüzlü",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Ertuğrul Yaltı",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Esra Karabıyık Yüksel",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Etem Aytaç Yazar",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. F.Rabia Ay",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ferhat Şamlı",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Fikret Çolak",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hakan Karagözoğlu",
+     "dept": "Oral Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Halil Ertürk",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hüseyin Doğan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. İskender Dik",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Levent Konur",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Melih Gündüz",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Merve Ağartıoğlu",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Mirze Bayındır",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Muhammet Buğra Karaaslan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Murat Dutipek",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Mustafa Burak Seven",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nevra Gülhan Görgülü",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Nihan Ölmez",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nuh Hakan Temiz",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. R.Şirin Atlığ",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Recep Özgür",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Selim Tansal",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Selin Alponat",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Selvi Okundu",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Semih Demirkıran",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Serhat Konar",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sevda Arık Tekin",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Suat Boyacı",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Tahir Ateş",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Tarık Çubukcuoğlu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tuna Durakoğlugil",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Uğur Önder",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Yusuf İnci",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Sıla Nur Gürçkaya",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Eskisehir",
+   "name": "Acibadem Eskisehir Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Deniz Gökalp",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kağan Tun",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Muzaffer Çetingüç",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Muzaffer Metintaş",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Osman Bilgin Timuralp",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Recep Kurnaz",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Rıza Dundar",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Taner Güneş",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Yavuz Baykal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Zübeyde Gündüz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ceren Yıldız Eren",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Fuzuli Tuğrul",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Hayrettin Dizen",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hilmi Kodaz",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Murat Sezer",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Mustafa Kaplangöray",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nicel Taşdemir",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Özlem Özgür Gürsoy",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Süleyman Şahin",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Tarık Yağcı",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Abdulkadir Kırkgöz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abdülkadir Oran",
+     "dept": "Otorhinolaryngology"
+    },
+    {
+     "name": "Dr. Abdullah Özel",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Ayşe Esra Sırmagül",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Ayşe Özboz",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Aytekin Ceviz",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Bahar Kaplan",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Berna Ölce",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Birgül Çabuk",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bülent Raşit Tuncel",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Burcu Aydemir Efelerli",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Emrah Özmutlu",
+     "dept": "Oral Dental & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Esma Uğuztemur",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Farid Valiaghayev",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Fatma Seçil Kırdök",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Fırat Beğde",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Gizem Kaplan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Gürkan Uysal",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hacer Tuğça Malişi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hacer Yüksel",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Hakan Aslan",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Halil Buluç",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Halil Köse",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hasan Şen",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hatice Parlak Subaşı",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Hayati Yavuz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hülya Yolaçan",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. İlker Altundağ",
+     "dept": "Aesthetic Plastic & Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. İpek Yıldız Tüzken",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mehmet Arslanoğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mehmet Beşir Sürme",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mehmet Kuşku",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Meliha Kovancı Bayraktaroğlu",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Meltem Hüner",
+     "dept": "Infectious Diseases & Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Mine İnan",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Münir Ali Bilgehan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mustafa Tarık Turan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Necip Tolga Özbay",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nezihi Ün",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nuray Keçecioğlu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Özlem Özbayburtlu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. R.Kerem Temel",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Raif Orhan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rashad Hasanzade",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Salih Demir",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Selçuk Cantürk",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Semavi Ulusoy",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Şükrü Efe Aydın",
+     "dept": "Oral & Dental Health"
+    },
+    {
+     "name": "Dr. Suna Ertok",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Tahsin Erdal Kabadere",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tolga Hüner",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ünsal Tank",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Utku Şenol",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Volkan Ertuğrul",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Volkan Yurtman",
+     "dept": "Cardiovascular Surgery"
+    },
+    {
+     "name": "Dr. Yurdaer Kaynak",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Zeki Ermiş",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Zeynep Ekin Kılınç",
+     "dept": "Oral & Dental Health"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Adana",
+   "name": "Acibadem Adana Orthopedia Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Hüseyin Bayram",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Remzi Çaylak",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Alper Gölpınar",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Cemile Feyza Elbistan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ertan Sağol",
+     "dept": "Orthopedic Surgery & Traumatology"
+    },
+    {
+     "name": "Dr. Levent Şener",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mehmet Altuğ",
+     "dept": "Orthopedic Surgery & Traumatology"
+    }
+   ]
+  },
+  {
+   "country": "Turkey",
+   "city": "Ankara",
+   "name": "Acibadem Bayindir Sogutozu Hospital",
+   "book": "https://acibademinternational.com/doctor/",
+   "source": "https://acibademinternational.com/doctor/",
+   "note": "Names and specialties from the Acibadem group's own doctor list, 29 Dec 2026. Physiotherapists, dietitians, audiologists and psychologists left out.",
+   "doctors": [
+    {
+     "name": "Dr. Mustafa Uğur Altuğ",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Müjgan Tek",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Burak Kutlu",
+     "dept": "General Surgery"
+    }
+   ]
   }
  ]
 }
