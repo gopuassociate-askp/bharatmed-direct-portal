@@ -2,7 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link, useSearchParams } from "react-router-dom";
-import { normPlace } from "../lib/realData";
+import { doctorCityFor, loadCityDoctors, loadDoctorIndex, normPlace } from "../lib/realData";
+import { foldName } from "../lib/nameMatch";
 
 const BASE = import.meta.env.BASE_URL;
 const getJson = async (p: string) => { const r = await fetch(`${BASE}cghs/${p}`); if (!r.ok) throw new Error(p); return r.json(); };
@@ -15,7 +16,7 @@ const inp = "w-full border bg-white rounded-xl px-4 py-3 text-sm text-slate-900"
 const lakh = (n: number) => n.toLocaleString("en-IN");
 export const cghsUrl = (state: string, place?: string) => `/cghs?${new URLSearchParams({ state: state.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), ...(place ? { place } : {}) })}`;
 
-function Row({ f, hot }: { f: Fac; hot: boolean }) {
+function Row({ f, hot, doc }: { f: Fac; hot: boolean; doc?: { n: number; to: string } }) {
   const [more, setMore] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => { if (hot) ref.current?.scrollIntoView({ block: "center" }); }, [hot]);
@@ -31,6 +32,7 @@ function Row({ f, hot }: { f: Fac; hot: boolean }) {
       {sp.length > 0 && <div className="text-xs text-slate-700">{shown.join(" · ")}{sp.length > 5 && <button type="button" onClick={() => setMore(!more)} className="ml-2 underline text-teal-700">{more ? "Show less" : `+${sp.length - 5} more`}</button>}</div>}
       {f[8] && <div className="text-[11px] text-slate-500">Empanelment valid until {f[8]}</div>}
       <div className="flex flex-wrap gap-2 pt-1">
+        {doc && <Link to={doc.to} data-testid="cghs-docs" className="min-h-[44px] inline-flex items-center px-4 rounded-xl bg-slate-900 text-white text-sm font-semibold">👨‍⚕️ See {doc.n} listed doctors</Link>}
         {f[5].length >= 8 && <a href={`tel:${f[5]}`} className="min-h-[44px] inline-flex items-center px-4 rounded-xl bg-teal-700 text-white text-sm font-semibold">📞 Call {f[5]}</a>}
         {f[9] !== 0 && <a href={`https://www.google.com/maps?q=${f[9]},${f[10]}`} target="_blank" rel="noreferrer" className="min-h-[44px] inline-flex items-center px-4 rounded-xl border border-slate-300 text-sm font-semibold text-slate-800">Open on map</a>}
       </div>
@@ -60,6 +62,21 @@ export function CghsPage() {
     const t = q.trim().toLowerCase();
     return (sf[dist] ?? []).filter((f) => (!kind || f[2] === kind) && (!nabh || f[3]) && (!t || f[1].toLowerCase().includes(t) || f[4].toLowerCase().includes(t) || f[6].some((s) => s.toLowerCase().includes(t))));
   }, [sf, dist, kind, nabh, q]);
+  const { data: di } = useQuery({ queryKey: ["doc-index"], queryFn: loadDoctorIndex, enabled: !!dist, staleTime: Infinity });
+  const dcity = di && st && dist ? doctorCityFor(di, st.name, dist) : null;
+  const { data: shard } = useQuery({ queryKey: ["doc-city", dcity?.file], queryFn: () => loadCityDoctors(dcity!.file), enabled: !!dcity, staleTime: Infinity });
+  // A CGHS hospital has a doctor list on this site when the names agree (same city, same first part of the name).
+  const docOf = useMemo(() => {
+    const m = new Map<string, { n: number; to: string }>();
+    if (!shard || !dcity || !st) return m;
+    const keys = shard.hospitals.filter((h) => h.doctors.length).map((h) => ({ k: foldName(h.name.split(",")[0]), n: h.doctors.length }));
+    for (const f of sf?.[dist] ?? []) {
+      const k = foldName(f[1].split(",")[0]);
+      const hit = k.length >= 6 && keys.find((x) => x.k === k || (Math.min(x.k.length, k.length) >= 10 && (x.k.startsWith(k) || k.startsWith(x.k))));
+      if (hit) m.set(f[0], { n: hit.n, to: `/city?${new URLSearchParams({ state: st.name, place: dcity.name })}` });
+    }
+    return m;
+  }, [shard, dcity, st, sf, dist]);
   const found = useMemo(() => {
     const t = nm.trim().toLowerCase();
     return t.length < 2 || !names ? [] : names.filter((x) => x[0].toLowerCase().includes(t)).slice(0, 12);
@@ -108,7 +125,7 @@ export function CghsPage() {
           {!sf && !sErr && <p className="text-sm text-slate-500">Loading…</p>}
           {sf && <p className="text-sm text-slate-600">{lakh(list.length)} {list.length === 1 ? "facility" : "facilities"} shown{list.length < (sf[dist]?.length ?? 0) ? ` of ${lakh(sf[dist].length)}` : ""}. Hospitals come first.</p>}
           {sf && list.length === 0 && <p className="text-sm bg-amber-50 border border-amber-200 rounded-lg p-3">Nothing matches. Try "All" or remove the search words.</p>}
-          {list.slice(0, Math.max(n, hid ? list.findIndex((f) => f[0] === hid) + 1 : 0)).map((f) => <Row key={f[0]} f={f} hot={f[0] === hid} />)}
+          {list.slice(0, Math.max(n, hid ? list.findIndex((f) => f[0] === hid) + 1 : 0)).map((f) => <Row key={f[0]} f={f} hot={f[0] === hid} doc={docOf.get(f[0])} />)}
           {list.length > n && <button type="button" onClick={() => setN(n + 25)} className="min-h-[44px] px-5 rounded-xl border border-teal-600 text-teal-800 font-semibold text-sm">Show more ({list.length - n})</button>}
         </div>
       )}
