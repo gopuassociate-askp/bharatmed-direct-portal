@@ -702,5 +702,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Malaysia",
+  "name": "Gleneagles Hospital Kota Kinabalu",
+  "city": "Kota Kinabalu",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
