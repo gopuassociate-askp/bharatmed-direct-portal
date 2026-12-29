@@ -193740,7 +193740,7 @@
    "phone": "0452 2481109",
    "book": "https://www.aiimsmadurai.edu.in/",
    "source": "https://www.aiimsmadurai.edu.in/ (department faculty pages)",
-   "note": "Faculty pages for orthopaedics, ENT and psychiatry could not be read; those departments are missing here.",
+   "note": "Faculty pages of the Trauma and Emergency department could not be read; that department is missing here.",
    "doctors": [
     {
      "name": "Dr. Manuj Kumar Sarkar",
@@ -193837,6 +193837,38 @@
     {
      "name": "Dr. Rengarajan R",
      "dept": "Radiodiagnosis (scans)"
+    },
+    {
+     "name": "Dr. Vinod Kumar C",
+     "dept": "Orthopaedics (bones and joints)"
+    },
+    {
+     "name": "Dr. Pragadeeshwaran J",
+     "dept": "Orthopaedics (bones and joints)"
+    },
+    {
+     "name": "Dr. Arumuganathan S",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Thenmozhi L",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Venkatesha B.K",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Suresh M",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Pookamala S",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Dharanya G S",
+     "dept": "ENT (ear, nose, throat)"
     }
    ]
   }
