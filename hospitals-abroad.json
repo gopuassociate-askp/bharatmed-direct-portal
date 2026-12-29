@@ -768,5 +768,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Thailand",
+  "name": "Bangkok Hospital Headquarter",
+  "city": "Bangkok",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

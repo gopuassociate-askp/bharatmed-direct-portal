@@ -20476,6 +20476,340 @@
      "dept": "Doctor"
     }
    ]
+  },
+  {
+   "country": "Thailand",
+   "city": "Bangkok",
+   "name": "Bangkok Hospital Headquarter",
+   "book": "https://www.bangkokhospital.com/en/bangkok/doctor",
+   "source": "https://www.bangkokhospital.com/en/bangkok/doctor",
+   "note": "Partial list: the first 9 of 147 pages of the hospital's own doctor list, read 29 Dec 2026. The site then stopped automatic reads, which we did not bypass. Departments as shown by the hospital.",
+   "doctors": [
+    {
+     "name": "Dr. Tanaphon Maipang",
+     "dept": "Surgery, Colon and Rectal Surgery"
+    },
+    {
+     "name": "Dr. Papakorn Mingmitpattanakul",
+     "dept": "Obstetrics and Gynaecology, Reproductive Medicine"
+    },
+    {
+     "name": "Dr. Pornthep Mamanee",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Maturos Deeswasmongkol",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Yongsakdi Liengudom",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Yodruk Prasert",
+     "dept": "Neurological Surgery"
+    },
+    {
+     "name": "Dr. Rapin Kukreja",
+     "dept": "Internal Medicine, Cardiology"
+    },
+    {
+     "name": "Dr. Ramanpal Singh Thakral",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Rungthip Dansirikul",
+     "dept": "Internal Medicine, Endocrinology"
+    },
+    {
+     "name": "Dr. Laksamee Chanvej",
+     "dept": "Anesthesiology, Palliative Care"
+    },
+    {
+     "name": "Dr. Lina Ngamtrakulpanit",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Wanicha Panyakhamlerd",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Wallob Samranvedhya",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Wichai Jiraroj-ungkun",
+     "dept": "Internal Medicine, Cardiology"
+    },
+    {
+     "name": "Dr. Weeraporn Veerapravati",
+     "dept": "Operative Dentistry"
+    },
+    {
+     "name": "Dr. Varocha Mahachai",
+     "dept": "Internal Medicine, Gastroenterology"
+    },
+    {
+     "name": "Dr. Supakorn Rojananin",
+     "dept": "Surgery, Surgical Oncology"
+    },
+    {
+     "name": "Dr. Somsak Wankijcharoen",
+     "dept": "Otolaryngology"
+    },
+    {
+     "name": "Dr. Lek Kanjanakomut",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Lertlak Chaothawee",
+     "dept": "Internal Medicine, Cardiology"
+    },
+    {
+     "name": "Dr. Kraisith Arya",
+     "dept": "Family Medicine, Internal Medicine, Nephrology"
+    },
+    {
+     "name": "Dr. Paithoon Boonma",
+     "dept": "Internal Medicine, Infectious Diseases"
+    },
+    {
+     "name": "Dr. Damrongpan Watanachote",
+     "dept": "Urological Surgery, Surgery"
+    },
+    {
+     "name": "Dr. Ratkawin Jitawatanarat",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Attapoom Susupaus",
+     "dept": "Thoracic Surgery, Surgery"
+    },
+    {
+     "name": "Dr. Art Hiranyakas",
+     "dept": "Family Medicine, Surgery, Colon and Rectal Surgery"
+    },
+    {
+     "name": "Dr. Shakti Ranjan Paul",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Manoch Techachokwiwat",
+     "dept": "Internal Medicine, Nephrology"
+    },
+    {
+     "name": "Dr. Valailuck Kiatthanakorn",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Vitoon Pitiguagool",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Sithiphol Chinnapongse",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Suthorn Bavonratanavech",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ekkit Surakarn",
+     "dept": "Family Medicine, Surgery, Trauma Surgery"
+    },
+    {
+     "name": "Dr. Somboon Kunathikom",
+     "dept": "Family Medicine, Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kanchana Sermswan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Chattanong Yodwut",
+     "dept": "Internal Medicine, Cardiology"
+    },
+    {
+     "name": "Dr. Sarij Srisuparp",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Sucheela Jisarojito",
+     "dept": "Rehabilitation Medicine"
+    },
+    {
+     "name": "Dr. Sutthi Srinkapaibulaya",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Apichai Khongphatthanayothin",
+     "dept": "Pediatrics, Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Apichart Pisarnpong",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Apisamai Srirangson",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Akaraphan Suravilus",
+     "dept": "Family Medicine, General Practice"
+    },
+    {
+     "name": "Dr. Anyarit Sangcharaswichai",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Renu Ubol",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Kanoknard Jaisanuk",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Kanoknid Limvipaveanan",
+     "dept": "Medical Oncology, Internal Medicine"
+    },
+    {
+     "name": "Dr. Kanokwan Nisapakultorn",
+     "dept": "Periodontology"
+    },
+    {
+     "name": "Dr. Kamol Saengthongsrikamol",
+     "dept": "Child and Adolescent Psychiatry, Pediatrics"
+    },
+    {
+     "name": "Dr. Kamol Ruengthong",
+     "dept": "Surgery, Vascular Surgery"
+    },
+    {
+     "name": "Dr. Kamolchanok Wanichtaworn",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Krong-on Pinyoluksana",
+     "dept": "Internal Medicine, Cardiology"
+    },
+    {
+     "name": "Dr. Kris Chirasanta",
+     "dept": "Anesthesiology, Cardiovascular and Thoracic Anesthesia"
+    },
+    {
+     "name": "Dr. Kritdipha Ningunha",
+     "dept": "Diagnostic Radiology, Diagnostic Neuroimaging"
+    },
+    {
+     "name": "Dr. Khati Arsirawech",
+     "dept": "Family Medicine, Surgery"
+    },
+    {
+     "name": "Dr. Kudkanang Mingmitpattanakul",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Cathaleeyakorn Khorana",
+     "dept": "Diagnostic Radiology"
+    },
+    {
+     "name": "Dr. Jaturong Amornrattanakosol",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Jaturong Ninnagara",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Jarinda Thaisangsa-nga",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Jugchawin Kanokkantapong",
+     "dept": "Ophthalmology, Facial Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Chakapan Promsopa",
+     "dept": "Otolaryngology"
+    },
+    {
+     "name": "Dr. Chanjira Satukijchai",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Krit Vikan",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Krisnapong Tansanguan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kongkiat Kulkantrakorn",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Kanyabhorn Thongthai",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Gumpanart Veerakul",
+     "dept": "Internal Medicine, Cardiology"
+    },
+    {
+     "name": "Dr. Kanyakorn Jaovisidha",
+     "dept": "Internal Medicine, Rheumatology"
+    },
+    {
+     "name": "Dr. Kanchana Srisuwannachit",
+     "dept": "Preventive Medicine, Occupational Medicine"
+    },
+    {
+     "name": "Dr. Kanchana Ruksakul",
+     "dept": "Anesthesiology, Cardiovascular and Thoracic Anesthesia"
+    },
+    {
+     "name": "Dr. Karn Danpongchareon",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Kittikhan Tontirattananon",
+     "dept": "Family Medicine, Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kittipong Booranasophone",
+     "dept": "Operative Dentistry"
+    },
+    {
+     "name": "Dr. Kittanan Pichainarong",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kiratikorn Vongvaivanich",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Kulachat Ekpumimas",
+     "dept": "Internal Medicine, Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Kulaya Ratanapridakul",
+     "dept": "Pediatric Dentistry"
+    },
+    {
+     "name": "Dr. Kwanchanok Youcharoen",
+     "dept": "Pediatric Dentistry"
+    },
+    {
+     "name": "Dr. Kwansakul Boonsararuxapong",
+     "dept": "General Radiology"
+    },
+    {
+     "name": "Dr. Kanit Chamroontaneskul",
+     "dept": "Orthopedic Surgery"
+    }
+   ]
   }
  ]
 }
