@@ -26220,6 +26220,320 @@
      "dept": "ENT"
     }
    ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "Medcare Hospital Al Safa",
+   "book": "https://www.medcare.ae/en/branches/view/medcare-hospital.html",
+   "source": "Medcare Hospital Al Safa page",
+   "note": "Doctors named on the hospital branch page of the Medcare site (Al Safa, Dubai).",
+   "doctors": [
+    {
+     "name": "Dr. Abdul Jabbar",
+     "dept": "Internal medicine"
+    },
+    {
+     "name": "Dr. Abdul Nasser Hachem",
+     "dept": "Oral & maxillofacial"
+    },
+    {
+     "name": "Dr. Adriana Dumitru",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ahmad Alamadi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Alia Al Mualla",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Amal Premchandra Upadhyay",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Amgad Farouk",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Amir Faour",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Amit Goel",
+     "dept": "ENT / otolaryngology"
+    },
+    {
+     "name": "Dr. Anas Abdul Majeed",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Annu Susan George",
+     "dept": "Medical oncology"
+    },
+    {
+     "name": "Dr. Assem Eid Youssef",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Brajesh Mittal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Duaa Abdulmohsen Mohamed",
+     "dept": "Dermatology & aesthetics"
+    },
+    {
+     "name": "Dr. Eiman Alkhatib",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Elham Ahmad Mahjoor Azad",
+     "dept": "Family medicine"
+    },
+    {
+     "name": "Dr. Emad Fayyad",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Fadi Alnehlaoui",
+     "dept": "Oncology & general surgery"
+    },
+    {
+     "name": "Dr. Fariborz Bagheri",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Farnaz Matin Mann",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Foroozan Khezri",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. George Jacob",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ghada Ehsan Ashour",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ghaida Kaddaha",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Ghassan Younes",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ghodratollah Nowrasteh",
+     "dept": "General surgery"
+    },
+    {
+     "name": "Dr. Hadiel Azzam Kaiyasah",
+     "dept": "General surgery"
+    },
+    {
+     "name": "Dr. Hassan Bsat",
+     "dept": "General surgery"
+    },
+    {
+     "name": "Dr. Homayoon Khedri",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Hussam-Mohamad Al Trabulsi",
+     "dept": "Bariatric surgery"
+    },
+    {
+     "name": "Dr. Ihab Ramadan",
+     "dept": "Internal medicine"
+    },
+    {
+     "name": "Dr. Jamil Al Jamali",
+     "dept": "Plastic surgery"
+    },
+    {
+     "name": "Dr. Jan Niclas Strickling",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Kareem Kamil Al Dulaimi",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Khaldoun Ghareb",
+     "dept": "Colorectal surgery"
+    },
+    {
+     "name": "Dr. Khalid Al-Saffar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Lekha Kawal Kapoor",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mahendra Rajan",
+     "dept": "General surgery"
+    },
+    {
+     "name": "Dr. Manar Trab",
+     "dept": "Vascular surgery"
+    },
+    {
+     "name": "Dr. Maria Thomas",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Mohamad Azzam Ziade",
+     "dept": "Hematology & oncology"
+    },
+    {
+     "name": "Dr. Mohamad I M El Naggar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mohamad Khair Ojjeh",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohamed Abdelhafez",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohamed Elkhouly",
+     "dept": "Andrology"
+    },
+    {
+     "name": "Dr. Mohammad Wafeek Eid",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mohanad Atta",
+     "dept": "Anaesthesia and pain management"
+    },
+    {
+     "name": "Dr. Momena Essam Elsadawy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mridula Dhakad",
+     "dept": "Cardiology (interventional)"
+    },
+    {
+     "name": "Dr. Muhammad Jabbr",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Nabila Mahmoud Eid Rashid",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Naima Fellak",
+     "dept": "Internal medicine"
+    },
+    {
+     "name": "Dr. Omid Sedigh",
+     "dept": "Urology andrology"
+    },
+    {
+     "name": "Dr. Preetham Madhavan Unni",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Rajamagesh Duraisamy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Rauan Alashkar",
+     "dept": "Diet & nutrition"
+    },
+    {
+     "name": "Dr. Richa Mittal",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Rihab Mohamed Ahmed Elnour",
+     "dept": "Internal medicine"
+    },
+    {
+     "name": "Dr. Riza A V",
+     "dept": "Audiology"
+    },
+    {
+     "name": "Dr. Roshan Khan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Saher Arour",
+     "dept": "Vascular surgery"
+    },
+    {
+     "name": "Dr. Sakina Farhat",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Salvin George",
+     "dept": "General medicine"
+    },
+    {
+     "name": "Dr. Samer Mohammad Kaaka",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sandeep Vodela",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Seyed Bagher Tabatabaei",
+     "dept": "Interventional cardiology"
+    },
+    {
+     "name": "Dr. Shamsheer Kote",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Sherin Joseph Sunil",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shimaa Afify",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Suhail Maqbool",
+     "dept": "Otolaryngology"
+    },
+    {
+     "name": "Dr. Syed Imtiaz Ali",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Vanesha Varik",
+     "dept": "General & laparoscopic surgery"
+    },
+    {
+     "name": "Dr. Walaa Yusif",
+     "dept": "Geriatrics"
+    },
+    {
+     "name": "Dr. Yasmeen Ajaz",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Yousif El Tayab",
+     "dept": "General surgery"
+    },
+    {
+     "name": "Dr. Zaidoun Hajali",
+     "dept": "Cardiology"
+    }
+   ]
   }
  ]
 }

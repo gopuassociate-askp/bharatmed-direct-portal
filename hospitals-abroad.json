@@ -845,5 +845,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Medcare Hospital Al Safa",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "800 633 2273",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
