@@ -194809,6 +194809,140 @@
      "dept": "Urology (urinary tract)"
     }
    ]
+  },
+  {
+   "ids": [
+    "mSahyadriHospitalKoth"
+   ],
+   "name": "Sahyadri Hospital, Kothrud, Pune",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "phone": "",
+   "book": "https://sahyadrihospital.com/kothrud",
+   "source": "https://sahyadrihospital.com/doctor/kothrud (doctor list of this branch)",
+   "note": "Only doctors with a speciality shown on the hospital page are included.",
+   "doctors": [
+    {
+     "name": "Dr. Abhijeet Palshikar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Abhijit Giram",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Abhinandan Magdum",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Amita Ingale",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Atul Joshi",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Charusheela Sabane",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Hrishikesh Kulkarni",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ketan Pai",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Mihir Khare",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Monika Dhopeshwarkar",
+     "dept": "Radiology and Diagnostics"
+    },
+    {
+     "name": "Dr. Neena Khairmode",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nirupa Timble",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Nitin Pathak",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Parag C. Paradkar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Prafulla Tamaskar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pushkar Deshpande",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Rahul Magar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rohan Dhotre",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rohit Ambekar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sanjay Date",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sarang Kulkarni",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shailendra Date",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shashank Behere",
+     "dept": "Hand Surgery"
+    },
+    {
+     "name": "Dr. Shilpa Naik",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shivprakash Mehta",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Shrikant Mhaskar",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Shubhada Kulkarni",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Shubham Katti",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Suraj Bhujbal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vinil Shinde",
+     "dept": "Hand Surgery"
+    }
+   ]
   }
  ]
 }
