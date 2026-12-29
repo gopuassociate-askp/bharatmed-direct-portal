@@ -199843,6 +199843,463 @@
      "dept": "Orthopedics"
     }
    ]
+  },
+  {
+   "ids": [
+    "h23786"
+   ],
+   "name": "Sankara Nethralaya, 41/18 College Road, Nungambakkam, Chennai",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://www.sankaranethralaya.org/findadoctor/",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Meena Lakshmipathy",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Mugundhan R",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Niveditha Narayanan",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Prema Padmanabhan",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Rama Rajagopal",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Radhika N",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Sudhir R R",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Shweta S Agarwal",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Srivalli Kaza",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Varsha Bhambhani",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Anand K C",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Dharini S",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Chandra Kanth",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Gajendra Kumar Verma",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. C K Parameswari",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rajesh P S",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shankar D N",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Deepa V R Kothari",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shema Rafeek",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sheetal N Bagare",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Vineet Ratra",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Veena Baskaran",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Abha Mukund Mashruwala",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Anjana P",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Bhaskaran M",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Divya Shetty",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Lingam Vijaya",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Mona Khurana",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Parivadhini A",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Ronnie Jacob George",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Rathini Lilian David",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Shantha B",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Sripriya Krishnamoorthy",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Sujatha V K",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Smita Panda",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Swathi Vallabh",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Trupti Sudhir Patil",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Ambika S",
+     "dept": "Ophthalmology - Neuro Ophthalmology"
+    },
+    {
+     "name": "Dr. Durga Priyadarshini S",
+     "dept": "Ophthalmology - Neuro Ophthalmology"
+    },
+    {
+     "name": "Dr. Padmalakshmi K",
+     "dept": "Ophthalmology - Neuro Ophthalmology"
+    },
+    {
+     "name": "Dr. Shikha Bassi",
+     "dept": "Ophthalmology - Neuro Ophthalmology"
+    },
+    {
+     "name": "Dr. Smita Praveen",
+     "dept": "Ophthalmology - Neuro Ophthalmology"
+    },
+    {
+     "name": "Dr. Vidhya Dharani D M",
+     "dept": "Ophthalmology - Neuro Ophthalmology"
+    },
+    {
+     "name": "Dr. Kirthi Koka",
+     "dept": "Ophthalmology - Oculoplasty"
+    },
+    {
+     "name": "Dr. Nirmala Subramanian",
+     "dept": "Ophthalmology - Oculoplasty"
+    },
+    {
+     "name": "Dr. Nisar Sonam Poonam",
+     "dept": "Ophthalmology - Oculoplasty"
+    },
+    {
+     "name": "Dr. Varsha Backiavathy",
+     "dept": "Ophthalmology - Oculoplasty"
+    },
+    {
+     "name": "Dr. V Akila Ramkumar",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Kavitha Kalaivani",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Surendran T S",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Sumita Agarkar",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Gayathri J Panicker",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Arkaprava Pradhan",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Chetan Rao",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Charanya C",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Dhanashree Ratra",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Girish Shiva Rao",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. V Jaya Prakash",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Janani Sreenivasan",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Lingam Gopal",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Muna Bhende",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Pramod Bhende",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Pradeep Susvar",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Preethi P",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Raaja Ganesh M",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Raghulnadhan R",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Suganeswari G",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Vinata Rajendran",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Aparna A C",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Amala Elizabeth George",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Arshee S Ahmed",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Bhuvaneshwaran V",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Jyotirmay Biswas",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Parthapratim Dutta Majumder",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Sudha K Ganesh",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Sudharshan S",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Suchitra Pradeep",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Sharanya Sarah Abraham",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Vinita Girish Rao",
+     "dept": "Ophthalmology - Uveitis"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h31608",
+    "j7334"
+   ],
+   "name": "Sankara Nethralaya, Mukundapur, Kolkata",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "phone": "",
+   "book": "",
+   "source": "https://www.sankaranethralaya.org/findadoctor/",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Mona Bhargava",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Mihir A Lagvankar",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Raj Shekhar Paul",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Sunita Pandey",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Suchetana Mukherjee",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Chandana Dutta",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Mandabi Sengupta",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Wadke Vidya Arunkumar",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Poulami Roy",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Reni Philip",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Varsha Behera",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Md. Shahid Alam",
+     "dept": "Ophthalmology - Oculoplasty"
+    },
+    {
+     "name": "Dr. Ahana Sen",
+     "dept": "Ophthalmology - Uveitis"
+    },
+    {
+     "name": "Dr. Anuradha Sen",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Manideepa Banerjee",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Stuti Somani Agarwal",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Sujata Guha",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Vanathi N",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Ria Utpal Majumder",
+     "dept": "Ophthalmology - Paediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Debasmita Bera",
+     "dept": "Ophthalmology - Cornea"
+    },
+    {
+     "name": "Dr. Sampurna Bhattacharyya",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Debalina Ghanta",
+     "dept": "Ophthalmology - Glaucoma"
+    },
+    {
+     "name": "Dr. Debmalya Das",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Eesh Nigam",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Maitreyi Chowdhury",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Rupak Roy",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Ayushi Mohapatra",
+     "dept": "Ophthalmology - Vitreo Retina"
+    },
+    {
+     "name": "Dr. Amitabh Kumar",
+     "dept": "Ophthalmology - Uveitis"
+    }
+   ]
   }
  ]
 }
