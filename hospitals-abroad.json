@@ -592,5 +592,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Uganda",
+  "name": "UMC Hospitals Uganda (Kampala)",
+  "city": "Kampala",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

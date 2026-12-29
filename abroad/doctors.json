@@ -14116,6 +14116,44 @@
      "dept": "General Surgery"
     }
    ]
+  },
+  {
+   "country": "Uganda",
+   "city": "Kampala",
+   "name": "UMC Hospitals Uganda (Kampala)",
+   "book": "https://uganda.umchospitals.com/doctors.html",
+   "source": "https://uganda.umchospitals.com/doctors.html",
+   "note": "Names and departments from the hospital's own Doctors page, 29 Dec 2026. Physiotherapists and others without a stated department left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ahmed Hamza",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Barbara Kakande",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Beatrice Namaganda",
+     "dept": "Gynecology & Obstetrics"
+    },
+    {
+     "name": "Dr. Emily Akiiza Kabayo",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Intisar Mohamed",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. John Fomum",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Awad",
+     "dept": "Orthopedics"
+    }
+   ]
   }
  ]
 }
