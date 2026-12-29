@@ -2696,6 +2696,416 @@
      "dept": "Radiation Oncology, Brachytherapy"
     }
    ]
+  },
+  {
+   "country": "Maldives",
+   "city": "Male",
+   "name": "ADK Hospital",
+   "book": "https://www.adkhospital.mv/find-a-doctor",
+   "source": "https://www.adkhospital.mv/find-a-doctor",
+   "note": "Doctor list from the hospital own Find a Doctor page (about 105 listed; some show no department).",
+   "doctors": [
+    {
+     "name": "Dr. Aamaal Najeeb",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Abdikadir Hassan Hussein",
+     "dept": "General Practice"
+    },
+    {
+     "name": "Dr. Abdulla Niyaf",
+     "dept": "Paediatrics and Neonatology"
+    },
+    {
+     "name": "Dr. Abdullah Afnan Ahmed",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Afaa Adam",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Afaaf Ahmed",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Ahmed Muaan",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Ahmed Nishan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ahmed Saif",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Ahmed Shamveel Ibrahim",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Ahmed Ziyan",
+     "dept": "Department not listed"
+    },
+    {
+     "name": "Dr. Aishath Jeneena Amir",
+     "dept": "Eye"
+    },
+    {
+     "name": "Dr. Aishath Shaffaf Ahmed",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Aishath Wilaya",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Aishath Ziyan",
+     "dept": "General Practice"
+    },
+    {
+     "name": "Dr. Aminath Ifasha Gasim",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Aminath Lamha Ali",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Aminath Nahuza",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Aminath Nazaaha",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Aminath Samha",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Aminath Shanaz Adil",
+     "dept": "Paediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Anisha Basnet",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anupama Bhattarai",
+     "dept": "Minimally Invasive Surgery"
+    },
+    {
+     "name": "Dr. Anusha Bajracharya Gubhaju",
+     "dept": "Eye"
+    },
+    {
+     "name": "Dr. Areej Abdulla",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ashish Kailashchandra Nema",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ashok Kharel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Azam Farish",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bhumika Pradhan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Binod Gautam",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Budhi Nath Adhikari Sudhin",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Dharmesh Ramniklal Bhatti",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Ahmed Abdulla",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Aishath Soifa Shareef",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sudhir Kumar Yadav",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Dusooma Abdul Razzag",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Fathimath Fahudha Sayd",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Fathimath Leeshiya Ahmed",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Fathimath Nasiha",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Fathimath Saazleen",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Fathimath Shazoo",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Fathimath Zuwaida",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Fathmath Shudhfa Ibrahim",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Fathmath Zail Azmeel",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Firdhaus Rasheed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Gashshaanath Abdul Wahhab",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Hanaan Shafeeg",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Hawwa Shareef",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Hussain Shakeel",
+     "dept": "Joint Replacement"
+    },
+    {
+     "name": "Dr. Ismail Ejaz Ali",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Iujaz Hamzah",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Jahangir Ahmad Sheikh",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Kiran Niraula",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Leena Saleem",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Manal Visam",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Mariyam Nashwa Naseem",
+     "dept": "Department not listed"
+    },
+    {
+     "name": "Dr. Mariyam Shazna",
+     "dept": "Pre-conception care"
+    },
+    {
+     "name": "Dr. Mariyam Thooba Mohamed",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Maryam Sana",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Mauroof Wisam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mauroofa Abdul Latheef",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Moataz Ayman Saleh Abdelaziz",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Aarish",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Elshaarawi Mohamed Youssif",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mohamed Hisan Hayyu",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Mohamed Mazin Ilyas",
+     "dept": "Endodontics"
+    },
+    {
+     "name": "Dr. Mohamed Mishwar Ashfaq",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Mohamed Razzan Rameez",
+     "dept": "Sports Injuries"
+    },
+    {
+     "name": "Dr. Mohamed Shafiu",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Shafraz",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Mukesh Prasad Sah",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Murari Prasad Barakoti",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nafha Abdulla",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Najahath Ahmed",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Nasheeda Saeed",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nuzha Mohamed",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Prabhaw Upadhyaya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Praveen Jeya Chidambara Pandian",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Prem Raj Sigdel",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Quraisha Haneef",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ram Prasad Pokhrel",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ravi Kanodia",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Robin Bhattarai",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Roshani Wagle",
+     "dept": "Skin"
+    },
+    {
+     "name": "Dr. Salman Nizam",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Samyam Parajuli",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sariu Ali Didi",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Sasi Seerappan",
+     "dept": "Department not listed"
+    },
+    {
+     "name": "Dr. Shafraz Mohamed Shaheid",
+     "dept": "Foot & Ankle Surgery"
+    },
+    {
+     "name": "Dr. Shahula Afeef",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shanti Jaishi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Shivir Sharma Dahal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Soodh Antony",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Srinivas Shetty Katpady",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Suraj Dhaubhadel",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Syed Farhan Ali",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ubaidullah Hamoodh Rasheed",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Wishama Abdul Razzag",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Yujan Sapkota",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Zahiya Abdul Baree",
+     "dept": "Department not listed"
+    }
+   ]
   }
  ]
 }
