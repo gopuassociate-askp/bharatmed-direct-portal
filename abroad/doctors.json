@@ -37402,6 +37402,484 @@
      "dept": "Endocrinology"
     }
    ]
+  },
+  {
+   "country": "Jordan",
+   "city": "Amman",
+   "name": "Abdali Hospital",
+   "book": "https://www.abdalihospital.com/doctors",
+   "source": "https://www.abdalihospital.com/doctors",
+   "note": "Doctor list read from the official Doctors page",
+   "doctors": [
+    {
+     "name": "Dr. Abdeljawad Alhajyasin",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abdelrahman Labib",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Adei Diab",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Adnan Mahfouz",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Ahmad Ababneh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ahmad Barjus",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ahmad El-Zibdeh",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Ahmed Abdel Haq",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Ahmed Qteishat",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Alaa Addasi",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Ala` Ali",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ala’ Jabri",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ali Al-Daghmin",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ali M Elhalabi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Amal Abu Abed",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Amal Damrah",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Amer Abu Al Ragheb",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Amer Altoubasy",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Amir Malkawi",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Aref Alkhaledi",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Asem Al-Hiari",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aya Al Jazi",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Ayed Halawa",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Ayman Jaber",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Basel Al Aloul",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Belal Harara",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Bisher Kawar",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Cynthia Jehedian",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Elias Kakish",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Fadi Al Kufri",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Fadi Thabit AlQaisi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Fadlo Rami Sha’ban",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Faik Madanat",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Fares Haddad",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Farouq Zeqlam",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Feras Zureikat",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Firas Al-Buti",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Ghaith A.H. Abou-Nouar",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Ghassan Khayyat",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Hadi Abu Hantash",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Haidar Alfuqaha",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Hamzeh Qandeel",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hanady Bani Hani",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Hannah Naasan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Hasan EL-Hassan",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hashem Barakat",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Haytham Allaham",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Hiba Barghouthi",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Hussam Eddin Banna",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hussein Tuffaha",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Hytham Rabadi",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ibrahim Asseidat",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ihab Ibrahim Jaradat",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Kais Al Balbissi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Kusai Elmusa",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Laila Faruk Tutunji",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Laith Al-Showbaki",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Laith Maali",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Lama Al-Radaideh",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Lamia Haj Hassan",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Layal El-Asir",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Layan Akijian",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Lina Al Nahar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Luay Abu Alia",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Maher Maaita",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mais Al Halaseh",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mansour Al Qudah",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mariam AlSamerae",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Miqdad Mukhhal",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Moath Al Hag Tawfiq",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohamad Rassoul Abu-Nuwar",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mohamed Zedan",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Mohammad Alassaf",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mohammad Alkhreisat",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Mohammad Hajjiri",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohammad Titi",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohammed Armouti",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Montaser Bilbisi",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Munir Abdallah",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mutaz Jadaan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Nasri Khoury",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nazih Kadri",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Noor Maani",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ola Al-Neamy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Omair Alkayed",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Omar Abu Hijleh",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Omar Al Omari",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Omar AlOmoush",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Omar Sharaiha",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Osama Abu Hlalah",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Osama Hamarneh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Qasem Shehab",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Rami Al Salman",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rami Salameh",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Ramzi Tabbalat",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rana Akasheh",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Rana Alamat",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Refaat Shehab",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Saad Hamdan Abdullah",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Salim Qadri",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Shareef Alyacoub",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Shireen Obeidallah",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Sizeph Haddad",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Suhad Al Qurashi",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Suleiman Dabit",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Suzan Atamna",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Suzanne Al Sayed",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Talal Al Yacoub",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Tarek Qutob",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Tarek R Gharibeh",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Tariq Nasser",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Violet Asfour",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Wael Khatib",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Waleed Haddad",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Yaman Altal",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Yaser Kawar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Yazan Migdady",
+     "dept": "Oncology"
+    }
+   ]
   }
  ]
 }

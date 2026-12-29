@@ -922,5 +922,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Jordan",
+  "name": "Abdali Hospital",
+  "city": "Amman",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
