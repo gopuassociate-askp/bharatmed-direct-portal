@@ -314,6 +314,7 @@ Ignore a claim older than 3 hours (that run probably stopped). Format: `date tim
 - Could not read: GMC/Bundelkhand Sagar (site certificate expired), AIIMS Rajkot (JS app, no page links), AIIMS Rewari (no doctors yet), AIIMS Darbhanga and Awantipora (site refused automated reading), AIIMS Kalyani (empty page).
 - Fortis, Medanta, Apollo Jubilee Hills, Gleneagles, MGM Chennai, KIMS Trivandrum print no hospital phone on their pages: left blank.
 
+- 29 Dec 17:45 IST abroad: Muscat Private (Oman, 100), ADK (Maldives, 100), Norvic (Nepal, 95), Grande (Nepal, 116), Nepal Mediciti (Nepal, 149) added; abroad total 1,119 doctors in 10 hospitals. Not readable: Badr Al Samaa (bot check), Lanka Hospitals (site error), Asiri (booking widget, no list), Mediheal Kenya (template site), Kenyatta (no list), Royal Hospital Oman (no list found).
 ### Plan from Satyend, 29 Dec 17:28 IST (abroad side)
 - Abroad to work like India: pick country, then city, then that city's hospitals and doctors (today abroad shows hospitals by country only, after the AI answer).
 - Add a contribution window: general person, doctor or hospital can send hospital or doctor details, city information and procedure rates. Proposed safeguards: goes to a review queue, nothing public until checked, source link required, no patient data, rates shown as 'reported by' with date, no ranking.
