@@ -834,5 +834,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Medcare Royal Speciality Hospital",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "800 633 2273",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
