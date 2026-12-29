@@ -603,5 +603,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Malaysia",
+  "name": "Prince Court Medical Centre",
+  "city": "Kuala Lumpur",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

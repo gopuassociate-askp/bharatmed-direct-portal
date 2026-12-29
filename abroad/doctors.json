@@ -14154,6 +14154,672 @@
      "dept": "Orthopedics"
     }
    ]
+  },
+  {
+   "country": "Malaysia",
+   "city": "Kuala Lumpur",
+   "name": "Prince Court Medical Centre",
+   "book": "https://princecourt.com/doctors",
+   "source": "https://princecourt.com/doctors",
+   "note": "Names and specialties from the hospital's own Doctors page, 29 Dec 2026. Psychologists left out; honorific titles shortened.",
+   "doctors": [
+    {
+     "name": "Dr. A. Ananda Dorai",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Abd. Aziz Yahya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Agnes Tan Sun Mee",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Ahmad Najib Azmi",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Allan Ravi Rajagopal",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Amir Adham Ahmad",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Anna Padmavathy Soosai",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Anthony James Mansul",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Anu Ratha Gopal",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Anura Michelle Manuel",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Anuradha Pathmanathan",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Azmil Farid Zabir",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Azura Ramlee",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Badrul Shah Badaruddin",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Barkeh Hanim Jumaat",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Beh Ting Yuen",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Chan Chee Lee",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Chey Shin Yee",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Chong Kheng Ling",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Choy Yew Sing",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Daniel K C Lee",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Daniel Zainal Abdul Rahman",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Datesh Daneshwar",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. David Cumberland",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Dayang Zuraini Sahadan",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Devan Pillay",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Edward Cheah",
+     "dept": "General Dentistry"
+    },
+    {
+     "name": "Dr. Eow Liu Hong",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Evelyn Hoh Yoke Ling",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Farah Nun Zulkilpully",
+     "dept": "Clinical Radiology"
+    },
+    {
+     "name": "Dr. Fauzi Md Anshar",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. George John A/L K Thomas George",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Gerard Francis Lopez",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Ghandhiraj Somasundram",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Ghazaime Ghazali",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Goh Eng Hong",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Guru Ratnavelu",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Hamidon Basri",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Hanida Hanafi",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Harjit Kaur Perdamen",
+     "dept": "Breast & Endocrine Surgery"
+    },
+    {
+     "name": "Dr. Hazman Mohd Nor",
+     "dept": "Clinical Radiology"
+    },
+    {
+     "name": "Dr. Hilmi Lockman",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Hizami Amin Tai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hung Liang Choo",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Ibtisam Muhamad Nor",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Jagdeep Nanra",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Janmeet Kaur Bali",
+     "dept": "General Dentistry"
+    },
+    {
+     "name": "Dr. Johan Rizwal Ismail",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. John Emmanuel Gilbert Fernandez",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Julia Shahnaz Merican",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. K.Kumar Iswaran",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Kanmani Devi Ganison",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Kantha Rasalingam",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Kenneth Kok Lee Mun",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Khairidzan Mohd Kamal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Khong Su San",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Kirshanti Purushothman",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Krishna Kumar",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Kuljit Singh",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Lavannia Rajaratenam",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Lee Weng Seng",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Liew Kong Yew",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Lilik Indrawati",
+     "dept": "General Dentistry"
+    },
+    {
+     "name": "Dr. Lim Hiong Chin",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Lim Miin Kang",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Lim Shu Yu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Lim Sze Wei",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Lim Yam Ngo",
+     "dept": "Paediatric Nephrology"
+    },
+    {
+     "name": "Dr. Logesvaran Murugan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Low Soon Chai",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Lu-Ann Chong",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Maiza Tusimin",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Malathi Karupiah",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Mandeep Singh Awtar Singh",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Melissa Tan Ley Hui",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Mohamad Nasir Zahari",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Mohamad Zaimi Abdul Wahab",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Mohamed Badrulnizam Long Bidin",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Mohamed Faizal Abdul Manan",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Hj. Mohamed Ismail Merican",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Mohammed Shahdan Shahid",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Mohd Azli Abd Hamid",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Mohd Fairuz Suhaimi",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Mohd Faisal Jabar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mohd Feizel Al Siddiq Mohd Fakharuddin",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Mohd Fikri Abdullah",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Mohd Rizal Roslan",
+     "dept": "Clinical Radiology"
+    },
+    {
+     "name": "Dr. Mohd. Asri B Abd. Ghapar",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Arif Sudin",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Muhammad Azrif",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Muhd Zanapiah Zakaria",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Murali Govindasamy",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Nazarinna Muhamad",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Ng Bing Wui",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Nick Chong Chung King",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Noor Ashani Md. Yusoff",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Noor Azleen Ahmad Tarmizi",
+     "dept": "Geriatric Medicine"
+    },
+    {
+     "name": "Dr. Nor Fariza Ngah",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Norashikin Shamsudin",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Norazila Abdul Rahim",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Norazlina Mohd Yusof",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Norharlina Bahar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Norma Abd. Jalil",
+     "dept": "Oral & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Nur Hashima Abdul Rashid",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Nurul Ain Mohamad Kamal",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ozlan Izma Muhamed Kamil",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Paul Tay Yee Siang",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Rajaie Kamarudin",
+     "dept": "Hepatobiliary Surgery"
+    },
+    {
+     "name": "Dr. Rajesh Rampal",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Ramani Arumugam",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Ramesh Kumar A/L Athi Kumar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rani Manohari Kuppusamy",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ranjini S Sivanesom",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Ravindran Murugesan",
+     "dept": "Oral & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Ravindran Visvanathan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Roger Anthony Idi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Rukmanikanthan A/L Shanmugam",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Ryan Ponnudurai",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Sabeera Begum",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Sahabudin Raja Mohamed",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Samuel Tan Yon Xiang",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sandeep Singh Sidhu",
+     "dept": "Clinical Radiology"
+    },
+    {
+     "name": "Dr. Sarinah Basro",
+     "dept": "Breast & Endocrine Surgery"
+    },
+    {
+     "name": "Dr. Sathvinder Singh A/L Gian Singh",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sekar KPK. Shanmugam",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Seri Suniza Sufian",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Shaaira Nasir",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Shah Jumaat Mohd Yussof",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Shahrin Merican",
+     "dept": "Clinical Radiology"
+    },
+    {
+     "name": "Dr. Shahrol Azmi Mohd Yasin",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shamin Ramasamy",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Shanker Vinayagamoorthy",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sharmila Kylasam",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Sharmilla Kanagasundram",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Shilpa Nambiar",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Siti Maisarah Mohd Nasir",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Siti Salwa Mohamad Zaini",
+     "dept": "Clinical Radiology"
+    },
+    {
+     "name": "Dr. Sumithra S. Ranganathan",
+     "dept": "Clinical Radiology"
+    },
+    {
+     "name": "Dr. Suraiya Mohamad Shafie",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Suresh Kumar Chidambaram",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Syariz Izry Sehat",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Syed Rozaidi Wafa",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Tan Ay Eeng",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Tan Kong Hean",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Tan Niap Hong",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Tan Niap Ming",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tan Si Yen",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Thayanithi A/P K. Sandragasu",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tikfu Gee",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tong Sheau Wann",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vigneswaran Ramakrishnan",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Wan Aizat Wan Zakaria",
+     "dept": "Anaesthesiology & Critical Care"
+    },
+    {
+     "name": "Dr. Wan Faisham Nu'man Wan Ismail",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Wan Fariza Wan Jamaludin",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Wan Mohd Rasis Wan Ahmad Kamil",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Yap Lok Huei",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Yap Swee Hien",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yeap Ewe Juan",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Yeo Sek Wee",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Yong Chee Khuen",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Yunus Gul B Alif Gul",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Zabedah Othman",
+     "dept": "Clinical Oncology"
+    },
+    {
+     "name": "Dr. Zafefe Abd Rahman",
+     "dept": "Rehabilitation Medicine"
+    },
+    {
+     "name": "Dr. Zuraidah Ibrahim",
+     "dept": "Paediatric Surgery"
+    }
+   ]
   }
  ]
 }
