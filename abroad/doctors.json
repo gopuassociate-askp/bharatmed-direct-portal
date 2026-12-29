@@ -26534,6 +26534,200 @@
      "dept": "Cardiology"
     }
    ]
+  },
+  {
+   "country": "Oman",
+   "city": "Muscat",
+   "name": "Apollo Hospital Muscat",
+   "book": "https://www.apollohospitalmuscat.com/doctors/en",
+   "source": "Apollo Hospital Muscat Our Doctors page",
+   "note": "Doctors shown on the group's doctor page (the page shows part of the staff; other Apollo sites in Muscat load by filter).",
+   "doctors": [
+    {
+     "name": "Dr. Sultan Al Kalbani",
+     "dept": "Spine Surgeon"
+    },
+    {
+     "name": "Dr. Sandeep Vijayan",
+     "dept": "Orthopedics & Sports Medicine"
+    },
+    {
+     "name": "Dr. Sharad S Rajamani",
+     "dept": "Neuro & Spine surgeon"
+    },
+    {
+     "name": "Dr. Vandana Pandit",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Shereen Kamel",
+     "dept": "Pediatrician & Neonatologist"
+    },
+    {
+     "name": "Dr. Eman Hamdan Alkeratah",
+     "dept": "Obstetrics & Gynaecology (cosmetic gynecology)"
+    },
+    {
+     "name": "Dr. Salim Al Riyami",
+     "dept": "Hepatobiliary Diseases"
+    },
+    {
+     "name": "Dr. Bodaiah Talamala",
+     "dept": "General, GI & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Khalid Abdulwahid",
+     "dept": "General, Laparoscopic & Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Omar Al Busaidi",
+     "dept": "Laparoscopic, Upper GI And Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Ahmed Al Darmaki",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Khalid Javed",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ali Al Sawai",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Jayapriya Sudhakar",
+     "dept": "Neonatology & Pediatrics"
+    },
+    {
+     "name": "Dr. Prachi Bichpuria",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Jaffer Suleiman Dawood",
+     "dept": "General & Vascular Surgery"
+    },
+    {
+     "name": "Dr. Ahmed Al-Qassabi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mahmood Khalifa Al Hinai",
+     "dept": "Neurology (movement disorders)"
+    },
+    {
+     "name": "Dr. Janan Esmail Al Najjar",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Akshay M K",
+     "dept": "Orthopedics & Sports Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Abdelnaiem Mohamed Al Abasy",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Roghaiyeh Rahimi Asl",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hamood Al Musalhi",
+     "dept": "Otolaryngology & Head And Neck Surgery"
+    },
+    {
+     "name": "Dr. John Mathew",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Wahid Khan",
+     "dept": "Internal Medicine (acute & critical care)"
+    },
+    {
+     "name": "Dr. Ummar Khurshid",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hasina Al Bahri",
+     "dept": "Internal Medicine, Allergy and Immunology"
+    },
+    {
+     "name": "Dr. Adel El Naggar",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Roozbeh Mirshekari",
+     "dept": "Dermatology and Cosmetology"
+    },
+    {
+     "name": "Dr. Mohammed Imran Azam",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Upasana Venaik",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sathish Babu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. E. Arshad",
+     "dept": "Anesthesia and critical care"
+    },
+    {
+     "name": "Dr. Mohammed Atif Syed",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Neethu Narasimhaiah",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Obaid Al Hubaishi",
+     "dept": "Hip & Knee Replacement, Arthroscopy"
+    },
+    {
+     "name": "Dr. Sami Al Badwi",
+     "dept": "Orthopaedics (shoulder and knee)"
+    },
+    {
+     "name": "Dr. Omar Salim Aamer Al Siyabi",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Sofia John",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Saif Awlad Thani",
+     "dept": "Pediatric Intensive Care"
+    },
+    {
+     "name": "Dr. Juma Al Kasbi",
+     "dept": "Otolaryngology, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Tahmina Sultana",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Rameez Ghouse",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mithun C Mohan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Vijay Kumar Sharma",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Syed Nafeez Banu",
+     "dept": "Otorhinolaryngology"
+    }
+   ]
   }
  ]
 }

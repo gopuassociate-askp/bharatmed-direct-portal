@@ -856,5 +856,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Oman",
+  "name": "Apollo Hospital Muscat",
+  "city": "Muscat",
+  "type": "Private",
+  "postal": "",
+  "phone": "+968 24430303",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
