@@ -152162,6 +152162,14 @@
     {
      "name": "Dr. Nandan Singh Bisht",
      "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Kuldeep",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Shakshi",
+     "dept": "Anaesthesia"
     }
    ]
   },
@@ -160837,6 +160845,10 @@
     {
      "name": "Dr. Jeetendra Kumar Thakur",
      "dept": "Skin & VD"
+    },
+    {
+     "name": "Dr. Vinita",
+     "dept": "Dentistry"
     }
    ]
   },
