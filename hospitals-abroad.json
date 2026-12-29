@@ -878,5 +878,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Dubai Health hospitals (Dubai Academic Health Corporation)",
+  "city": "Dubai",
+  "type": "Government",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
