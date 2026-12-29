@@ -393,3 +393,5 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: merged new names into Shri Mahant Indiresh Hospital Dehradun (SGRR own-site NMC list Oct 2025).
 - 2026-12-30: added M S Ramaiah Medical Teaching Hospital, Bengaluru (own-site NMC faculty list Sept 2026).
 - 2026-12-30: added Navodaya Medical College Raichur (partial: medicine, respiratory, derm; sheet truncated); new city Raichur.
+- 2026-12-30: skipped Lanka Hospitals Colombo (consultant panel page loads names dynamically; none readable).
+- 2026-12-30: added Yenepoya Medical College Hospital, Mangaluru (own-site Annexure-I 31 Jul 2026).
