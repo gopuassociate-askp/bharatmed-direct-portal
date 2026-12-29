@@ -197416,6 +197416,616 @@
      "dept": "Cardiac Sciences"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP33P199055",
+    "aHOSP33P19058"
+   ],
+   "name": "Apollo Speciality Hospitals, OMR",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Krishna Kumar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. S Vijayaraghavan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shanmuga Sundaram D",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Balakumar S",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Wahida Suresh",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Sudharsan N",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Usha Ayyagari",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Parimalam Ramanathan",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Thiruvengita Prasad",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Venkataramanan Swaminathan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Sowmya Raghavan",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Shanthi Vijayaraghavan",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Rajsri J Shankar",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Arun Kumar Ramanathan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Ramamurthee Kannaiyan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Meenakshi Pande",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Madhu Prabhu Doss Cr",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Janani Iyer",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. I Mohamed Abith Ali",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Kamakshi Dhanraj",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Balamurugan Karuppan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Damodaran P R",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. M Kathiresan",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Vallabhaneni Viswambhar",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Bino John Sahayo J",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Kumudha Ravi Munirathnam",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Manu Vergis",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Dhwaraga J",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Kapil Mathur",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Arumugam C",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Suresh Babu Rengasamy",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Manoharan Nanda Kishore",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Subramaniam M H",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Pari Raman",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Atheeswar Das",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Chetan Shashikant Pophale",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Balaraman Palaniappan",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Asha Devi S",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Venkateshwara Mahadevan",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Tejaswi Cherukuri",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ashwak Ahmed",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. VIGNESHWAR RAVISANKAR",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Madhavan Mahalingam",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Rajkumar Kulasekaran",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Arul Ebnezer Daniel",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Aishwarya G",
+     "dept": "Rheumatology and Immunology"
+    },
+    {
+     "name": "Dr. Karthiga Devi",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Waseem Ahmed",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kathiravan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Edison Albert B E",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Jatin Soni",
+     "dept": "Urology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i3606",
+    "aHOSP33P19482",
+    "j5932"
+   ],
+   "name": "Apollo Speciality Hospitals, Trichy",
+   "city": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Sethu Raman",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kamal Uddin",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Punitha J V",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Balasubramanian K",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Uma Velmurugan",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Sivagurunathan P",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Arun Geethayan R",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Prasanna Rammohan",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Kader Sahib Ashraf",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Anuj Srinivasan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shyam Sundar A Y",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Lidiya Priyadarshini S",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ajay Manickam",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Vidhunraj Barath R",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Vijay Shekar P",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Syed Ali S",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Thilagavathy Murali S",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Murali Rangan",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. M Sivakumar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Srikanth Bhumana",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. R Ravindran",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Vaibhav Tirupati",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Vasanth B",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Udayamoorthy Subramani",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Pugazhenthiran I",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. SUGITHA",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. C Anand",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Vijayasarathy Siddhaiyan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vijhay Ganesun",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Kumaragurubaran S",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Harshini Jayakumar",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Kavitha M",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. M Kalaivanan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Sathya Sagar",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. M Divya",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. S Syed Mohamed Ashiq",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Balaji G",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. S Senthil Kumar",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Alagappan C",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Farhana J",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Tamilarasan V",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. S Fazal Eilahi",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Vijay Madhan",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Naveen Karthik Raja",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Raga Selvi S",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Mayilan Chinnappan",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Sundaram C",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Vijayasarathy S",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Meesala Himabindu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Aamina Nahid",
+     "dept": "ENT"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP36P133372",
+    "j6626"
+   ],
+   "name": "Apollo Hospitals, Secunderabad",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Prof Ramulu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bhattacharjee S",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Lahary A K",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Col M Sitaram",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Kilambi Srinivas",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Madhumathi S",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Revathy Ramaswamy",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. S Krishnan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Rajyalaxmi Konathan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. H Rahul",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Revanth Chakravarthy Ch",
+     "dept": "Rheumatology and Immunology"
+    },
+    {
+     "name": "Dr. Shiv Kumar J",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Sukhvinder Bindra",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Mithin Aachi",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Harikrishna Kulkarni",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Bandana J",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. M V Naveen Reddy",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Mohan Krishna",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Praveen S. Gopan",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. Vidyasagar Dumpala",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sirish Kumar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. M S S Keerthi",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. K Dayanand",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. A Venkat Reddy",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. K Samyuktha",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Gopi Tupkar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bharani Immaneni",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Siddhartha Maredupaka",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Nadendla Hazarathaiah",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Vyshnavi Bommakanti",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sajith K Pavithran",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Arpitha Rao",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Revanth Kumar B",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bhaskar Kante",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. S Madhuri",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Gurram Sreeram",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Vijay Kumar B",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Venu Gongati",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. SBG Praveen Kumar Reddy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Harish Reddy M S",
+     "dept": "Cardiac Sciences"
+    }
+   ]
   }
  ]
 }
