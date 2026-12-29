@@ -187271,6 +187271,765 @@
      "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
     }
    ]
+  },
+  {
+   "ids": [
+    "h26684",
+    "h26495"
+   ],
+   "name": "Nizam's Institute of Medical Sciences (NIMS), Punjagutta, Hyderabad",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "phone": "",
+   "book": "https://nims.edu.in/NIMSWP/depart_department",
+   "source": "https://nims.edu.in/NIMSWP/depart_department",
+   "note": "Faculty of the clinical departments, from each department's Faculty tab on the institute's own site, read on 29 Dec 2026 in a browser (the site was updated the same day). Laboratory and pre-clinical departments, hospital administration, blood transfusion and physiotherapy are left out. Paediatrics and dental pages listed no faculty.",
+   "doctors": [
+    {
+     "name": "Dr. Geetha Kanithi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nirmala Jonnavithula",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anne Kiran Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Monu Yadav",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Narmada Padhy",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Indira Gurajala",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Abhiruchi Patki",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kaluvala Prasad Rao",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Geetha Singam",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shibani Padhy",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Akhya Kumar Kar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Archana Pathy",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Krishna Rao Maremanda",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Gunnam Poojitha Reddy",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pavani Sudhamala",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nikhila Choalla",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Rama Krishna Ravula",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nitesh Kabra",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shiva Priya Kandukuri",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bhukya Raju",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. A Kireeti",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anuhya Saggurthi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Prachi Sharma",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Amaresh Rao Malempati",
+     "dept": "Cardio Vascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Rama Krishna Dev Tella",
+     "dept": "Cardio Vascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Madhusudan Kummari",
+     "dept": "Cardio Vascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Sai Surabhi",
+     "dept": "Cardio Vascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Kaladhar Bomma",
+     "dept": "Cardio Vascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Surya Satya Gopal Palanki",
+     "dept": "Cardio Vascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Vikas Puppala",
+     "dept": "Cardio Vascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Praveen Dontineni",
+     "dept": "Cardio Vascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. O Sai Satish",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. B Srinivas Bhyravavajhala",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. N Rama Kumari",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. V S Bharathi Lakshmi",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sunitha Aramalla",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. S V V Mani Krishna",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Hemanth Harish",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Srikanth Nakka",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Shailesh Bhatia",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sreekar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Rajashekhar Sama",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sri Kiran Jakkula",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Abhinay Reddy",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Pradeep Rongali",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Challa Madhuri",
+     "dept": "Clinical Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Ramavath Arjun Kumar",
+     "dept": "Clinical Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Nandita Gollakota",
+     "dept": "Clinical Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Sree Lekha Kambampati",
+     "dept": "Clinical Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Liza Rajasekhar",
+     "dept": "Clinical Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Devarasetti Phani Kumar",
+     "dept": "Clinical Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Meghna Ram Gavali",
+     "dept": "Clinical Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Keerthivardhan Yerram",
+     "dept": "Clinical Immunology and Rheumatology"
+    },
+    {
+     "name": "Dr. Padmaja Durga",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Kavitha Jayaram",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Damera Seshi Kumar",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Ashima Sharma",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Suneel Kumar G",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Ismail Nizami",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Mamidi Rahul Rohan",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Beatrice Anne",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Sumana Kunnuru",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Jyoti Wadhwa",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Sriramaneni Nikitha",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Naval Chandra",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sathyanarayana Raju Yadati",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nageswara Rao Modugu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Venkata Surya Subbalaxmi Malladi",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mallikarjuna Shetty",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Swaroopa Deme",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Jumana Hussain",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shashidhar Yerraguntla",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Chandana Kaspa",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Kundakarla Bhanu Prasad",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Velagapudi Raja Mounika",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Adiraju Krishna Prasad",
+     "dept": "Haematology (blood)"
+    },
+    {
+     "name": "Dr. Kona Kanakaratna Radhika",
+     "dept": "Haematology (blood)"
+    },
+    {
+     "name": "Dr. Sukanya Bhrugumalla",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Sumaswi Angadi",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Sagar G",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Saidulu Chevigoni",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Karanam Anirudh",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Prajnya Ranganath",
+     "dept": "Medical Genetics"
+    },
+    {
+     "name": "Dr. Shagun Aggarwal",
+     "dept": "Medical Genetics"
+    },
+    {
+     "name": "Dr. Sadashivudu Gundeti",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Meher Lakshmi Konatam",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Chennamaneni Rachana",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. N Thejeswar",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Padma Sagarika Karri",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sree Bhushan Raju Devaraju",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Swarnalatha Guditi",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Gangadhar Tanduri",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Raja Karthik Kalidindi",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Vijay Chander B",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Ramapriya Rengaswamy",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Ravi Tej Madipalli",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Srilata Moningi",
+     "dept": "Neuro Anaesthesia"
+    },
+    {
+     "name": "Dr. Sapna Nikhar",
+     "dept": "Neuro Anaesthesia"
+    },
+    {
+     "name": "Dr. Abinash Patro",
+     "dept": "Neuro Anaesthesia"
+    },
+    {
+     "name": "Dr. Suryaprabha Turaga",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sireesha Yareeda",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Padmaja Gaddamanugu",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Reshma Sultana Shaik",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sabeeha Naaz",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Rindha Venepally",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Akurati Sasank",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Akshay Rajput",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Dasagriva Rao Mahendrakar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Shahid Mohammed",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Prajwal Fernandes",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Maryam Afifa",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Yerramneni Vamsi Krishna",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Suchanda Bhattacharjee",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Thirumal Y",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ramanadha Reddy Kanala",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Vasundhara S Rangan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Pasham Amarendra",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Bethanbhatla Murali Krishna",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Aditya Madishetty",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Suhas Malineni",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rav Tej Bathala",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Madhur Kumar Srivastava",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Vinodh Kumar Kendarla",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Chandra Sekhar Patnala",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Raju Iyengar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Cherukuri Nagesh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Asif Hussain Khazi Syed",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sreekanth Kashayi Chowdoji Rao",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Lalith Mohan Chodavarapu",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Nageswara Rao Kancherla",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Kanthi Kiran Kumar Koppolu",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. A Sundeep Kund Reddy",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Bodla Arvind Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Raja Ramesh Badavath",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pa Shravan Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pankaj Kabra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ved Prakash Rao Cheruvu",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Yadavalli Revathi",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Jainu Bharath Kumar",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Vatnala Bhanu Chandar",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Munuganti Santoshi",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Chikkulapally As Ravula Parvathi",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Srikanth Rangachari",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. N M Roopesh Kumar",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Tumma Kalpana",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Bathini Asha Deepthi",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Narendra Kumar Narahari",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. K Bhaskar Kakarla",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Rakesh Kodati",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Monica Malik",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Fayaz Ahmed Syed",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Valiyaveettil Deepthi",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Suresh Pamidighantam",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rammurti Susarla",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. Sujata Patnaik",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. Anu Kapoor",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. Ramakrishna N",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. T Rajani",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. M Aruna Devi",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. Pujitha Vidiyala",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. Nikhila Reddy",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. Bheerappa Nagari",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Venu Madhav Thumma",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Surya Ramachandra Varma Gunturi",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Nava Kishore Kunduru",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Aditya Morumpalle",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Shubhranshu Jena",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ranganath Ratnagiri",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sahithi G",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Abhilash Konkimalla",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ch Ram Reddy",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Rahul Devraj",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. S Vidya Sagar",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Ramachandraiah Gunta",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Raghuveer Pedamallu",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Gv Charan Kumar",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Dheeraj Sss",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Harshavardhan Mn",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Vishnuvardhan Reddy N",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Kl Janaki",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Pavan Kumar M",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Sandeeep Mahapatra",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. A Anusha",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Kanathala Athirath Reddy",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Radhika Gollapudi",
+     "dept": "Gynaecology"
+    },
+    {
+     "name": "Dr. Asiya Begum S",
+     "dept": "Dermatology (skin)"
+    }
+   ]
   }
  ]
 }

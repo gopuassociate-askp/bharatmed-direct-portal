@@ -812,3 +812,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Hospital | Doctors |
 |---|---|
 | NSCB Medical College Jabalpur | 180 |
+| NIMS Hyderabad | 186 |
