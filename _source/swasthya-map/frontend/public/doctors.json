@@ -201162,6 +201162,336 @@
      "dept": "Radiodiagnosis"
     }
    ]
+  },
+  {
+   "ids": [
+    "h1406"
+   ],
+   "name": "Silchar Medical College and Hospital (SMCH), Ghungoor, Silchar",
+   "city": "Silchar",
+   "state": "Assam",
+   "phone": "",
+   "book": "https://silchar-mch.assam.gov.in/",
+   "source": "https://silchar-mch.assam.gov.in/",
+   "note": "Faculty names from the college department pages (professors, associate and assistant professors). Resident doctors not listed.",
+   "doctors": [
+    {
+     "name": "Dr. Suneeta Dutta",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Deepannita Sutradhar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Arindam Bhattacharjee",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ranadhee Paul",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nripendra Ranjan Das",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. L. Chandralekha Singha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Poonam Sharma",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sarmin Sultana Choudhury",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ahmed Hussain Chowdhury",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Tirthankar Roy",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Purabi Choudhury",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Bhaskar Gupta",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Joydeep Roy",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rosely Timungpi",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Smrity Rupa Borah Dutta",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Abhinandan Bhattacharjee",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Kripamoy Nath",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Debraj Dey",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Pamela Choudhury",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Abhijit Swami",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Prithwiraj Bhattacharjee",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Riturag Thakuria",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Dibya Jyoti Sharma",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Paramita Roy",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tanushree Deb",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Bhaskar Debnath",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Abu Nasar Md. Masroor",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Salma Barlaskar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ubaidullah Barbhuiya",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ramu Das",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Asif Md. Oleeur Rahman Mazumder",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Debabrata Singha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ashutosh Suklabaidya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Siddhartha Shankar Bhattacharjee",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bikash Sandalya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pinak Pani Dhar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shourya Brata Choudhury",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ashik Ikbal Mazumder",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Biswamoy Ranjan Das",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Suvajyoti Chakraborty",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pradipta Pandit",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bashab Bijoy Roy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rohan Nath",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Saugata Roy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Monitosh Paul",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sambuddha Dhar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Alok Nath",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Pranoy Nath",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Alaka Banerjee",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Neeta Sarma",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mansur Ahmed",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sereesha Rao",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Soumya Sankar Paul",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mozibur Rahman Laskar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sahidul Alom Barbhuiya",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nilanjan Kaushik Thakur",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Prasanna Jit Das",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Zakir Hussain Laskar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Gitikash Purkaystha",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tanveer Ahmed",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sujit Nath Choudhury",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Bidyut Bhusan Nath",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sanjib Kumar Debnath",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Nazrul Islam Barbhuiya",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Hameed Uddin Ahmed",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Somrita Chakravarty",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Prosenjit Ghosh",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Surajit Kumar Sen",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Raju Sah",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Hasina Anjuman Choudhury",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Jayanta Kurmi",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Deba Kumar Chakrabartty",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bhaskar Jyoti Pegu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tepty Kutum",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Md. Imdadul Islam",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Jyotshna Bhowmik",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Diptajit Paul",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Dipankar Deb",
+     "dept": "TB and Chest Diseases"
+    },
+    {
+     "name": "Dr. Rupam Das",
+     "dept": "TB and Chest Diseases"
+    }
+   ]
   }
  ]
 }
