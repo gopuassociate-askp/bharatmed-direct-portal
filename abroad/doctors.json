@@ -20310,6 +20310,172 @@
      "dept": "Doctor"
     }
    ]
+  },
+  {
+   "country": "Malaysia",
+   "city": "Sungai Petani",
+   "name": "Pantai Hospital Laguna Merbok",
+   "book": "https://www.pantai.com.my/laguna-merbok/doctors",
+   "source": "https://www.pantai.com.my/laguna-merbok/doctors",
+   "note": "Names from the hospital's own Find a Doctor list, 29 Dec 2026. Specialty is not shown in that list; see the hospital page for each doctor's department. Allied health staff left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ahmad Bazli Bin Mohamad",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Anwar Samhari Bin Mat Arshad",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Aznita Binti Ibrahim",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Billy Ch'Ng Seng Keat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chang Jenn Wei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Eason Chang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Husna Syakirah Binti Ab Rahman",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Jamal Sazly Bin Jamaluddin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Kantha Rao Narasamuloo",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Kerpagam Nadarajan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Kevin Goh Chun Min",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Khairil Aswad Othman",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lee Shen Wei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mathews Joy Mathew",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohd Saifullah Alhany Bin Abdul Halim",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mow Wei Chin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ng Boon Han",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ng Ming Ming",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Cammy Ng Sze Yin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ng Thong Pin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Noralfazita Binti An @Amran",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nurhalimah Bt.Mohd Zali",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nurul Azura Binti Rashid",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ooi Jie Soang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Rahimah Bt Idris",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sangeta A/P Vadivelu",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Senthil Kumarran",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Shamshunnisah Binti Abu Bakar",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sharil B Abd Rahim",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Shazly Bin Safian",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sudhagar A/L Krishinan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sundaresan A/L Soundararajan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Suria Prakash",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Chen Chong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Chiang Hooi",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Jun Wen",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Teh Wai Choon",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Terrence Teow Teik Leong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wallace Geh Cha Long",
+     "dept": "Doctor"
+    }
+   ]
   }
  ]
 }
