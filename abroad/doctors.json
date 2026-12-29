@@ -19982,6 +19982,196 @@
      "dept": "Doctor"
     }
    ]
+  },
+  {
+   "country": "Malaysia",
+   "city": "Batu Pahat",
+   "name": "Pantai Hospital Batu Pahat",
+   "book": "https://www.pantai.com.my/batu-pahat/doctors",
+   "source": "https://www.pantai.com.my/batu-pahat/doctors",
+   "note": "Names from the hospital's own Find a Doctor list, 29 Dec 2026. Specialty is not shown in that list; see the hospital page for each doctor's department. Allied health staff left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ahmad Radzi Bin Ahmad Badruddin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ahmad Zulkifli Bin Ahmad Rashdi",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ainilhayat Binti A Rahman",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Azhar bin Amir Hamzah",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Bharanee Sandragasan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chow Tuck Kit",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chua Seng Hui",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ema Juliaty Jamaluddin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Gary Chia Jian Qin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ghazali Bin Salleho",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Goh Teck Leong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Jassie Teo Yeh Lin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Joseph Yap Chong Kiat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Khairiaty Binti Khairudin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Khairul Mohd Khalid",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Kong Sik Lian",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lee Cheng Wai",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Leow Chin Her",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Khoon Eng",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Tzyy Huei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Low Han Nee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Madhusudhan Paramananda",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Michelle Liang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohamed Amin Bin Kader",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohd Zakhiri Bin Mohd Rashid",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Muhammad Asyraf Bin Azizan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nazihah Binti Mohamad",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nor Fahmi Bin Ahmad Bahuri",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Norliza Binti Mat Desa",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Peggy Ng Pey Yih",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Peter Low Qin Jian",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sengkathir Subramaniam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sufian Hadi Bin Tationo",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Syed Alwi Bin Syed Abd Kadir",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sze Xun Quan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tai Shzee Hau",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Yong Jia",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Teo Yin Keong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tey Kai Jun",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Timothy James Watson @ Ibrahim Abdul Aziz",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Toh Charng Chee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Lingwei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yau Lin Tai",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Zainal Adwin Bin Zainal Abiddin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Zulkefli Sulong",
+     "dept": "Doctor"
+    }
+   ]
   }
  ]
 }

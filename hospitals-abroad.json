@@ -735,5 +735,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Malaysia",
+  "name": "Pantai Hospital Batu Pahat",
+  "city": "Batu Pahat",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
