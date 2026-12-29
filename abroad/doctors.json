@@ -38576,6 +38576,388 @@
      "dept": "Emergency Department"
     }
    ]
+  },
+  {
+   "country": "Bahrain",
+   "city": "Manama",
+   "name": "Royal Bahrain Hospital (KIMS Royal Bahrain)",
+   "book": "https://www.royalbahrainhospital.com/doctors/",
+   "source": "https://www.royalbahrainhospital.com/doctors/",
+   "note": "Doctor list read from the official Doctors page (Salmaniya hospital and Janabiya medical centre)",
+   "doctors": [
+    {
+     "name": "Dr. Aalaa Fahad Fakhrawi",
+     "dept": "Internal Medicine and Endocrinology"
+    },
+    {
+     "name": "Dr. Abdullah Fakhro",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Abdulnabi Al Saif",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abdulrahman Alghareeb",
+     "dept": "ENT, Head and Neck Surgery and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Abdulraqeeb Alomari",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Adel Aljishi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Adithya Vishnu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ahmed Kamel",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ali Abdulhadi Almohsen",
+     "dept": "ENT and Pediatric ENT"
+    },
+    {
+     "name": "Dr. Alok Biyani",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Amani Yazbek",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Anup Varghese",
+     "dept": "Orthodontics"
+    },
+    {
+     "name": "Dr. Atul Bhaskar",
+     "dept": "Paediatric Orthopaedics"
+    },
+    {
+     "name": "Dr. Aysha Waleed Ebrahim",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Bachar Khoury",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Badriya Abdulrasool Toorani",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Basma Malalla",
+     "dept": "Urology and Neuro-Urology"
+    },
+    {
+     "name": "Dr. Bassem Salim Haidar",
+     "dept": "Pediatrics, Neonatology"
+    },
+    {
+     "name": "Dr. Beena Mary Thomas",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Dean Gomes",
+     "dept": "Plastic and Aesthetic Surgery"
+    },
+    {
+     "name": "Dr. Elie Zaghrini",
+     "dept": "Emergency and Critical Care"
+    },
+    {
+     "name": "Dr. Elif Uygur-Kucukseymen",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Emre Murat Koc",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Erfai Emtair",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Fajer Nasser",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Farzana Alsayed",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Fatema Abdulla Qambar",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Fatema Abdulrahman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Gardenia Jasim Alsaffar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Gianluca Cusma Guatteri",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Habib Abdulnabi",
+     "dept": "Internal Medicine and Pulmonology"
+    },
+    {
+     "name": "Dr. Hesham AL Khateeb",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Hesham Al Rayyes",
+     "dept": "ENT Surgery"
+    },
+    {
+     "name": "Dr. Hossameldin Mohamed",
+     "dept": "Intensive Care"
+    },
+    {
+     "name": "Dr. Husain Al-Aradi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Hussain Redha Ali",
+     "dept": "Pulmonary and Sleep Medicine"
+    },
+    {
+     "name": "Dr. Hussein Elbernawi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ismail Jahromi",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Issa Kawalit",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Jalal Al Marzooq",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Jehad Hammad",
+     "dept": "ENT (Head and Neck Surgery)"
+    },
+    {
+     "name": "Dr. Jillan Reyad Abdel Aziz",
+     "dept": "Rheumatology and Clinical Immunology"
+    },
+    {
+     "name": "Dr. Jinane Khaled",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kaumil Vipulkumar Kothari",
+     "dept": "Neurology and Stroke"
+    },
+    {
+     "name": "Dr. Kiran Bijlani",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Lisha Mathew",
+     "dept": "Endodontics"
+    },
+    {
+     "name": "Dr. Maha Haroun AlRabadi",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Mahmood AlSaeed",
+     "dept": "Geriatrics"
+    },
+    {
+     "name": "Dr. Mai Elsokkary",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Manoj Kumar C G",
+     "dept": "Occupational Medicine"
+    },
+    {
+     "name": "Dr. Maria Catacutan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Marwa Almeslemani",
+     "dept": "Breast and Women's Imaging"
+    },
+    {
+     "name": "Dr. Mohammed Fahmi Mahmoud Hamdan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mona Issa",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mujeeb V Rahman",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mustafa Al Abdullah",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Nabeel Hameed",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Nahid Kamal",
+     "dept": "Fetomaternal Medicine"
+    },
+    {
+     "name": "Dr. Nailah Nisar",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Neetha Ravi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Noor ALmozan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Oommen George",
+     "dept": "Oral Surgery"
+    },
+    {
+     "name": "Dr. Praveen Kumar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ravisankar G. Pillai",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Reem Abdulla",
+     "dept": "Hematology and Internal Medicine"
+    },
+    {
+     "name": "Dr. Reem Jaffar Albareeq",
+     "dept": "Urology and Urogynecology"
+    },
+    {
+     "name": "Dr. Reeti Malhotra",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Saadia Haroon",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Safa Mohamed Abdulla Ali",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Sally Adnan Aljubour",
+     "dept": "General Laparoscopic and Breast Surgery"
+    },
+    {
+     "name": "Dr. Samara Alreefi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Sawsan Kadhem",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Selcuk Kucukseymen",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shamjad Haroon",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sharif Abdulsalam Hamza Khashaba",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Sheriff M. Sahadulla",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shina Jamaludheen kunju",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Shyam Sarat",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Siti Saleha Yusof",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Srinivasababu Subramanian",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Stephen Angamuthu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Suhail Abdul Gafoor",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Suzan Abdulhaq",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Suzanne Abbas",
+     "dept": "Neuroradiology"
+    },
+    {
+     "name": "Dr. Tala Mohammad",
+     "dept": "Pediatric Dentistry"
+    },
+    {
+     "name": "Dr. Tanuja K D B S",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Valen Dela D’souza",
+     "dept": "Oral Medicine and Oral Radiology"
+    },
+    {
+     "name": "Dr. Venkatesh Mushini",
+     "dept": "Medical Oncology and Hemato Oncology"
+    },
+    {
+     "name": "Dr. Vinod Chandran",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Waleed Sultan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Warda Hasan",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Wiam Ibrahim Hussein",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Yara Mohamad Hejazi",
+     "dept": "Pediatrics, Pediatric Endocrinology and Diabetes"
+    }
+   ]
   }
  ]
 }

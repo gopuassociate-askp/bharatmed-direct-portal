@@ -955,5 +955,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Bahrain",
+  "name": "Royal Bahrain Hospital (KIMS Royal Bahrain)",
+  "city": "Manama",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
