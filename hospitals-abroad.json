@@ -1241,5 +1241,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Sri Lanka",
+  "name": "Asiri Health (Asiri Hospitals group)",
+  "city": "Colombo",
+  "type": "Private",
+  "postal": "181 Kirula Road, Colombo 05",
+  "phone": "+94 11 452 3300",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

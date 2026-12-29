@@ -53758,6 +53758,1472 @@
      "dept": "Obstetrics and Gynecology"
     }
    ]
+  },
+  {
+   "country": "Sri Lanka",
+   "city": "Colombo",
+   "name": "Asiri Health (Asiri Hospitals group)",
+   "book": "https://asirihealth.com/services/doctor-channeling",
+   "source": "https://asirihealth.com/services/",
+   "note": "Consultant lists published on the group's own service pages (Colombo, Kandy, Galle, Matara and others). Call the hospital to book.",
+   "doctors": [
+    {
+     "name": "Dr. Ajith Kularathne",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Dhananjani Senevirathna",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Gamini Weerakoon",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ghanamoorthy Mayrathan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hansa Sooriyagoda",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. K Suntharesan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Lakshman Bandara",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nawshard Ali",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nawshard Junaideen",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Priyantha Kannangara",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ruwan Munasinghe",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rohini Tennakoon",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Subashini Jayawickrama",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. S N B Dolapihilla",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Thusitha J Wijethunga",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Z Jamaldeen",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yalini Sundararajah",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Stanley Amarasekara",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Godvin Constantine",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. S R DE Silva",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mervin Fernando",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rohan Gunawardena",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Vasantha Hettiarachchi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohan Jayathilaka",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sepalika Mendis",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Gotabaya Ranasinghe",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Vajira Senarathne",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Jagath Herath",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. M R Mubarak",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Jayanthimala Jayawardena",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Tanya Perera",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Asanga Dunuwila",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. N L Amarasena",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shehan Perera",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Namal Wijesinghe",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Anidu Pathirana",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Chandika Ponnamperuma",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. P Prakash Priyadarshan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. M B F Rahuman",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Udith Hasantha Ranawaka",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ruwan Morawakkorala",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sampath Pradeep K Athukorala",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Wasantha Lal Kapuwatta",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Bathiya Ranasinghe",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Roshan Paranamanne",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Thisara Samarawickrama",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Disna Amarathunga",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Chaminda Pushpakumara",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Susitha Amarasinghe",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sampath Withanawasam",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Vajira Malin Gunawardena",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Chamara Rathnayaka",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Suneth Karunarathne",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Wasanthi Rathnayake",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Harshana Samarasinghe",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nadeeja Gamlath Senevirathne",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sanjeewa Rajapaksha",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Pandula Athaudarachchi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. M H M Zacky",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Roshan Gunarathne",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ajantha Rajapaksha",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Charitha Herath",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. P M Janaka Pathiraja",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Thamal Vithanage",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. I R Ragunathan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Manura Lekamwattage",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Suresh Kottegoda",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Champika Vithanagama",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Wasantha Abeywickrama",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Eranga Colombage",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sandun Prabath Iddagoda",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Lalaj Ruchiranga",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Solith Senanayake",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hemal Fernando",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. W S Shantharaj",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nimali Fernando",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Amila Walawwatta",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sandamali Premarathna",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Niroshan C Lokunarangoda",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. M Rayno Navinan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rasika Sovis",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. M H T L N Mahanama",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Sunethra Irugalbandara",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Muditha N Lansakara",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Nalaka B Dissanayake",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Renuke Kannangara",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Aruna Kapuruge",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Ajith Karunarathne",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Rajeeva Pieris",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Rajitha Y DE Silva",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. P N Rajapakse",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Gamini Ranasinghe",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. M N Jazeel",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Amrith Santusht Perera",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Malik DE Soysa",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. M S Mugunthan",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Anil Abeywickrama",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. K Gnanakanthan",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Tolusha Harischandra",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Keerthi Divulwewa",
+     "dept": "Cardiac Electrophysiology"
+    },
+    {
+     "name": "Dr. Saman Prabath Iddagoda",
+     "dept": "Cardiac Electrophysiology"
+    },
+    {
+     "name": "Dr. Asunga Dunuwille",
+     "dept": "Cardiac Electrophysiology"
+    },
+    {
+     "name": "Dr. Amila Shashanka Ratnayake",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Amila Siriwardana",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Dewika Kanapathipillai",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Pragash Shanmuganathan",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Romesh Gunasekera",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Kolitha Karunadasa",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Arunajith Amarasingha",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Elancheliya Pallavan",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Gayan Ekanayake",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Dammika Dissanayake",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Kavinda Rajapakse",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Thushan Beneragama",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Samitha Iddagoda",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. A H M K Abeysinghe",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. R L J Prasantha",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ranga Perera",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Trishni Diana",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ruwan Jayasingh",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sajjiv Ariyasinghe",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Buddhika Dassanayake",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. N V Jayatilaka",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Padma Silva",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Sharika Devinee Gunatilleke",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. T A Nadun Dhammika",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. C Prasanna",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Manjula Herath",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Nadeena Jayasuriya",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Suresh Shanmuganathan",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. S K Jayasinghe",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Hanifa Mohamed Ashraf",
+     "dept": "Oral and Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Noel Somasundaram",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Chaminda Garusinghe",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Samanthi Cooray",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Sachith Abhayaratna",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Manilka Sumanatilleke",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Muditha Weerakkody",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Prasad Katulanda",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Sivatharshya Pathmanathan",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Milanka Wattegama",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Niranjala Meegoda Widanege",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Maulee Arambewela",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Tharanga Samarasekara",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Anuruddha Bandara Kiridena",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Prasadika Jayasekara",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sappumal Ekanayake",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. S B Ethulgama",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. S Selvarathnam",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. W M C Narampanawa",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Zaffarullah Wazeer",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. A D K S N Yasawardena",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. M Sheriff",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. R P Dayasena",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ravindra Kirihena",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Shantha Perera",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rizny Sakkaff",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mihiri Rubasinghe",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ranjith Jayaweera",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. D K Rajapakshe",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ishantha Jayasekara",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Amila Jayarathna",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kavinda Masinghe",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. K R Dayawansa",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kusum Ratnayake",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mahinda Weerasekara",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Prabha Samararon",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. P Sriharanathan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mangala Dissanayake",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Gayan Wijesundara",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Dilani Adhikaram",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Saman Senanayake",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Thissa Senarathne",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Y M S Herath",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kaladevi Sivayoganathan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Pradeepa Kurukulasuriya Siriwardena",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Binara Amarasinghe",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kapila Banduthilaka",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mangala Dhanapala",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rangika Gunarathne",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Saliya Pathirana",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Manel Pasqual",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mangala Gamage",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sujatha Pathirage",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Vasuki Gurusamy",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. M D S Gunetilleke",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kushlani N Gooneratne",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Prasad Pathirana",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Duleepa Baranage",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Deshapriya Dias",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nagaratnam Niroshan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Chameera Bandara",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. L A W Sirisena",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Samanthi Premarathne",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. B G A Vidyatilake",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. D Warnakulasuriya",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. G Sujaharan",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. G A Ranathunga",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Indu Asanka Jayawardane",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Kanishka Karunaratne",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Lakshman Kariyawasam",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. R Sriskanthan",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. S A Ruwanpathirana",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Tilak Dissanayake",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. U D P Ratnasiri",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Y A Gamini Perera",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. A R J P Niyas",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. P Gowry Senthilanathan",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Ramya Pathiraja",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. S F L Akbar",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Lakshman Pallemulla",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Sarath R Samaratunge",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Chaminda Mathota",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Rohantha Periyapperuma",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Sanath Lanerolle",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Chandana Jayasundara",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Janaki Karunasinghe",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Sanath P Akmeemana",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. U G Kariyawasam",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Harsha Atapattu",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. T Kadotgajan",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Ajith Fernando",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Indunil Piyadigama",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Chinthaka Banagala",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Rasika DE Silva",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. P D Liyanagama",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Amila Rubasinghe",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. R Prathapan",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. V Vasantharaja",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Sarada Kannangara",
+     "dept": "Gynecologic Oncology Surgery"
+    },
+    {
+     "name": "Dr. Nalinda Rodrigo",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Rasika Herath",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Ruwan Silva",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Diluk Senadheera",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Achala Abeywardane",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Mohamed Rishard",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Kasun Attanayake",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Achintha Dilshan Dissanayake",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Sampath Beddewattha",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. D Halahakoon",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Hemal Horadagoda",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Indunil Wijeweera",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Janaka Peiris",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sajitha Weerasinghe",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Srini Godevithanage",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. A T Alibhoy",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Arjuna Fernando",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Bimsara Senanayake",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. M T M Riffsy",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Padma Gunarathne",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Senaka Bandusena",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Thashi Chang",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ranjani Gamage",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sunethra Senanayake",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nilanthi Fernando",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. T Thivakaran",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Gamini Pathirana",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Kishara Goonaratne",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Darshana Sirisena",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Kumarangie Vithanage",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. D P C K Ananda Lal",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ranjith Wickramasinghe",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Thilak Thoradeniya",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. W D L Siriwardana",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Lakmal Hewage",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sunil Perera",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. A M Deepal K Attanayake",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. H K DE S Kularatne",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Jayantha Liyanage",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Saman Wadanamby",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sanjeewa Garusinghe",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Maheshi Wijeratne",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Nirukshan Jayaweera",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Yohan Banduwardana Koralege",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Stravinsky Perera",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Charith Nanayakkara",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Duminda Samarawickrama",
+     "dept": "Neurophysiology"
+    },
+    {
+     "name": "Dr. Vajira Weerasinghe",
+     "dept": "Neurophysiology"
+    },
+    {
+     "name": "Dr. S L Fous",
+     "dept": "Pediatric Neurosurgery"
+    },
+    {
+     "name": "Dr. Chathurika Weerarathne",
+     "dept": "Pediatric Neurosurgery"
+    },
+    {
+     "name": "Dr. Anuruddha Padeniya",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Piyara Dilani Ratnayake",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. K A Jithangi Wanigasinghe",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Sanjaya Fernando",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Chryshanth Dalpatadu",
+     "dept": "Pediatric Neurology"
+    },
+    {
+     "name": "Dr. Harsha Madhawa Ariyaratne",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mohomed Shazar Hameed",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Akalanka Jayasinghe",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Anuradha Rajapaksha",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Chandana Herath",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. D M C L B Bopitiya",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Kapila Ranasinghe",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. H J Suraweera",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mohommed Rizmy Moujood",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ralinda Pallawala",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Saman Renuka",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Sunanda Udagedara",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Yasas Jayasinghe",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Narendra Pinto",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ananda Ellawala",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ajith Priyantha Ukwaththaarachchi",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. G L Punchihewa",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. M B P Chinthaka Wijedasa",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Sunil Wijayasinghe",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. V Swarnakumaar",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Chandana R Karunathilake",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Harsha Mendis",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Sumedha S Amarasekara",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. S Sritharan",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Dilshan Munidasa",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Dimuthu Tennakoon",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ashan Abeyewardene",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Manil Fernando",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Eshan Jayaweera",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. S C Kalukottage",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Nirmal Marasinghe",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Rajasekeram Gnanasekeram",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Jeyakumar Janaarthanan",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Indika Weerasinghe",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Kandeepan Kanagaratnam",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Nanda K Amarasinghe",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. K Umapathy",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Lamindu Niroshana",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Melanie Amarasooriya",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mathula Hettiarachchi",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. P Sajeewan",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Sanjaya Abeygunasekara",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Ananda Lamahewage",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Malik Samarasinghe",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Chandima Suriyarachchi",
+     "dept": "Pediatric Surgery"
+    },
+    {
+     "name": "Dr. Channa DE Silva",
+     "dept": "Pediatric Chest Medicine"
+    },
+    {
+     "name": "Dr. Navoda Atapattu",
+     "dept": "Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Hiranya Abeysekara",
+     "dept": "Pediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Anusha Tennekumbura",
+     "dept": "Pediatric Ophthalmology"
+    },
+    {
+     "name": "Dr. Rajeev Sathanandaraja",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. A D T M Sanjeewa Senaka Tennekone",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Samankumara L P C",
+     "dept": "Neonatology and Pediatrics"
+    },
+    {
+     "name": "Dr. Shyama Basnayake",
+     "dept": "Neonatology and Pediatrics"
+    },
+    {
+     "name": "Dr. W D Vindya N Gunasekara",
+     "dept": "Pediatric Nephrology"
+    },
+    {
+     "name": "Dr. Randula Ranawaka",
+     "dept": "Pediatric Nephrology"
+    },
+    {
+     "name": "Dr. Inoka Perera",
+     "dept": "Pediatric Nephrology"
+    },
+    {
+     "name": "Dr. Shanthi Mali DE Silva",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ramya DE Silva",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Dishna DE Silva",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. D H Karunathilaka",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. S P Lamabadusuriya",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Deepal Perera",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Kanagaratnam Sivakumar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Samanmali Sumanasena",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Samantha Waidyanatha",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Pujitha Wickramasinghe",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nalin Gamaathige",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Kosala Karunaratne",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Punyani Bandutilake",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Rukmal Gunatilaka",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. P W Prasad Chathurangana",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Shaman Rajindrajith",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Viraj Jayasinghe",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Shyamini Adikaram",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Kavinda Chandimal Dayasiri",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. M Iflal Zubair",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Nirodhika Dayarathne",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Surin Jayawardene",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. R M Surantha Perera",
+     "dept": "Pediatrics and Neonatology"
+    }
+   ]
   }
  ]
 }
