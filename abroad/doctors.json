@@ -44524,6 +44524,816 @@
      "dept": "Nephrology"
     }
    ]
+  },
+  {
+   "country": "Maldives",
+   "city": "Male",
+   "name": "Indira Gandhi Memorial Hospital (IGMH)",
+   "book": "",
+   "source": "https://www.igmh.gov.mv/en/doctors",
+   "note": "Doctor list from IGMH's own Find a Doctor page (about 200 of 230 read), 30 Dec 2026",
+   "doctors": [
+    {
+     "name": "Dr. Ali Aafee",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Hammad Adam",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Moosa Hussain",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Fathmath Shana Mohamed",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Salman Nizam",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Dhiyana Abdul Rahman",
+     "dept": "Orthodontics"
+    },
+    {
+     "name": "Dr. Mariyam Rafaa",
+     "dept": "Pediatric Dentistry"
+    },
+    {
+     "name": "Dr. Muaz Moosa",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shausha Mohamed Anees",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Faisal",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Hussain Hameed",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Rifshan Ismail",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Maeesha Solih",
+     "dept": "Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Faraahath Moosa",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Anoosha Ahmed",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Munshid",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ahmed Mohamed Samir Abdelmohsen Mohamed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Saurav Sunder Shrestha",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Yasmin Mohamed Ahmed Elhanafy Shehata",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mariyam Muzna Mohamed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Subash",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aminath Nazeer",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aishath Naura",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mariyam Irufa Musthafa",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Fathimath Hasna Mohamed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mohamed Serour Nasr Mansour",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ibrahim Shiham",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Ibrahim Misbah",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ibthisaam Ibrahim",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Zooshan",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Rasheed",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ibrahim Faisal",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Aung Kyaw Thu",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Abdulla Isneen Hilmy",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Fathimath Mohamed",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Hassan Shafeeq",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Su Myat Pyae",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Nihla Ali Rasheed",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Fathimath Nadiyaa",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Hafsa Mohamed",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Jinah Ahmed",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Zubair Mohamed Didi",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Fathimath Shamaa Shareef",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Fathimath Mufliha",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Basma Ibrahim Sobir",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aminath Arifa",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shoaib Ahmad",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Gunjan Khadka",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Fathimath Seena",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Aminath Zahra",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Fathimath Abdulla Zuhair",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Ali Nazeem",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Ali Abdulla Latheef",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Rajib Kumar Dey",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Moosa Murad",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Migdhaadh",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Sham",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Aminath Asma",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Aishath Shibana Ahmed",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Hana Nooh",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Fathimath Shoora",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Shimna Gasim",
+     "dept": "Dental Officer"
+    },
+    {
+     "name": "Dr. Adam Ismail",
+     "dept": "Dental Officer"
+    },
+    {
+     "name": "Dr. Shirmeen Mohamed",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Fatimath Shazma Rameez",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Eeman Mohamed",
+     "dept": "Dental Officer"
+    },
+    {
+     "name": "Dr. Shimal Thasneem",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Milza Abdul Muhsin",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sandeep Raj Dahal",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Thet Wai Kyaw",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Mohamed Sunil",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohamed Mausool Siraj",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Miqdhaadh Shareef",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mahmoud Moustafa Elsayed",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Saher N. H. Alnakhal Abeer",
+     "dept": "Internal Medicine & Endocrinology"
+    },
+    {
+     "name": "Dr. Hameer Saif Talpur",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Abdelmoniem Elsayed Abdelmoneim Mohamed Allam",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Hussain Juman Jaleel",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Aishath Neena Shareef",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Shanaz Dole",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Juwairiya Ahmed",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Mohamed Aseel Jaleel",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Hawwa Hana",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Mohamed Siruhan",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Shahid Ali",
+     "dept": "Oral & Maxillo Facial Surgery"
+    },
+    {
+     "name": "Dr. Nuha Rasheed",
+     "dept": "Dental Officer"
+    },
+    {
+     "name": "Dr. Ibrahim Hashem Ibrahim Elgazzar",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Nyi Soe Min",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Ja Mann",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Afzal Ahmad",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Atwa Arafat Atwa Mohammed Farag",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Ahmed R Ragab Zubi",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Imran Mohamed Adam",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Ibrahim Adhil",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Muzayyan Mohamed",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Shareef Abdul Majeed",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Abdulla Ubaid",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Aishath Azna Ali",
+     "dept": "Surgical Gastreonterology, Bariatric, And Metabolic Surgery"
+    },
+    {
+     "name": "Dr. Afnan Mohsen Sami Abdelhamid Zaki",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mubbashir Ali Baig",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Chandra Prakash Yadav",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ali Niyaf",
+     "dept": "Neuro-surgery"
+    },
+    {
+     "name": "Dr. Myintzu Thaw",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Amru Ahmed",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Mohamed Shifan",
+     "dept": "Onco Surgery"
+    },
+    {
+     "name": "Dr. Mariyam Yoomy",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jemal Girma Mohammed",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ali Abbas Murshed Abuabdallah",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ahmed Mahmoud Sami Ahmed Hussein",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Hussain Faisal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ismail Zahir",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sushil Kumar Thakur",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Si Thu Hein",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Phyo Thu Han",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Muhammad Waqas",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mihunath Musthafa",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ahmed Ibrahim Abdelghafar Darweesh",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mohamed Elsayed",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sinaanath Hussain",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Hamsa Arif Rasheed",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Shree Krishna",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Aminath Minna Hussain",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Samahath",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Ahmed Saeed",
+     "dept": "Paediatric Pulmonology"
+    },
+    {
+     "name": "Dr. Mohamed Azzam",
+     "dept": "Vitreo-retinal Surgery"
+    },
+    {
+     "name": "Dr. Ahmad Alkamel Hamed Mosa",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Aminath Saleem",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Fathimath Shaamaly Jaufar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Suu Lai Khine",
+     "dept": "General Practice"
+    },
+    {
+     "name": "Dr. Fahira Ahmed Rasheed",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Aminath Zeyba Ahmed",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Hazumath Waheedha",
+     "dept": "Dental Officer"
+    },
+    {
+     "name": "Dr. Hawwa Majda",
+     "dept": "Dental Officer"
+    },
+    {
+     "name": "Dr. Mohamed Nafiz Ahmed",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Fathimath Malaka Adhil",
+     "dept": "Dental Officer"
+    },
+    {
+     "name": "Dr. Shaufa Waheed",
+     "dept": "Dental Officer"
+    },
+    {
+     "name": "Dr. Khaulath Mohamed",
+     "dept": "Senior Dental Officer"
+    },
+    {
+     "name": "Dr. Lae Lae Zaw",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Aref Saber Mahmoud",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Nasheed",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Piyush Niroula",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ali Mafaz Rasheed",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Santosh Kumar Kalla",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Fathmath Iyaany Abdul Matheen",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Dileep Kumar Lohano",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Than Dar Su Hlaing",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Aishath Reema",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Aminath Luhushan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Nashwa Ahmed",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mahfooza Moosa",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mohamed Haikal Abdul Rahman",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ahmad Hisham Abdelhalim Ali",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Samee Ali",
+     "dept": "E.n.t"
+    },
+    {
+     "name": "Dr. Yi Mon Thant",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Aishath Eleena",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Nway Nway Theint Zaw",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mohamed Waheed",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Mariyam Niyaz",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Ibrahim Sujau",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Mariyam Shahana Mufeed",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hiyan Habeeb",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Ali Shafeeq",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mariyam Efa Abdul Gafoor",
+     "dept": "Endodontics"
+    },
+    {
+     "name": "Dr. Aminath Ihusana",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mohamed Muthuim",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Fathuhulla Saeed",
+     "dept": "Oral And Maxillo Facial Surgery"
+    },
+    {
+     "name": "Dr. Mariyam Mahiya",
+     "dept": "Endodontics"
+    },
+    {
+     "name": "Dr. Ahmed Abdulla",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Nadheema Rasheed",
+     "dept": "Orthodontics"
+    },
+    {
+     "name": "Dr. Abdulla Adsar",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mohamed Shaneez Najmy",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmed Shifaz",
+     "dept": "E.n.t"
+    },
+    {
+     "name": "Dr. Meeza Haany",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Niyasha Ibrahim Mohamed",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Fathimath Sausan Naseem",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Abdelwahed Mohamed Bayomy",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Ali",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Ismail",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Bina Sing Gurgung",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Aminath Shauna",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Fatima Riaz",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Abdulla Nazim",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Shooga Moosa",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Khadheejath Saamira",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Arif Mohamed",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Shanooha Mansoor",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Prakriti Kunwar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Hafiz Adil Umer",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Praynjal Pakhrin",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Muhammad Ibrahim Zaka",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Amira Salaama Mohamed Mohamed Ibrahim",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Syed Imtiaz Ali Zaidi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sandar Shune Let Aung",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Muhammad Owais",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bishan Limbu",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Saindra Shrestha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Abdul Shakoor",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sadhima Rasheed",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Zulaikha Maee",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Asadh Mohamed Shaheed",
+     "dept": "Anaesthesiology, Pain Specialist"
+    }
+   ]
   }
  ]
 }
