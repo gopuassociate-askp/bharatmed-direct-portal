@@ -5506,6 +5506,792 @@
      "dept": "Consultant General Surgery"
     }
    ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "King's College Hospital London in Dubai",
+   "book": "https://kingscollegehospitaldubai.com/doctors/",
+   "source": "https://kingscollegehospitaldubai.com/doctors/",
+   "note": "Names and titles from the hospital's own Doctors page, 29 Dec 2026.",
+   "doctors": [
+    {
+     "name": "Dr. Abderrhaim Ali Mohammedali Dabora",
+     "dept": "Consultant General Surgery (HPB & Liver Transplantation)"
+    },
+    {
+     "name": "Dr. Abdul Karim Msaddi",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Adil Obeid",
+     "dept": "Consultant Nephrologist"
+    },
+    {
+     "name": "Dr. Afshan Shah",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Farah Abdulrahman",
+     "dept": "Consultant Vascular Surgeon"
+    },
+    {
+     "name": "Dr. Akbar Ali",
+     "dept": "Specialist Dermatologist"
+    },
+    {
+     "name": "Dr. Alaa Kasid Witwit",
+     "dept": "Consultant Radiologist"
+    },
+    {
+     "name": "Dr. Alain Abdallah",
+     "dept": "Consultant Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Ali Ali",
+     "dept": "Consultant Family Medicine & Sports Doctor"
+    },
+    {
+     "name": "Dr. Ali K Moussavi",
+     "dept": "Specialist Cardiologist"
+    },
+    {
+     "name": "Dr. Ali Kahila",
+     "dept": "Specialist Dermatologist"
+    },
+    {
+     "name": "Dr. Ali Razzak",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Alia Issa",
+     "dept": "Specialist General Ophthalmologist"
+    },
+    {
+     "name": "Dr. Amal Sheikh",
+     "dept": "General Dentist"
+    },
+    {
+     "name": "Dr. Aman Seyf",
+     "dept": "Consultant Dermatologist"
+    },
+    {
+     "name": "Dr. Ana Catarina Moreira",
+     "dept": "Specialist Pulmonologist"
+    },
+    {
+     "name": "Dr. Andreas Tsiakkas",
+     "dept": "Consultant Obstetrics Gynaecology & Fetal Medicine"
+    },
+    {
+     "name": "Dr. Ane Crespo Cuevas",
+     "dept": "Consultant Neurologist"
+    },
+    {
+     "name": "Dr. Aneela Darbar",
+     "dept": "Consultant Neurosurgeon"
+    },
+    {
+     "name": "Dr. Anil Dhawan",
+     "dept": "Consultant Paediatrician"
+    },
+    {
+     "name": "Dr. Anushay Ghaffar Khan",
+     "dept": "Lead General Dentist"
+    },
+    {
+     "name": "Dr. Asif Sattar",
+     "dept": "Consultant Pulmonologist"
+    },
+    {
+     "name": "Dr. Ayman Al Jundi",
+     "dept": "Pediatric Surgeon"
+    },
+    {
+     "name": "Dr. Ayman Jabbar",
+     "dept": "Consultant Paediatrician"
+    },
+    {
+     "name": "Dr. Babar Bashir Chaudhri",
+     "dept": "Consultant Cardiothoracic Surgeon"
+    },
+    {
+     "name": "Dr. Baher Ashour",
+     "dept": "Consultant ENT"
+    },
+    {
+     "name": "Dr. Bhavna Khan",
+     "dept": "Consultant Rheumatology"
+    },
+    {
+     "name": "Dr. Biju Krishnan",
+     "dept": "Consultant Clinical Hematology"
+    },
+    {
+     "name": "Dr. Bratislav Spica",
+     "dept": "Specialist General Surgeon"
+    },
+    {
+     "name": "Dr. Chanshik Shim",
+     "dept": "Head of Wooridul Spine Center"
+    },
+    {
+     "name": "Dr. Charalampos Harry Kremmydas",
+     "dept": "Specialist Orthopaedic Surgeon"
+    },
+    {
+     "name": "Dr. Christiana Savvidou",
+     "dept": "Specialist Orthopaedic Surgeon"
+    },
+    {
+     "name": "Dr. Dalia Nagui Rizk",
+     "dept": "Consultant Psychiatry"
+    },
+    {
+     "name": "Dr. Deepa Khandelwal Vats",
+     "dept": "Specialist ENT"
+    },
+    {
+     "name": "Dr. Deepika Parihar",
+     "dept": "Psychiatrist"
+    },
+    {
+     "name": "Dr. Denesh Gopalan",
+     "dept": "Specialist Gastroenterology"
+    },
+    {
+     "name": "Dr. Donghoon Oh",
+     "dept": "Consultant Neurologist"
+    },
+    {
+     "name": "Dr. Basem A Khalil",
+     "dept": "Professor of Paediatric Surgery"
+    },
+    {
+     "name": "Dragana Spica",
+     "dept": "Aesthetic, Reconstructive & Plastic Surgery"
+    },
+    {
+     "name": "Dr. Ed Ashtar",
+     "dept": "Consultant Oncologist & Hematologist"
+    },
+    {
+     "name": "Dr. Ehab Aldlyami",
+     "dept": "Consultant Orthopedic Surgeon (Hand & Wrist)"
+    },
+    {
+     "name": "Dr. Eleanor Mccarthy",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Elif Basol",
+     "dept": "Specialist Obstetrician and Gynecologist"
+    },
+    {
+     "name": "Dr. Emad Tawfik",
+     "dept": "Specialist Orthopaedic Surgeon"
+    },
+    {
+     "name": "Dr. Emran Ghaffar Khan",
+     "dept": "Medical Director, Diabetes & Endocrinology"
+    },
+    {
+     "name": "Dr. Esieza Ikazoboh-Osezua",
+     "dept": "Consultant Paediatrics (Endocrinology)"
+    },
+    {
+     "name": "Dr. Esra Mejid",
+     "dept": "Consultant Obstetrician and Gynaecologist"
+    },
+    {
+     "name": "Dr. Faheem Latheef",
+     "dept": "Consultant Dermatologist & Allergy Specialist"
+    },
+    {
+     "name": "Dr. Farha Khalil",
+     "dept": "Consultant Dermatologist, Allergist & Immunologist"
+    },
+    {
+     "name": "Dr. Farid Ghasemzadeh Mojaveri",
+     "dept": "Consultant Orthopedic Surgeon"
+    },
+    {
+     "name": "Dr. Farooq Khan",
+     "dept": "Consultant Hepatologist & Gastroenterologist"
+    },
+    {
+     "name": "Dr. Fatima Khan",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Fatimah Noori Alogaili",
+     "dept": "General Dentist"
+    },
+    {
+     "name": "Dr. Firas Younis",
+     "dept": "Consultant General and Colorectal Surgeon"
+    },
+    {
+     "name": "Dr. Georgios Kapsas",
+     "dept": "Consultant Neuroradiologist"
+    },
+    {
+     "name": "Dr. Ghita Harifi",
+     "dept": "Consultant Rheumatologist"
+    },
+    {
+     "name": "Dr. Gowri Ramanathan",
+     "dept": "Consultant Obstetrician and Gynaecologist (Fetal Medicine)"
+    },
+    {
+     "name": "Dr. Guy Chung-Faye",
+     "dept": "Consultant Gastroenterologist"
+    },
+    {
+     "name": "Dr. Haitham Al-Hashimi",
+     "dept": "Consultant Cardiologist"
+    },
+    {
+     "name": "Dr. Hajra Adil",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Hammad Bajwa",
+     "dept": "Consultant Endocrinologist"
+    },
+    {
+     "name": "Dr. Harikumar Nair",
+     "dept": "Consultant Neonatologist"
+    },
+    {
+     "name": "Dr. Hasan Alogaily",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Hena Firoza Kalam",
+     "dept": "Obstetrician and Gynecologist"
+    },
+    {
+     "name": "Dr. Hesham Souka",
+     "dept": "Consultant General Surgeon"
+    },
+    {
+     "name": "Dr. Hussain Ibrahem",
+     "dept": "Consultant Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Ibrahim Abd Elrahman",
+     "dept": "Consultant Gynaecologist"
+    },
+    {
+     "name": "Dr. Ida Laila Amir",
+     "dept": "Consultant ENT Surgeon"
+    },
+    {
+     "name": "Dr. Imtiaz Hashmi",
+     "dept": "Specialist Orthopaedic Surgeon, Director of Spine Centre"
+    },
+    {
+     "name": "Dr. Ismail Abbara",
+     "dept": "Consultant Urologist"
+    },
+    {
+     "name": "Dr. Ithar Alkheder",
+     "dept": "Specialist Ophthalmology"
+    },
+    {
+     "name": "Dr. James Douglas Aitchison",
+     "dept": "Consultant Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Jawad Bashir",
+     "dept": "Consultant Endocrinologist, Diabetologist"
+    },
+    {
+     "name": "Dr. Johanna Petro Nella Mulder",
+     "dept": "Consultant Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Jongdae Park",
+     "dept": "Specialist General Surgery / Spine Surgery"
+    },
+    {
+     "name": "Dr. Joseph Abboud",
+     "dept": "Consultant Obstetrician and Gynaecologist"
+    },
+    {
+     "name": "Dr. Joseph Sleiman",
+     "dept": "Consultant ENT Surgeon"
+    },
+    {
+     "name": "Dr. Kaiser Raja",
+     "dept": "Consultant Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Kartic Narayanan Rajaram",
+     "dept": "Consultant Oral Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Kiyoung Choi",
+     "dept": "Consultant Neurosurgeon"
+    },
+    {
+     "name": "Dr. Krishna Prasad Meda",
+     "dept": "Consultant Orthopaedic (Foot and Ankle) Surgeon"
+    },
+    {
+     "name": "Dr. Kubra Zengin Altintas",
+     "dept": "Functional and Aesthetic Gynaecologist"
+    },
+    {
+     "name": "Dr. Lali Pataridze",
+     "dept": "Specialist Pediatrician"
+    },
+    {
+     "name": "Dr. Lama Jalouk",
+     "dept": "Specialist Dermatologist"
+    },
+    {
+     "name": "Dr. Layla Abdulraheem Almarzooqi",
+     "dept": "Consultant Pediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Layla Al Marzooqi",
+     "dept": "Specialist Cardiologist"
+    },
+    {
+     "name": "Dr. Lina Skutaite",
+     "dept": "Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Lisa Sharkey",
+     "dept": "Consultant Gastroenterology"
+    },
+    {
+     "name": "Dr. Lucy Rany Khan",
+     "dept": "Consultant Oncoplastic and Cosmetic Breast Surgeon"
+    },
+    {
+     "name": "Dr. Magda Moussa",
+     "dept": "Specialist Cardiologist"
+    },
+    {
+     "name": "Dr. Maria Theresa Reyes",
+     "dept": "Consultant Neonatologist & Paediatrics"
+    },
+    {
+     "name": "Dr. Marjan Shah",
+     "dept": "Consultant Dermatologist"
+    },
+    {
+     "name": "Dr. Marlain Mubarak",
+     "dept": "Consultant Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Martin Bitzan",
+     "dept": "Pediatric Nephrologist"
+    },
+    {
+     "name": "Dr. Martin Peter Moody",
+     "dept": "Consultant Urological Surgeon"
+    },
+    {
+     "name": "Dr. Masood Khan",
+     "dept": "Consultant Interventional Cardiologist"
+    },
+    {
+     "name": "Dr. Maysarah Alawneh",
+     "dept": "Maternal and Fetal Medicine"
+    },
+    {
+     "name": "Dr. Mehmood Butt",
+     "dept": "Head of the Cardiovascular Department"
+    },
+    {
+     "name": "Dr. Michael Timms",
+     "dept": "Consultant ENT Surgeon"
+    },
+    {
+     "name": "Dr. Miguel Morcillo",
+     "dept": "Consultant Ophthalmologist"
+    },
+    {
+     "name": "Dr. Millicent Alache Bello",
+     "dept": "Director of Breast Unit, Breast Surgery"
+    },
+    {
+     "name": "Dr. Mohamed El Toukhy",
+     "dept": "Consultant Interventional Pain Management"
+    },
+    {
+     "name": "Dr. Mohamed Rela",
+     "dept": "Professor of Liver Surgery and Transplantation"
+    },
+    {
+     "name": "Dr. Mohammad Khoshzaban",
+     "dept": "Consultant Interventional Radiology"
+    },
+    {
+     "name": "Dr. Mohammad Sadiq Jeeyavudeen",
+     "dept": "Consultant Endocrinologist"
+    },
+    {
+     "name": "Dr. Mohammed Abdulraheem",
+     "dept": "Head of Critical Care, Anesthesia"
+    },
+    {
+     "name": "Dr. Momin Kamal Shah",
+     "dept": "Consultant Endocrinologist & Internal Medicine"
+    },
+    {
+     "name": "Dr. Mouhsen Al Hosein",
+     "dept": "Consultant General Laparoscopic Surgeon"
+    },
+    {
+     "name": "Dr. Moustafa Kassas",
+     "dept": "General Dentist"
+    },
+    {
+     "name": "Dr. Muhammad Eyad Ba'Ath",
+     "dept": "Consultant Pediatric Surgeon"
+    },
+    {
+     "name": "Dr. Muhammad Owais Murtaza",
+     "dept": "Consultant Endocrinologist & Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammed Khalid Naseen Chishti",
+     "dept": "Consultant Neurosurgeon"
+    },
+    {
+     "name": "Dr. Murad Abdunabi",
+     "dept": "Consultant Orthopedic Surgeon"
+    },
+    {
+     "name": "Dr. Murali Subramaniam",
+     "dept": "Consultant Vascular Surgeon"
+    },
+    {
+     "name": "Dr. Murtaza Najmi",
+     "dept": "Specialist ENT Surgeon"
+    },
+    {
+     "name": "Dr. Mustafa Jamal Ahmed",
+     "dept": "Consultant Nephrologist"
+    },
+    {
+     "name": "Dr. Mustafa Khaled",
+     "dept": "Specialist Pediatrician"
+    },
+    {
+     "name": "Dr. Muthana Sartawi",
+     "dept": "Consultant Orthopaedic Surgeon"
+    },
+    {
+     "name": "Dr. Nageswar Bandla",
+     "dept": "Consultant Critical Care and Anaesthesiology"
+    },
+    {
+     "name": "Dr. Namrata Narendra Jadhav",
+     "dept": "Specialist Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Nelly Ahmed Fouad Koshty",
+     "dept": "General Dentist"
+    },
+    {
+     "name": "Dr. Nicandro Figueiredo",
+     "dept": "Consultant Spinal Neurosurgeon"
+    },
+    {
+     "name": "Dr. Nidhi Sapolia",
+     "dept": "Specialist Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Nighat Aftab",
+     "dept": "Consultant Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Nikhil Ganjoo",
+     "dept": "Consultant Paediatrician"
+    },
+    {
+     "name": "Dr. Nikil Sudarsan",
+     "dept": "Consultant Paediatrics (Genomics)"
+    },
+    {
+     "name": "Dr. Nirmala Murthy",
+     "dept": "Consultant Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Nitin Verma",
+     "dept": "Consultant Pediatrician"
+    },
+    {
+     "name": "Dr. Olena Garmish",
+     "dept": "Specialist Rheumatologist"
+    },
+    {
+     "name": "Dr. Olusegun John Oluwole",
+     "dept": "Specialist Neurologist"
+    },
+    {
+     "name": "Dr. Omar Ayoub",
+     "dept": "Consultant ENT Surgeon"
+    },
+    {
+     "name": "Dr. Osama Omar",
+     "dept": "Consultant Orthopedic Surgeon (Upper Limb & Shoulder)"
+    },
+    {
+     "name": "Dr. Pooja Khanna",
+     "dept": "Consultant Gastroenterologist and Hepatologist"
+    },
+    {
+     "name": "Dr. Sergey Leontyev",
+     "dept": "Consultant Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Thomas Nau",
+     "dept": "Consultant Orthopaedic Surgeon"
+    },
+    {
+     "name": "Dr. Raied A Hamoudi",
+     "dept": "Consultant Gynaecologist"
+    },
+    {
+     "name": "Dr. Rajamanickam Jayaraj",
+     "dept": "Consultant Paediatrician and Paediatric Pulmonologist"
+    },
+    {
+     "name": "Dr. Rajeev Tomar",
+     "dept": "Clinical Director, Paediatrics"
+    },
+    {
+     "name": "Dr. Rajesh Phatak",
+     "dept": "Consultant Pediatric Critical Care"
+    },
+    {
+     "name": "Dr. Rakesh Rai",
+     "dept": "Consultant Hepato-Pancreato-Biliary Surgeon"
+    },
+    {
+     "name": "Dr. Ranjeev Singh Bhangoo",
+     "dept": "Consultant Neurosurgeon"
+    },
+    {
+     "name": "Dr. Rashmi Mugur Nagappa",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Raymond Hreiche",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Rehan Saif",
+     "dept": "Consultant General Surgery (HPB)"
+    },
+    {
+     "name": "Dr. Reshma Samir Naik",
+     "dept": "General Dentist and Implantologist"
+    },
+    {
+     "name": "Dr. Riad Mounayer",
+     "dept": "Specialist ENT"
+    },
+    {
+     "name": "Dr. Ritu Khare",
+     "dept": "Specialist General Surgeon"
+    },
+    {
+     "name": "Dr. Roberto Puxeddu",
+     "dept": "Consultant Surgical Services"
+    },
+    {
+     "name": "Dr. Rouba Abdennour",
+     "dept": "Specialist Pediatrics and Adolescent Medicine"
+    },
+    {
+     "name": "Dr. S. Shireen Ahmad",
+     "dept": "Consultant Breast Radiologist"
+    },
+    {
+     "name": "Dr. Sabeen Adil",
+     "dept": "General Practitioner"
+    },
+    {
+     "name": "Dr. Sadeem Bashiti",
+     "dept": "Consultant Paediatrician"
+    },
+    {
+     "name": "Dr. Sahithi Nishtala",
+     "dept": "Consultant Radiologist"
+    },
+    {
+     "name": "Dr. Sajeev Job",
+     "dept": "Consultant Pediatrics (Neonatology)"
+    },
+    {
+     "name": "Dr. Sakina Koubeh",
+     "dept": "Consultant Endocrinologist & Internal Medicine"
+    },
+    {
+     "name": "Dr. Salma Yassine",
+     "dept": "Consultant Ophthalmologist"
+    },
+    {
+     "name": "Dr. Sameh Fakhry",
+     "dept": "Consultant Gastroenterology"
+    },
+    {
+     "name": "Dr. Samer Obeidat",
+     "dept": "Consultant Urological Surgeon"
+    },
+    {
+     "name": "Dr. Samir Hassan Naik",
+     "dept": "Consultant Pulmonology"
+    },
+    {
+     "name": "Dr. Sanjeev Bassi",
+     "dept": "Consultant Neurosurgeon"
+    },
+    {
+     "name": "Dr. Sankar Sripada",
+     "dept": "Consultant Trauma and Orthopedic Surgeon"
+    },
+    {
+     "name": "Dr. Sema Faikova",
+     "dept": "Specialist Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Shabeeha K Rana",
+     "dept": "Consultant Clinical Hematology"
+    },
+    {
+     "name": "Dr. Shahid Peerbhoy",
+     "dept": "Consultant Pulmonologist"
+    },
+    {
+     "name": "Dr. Shahzad Shah",
+     "dept": "Consultant Urological Surgeon"
+    },
+    {
+     "name": "Dr. Shine Ashokan",
+     "dept": "Musculoskeletal & Sports Medicine"
+    },
+    {
+     "name": "Dr. Siddiq Anwar",
+     "dept": "Consultant Nephrologist"
+    },
+    {
+     "name": "Dr. Somaya Saddik",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Sophia Shamshad",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Sophie Racktoo",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Stephan Ortner",
+     "dept": "Consultant Orthopedic Surgeon"
+    },
+    {
+     "name": "Dr. Suhair Twaij",
+     "dept": "Consultant Ophthalmologist"
+    },
+    {
+     "name": "Dr. Sura Thamer Alwan",
+     "dept": "Consultant Obstetrician and Gynaecologist"
+    },
+    {
+     "name": "Dr. Suresh Annamalai",
+     "dept": "Consultant Paediatric Trauma and Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Suruchi Vohra",
+     "dept": "Specialist Dermatologist"
+    },
+    {
+     "name": "Dr. Syed Adnan Munaf",
+     "dept": "Consultant Paediatrician"
+    },
+    {
+     "name": "Dr. Syed Monawer Karim",
+     "dept": "Consultant Oncologist"
+    },
+    {
+     "name": "Dr. Tashfeen Siddiq Ali",
+     "dept": "Consultant Emergency Medicine"
+    },
+    {
+     "name": "Dr. Tatiana Khoury",
+     "dept": "Specialist Diagnostic Radiology"
+    },
+    {
+     "name": "Dr. Tetyana Palamarchuk",
+     "dept": "Consultant Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Tetyana Proenca",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Tharaq Barami",
+     "dept": "Consultant Rheumatology"
+    },
+    {
+     "name": "Dr. Ubaid Shah",
+     "dept": "Consultant Pediatric Neurologist"
+    },
+    {
+     "name": "Dr. Umesh Nihalani",
+     "dept": "Specialist Dermatologist"
+    },
+    {
+     "name": "Dr. Vinod Metta",
+     "dept": "Movement Disorders and Parkinson's"
+    },
+    {
+     "name": "Dr. Vishnuvardhan Reddy Meedimale",
+     "dept": "Consultant Paediatrician"
+    },
+    {
+     "name": "Dr. Vittorio Iantorno",
+     "dept": "Consultant Neurologist"
+    },
+    {
+     "name": "Dr. Waleed Al-Jelawi",
+     "dept": "Consultant Internal Medicine"
+    },
+    {
+     "name": "Dr. Yaser El-Gazzar",
+     "dept": "Consultant Gastroenterologist and Hepatologist"
+    },
+    {
+     "name": "Dr. Yasmin Giambrone",
+     "dept": "Consultant Diagnostic Radiology"
+    },
+    {
+     "name": "Dr. Yasser Khattab",
+     "dept": "Consultant Plastic and Reconstructive Surgeon"
+    },
+    {
+     "name": "Dr. Zahra Khan",
+     "dept": "Consultant Family Medicine"
+    },
+    {
+     "name": "Dr. Zeeshan Khan",
+     "dept": "Specialist Internal Medicine"
+    },
+    {
+     "name": "Dr. Ziad King",
+     "dept": "Consultant Pediatrician"
+    }
+   ]
   }
  ]
 }

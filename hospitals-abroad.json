@@ -361,5 +361,16 @@
   "email": "info@azhd.ae",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "King's College Hospital London in Dubai",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
