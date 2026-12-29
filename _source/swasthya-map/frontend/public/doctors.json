@@ -193729,6 +193729,116 @@
      "dept": "Urology (urinary tract)"
     }
    ]
+  },
+  {
+   "ids": [
+    "mAllIndiaInstituteofM"
+   ],
+   "name": "All India Institute of Medical Sciences (AIIMS), Madurai",
+   "city": "Madurai",
+   "state": "Tamil Nadu",
+   "phone": "0452 2481109",
+   "book": "https://www.aiimsmadurai.edu.in/",
+   "source": "https://www.aiimsmadurai.edu.in/ (department faculty pages)",
+   "note": "Faculty pages for orthopaedics, ENT and psychiatry could not be read; those departments are missing here.",
+   "doctors": [
+    {
+     "name": "Dr. Manuj Kumar Sarkar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sabu Augustine",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Deepa M",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Konnepati Sushma",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Bennett Philip A",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Saravana Babu M S",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kirthiha G",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Rajkumar S",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. C.P. Ganesh Babu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. S. Sudharsanan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. M. Emil Phinehas",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Priyadharshini C",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Srilakshmi N",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yavana Suriya J",
+     "dept": "Obstetrics and Gynaecology (women)"
+    },
+    {
+     "name": "Dr. K Sasikala",
+     "dept": "Obstetrics and Gynaecology (women)"
+    },
+    {
+     "name": "Dr. Carolin Solomi V",
+     "dept": "Obstetrics and Gynaecology (women)"
+    },
+    {
+     "name": "Dr. Jenish Rajma J",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Muthu Chidambaram N",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Kalyanaprabhakaran B",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Raja A.M",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Balamurugan R",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Prabhakaran N",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Vinupriya S",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Rengarajan R",
+     "dept": "Radiodiagnosis (scans)"
+    }
+   ]
   }
  ]
 }
