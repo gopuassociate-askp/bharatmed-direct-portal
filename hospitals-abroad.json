@@ -823,5 +823,16 @@
   "email": "admin@nams.org.np",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Cleveland Clinic Abu Dhabi",
+  "city": "Abu Dhabi",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

@@ -23796,6 +23796,2008 @@
      "dept": "Eye"
     }
    ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Abu Dhabi",
+   "name": "Cleveland Clinic Abu Dhabi",
+   "book": "https://www.clevelandclinicabudhabi.ae/en/find-a-doctor",
+   "source": "Cleveland Clinic Abu Dhabi Find a Doctor page",
+   "note": "Doctors listed on the hospital's own Find a Doctor page; department is the specialty it shows.",
+   "doctors": [
+    {
+     "name": "Dr. Georges-Pascal Haber",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ardeshir Zia Hashmi",
+     "dept": "Preventive Medicine"
+    },
+    {
+     "name": "Dr. Gopal Bhatnagar",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. John H. Rodriguez",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Robert Abouassaly",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Stephen R. Grobmyer",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Syed Irteza Hussain",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Alok Azad Anand",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Ayesha Ahmed",
+     "dept": "Psychiatry & Behavioral Health"
+    },
+    {
+     "name": "Dr. Fadi Hijazi",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Fadi Youness",
+     "dept": "Interventional Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Fady Geara",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Hicham Abada",
+     "dept": "Interventional Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Houssam Younes",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. John Rickard",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Mahdi Shkoukani",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Mariam AlHilli",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Mohamad Mooty",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Reda Tolba",
+     "dept": "Pain Medicine"
+    },
+    {
+     "name": "Dr. Samer El-Kaissi",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Seher Ahmad",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Shiva Kumar",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Timothy Souster",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Usman Ahmad",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Waleed A. Hassen",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Yasdet Maldonado",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Zaid Zoumot",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Manuelita Mazza",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Nausheen Ahmed",
+     "dept": "Hematology & Blood Cancer"
+    },
+    {
+     "name": "Dr. Rajaie A. Namas",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Abdallah Slim",
+     "dept": "Abdominal Transplant"
+    },
+    {
+     "name": "Dr. Abdulkadar Parpia",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Abdulkadir A. Salhan",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Abdullah Shatnawei",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Abed Hmaid",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Ady Assaf",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Ahmad Bayrlee",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Ahmad Matalkah",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Ahmad Raza",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Ahmed AlHammadi",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Ahmed Alsakha",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Bafadel",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Ahmed S. Aldhaheri",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ahmed Sherif",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Ahsan Chaudhary",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Aiman Smer",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Ajlan Al Zaki",
+     "dept": "Hematology & Blood Cancer"
+    },
+    {
+     "name": "Dr. Ajmal Kazman",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Alaa Salama",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Alaeddin Barham",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ali Al Jaberi",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Ali Al Sagre",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Ali Wahla",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Allison C. Herbert",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Amad Ud Din",
+     "dept": "Psychiatry & Behavioral Health"
+    },
+    {
+     "name": "Dr. Amal Saad",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Amer AlKhatib",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Amir Malik",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Amira Siyam",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Amit Jain",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ammar Kheir",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Anastasios G. Hantzakos",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Andres Obeso",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Andrew Malem",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Andrew P. Saffin",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Antoine Haddad",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Anu Jacob",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Arif O. Khan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Arshad Ghori",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Artemisia Dimostheni",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Arun Kumar",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ashraf M. Al Azzoni",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Asia Mubashir",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Asim Malik",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Asiya Khan",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Aws Hamid",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Aya Doudin",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Aya Itani",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Aydamir Alrakawi",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ayman S. Moussa",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Azeem Saeed",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Baraa M. Abduljawad",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Bassel M. Jallad",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Batool Jamal Abuhalimeh",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Binu Easaw",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Boris Tufegdzic",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Bruno de Oliveira",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Carla Hajj",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Carlos M. Abril Vega",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Charles Ahene",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Cheikh Abou el Maali",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Cherine El Dabh",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Christine Borchelt",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Clara Lobo",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Claude M. Afif",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Daniel Guerron",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Dean Park",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Dharmesh Gopalakrishnan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Dima Quraini",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Dumisani Ncomanzi",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Emad U. Hakemi",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Eric Francois",
+     "dept": "Pain Medicine"
+    },
+    {
+     "name": "Dr. Esat Memisoglu",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Essam Fouad Elsayed",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Eugene Achi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Fadi Hamed",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Faek EL Jamali",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Fariha Shad",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Faris Ahmed",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Fatima Al Faresi",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Fatin Sammour",
+     "dept": "Hematology & Blood Cancer"
+    },
+    {
+     "name": "Dr. Fawad Khan",
+     "dept": "Comprehensive Cancer Health"
+    },
+    {
+     "name": "Dr. Fazil Mohamed Ashiq",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Feaz Babwah",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Fereidoon Shafiei",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Firas Al Badarin",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Giuseppe Iuppa",
+     "dept": "Abdominal Transplant"
+    },
+    {
+     "name": "Dr. Gul-E-Hina Danish",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Haamid Siddique",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Hady L. Zgheib",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Haluk Alibazoglu",
+     "dept": "Nuclear Medicine & Molecular Imaging"
+    },
+    {
+     "name": "Dr. Hamad Alhameli",
+     "dept": "Allergy & Immunology"
+    },
+    {
+     "name": "Dr. Hammad Hussain",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Hanan Sheikh Ibrahim",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Harry Thompson",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Hassan Alnuaimat",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Hassan Nabhani",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Hassan Shahryar Sheikh",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Haytham Salti",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hernan Martinez Osorio",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hiam Mohammed",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hussain Al Khalifah",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Hussam Elkambergy",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Hussam Ghalib",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Hussein Saadi",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Ibraheem El-Ghrably",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Iftikhar Ahmad",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Inmaculada Cerecedo",
+     "dept": "Allergy & Immunology"
+    },
+    {
+     "name": "Dr. Iqbal Binoj",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Irfan Shafiq",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Isabel Mira",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Israr Haq",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Ivana Romac Coc",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Jamal Alamiri",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Jamil R. Dibu",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Jamshed Khan",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Jason Chin",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Javed Raza",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jehad Al Ramahi",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Jelal Alsubai",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Jenan Ghaith",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Jihad Mallat",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Jose Such",
+     "dept": "Hepatology"
+    },
+    {
+     "name": "Dr. Karlo Toljan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Khaldoon Alkhaldi",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Khaled Ismail",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Khaled M. Saleh",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Khalil Nemou",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Khalil Zahra",
+     "dept": "Interventional Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Khurram Ali",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Khurram Rasheed",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Ksenia Stafeeva",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kurt Schlemmer",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Lameese Tabaja",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Laura E. W. Chin",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Laura Paterson",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Leslie Neems",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Luai T. Eldweik",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Lubna M Alhourani",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Luis C. Herrera Robles",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Luis Campos",
+     "dept": "Abdominal Transplant"
+    },
+    {
+     "name": "Dr. Maan A Aldubayan",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Maged Ghanem",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Mahmoud Al-Hawamdeh",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mahmoud Elkaissi",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Mahmoud Shaqfeh",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mahmoud Traina",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Malini Sharma",
+     "dept": "Gynecology"
+    },
+    {
+     "name": "Dr. Manyoo Agarwal",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Maria Rabbani",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Maria-Fernanda Bonilla",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Mario Cherubino",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Martin E. Lascano",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Marwan Atrouni",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Mateen Trimzi",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Mateen Uzbeck",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Michael Rodgers",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Michele N. Kigozi",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Miriam Camboni",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mitesh V. Badiwala",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Mohamad Ayman Haykal",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mohamad H. Masri",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Mohamad Houry",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Mohamed A. Mohamed",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Abuzakouk",
+     "dept": "Allergy & Immunology"
+    },
+    {
+     "name": "Dr. Mohamed Al Jaabari",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Mohamed El Arabi",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Mohamed Riaz Dharsey",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Mohamed S. Sayed",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mohamed Samy Elhammady",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mohammad A. Khalil",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Mohammad Badre Alam",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohammad Dogar",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Mohammad Qadura",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Mohammed Aljasmi",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Mohammed Khalil",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Megri",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Molham Abdulsamad",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mona Tareen",
+     "dept": "Palliative & Supportive Care"
+    },
+    {
+     "name": "Dr. Moncy Thomas",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mourad Habib Kirollos",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Muhammad Alkaphoury",
+     "dept": "Nuclear Medicine & Molecular Imaging"
+    },
+    {
+     "name": "Dr. Muhammad Farhan",
+     "dept": "Psychiatry & Behavioral Health"
+    },
+    {
+     "name": "Dr. Mujtaba Ali",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Muriel Ghosn",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Musa A. Sharkawi",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Nader Hebela",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Nadya Almatrooshi",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Naghma Nawaz",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Nahla Aljaberi",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Najwa Al-Bustani",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Naveed Ahmed",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nawras Abuhamidah",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nazem Hafez",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Nora El Shammah",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Numan C. Balci",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Ola Jarad",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Omar Aleter",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Omar Salh",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Omer Raheem",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Osama Yousef",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Pascale Anglade",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Patrick Czorlich",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Paul Ramia",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Philipp Ronald Sagawe",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Piergiorgio Neri",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Praveen Ghisulal",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Qasim Khalil",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Rabih Hijazi",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Rachel Kornrich",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Rafal Badri Iskanderian",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Raffi Gurunian",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Raj Nair",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Rakesh Madhyastha",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Ralph Marktanner",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Ramez Borbara",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ramzi Khaddage",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Rashmi Kumar",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Rawand Mowaffaq Abdin",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Reem Al Falasi",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Reem Alhawas",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Rehan A. Haque",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Riad Alchanan",
+     "dept": "Interventional Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Riyaz Thottakurichi",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Ronney Shantouf",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Rumman Abbas Khan Langah",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Saadia Hussain",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Saaid Abdel-Ghani",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Sabahat Asim Wasti",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Sacha Sidani",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Sadaf Brown",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Sadiq Bhayani",
+     "dept": "Pain Medicine"
+    },
+    {
+     "name": "Dr. Safa Hegazin",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Safia Debar",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Safieeldin Ghazala",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Sahar M. Hindi",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Said J. A. Isse",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Saima Khan",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Salah AlSalahi",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Salmaan Khan",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Samer Bani-Hani",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Samer Ellahham",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Saniya Khan",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Saqib Aziz",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Sara Al Janahi",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sara El Ouali",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Sara Jimenez",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Sarah Spencer",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Saurabh Suri",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Saweera Sabbar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sayed Sayed",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Scott Lundy",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sebastian Rees",
+     "dept": "Palliative & Supportive Care"
+    },
+    {
+     "name": "Dr. Seby John",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Seema Sheth",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Shafik Sidani",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Shair Ahmed",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Shazia Nazir",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Sherine Abdalla",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shivam Om Mittal",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Shuayb K Elkhalifa",
+     "dept": "Allergy & Immunology"
+    },
+    {
+     "name": "Dr. Simmi Zahid",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Somar Chehab",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sonia S. Ahsan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sowmya Veerasuri",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Sulieman Abdal Raheem",
+     "dept": "Hepatology"
+    },
+    {
+     "name": "Dr. Sungyul Lee",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Suresh Lakshmanan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sylvester Rodrigues",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Tanmoy K. Maiti",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Tarek Elsayed",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Tarig Omer",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Umar A. Khan",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Usman Moghal",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Victoria Ann Mifsud",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Viet Nguyen",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Vivek Kakar",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Wael Al Mahmeed",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Waqaas Ahmad",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Yacine Rabahi",
+     "dept": "Interventional Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Yaser Alkhatib",
+     "dept": "Hematology & Blood Cancer"
+    },
+    {
+     "name": "Dr. Yasir Elhassan",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Yasir M. Akmal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yousif M. Hassan",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Yusuf Bayrak",
+     "dept": "Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Zabair Ahmed",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Zaher Koutoubi",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Zaki Almallah",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Zulfiqar Hussain",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Abdul Ghaffar",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Abdul Sattar",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Abed Alfattah Yacoub",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Aditya Choudhary",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ahmed Eldemerdash",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ahmed R. Taha",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Ahmed Shehata",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Akshay Gupta",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Alaa Saeid",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Alanood E. Elterefi",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Amanullah Khan",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Amer Andrabi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Aminu Aliyar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Amit Verma",
+     "dept": "Pain Medicine"
+    },
+    {
+     "name": "Dr. Anant Vikram Pachisia",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Anas AlGammaz",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Anas Isawi",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Andrei Minou",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Aniruddha Agarwal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Anoshia Fahad",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ardak Arynov",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ashraf Omar",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Bajes Al Badareen",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Budoor AlBudoor",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Carlos Ugas",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Cynthia Salloum",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Dnyaneshwar Munde",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Gad Mehanna Al Snih",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Gaurav Singh",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ghada O. Odeh",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Ghanem Ismail",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Goutham Vijayan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Govinda Bodi",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Gurjeet Gulati",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hadi Radaideh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hamdi Al-Qawasmi",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Hamza Obeid",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Hany Elsafty",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Hassan Khan",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Hector Godoy",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Himanshu Chauhan",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Himanshu Soni",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ihab Ahmed",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Iman Mukhtar Hamour",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Irem Yavuz",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Isaac Babu",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Jaya Batra",
+     "dept": "Pain Medicine"
+    },
+    {
+     "name": "Dr. Jesto Kurian",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Jignesh K. Parmar",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Jorge I. Pulgarin-Diaz",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Juan Pablo Pantoja",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Julieta Osorio Zuluaga",
+     "dept": "Hematology & Blood Cancer"
+    },
+    {
+     "name": "Dr. Junaid Akhtar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Jyothis Puliyamkunnath Jose",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Kailash Makhejani",
+     "dept": "Hepatology"
+    },
+    {
+     "name": "Dr. Kanika Aggarwal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Karim Shahin",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Khaled Elbaba",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Khalid Bakr",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Khoula Basahel",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Kiran Waqar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Kunal Khaneja",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Laith Anani",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Laszlo Göbölös",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Lilian Karina Julian",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Linette Thomas",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mahmoud Al-Obeidallah",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Mahmoud Nalawi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mahmoud Sleem",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Manish Naithani",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Marijana Salipurovic",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Medhat K. Soliman",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Mehraj Ud Din",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Mena Aziz",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Milind D. Khare",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Miriam Michalickova",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Moath Bani Ali",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Abdelwahab",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Mohamed Askalany",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Mohamed Helal",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Mohamed Ibrahim",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Mohammed Alnatour",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Moin Uddin Jamil",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Baig",
+     "dept": "Hepatology"
+    },
+    {
+     "name": "Dr. Muhammad Farhan Khan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Muhammad Kamran Farooq",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Murad Abu Hanna",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Nabi Aslan",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Nabil Al-Swari",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Nagaraja Poonugunta Subbaiah",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Nahed Aqeel Nasser",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Nanik Ram",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Natalia Rivera",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Naveed Syed",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Neha Pangasa",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Nilesh Srivastav",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Nouran Alkhoori",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Omar Abu Sham",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Omar Dabbas",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Pablo Agustin Morales",
+     "dept": "Abdominal Transplant"
+    },
+    {
+     "name": "Dr. Panagiotis N. Papanikolaou",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Praveen Kesav",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Prince Thakkar",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Radwa Gabr",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Rafik Banoub",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Rahul Kumar Amte",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Raju Raghunathan",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Rami Bany Ata",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Raneem AbuAshour",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Rashmi T.M. Kattookaren",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Ra’ed Al-ashqar",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Robert James Premkumar",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Sahar Al Ali",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Samer Shoshan",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Samiuddin Mohammed",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Santhosh Setty",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Santosh GD Kumar",
+     "dept": "Psychiatry & Behavioral Health"
+    },
+    {
+     "name": "Dr. Sarah Al Qassimi",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Sarah Amrani",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Satish Haridasan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Sergio Cabrera",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Shabana Aziz",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Shady Abdelsayed",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Shady M. Hegazi",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Shaza Karrar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sherif Shehabeldin",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Siarhei Kastsiuchenka",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Silvia Ricci",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Spandan Rajuri",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Sridhar Nagepalli VenkataramiReddy",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Stefan Sanger",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Sudeendra S. Gupta",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Sudheer Pratap Godara",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sujay Samanta",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Sukhen Samanta",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Suleiman Foudeh",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Suleiman H. Albaqain",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sunny Keswani",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Syed F. Jamal",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Tanim Azizullah",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tarek Diab",
+     "dept": "Diagnostic Radiology & Imaging"
+    },
+    {
+     "name": "Dr. Theodora Kerenidi",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Tiago Carvalho",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Ujwal Dhundi",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Ulla Rifat",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Unmesh R. Edke",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Vinay Byrappa",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Warren Caballa",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Yaser Elhenawi",
+     "dept": "Cardiovascular Medicine"
+    },
+    {
+     "name": "Dr. Yasmin Abdelmajid",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Yazan Aljabery",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Yeldho Eason Varghese",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Yury Karavitski",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ahmed Dawoud",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Hend Alatrash",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Honey Nina Cabreros Dimaisip",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Omar Ghazanfar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sara Yousif",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Sawsan Khair",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tarig Ahmed",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Kelly Huffman",
+     "dept": "Psychiatry & Behavioral Health"
+    },
+    {
+     "name": "Dr. Leanne Brown",
+     "dept": "Psychiatry & Behavioral Health"
+    },
+    {
+     "name": "Dr. Nathalie Hajjar",
+     "dept": "Psychiatry & Behavioral Health"
+    },
+    {
+     "name": "Dr. Ozan Akbas",
+     "dept": "Psychiatry & Behavioral Health"
+    },
+    {
+     "name": "Dr. Bashir Sankari",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Florian Roser",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Hidayath Ali Ansari",
+     "dept": "Nuclear Medicine & Molecular Imaging"
+    },
+    {
+     "name": "Dr. Jeffrey Chapman",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Jose L. Diaz-Gomez",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Lea Abed",
+     "dept": "Comprehensive Cancer Health"
+    },
+    {
+     "name": "Dr. Mohi Mitiek",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Mumtaz Jamshed Khan",
+     "dept": "Otolaryngology (ENT)"
+    },
+    {
+     "name": "Dr. Raghda S. Al Maashari",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rasha El Rachmani",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rifaat Rawashdeh",
+     "dept": "Comprehensive Cancer Health"
+    },
+    {
+     "name": "Dr. Sawsan Abdel-Razig",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Sukaina Z. Eashour",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Yaseen Moussa",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Yasmin El-Rouby",
+     "dept": "Ophthalmology"
+    }
+   ]
   }
  ]
 }
