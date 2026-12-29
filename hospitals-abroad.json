@@ -801,5 +801,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Singapore",
+  "name": "Raffles Medical Group (Raffles Hospital and clinics)",
+  "city": "Singapore",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
