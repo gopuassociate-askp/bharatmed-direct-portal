@@ -713,5 +713,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Malaysia",
+  "name": "Pantai Hospital Cheras",
+  "city": "Kuala Lumpur",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
