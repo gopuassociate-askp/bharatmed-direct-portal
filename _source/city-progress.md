@@ -379,3 +379,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 05:25 IST skipped: GMC Haldwani already built from the same faculty PDF (juniors deliberately excluded); AKU Nairobi department pages list no names; Raigarh faculty PDF not fetchable.
 - 2026-12-30 05:40 IST: IGMH/Tree Top/ADK Maldives already covered. GMC Rajnandgaon (+1) and Doon (+2) topped up. Skipped: GMC Jagdalpur (dept pages have no readable faculty lists; PDF links not exposed), GMC Raigarh PDF not fetchable.
 - 2026-12-30 05:55 IST: added Narayan Medical College and Hospital, Sasaram (235 clinical faculty and senior residents from nmch.ac.in faculty PDF).
+- 2026-12-30 06:10 IST: added Katihar Medical College (clinical faculty and senior residents from kmckatihar.org faculty PDF).
