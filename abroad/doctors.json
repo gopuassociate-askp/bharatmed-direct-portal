@@ -43552,6 +43552,978 @@
      "dept": "Paediatric Surgery"
     }
    ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "Aster Hospital Mankhool",
+   "book": "",
+   "source": "https://www.asterhospitals.ae/about-us/our-doctors",
+   "note": "Doctor list from Aster Hospitals UAE own Find a Doctor page, 30 Dec 2026",
+   "doctors": [
+    {
+     "name": "Dr. Sunil T. Thambi",
+     "dept": "Interventional Cardiology, Cardiology"
+    },
+    {
+     "name": "Dr. Akhil Babu",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Parthiban Giribabu",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Suruchi Patel",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Sajid Basheer",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Priyanshi Mayurbhai Shah",
+     "dept": "ENT, Head And Neck Surgery"
+    },
+    {
+     "name": "Dr. Olivia Biju Johny",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Siraj M M",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Tahir Masoodi",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Venkata Ramana Murthy Motha",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Remie Mariam Mathew",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Showkat Nazir Wani",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Stefna Sha",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Deepika Patel",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Mohammed Niaz",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Praveen Rao Vadije",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Shaju George",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Sunil Chacko Verghese",
+     "dept": "Gastroenterology And Hepatology"
+    },
+    {
+     "name": "Dr. Raghunath Raja Marimuthu",
+     "dept": "General And Laparoscopic Surgery, Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. Mohammed T P",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sneha Thomas",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Khushbu Bashir",
+     "dept": "Obstetrics And Gynecology, Laparoscopic Gynaecology"
+    },
+    {
+     "name": "Dr. Siddharth Sankar Das",
+     "dept": "General And Laparoscopic Surgery, Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Anwar Marthya",
+     "dept": "Orthopedics, Sports Medicine"
+    },
+    {
+     "name": "Dr. Vinotha Krishnamoorthy",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Ponnu Sankara Pillai",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Rajkumar Ramachandran",
+     "dept": "Plastic Surgery, Reconstructive Surgery, Plastic And Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Pratap K R",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Pavan Kumar Kandukoori",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Vineeth Alexander",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Poornima Balagopal",
+     "dept": "Obstetrics And Gynecology, Laparoscopic Gynaecology"
+    },
+    {
+     "name": "Dr. Prakash Nair",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Aysha Salam",
+     "dept": "Obstetrics And Gynecology, Laparoscopic Gynaecology"
+    },
+    {
+     "name": "Dr. Gireesh Gopinathan",
+     "dept": "Gastroenterology And Hepatology"
+    },
+    {
+     "name": "Dr. Roshan Rodney S",
+     "dept": "Vascular Surgery, Endovascular Surgery"
+    },
+    {
+     "name": "Dr. Deepak Janardhan",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Aysha Rishtha Razaque",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Jolsana Augustine",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Abdul Mohid Syed",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Asok Kumar Balakrishnan Nair",
+     "dept": "Gastroenterology And Hepatology"
+    },
+    {
+     "name": "Dr. Maya Sreekumari",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Ramya Sai Adusumalli",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Abhishek J Narayan",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Prasanth Sreedharan Nair",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Balasaheb Kale",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Naveed Ahmed",
+     "dept": "Cardiology, Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Rethu C. J.",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Sachin Upadhyaya",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sabitha Umapathy Srinivasan",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Razi Ahmed",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Nisha Ravindran",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Dilber Pareed K",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Bharath Rao",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mahavir S Deshmane",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Aby Madan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Santhosh George",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Anjana Kannoth",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Shwetha Shet",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Ranjith Narayan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Alexis Jude Dominic Xavier",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Susmita Das",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Jyoti Upadhyay",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Arif",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Neena Rasil",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Sejal Devendra Surti",
+     "dept": "Laparoscopic Gynaecology, Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Caroline Alphine Jenitha",
+     "dept": "Laparoscopic Gynaecology, Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. John Cherian Varghese",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Rahul Tugnait",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Moni Suseelan",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Sugandhna Malan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Raji Mathew Varghese",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Shamnad Abdul Azeez Arifa",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Sumreen Javed",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Debabrata Dash",
+     "dept": "Cardiology, Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Jainambu Hassan",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Syed Akhtar Javed",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Faheem Ullah",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Shiraz Mohamed Assu",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Nijas Ahammed",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Sudhakar N S",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Jaya Shridevi Rajaraman",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Pavitra Dyamenahalli",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Kirtikumar J. Rathod",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Md Afaque Parvez",
+     "dept": "Paediatric Cardiology, Cardiology"
+    },
+    {
+     "name": "Dr. Pranab Karipody Prabhakaran",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Bala Krishnan Navaneethan",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Sandeep Shrivastava",
+     "dept": "Interventional Cardiology, Cardiology"
+    },
+    {
+     "name": "Dr. Jayachandran Thejus",
+     "dept": "Interventional Cardiology, Cardiology, Advanced Heart Clinic"
+    },
+    {
+     "name": "Dr. Vivek Mundada",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Renju Prem",
+     "dept": "Dentistry, Oral And Maxillofacial Surgery, Dentistry And Maxillofacial"
+    },
+    {
+     "name": "Dr. Chelladurai Pandian Hariharan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Shabnam Safeer",
+     "dept": "Gastroenterology And Hepatology"
+    },
+    {
+     "name": "Dr. Shahin Mohammed",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Gazala Hasan Mansuri",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Khushbu Goel",
+     "dept": "Dermatology, Cosmetic Dermatology"
+    },
+    {
+     "name": "Dr. Parth Hemantkumar Joshi",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Vikram Mohindra",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rohini Mathias",
+     "dept": "Dermatology"
+    }
+   ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "Aster Hospital Qusais",
+   "book": "",
+   "source": "https://www.asterhospitals.ae/about-us/our-doctors",
+   "note": "Doctor list from Aster Hospitals UAE own Find a Doctor page, 30 Dec 2026",
+   "doctors": [
+    {
+     "name": "Dr. Jesna Hashim Jasmin",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Senthil Kumar Ramasamy",
+     "dept": "Plastic Surgery, Plastic And Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Suresh Reddy Thupakula",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Hafsa Salim Daber",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nisha Bhushan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Shino P Ashly",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Amr Elsayed Elshazly Omran",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Susan Thomas",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Benu Majeed K C",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Aummara Rafique",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Narayan Ganapati Hegde",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Sudhanthira Devi Ramdoss",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Suha C Ahmed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Patanjali Panduranga",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Afsal Muhammed",
+     "dept": "Oncology, Surgical Oncology"
+    },
+    {
+     "name": "Dr. Jaison Sam John",
+     "dept": "Interventional Radiology, Radiology"
+    },
+    {
+     "name": "Dr. Shipra Shrivastava",
+     "dept": "Interventional Radiology, Cardiology"
+    },
+    {
+     "name": "Dr. Nikulaa Parachuri",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Jaffar Vali Sayyed",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Aneesa Ansar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Anil Kumar Chintada",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Amjed Almufty",
+     "dept": "ENT, Head And Neck Surgery"
+    },
+    {
+     "name": "Dr. Deepa Rajan",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Srinivasan Kandasamy",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rabeela P V",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Mona Alharbi",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Sai Srinivas Bhagavatula",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Lulu Azeez A",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sam Thampan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Anil P Kumar",
+     "dept": "Interventional Cardiology, Cardiology, Advanced Heart Clinic"
+    },
+    {
+     "name": "Dr. Antonio Privitera",
+     "dept": "Colorectal Surgery, General And Laparoscopic Surgery, Endometriosis"
+    },
+    {
+     "name": "Dr. Ramanathan Venkiteswaran",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Sherbaz Bichu",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. P. Babu Balachandar",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Ahmed Shaz Palli Veedu",
+     "dept": "Dentistry, Dentistry And Maxillofacial, Orthodontics"
+    },
+    {
+     "name": "Dr. Pranay Taori",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Krishna Sarin Ms Nair",
+     "dept": "Interventional Cardiology, Cardiology, Advanced Heart Clinic"
+    },
+    {
+     "name": "Dr. Sharmina Saleem",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Muhammed Shafeeq Kalladi",
+     "dept": "Pulmonology, Pulmonary (respiratory) Medicine"
+    },
+    {
+     "name": "Dr. Abdul Hameed",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Binoy Nellissery",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Sandeep Kuchi",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Shuchita Meherishi",
+     "dept": "Obstetrics And Gynecology, Endometriosis, Laparoscopic Gynaecology"
+    },
+    {
+     "name": "Dr. Boopathy Murugavel",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Arun Krishnan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Ajith Jose",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Chitra Gopalakrishnan",
+     "dept": "Laparoscopic Gynaecology, Obstetrics And Gynecology, Endometriosis"
+    },
+    {
+     "name": "Dr. Abhilash Ramachandran Nair",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mashhood Pv",
+     "dept": "Gastroenterology And Hepatology"
+    },
+    {
+     "name": "Dr. Ramesh Bhaskaran",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Fathima Safa",
+     "dept": "Laparoscopic Gynaecology, Obstetrics And Gynecology, Endometriosis"
+    },
+    {
+     "name": "Dr. Prem Geovanni Johnson",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Abdul Rehman",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Reji Chandran",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Chaitanya Prakash Prabhu",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Abhilash Jayachandran",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Farha U.K.C",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Shalini Gooli Veerabhadrappa",
+     "dept": "Obstetrics And Gynecology"
+    },
+    {
+     "name": "Dr. Khader Alikhan Mulabagal",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Fathima Sabnis K. S",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Imran Bari",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Manoj Sharma",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Pavitra Dyamenahalli",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Kirtikumar J. Rathod",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Md Afaque Parvez",
+     "dept": "Paediatric Cardiology, Cardiology"
+    },
+    {
+     "name": "Dr. Pranab Karipody Prabhakaran",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Bala Krishnan Navaneethan",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Sandeep Shrivastava",
+     "dept": "Interventional Cardiology, Cardiology"
+    },
+    {
+     "name": "Dr. Jayachandran Thejus",
+     "dept": "Interventional Cardiology, Cardiology, Advanced Heart Clinic"
+    },
+    {
+     "name": "Dr. Vivek Mundada",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Renju Prem",
+     "dept": "Dentistry, Oral And Maxillofacial Surgery, Dentistry And Maxillofacial"
+    },
+    {
+     "name": "Dr. Chelladurai Pandian Hariharan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sudeep Kadimpati",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Anshul Batalia",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Yasaswini Hemaeshwara Raju",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Parveez Ahmad Shah",
+     "dept": "Gastroenterology And Hepatology"
+    },
+    {
+     "name": "Dr. Soumya Samuel",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Vineeth Abraham Anchery",
+     "dept": "ENT, Head And Neck Surgery"
+    },
+    {
+     "name": "Dr. Abdul Rauoof Malik",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sunil Vyas",
+     "dept": "Pulmonology, Pulmonary (respiratory) Medicine"
+    },
+    {
+     "name": "Dr. Nomesh Kumar Munikoti",
+     "dept": "Anaesthesia"
+    }
+   ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "Aster Hospital Muhaisnah",
+   "book": "",
+   "source": "https://www.asterhospitals.ae/about-us/our-doctors",
+   "note": "Doctor list from Aster Hospitals UAE own Find a Doctor page, 30 Dec 2026",
+   "doctors": [
+    {
+     "name": "Dr. Sudeep Kadimpati",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Anshul Batalia",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Yasaswini Hemaeshwara Raju",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Parveez Ahmad Shah",
+     "dept": "Gastroenterology And Hepatology"
+    },
+    {
+     "name": "Dr. Soumya Samuel",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Vineeth Abraham Anchery",
+     "dept": "ENT, Head And Neck Surgery"
+    },
+    {
+     "name": "Dr. Abdul Rauoof Malik",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sunil Vyas",
+     "dept": "Pulmonology, Pulmonary (respiratory) Medicine"
+    },
+    {
+     "name": "Dr. Nomesh Kumar Munikoti",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Yuvaraj Karthick Rajaji",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Rekha Khatri",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Aaliya Ambereen",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sindhu Lohana",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Safa Mol Pazheri",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Akash Abdul Rasheed",
+     "dept": "ENT, Head And Neck Surgery"
+    },
+    {
+     "name": "Dr. Ummulkiram",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Aneesha Fathima T S",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Masoodh Basha",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Tejaswi Kotakonda",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kunal Ranjit Meshram",
+     "dept": "Urology, Endometriosis"
+    }
+   ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "Aster Cedars Hospital Jebel Ali",
+   "book": "",
+   "source": "https://www.asterhospitals.ae/about-us/our-doctors",
+   "note": "Doctor list from Aster Hospitals UAE own Find a Doctor page, 30 Dec 2026",
+   "doctors": [
+    {
+     "name": "Dr. Abdulla Abdul Latheef M",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Rushabh Bhikhabhai Suthar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. V. Lalitha Priya",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sony Salam N A",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Ameena A S",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ajaz Ahmed M. Shaikh",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Navaneethakrishnan Venkatachalam",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Tintu Thomas",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Narayanan Subramanian",
+     "dept": "Plastic Surgery, Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Jamila Khan",
+     "dept": "Gastroenterology And Hepatology, Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. Sruthi Mohan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Rafeek Ahmed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Arshad Uchakkavil",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Aadhil Shahabdeen",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Vikram Singh",
+     "dept": "Cardiology, Advanced Heart Clinic"
+    },
+    {
+     "name": "Dr. Ankit Kothari",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Nishara Asiger",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Chris Riane D’Souza",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ashwini Chawhan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Amit Pingat",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Sunitha Jyotsna Janipati",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Prashanth Narayana Murthy",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Muhammed Nabeel Latheef",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sandeep Patil",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Birjis Shaikh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shafeed Thadathil Parambil",
+     "dept": "Sports Medicine, Orthopedics"
+    },
+    {
+     "name": "Dr. Qamar Bashir Mirza",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Devajit Chowlek Shyam",
+     "dept": "General And Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Hiba Eljaily Elhussain Dafa Alla",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Shiraz Mohamed Assu",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Nijas Ahammed",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Jaya Shridevi Rajaraman",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Shabnam Safeer",
+     "dept": "Gastroenterology And Hepatology"
+    },
+    {
+     "name": "Dr. Shahin Mohammed",
+     "dept": "Nephrology"
+    }
+   ]
   }
  ]
 }

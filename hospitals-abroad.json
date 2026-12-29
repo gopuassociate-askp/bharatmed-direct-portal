@@ -1043,5 +1043,49 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Aster Hospital Mankhool",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Aster Hospital Qusais",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Aster Hospital Muhaisnah",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Aster Cedars Hospital Jebel Ali",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
