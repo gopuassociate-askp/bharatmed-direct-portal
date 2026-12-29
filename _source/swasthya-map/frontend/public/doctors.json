@@ -198287,6 +198287,964 @@
      "dept": "Ophthalmology"
     }
    ]
+  },
+  {
+   "ids": [
+    "s3645",
+    "h12054",
+    "j2032",
+    "i6068"
+   ],
+   "name": "Apollo Hospitals, Seshadripuram",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. S S Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohini N Prasad",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Vasantha Kumar R S",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Madan Ballal",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. B C Srinivas",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Dinesh Kamat",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Jayaranganath M",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Anand Subramanyam",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Vasudev Prabhu",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Shobha S",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. Shivanna Venkataramana",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Manoj Kumar S P",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Panishekar K R",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. C K Santosh",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. K V S Prasad",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Manohar T",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ramanna Prabhakar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Vijendran Pragasam",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Lakshmi Ananth",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Krishen Bindiganavile Ranganath",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. Pradeep M V",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Sudharshan K S",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Padmini B V",
+     "dept": "Dietician and Nutrition"
+    },
+    {
+     "name": "Dr. Pradeep Hosamani H",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Himaaldev G J",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Karthik S",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Jaidev Yadav",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sahana K P",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Anjan A",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Beenish Nazir",
+     "dept": "Rheumatology and Immunology"
+    },
+    {
+     "name": "Dr. Chandan M N",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Vikram Kolhari",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Shoba Sudeep",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mani Deepthi Dasari",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Somashekar C M",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Anjan Kumar T M",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. N P Pratiksha",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Shilpa S",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Sagar Shah",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Preksha Vijay",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Nithin K P",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h12648",
+    "j2031"
+   ],
+   "name": "Apollo Speciality Hospital, Jayanagar",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Satishchandra P",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. N Shivashankar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sitaram V Chowti",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sanjay Pai",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Surendranath Shetty B",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Dilip Gopalakrishnan",
+     "dept": "Orthopaedic Spine Surgery"
+    },
+    {
+     "name": "Dr. Ramamurthy Bingi",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Krishna K N",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Ashok M L",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sameer Bansal",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Ajay Herur",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Pramod BR",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Naresh Babu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Deepak Inamdar",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Yogesh H R",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Srinath N",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Reetu G Naresh",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Parvesh Kumar Jain",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Muralikrishna Nekkanti",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. A Anitha",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Rahul Puri",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Adesh A Shetty",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Praveen Kumar A. S",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Mohan Balaiah Aswathaiya",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Sharath K R",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Muralidhar Thondebhavi Subbaramaiah",
+     "dept": "Pain and Rehabilitation Medicine"
+    },
+    {
+     "name": "Dr. Jagadish Prabhu",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Pradeep Y V",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Girish Krishna Joshi",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Kulkarni Gajanan",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. ROOPA TEKKATTE",
+     "dept": "Rheumatology and Immunology"
+    },
+    {
+     "name": "Dr. KRISHNA RAMANATHAN",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Chinmay Nagesh",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Tejaswini M Pawar",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Venkatdeep Mohan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Amulya Ramamurthy",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Chaitra K R",
+     "dept": "Genetics"
+    },
+    {
+     "name": "Dr. Deepthi K N",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Rasheeka V P",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Anika Sait",
+     "dept": "Orthopedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h26736",
+    "i3635"
+   ],
+   "name": "Apollo DRDO Hospital, Kanchanbagh",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Jarugumilli Srikanth",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Bala Krishna P",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Srinivas Gadipelly",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ramesh Kumar Bhuta",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Chintapeta Ravi",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Markandeyulu",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Sai Kumar M",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. K Naga Jyothi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Raghu A",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. T S AYUB",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Jagadish M Jyoti",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Sangita A",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Srinivas Dasarapu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hemavathi B V",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Sirish Kumar V",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Prasanna Kumar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Azmath Shaik",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Narsing Rao J",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Rajesh Reddy Pasham",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. R Sreekanth Reddy",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Pardha Saradhi",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. B Sourabh Chandra Reddy",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Aravind Meka",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Vijender Mudavath",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Tripti Sharma",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Aniket S Phutane",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Harshitha Degapoodi",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Shuja Uzzaman Bilal",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Anupama P Nimgade",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Gangula Charvitha Reddy",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Pranoti Deshpande",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Prithvi Raj Madasu",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. ARSHIYA SIDDIQUA",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Enosh Katta",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Sampath Kumar Madapati",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Deepika J Sanbal",
+     "dept": "Dermatology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i166",
+    "j270"
+   ],
+   "name": "Apollo Speciality Hospitals, Nellore",
+   "city": "Nellore",
+   "state": "Andhra Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Bheemaraju Venkata Vydehi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Chakravarthy A K",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Rajmohan Reddy P",
+     "dept": "Pain and Rehabilitation Medicine"
+    },
+    {
+     "name": "Dr. M Srinivas",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sreeram Sateesh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pavuluru Sreenivasa Rao",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Chirra Bhakthavatsala Reddy",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Anitha Choppavarapu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Lavanya S",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Venkat K",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. C Vivekananda Reddy",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Satheesh Kumar Sunku",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sai Mahesh A V S",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. M Sasidhar Reddy",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Rama Mohan M V",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Munamala Rajasekhar Reddy",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. P Madhurima",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mcs Reddy",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. K R R Umamahesh Reddy",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Haritha C",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. V Swetha Reddy",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Tanguturu Vidya Saran Reddy",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. G V V Prasad Reddy",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. K Surya",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. K Prathibha Bharathi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Mohammad Sharfraz Ahamed",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Cheemala Vikram Reddy",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. P Hima Bindhu",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Rakesh V",
+     "dept": "Nephrology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP21P110695"
+   ],
+   "name": "Apollo Super Speciality Hospital, Rourkela",
+   "city": "Rourkela",
+   "state": "Odisha",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. G. C. Patri",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Sumanta Kumar Senapati",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Umesh Chandra Sahu",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Manoj Kumar Upadhyay",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Biswa Bijoy Kumar",
+     "dept": "Rheumatology and Immunology"
+    },
+    {
+     "name": "Dr. Kalyan Kumar Naskar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Rashmi Ranjan Mohanty",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tripti Talapatra",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Subhendu Sarkar",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Brijesh Mukharjee",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Ayusman Satapathy",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Anupam Mohapatra",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Abhisek Nanda",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Barun Kumar Patel",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Malireddy Chetan Reddy",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Tanvi Choubey",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Abhijit Samal",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Tashi Krishnan",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Vaishnavi Das Pattnaik",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Kuldeep Sharma",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Ravi Shankar",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. P K Mohapatra",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Sushant Kumar Dash",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Sipun Das",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Ravi Ranjan Kindo",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Piyali Sengupta",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Arun Pandey",
+     "dept": "General Surgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "j2599"
+   ],
+   "name": "Apollo Adlux Hospital, Angamaly",
+   "city": "Kochi",
+   "state": "Kerala",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Karthik Subramaniam",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Mercy C V",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Balakrishnan N",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Remesh Kumar R",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Jojo K Pullockara",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Bobby Varkey Maramattom",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Jyotish R Nair",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Saju Samuel",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Prince Shanavas Khan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. J J Mathew",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Harsha Jeevan",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Tixon Thomas",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Ajayakumar T",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Elizabeth Jacob",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. B Mohammed Noufal",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Kumar Muthukumar",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Tharun Krishna B S",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Lekha K L",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Arun Grace Roy",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Philip George Kuttikat",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Manju Kamal",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Subha Kurian K",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Pillai Biju Sukumaran",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ferdinant J",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. P Roy John",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Greeta Miriam Mathai",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Manoj Ayyappath",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Rinett Sebastian",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Jai Richo Johnson",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Parthasarathy B",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Aziz K S",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Ajay J Kattakkayam",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Thrudeep Sagar",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Kartik Kulshrestha",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Nice Johnson",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ajay Joy K",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Parvathy Vijay",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Arvind P Vijayan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Aravind P Vijayan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Anjana Venugopalan",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Jino Joseph K",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Tharun C V Varghese",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Neeraj H",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. Mishall Prasannan",
+     "dept": "Neurosciences"
+    }
+   ]
   }
  ]
 }
