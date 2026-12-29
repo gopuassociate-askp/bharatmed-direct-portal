@@ -806,3 +806,9 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Zynova Shalby Hospital, LBS Marg, Ghatkopar West, Mumbai | 129 |
 | Horizon Prime Hospital, Patlipada, Ghodbunder Road, Thane West | 125 |
 | Kaizen Super Speciality Hospital, Ramchandra Nagar, Thane West | 48 |
+
+## Done (part 66, 29 Dec 2026, Part A in his Chrome)
+
+| Hospital | Doctors |
+|---|---|
+| NSCB Medical College Jabalpur | 180 |
