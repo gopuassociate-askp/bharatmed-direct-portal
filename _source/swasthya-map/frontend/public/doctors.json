@@ -192283,6 +192283,632 @@
      "dept": "Radiodiagnosis"
     }
    ]
+  },
+  {
+   "ids": [
+    "mAllIndiaInstituteofM"
+   ],
+   "name": "All India Institute of Medical Sciences (AIIMS), Saket Nagar, Bhopal",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "https://www.aiimsbhopal.edu.in/",
+   "source": "https://www.aiimsbhopal.edu.in/index_controller/medicalCollege",
+   "note": "Faculty of the clinical departments, from the institute's own Medical College faculty page, read on 29 Dec 2026 in a browser. Pre-clinical and laboratory departments (anatomy, physiology, biochemistry, pharmacology, microbiology, pathology, forensic medicine, community medicine, translational medicine), transfusion medicine, hospital administration and the visiting faculty member are left out. The name Abhinav Singh appears in two departments; only the first was kept, as they may be different doctors.",
+   "doctors": [
+    {
+     "name": "Dr. Aaditya Sirohi",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Abhijit R Rozatkar",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Abhinav Chander Bhagat",
+     "dept": "Radiodiagnosis (scans)"
+    },
+    {
+     "name": "Dr. Abhinav Singh",
+     "dept": "Burns and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Abhishek Choube",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Abhishek Singhai",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Adesh Shrivastava",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Agrata Sharma",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Akansha Choudhary",
+     "dept": "Medical Oncology and Haematology (cancer, blood)"
+    },
+    {
+     "name": "Dr. Akash Pawar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Alkesh Kumar Khurana",
+     "dept": "Pulmonary Medicine (chest)"
+    },
+    {
+     "name": "Dr. Alpesh Goyal",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Aman Kumar",
+     "dept": "Radiodiagnosis (scans)"
+    },
+    {
+     "name": "Dr. Amber Kumar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Amit Agrawal",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Amit Priyadarshi",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Anjan Kumar Sahoo",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Ankit Jain",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ankita",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Ankur Patel",
+     "dept": "Radiodiagnosis (scans)"
+    },
+    {
+     "name": "Dr. Anshu Priyanka Lakra",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Anshul Rai",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Anuj Jain",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anuradha Divakar Shenoy",
+     "dept": "Physical Medicine and Rehabilitation"
+    },
+    {
+     "name": "Dr. Aparna Gajanan Chavan",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Arun Kumar Dora",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Ashish Pakhare",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Ashutosh Kaushal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Avantika Gupta",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Babu Lal",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Bharati Pandya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bharati Singh Sengar",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Bharti Singh",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Bhavana Sharma",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Bhavna Dhingra",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Bhupeshwari Patel",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Bhushan Shah",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Chetan Khare",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Deepa Singh",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Deepak Krishna",
+     "dept": "Burns and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Devashish Kaushal",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Ganakalyan Behera",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Gaurav Chaturvedi",
+     "dept": "Burns and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Gaurav Dhingra",
+     "dept": "Medical Oncology and Haematology (cancer, blood)"
+    },
+    {
+     "name": "Dr. Girish Chandra Bhatt",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Gunjan Chouksey",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Harish Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jai Prakash Sharma",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jerene Mathews",
+     "dept": "Dermatology (skin), Venereology & Leprosy"
+    },
+    {
+     "name": "Dr. Jitendra Kushwaha",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Jitendra Shakya",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Jitendra Sharma",
+     "dept": "Radiodiagnosis (scans)"
+    },
+    {
+     "name": "Dr. John A Santoshi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jyoti Nath Modi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Jyotsna Kubre",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. K Pushpalatha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Keerti Swarnkar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Ketan Mehra",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Kishan Magatapalli",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Krishna Kumar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kuldeep Rathor",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Kumar Madhavan",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Kush Agarwal",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. M. Sukumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mahadev Meena",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mahendra Atlani",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Mahendra Kumar Jangid",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Mahesh Maheshwari",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Manal Mohd Khan",
+     "dept": "Burns and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Manish Dwivedi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Manish Gupta",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Manish Khandare",
+     "dept": "Dermatology (skin), Venereology & Leprosy"
+    },
+    {
+     "name": "Dr. Manish Swarnkar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Meena Kumari",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mohd Yunus",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Moorat Singh Yadav",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Narendra Kumar Chaudhary",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Nikita Shrivastava",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Nitu Mishra",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Pankaj Goel",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Pankaj Kumar Mishra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Piyush Pathak",
+     "dept": "Medical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Pooja Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pooja Thaware",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Pradeep Chouksey",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Pradeep Saxena",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pramod Kumar Sharma",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Pranita Mandal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Prashansa Jaiswal",
+     "dept": "Dermatology (skin), Venereology & Leprosy"
+    },
+    {
+     "name": "Dr. Prateek Behera",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pravesh Mathur",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Priti Singh",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Priyanka",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Priyanka V Kashyap",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Puneet Kumar Agarwal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Puri Vithal Prakash",
+     "dept": "Physical Medicine and Rehabilitation"
+    },
+    {
+     "name": "Dr. Radha Sarawagi Gupta",
+     "dept": "Radiodiagnosis (scans)"
+    },
+    {
+     "name": "Dr. Rahul Dubepuria",
+     "dept": "Burns and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Rahul Gupta",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Rahul Sharma",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Raja Vadivel Kasirathinam",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Rajesh Kumar Pasricha",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rajesh Malik",
+     "dept": "Radiodiagnosis (scans)"
+    },
+    {
+     "name": "Dr. Rajnish Joshi",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rakesh Kumar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rehan-Ul-Haq",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rekha Singh",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Reyaz Ahmad",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Roshan Chanchlani",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Roshan F Sutar",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. S R A N Bhushanam Padala",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sagar Khadanga",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Saikat Das",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Samendra Karkhur",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Sandeep Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Saroj Gupta",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Saurabh Saigal",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Saurabh Trivedi",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Seema P. Mahant",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shaila Sidam",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Shikha Jain",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shikha Malik",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Shruti Dubey",
+     "dept": "Emergency and Trauma"
+    },
+    {
+     "name": "Dr. Shweta Patel",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Shyam Lal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Snehil Gupta",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Sourabh Kumar Sinha",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sudesh Prajapathi",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sumit Raj",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sunaina Tejpal Karna",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Surendra Singh Yadav",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Suresh K Thanneeru",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Suruchi Jain",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Swagata Brahmachari",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tamonud Modak",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Tanmay Joshi",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Utkal Priyadarshi Mishra",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Vaibhav Ingle",
+     "dept": "Rheumatology and Clinical Immunology"
+    },
+    {
+     "name": "Dr. Vaishali Waindeskar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vidhya Verma",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Vijender Singh",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Vikas Gupta",
+     "dept": "ENT (ear, nose, throat)"
+    },
+    {
+     "name": "Dr. Vikas Lal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vikram Watti",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Vinay Kumar",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Vipin Kharade",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Virendra K Verma",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vishal Gupta",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Vishnu Narayan Mishra",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Yasmee",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Yogendra Singh Yadav",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Yogesh Kumar Niwariya",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Zainab Haq",
+     "dept": "Anaesthesiology"
+    }
+   ]
   }
  ]
 }
