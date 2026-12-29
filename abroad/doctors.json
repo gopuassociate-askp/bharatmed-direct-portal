@@ -42874,6 +42874,684 @@
      "dept": "Endocrinology"
     }
    ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "Medcare Women & Children Hospital",
+   "book": "",
+   "source": "https://www.medcare.ae/en/appointments.html",
+   "note": "Doctor list from Medcare's own appointment page, 30 Dec 2026",
+   "doctors": [
+    {
+     "name": "Dr. Abeer Al Khalafawi",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Adel Chaouche",
+     "dept": "E.n.t"
+    },
+    {
+     "name": "Dr. Agatha Ruby Moniz",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Ahmed Mohamed Abdelhameed",
+     "dept": "Diabetes & Thyroid"
+    },
+    {
+     "name": "Dr. Alia Al Mualla",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Alshimaa Rezk",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Amal Premchandra Upadhyay",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Annu Susan George",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Ashish Jugalkishor Malpani",
+     "dept": "Paediatric Endocrinologist"
+    },
+    {
+     "name": "Dr. Avneesh Kour",
+     "dept": "Maternal And Fetal Medicine Specialist"
+    },
+    {
+     "name": "Dr. Azza Gouda Ibrahim",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Bibiana Singh",
+     "dept": "Obstetrician & Gynaecologist And Medical Acupuncturist"
+    },
+    {
+     "name": "Dr. Charles Badr Nagy Rafael",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Danny Alsalloum",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Duaa Abdulmohsen Mohamed",
+     "dept": "Dermatologist"
+    },
+    {
+     "name": "Dr. Fathima Thasneem E A",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Hadiel Azzam Kaiyasah",
+     "dept": "Consultant General And Colorectal Surgeon"
+    },
+    {
+     "name": "Dr. Hamed Ali Eldesouki",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Iryna Shatokhina",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Kinda Al-Ani",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Lekha Kawal Kapoor",
+     "dept": "E.n.t"
+    },
+    {
+     "name": "Dr. Loai Eid",
+     "dept": "Paediatric Nephrology"
+    },
+    {
+     "name": "Dr. Manali M Dande",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Manar Jabbar Hussein",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Manoj Chandran",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mansi Joneja",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Marija Lukavac",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Mazen Yaser Salowm",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Mohamad Azzam Ziade",
+     "dept": "Hematology & Oncology"
+    },
+    {
+     "name": "Dr. Mohammed Kandeel",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Nabilah Al Mashharawi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nardeen Todary Hanna",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Nidhi Beri",
+     "dept": "Dentist"
+    },
+    {
+     "name": "Dr. Nihad Ahmed Talha",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Nita Zaji",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Oksana Melnyk",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Pankaj Shrivastav",
+     "dept": "Reproductive Medicine And Infertility"
+    },
+    {
+     "name": "Dr. Paraic McGrogan",
+     "dept": "Paediatric Gastroenterologist"
+    },
+    {
+     "name": "Dr. Rafal Kuzlik",
+     "dept": "Obstetrics And Gynaecology"
+    },
+    {
+     "name": "Dr. Reeja Mary Abraham",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Richa Jhuria",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Riham Ismail",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Saied Alhabash",
+     "dept": "Otolaryngology"
+    },
+    {
+     "name": "Dr. Sakina Farhat",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Sam Thomas",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Samah Zarif",
+     "dept": "Obstetrician & Gynaecologist"
+    },
+    {
+     "name": "Dr. Sanah Merchant Soomar",
+     "dept": "Paediatric Cardiologist"
+    },
+    {
+     "name": "Dr. Sandip Sonara",
+     "dept": "Obstetrics And Gynaecology"
+    },
+    {
+     "name": "Dr. Shameena Zubaida",
+     "dept": "Dentist"
+    },
+    {
+     "name": "Dr. Shimaa Afify",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shruthi Punnapu",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Siddharth Arora",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sonia Chaudhary",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Syed Imtiaz Ali",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Vivek Mundada",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Wafa B Sulaiman Al Nassiri",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Zainab Hakim Arsiwala",
+     "dept": "Paediatric ENT"
+    },
+    {
+     "name": "Dr. Geetha Karbeet R. Pai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Issam O.M Abd Albari",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Luciano Nardo",
+     "dept": "Reproductive Medicine & Infertility"
+    }
+   ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Dubai",
+   "name": "Medcare Orthopaedics and Spine Hospital",
+   "book": "",
+   "source": "https://www.medcare.ae/en/appointments.html",
+   "note": "Doctor list from Medcare's own appointment page, 30 Dec 2026",
+   "doctors": [
+    {
+     "name": "Dr. Abdulkadir Ali Farah",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ahmed Doheim",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Ali Sher Bajwa",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Amar Al-Omar",
+     "dept": "Orthopaedic & Trauma Surgery"
+    },
+    {
+     "name": "Dr. Anand Gorva",
+     "dept": "Orthopaedics Surgery"
+    },
+    {
+     "name": "Dr. Ann Mary Joyce",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Azam Badar Khan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Azzam Fayyad",
+     "dept": "Orthopaedic & Trauma Surgeon"
+    },
+    {
+     "name": "Dr. Bipasha Seth",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Chaitanya D",
+     "dept": "Orthopaedic - Hand & Microsurgeon"
+    },
+    {
+     "name": "Dr. George Varghese",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Gopalakrishnan C V",
+     "dept": "Neurosurgery & Spine Surgery"
+    },
+    {
+     "name": "Dr. Guillermo P Sanchez",
+     "dept": "Orthopaedic Surgeon"
+    },
+    {
+     "name": "Dr. Khalid Abdulla Alawadi",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Maan Taba",
+     "dept": "Orthopaedic Surgeon Foot And Ankle Surgeon"
+    },
+    {
+     "name": "Dr. Marc F Sinclair",
+     "dept": "Paediatric Orthopaedics & Spine Surgery"
+    },
+    {
+     "name": "Dr. Massimo Piracci",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Mohamad Awad",
+     "dept": "Orthopaedic Surgeon (foot & Ankle)"
+    },
+    {
+     "name": "Dr. Mohamed Abou Koutah",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Mohammad Ashfaq Konchwalla",
+     "dept": "Orthopaedic & Sports Surgeon"
+    },
+    {
+     "name": "Dr. Nikola Vagic",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Payam Azali",
+     "dept": "Rheumatologist"
+    },
+    {
+     "name": "Dr. Pradeep Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rahul Popli",
+     "dept": "Anaesthesiologist"
+    },
+    {
+     "name": "Dr. Rajamagesh Duraisamy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ravi Nayak",
+     "dept": "Orthopaedic Surgeon"
+    },
+    {
+     "name": "Dr. Sameh Abolfotouh",
+     "dept": "Orthopaedic And Spine Surgeon"
+    },
+    {
+     "name": "Dr. Sharmila Tulpule",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Thaer Darwish",
+     "dept": "Neurosurgeon & Head Of Neurosurgery And Spine Surgery Department"
+    },
+    {
+     "name": "Dr. Umer Mehmood Butt",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Usama Hassan Saleh",
+     "dept": "Orthopaedic & Trauma Surgery"
+    },
+    {
+     "name": "Dr. Robert Hierner",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Gerald Zimmermann",
+     "dept": "Sports Medicine"
+    }
+   ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "city": "Sharjah",
+   "name": "Medcare Hospital Sharjah",
+   "book": "",
+   "source": "https://www.medcare.ae/en/appointments.html",
+   "note": "Doctor list from Medcare's own appointment page, 30 Dec 2026",
+   "doctors": [
+    {
+     "name": "Dr. Dhaval P. Darji",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Abdalkarim Nassar",
+     "dept": "Pulmonology & Internal Medicine"
+    },
+    {
+     "name": "Dr. Adel Ahmad Elnaggar",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Ahmed Azmy",
+     "dept": "Orthopaedic"
+    },
+    {
+     "name": "Dr. Ahmed Mohammed Alkamali",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Ahmed Shedid",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ahmed Tamer Farag Ahmed Mohamed",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Aijas Moidu",
+     "dept": "Paediatrician"
+    },
+    {
+     "name": "Dr. Ali El Houni",
+     "dept": "Endocrinologist"
+    },
+    {
+     "name": "Dr. Annu Susan George",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Anoop Narendran",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Aqeel Ahmed Farooque",
+     "dept": "Consultant Paediatric Endocrinologist"
+    },
+    {
+     "name": "Dr. Ashraf Zeid",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Bagatheesh Sugathan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Basma Shehabi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Bipin Kamal",
+     "dept": "Orthodontics"
+    },
+    {
+     "name": "Dr. Bobby Jose",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Brijesh Puthalonkunath Valsalan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Chandan Prabhakar",
+     "dept": "Oral & Maxillofacial Surgery"
+    },
+    {
+     "name": "Dr. Dareen Nemr Abdullah",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Fathelrahman Ahmed",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Hameed Raina",
+     "dept": "Gastroenterologist And Hepatologist"
+    },
+    {
+     "name": "Dr. Hazim K Al Mance",
+     "dept": "General And Laparoscopic Surgeon"
+    },
+    {
+     "name": "Dr. Islam Mohammed Youssef Matthana",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Israa Khalid Ali",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Jadeer Akkapparambil",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Khaled Abdel Aal",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Khalid Ali Khan",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Kranti Lohokare",
+     "dept": "Obstetrics And Gynaecology"
+    },
+    {
+     "name": "Dr. Leili Chamani Tabriz",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Mais Ibrahim",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Malaz Yabrodi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Manoj Kumar Singh",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Maria Thomas",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Mehreen Zaman",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohamad Azzam Ziade",
+     "dept": "Hematology & Oncology"
+    },
+    {
+     "name": "Dr. Mohamed Elfekky",
+     "dept": "Orthopaedic Surgeon"
+    },
+    {
+     "name": "Dr. Mohamed Mostafa Abozaid",
+     "dept": "Paediatrics And Neonatology"
+    },
+    {
+     "name": "Dr. Mohammed Albialy Sulieman",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Mohammed Almokdad",
+     "dept": "Urologist"
+    },
+    {
+     "name": "Dr. Mohammed Istarabadi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mohammed Mamdouh Hefzy",
+     "dept": "Nephrology & Internal Medicine"
+    },
+    {
+     "name": "Dr. Mona Azmy Zakariya Hassan",
+     "dept": "Obstetrics And Gynaecology"
+    },
+    {
+     "name": "Dr. Naureen Izhar",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Nour Hani Othman",
+     "dept": "Obstetrics And Gynaecology"
+    },
+    {
+     "name": "Dr. Nourshan Janoudi",
+     "dept": "Gastroenterologist"
+    },
+    {
+     "name": "Dr. Pavan Kumar Gorla",
+     "dept": "Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. Rabab Mahdi Hilmy",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Rafik Ramzy Ghattas Salib",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rajashree Ganesh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rajeev Kamble",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Sameh Ali",
+     "dept": "Paediatrics & Neonatology"
+    },
+    {
+     "name": "Dr. Sandeep R Sharma",
+     "dept": "Interventional And Medical Gastroenterologist And Hepatologist"
+    },
+    {
+     "name": "Dr. Sathish Kumar Thirumurthy Kaliappa",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Seejo George",
+     "dept": "Otolaryngology (ent)"
+    },
+    {
+     "name": "Dr. Sherin Mohamed Attalla",
+     "dept": "Aesthetic & Dermatology"
+    },
+    {
+     "name": "Dr. Soha Abdelbaky",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Sudarshan Bhandary",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Taleb Rooeintan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Tamer Saafan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tasneem Mohamad Nour Abu El Fuol",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Vaibhav Arunrao Gorde",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Vaqar Khan",
+     "dept": "Prosthodontics"
+    },
+    {
+     "name": "Dr. Venus Rawat",
+     "dept": "ENT Surgeon"
+    },
+    {
+     "name": "Dr. Yamen Elmuganni",
+     "dept": "Pediatrician And Neonatologist"
+    },
+    {
+     "name": "Dr. Yogeeswari Vellore Satyanarayanan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohd. Ilyas",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mudhar A. Alshaowa",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Mohamed Ebrahim Hassan",
+     "dept": "Paediatric Surgery"
+    }
+   ]
   }
  ]
 }

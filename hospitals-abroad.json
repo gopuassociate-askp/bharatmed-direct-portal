@@ -1010,5 +1010,38 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Medcare Women & Children Hospital",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Medcare Orthopaedics and Spine Hospital",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Medcare Hospital Sharjah",
+  "city": "Sharjah",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
