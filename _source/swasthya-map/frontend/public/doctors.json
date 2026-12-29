@@ -199245,6 +199245,507 @@
      "dept": "Neurosciences"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP33P18972",
+    "h24180",
+    "h24216"
+   ],
+   "name": "Apollo Speciality Hospitals, Teynampet",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Vincent Thamburaj",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. A L Narayanan",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Mayil Vahanan Natarajan",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. R M Bhoopathy",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. S Ayyappan",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Rayappa C",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Balamurugan M",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Antony Aravind",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Ramanan S G",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Syed Afroze Hussain",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Sriprakash Duraisamy",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Murugan L",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. E Selvakumar",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Kalaichelvi K",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Jegan Niwas K",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Vikas Mahajan",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Shivaram Bharathwaj",
+     "dept": "Cosmetology and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Naveen Ravel",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Janarthinakani M",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Ajit Pai",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. D Shakespeare",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Mani C S",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Anusha D",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Sriram Mahadevan",
+     "dept": "Endocrinology and Diabetes Care"
+    },
+    {
+     "name": "Dr. Srivatsa V G",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. Sripriya Rajan",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. N Kathiresan",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Ramya Uppuluri",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. G Lakshmi Narayana",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Niranjan Vijayaraghavan",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Subathira B",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Ramkumar T",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Syed Hafeezullah",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rejiv Rajendranath",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Bhargavi Ilangovan",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Jayachandran PK",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Arthi Narayanan",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Madhav Tiwari",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Shruti Venkitachalam",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. A Vishnu Prasanth",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Kannan S",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Begum Yesmin Nureja",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Kavitha Ganesan",
+     "dept": "Pediatrics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP36P177240"
+   ],
+   "name": "Apollo Reach NSR Hospital, Warangal",
+   "city": "Warangal",
+   "state": "Telangana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. VAMSHI KRISHNA MUKIRALA",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. K V Sampath Kumar",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. KONDAL REDDY GANKIDI",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Suman Akula",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. ABILASH GAJJALA",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Ramya Dasyam",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. PHANINDRA MOTHUKURI",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Shaik Md Waseem Ahmed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Nandikanti Raji Reddy",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rajarapu Vamshi",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. L Nageshwar Rao",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Guguloth Mohan Chand",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Rohith Rangaraju",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. L Gopisingh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. P Harish",
+     "dept": "Pain and Rehabilitation Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i3587",
+    "j5237"
+   ],
+   "name": "Apollo Women's Hospital (Cradle), Chennai",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Vasanthi D",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Swarnakumari C",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Charumathi R",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Kondammal R",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Vinutha Arunachalam",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Sumana Manohar",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. K S Kirthika",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Vishnu Vandana",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Anilasree Atluri",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Meenakshi Sundaram",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Sreepriya Sundaram",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Abdul Basith",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Shiva Singh Shekhawat",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Prarthana",
+     "dept": "Psychiatry and Psychology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i5563"
+   ],
+   "name": "Apollo Proton Cancer Centre",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Rakesh Jalali",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Ari G Chacko",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Senthilkumar Ganapathi",
+     "dept": "Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Srinivas Chilukuri",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Krishnakumar Rathnam",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Sandip Durah",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Srivatsan Ramani",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sujith Kumar Mullapally",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Naveen Hedne C",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Abilash K Prasad",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Egammai Sethuraman",
+     "dept": "Dentistry"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h24187",
+    "h24057"
+   ],
+   "name": "Apollo Hospitals, Tondiarpet",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. T V Ashokan",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. Rajaram Thangasamy",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Jothikumar",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. P Ilayakumar",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Jesupandian",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. A S Bharathi Sezhian",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Vasudevan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Jered Livingstone",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Arun Narayana Pradeep",
+     "dept": "Psychiatry and Psychology"
+    },
+    {
+     "name": "Dr. Agnes Blessy",
+     "dept": "Dermatology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h25059",
+    "aHOSP33P19337"
+   ],
+   "name": "Apollo Logo Hospital, Karur",
+   "city": "Karur",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://www.apollohospitals.com/online-doctors",
+   "note": "",
+   "doctors": [
+    {
+     "name": "Dr. Revathy G",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sridhar K",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Saravanan P",
+     "dept": "Neurosciences"
+    },
+    {
+     "name": "Dr. Murugesan K",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Udhayakumari T",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Senthilmuthu K",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kesavan S",
+     "dept": "Cardiac Sciences"
+    },
+    {
+     "name": "Dr. Iswarya A",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Divya Gokul",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mahudeswaran R",
+     "dept": "General Surgery"
+    }
+   ]
   }
  ]
 }
