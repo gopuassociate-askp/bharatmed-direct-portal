@@ -820,3 +820,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | AIIMS Bibinagar | 73 |
 | IGIMS Patna | 180 |
 | Regional Cancer Centre Thiruvananthapuram | 56 |
+| PMCH Patna | 136 |
