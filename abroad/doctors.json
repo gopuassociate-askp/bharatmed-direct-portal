@@ -18694,6 +18694,196 @@
      "dept": "Doctor"
     }
    ]
+  },
+  {
+   "country": "Malaysia",
+   "city": "Klang",
+   "name": "Pantai Hospital Klang",
+   "book": "https://www.pantai.com.my/klang/doctors",
+   "source": "https://www.pantai.com.my/klang/doctors",
+   "note": "Names from the hospital's own Find a Doctor list, 29 Dec 2026. Specialty is not shown in that list; see the hospital page for each doctor's department. Allied health staff left out.",
+   "doctors": [
+    {
+     "name": "Dr. Andre Yee Yue Meng",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chua Yi Jiang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chuah Siew Kee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ganesarasa A/L Annarasa",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ganeswaran A/L M.Sivarajah",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Gunasegaran Thangaveloo",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Huang Sun",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Huzairi Bin Sani",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ibrahim Lam Yeaw Fah Bin Muhamad",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. J. Sureinthiren A/L Jeya Raman",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Javitha A/P Nadarajah",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. K. John Mathen",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Kong Nyen Mun",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lee Ming Fei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Ai Wei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Ee Keng",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Ee Sze",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Jie Jie",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Loo Lit Yee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mahendran A/L Rajaratnam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Malwinder Singh Sandhu",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Manimaran A/L Subramanian",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohamad Sharif Bin Fahruddin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nanchappan A/L Selvanathan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nor Diyana Binti Zainal Noor",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Norfarahdina Binti Ramli",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Prasanna Kannankutty",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Preetiba Rani Vijay",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Raj Kumar A/L A M Narayanan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Raymond Ong Khar Fei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Salehuddin Abd Rahman",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Shalizan Bin Torman",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sharini Bt Shamsudin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sia Chong Yeow",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sindhu Nair A/P Vijaya Seharan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Suresh Sabaratnam A/L Sachi Sabaratnam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tay Chee Pin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tricia Ruth Thomas",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Uma Visvalingam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Viknesh A/L Balasingam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Vishel Soundarajan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Sing Keat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Joon Mun",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Mun Hoe",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Zakir Hussain Bin Sm Ziaudeen",
+     "dept": "Doctor"
+    }
+   ]
   }
  ]
 }
