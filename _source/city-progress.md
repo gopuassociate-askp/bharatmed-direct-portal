@@ -314,6 +314,11 @@ Ignore a claim older than 3 hours (that run probably stopped). Format: `date tim
 - Could not read: GMC/Bundelkhand Sagar (site certificate expired), AIIMS Rajkot (JS app, no page links), AIIMS Rewari (no doctors yet), AIIMS Darbhanga and Awantipora (site refused automated reading), AIIMS Kalyani (empty page).
 - Fortis, Medanta, Apollo Jubilee Hills, Gleneagles, MGM Chennai, KIMS Trivandrum print no hospital phone on their pages: left blank.
 
+### Plan from Satyend, 29 Dec 17:28 IST (abroad side)
+- Abroad to work like India: pick country, then city, then that city's hospitals and doctors (today abroad shows hospitals by country only, after the AI answer).
+- Add a contribution window: general person, doctor or hospital can send hospital or doctor details, city information and procedure rates. Proposed safeguards: goes to a review queue, nothing public until checked, source link required, no patient data, rates shown as 'reported by' with date, no ranking.
+- Not built yet. Data collection for abroad doctors continues meanwhile (Muscat Private 100, ADK Maldives 100 added).
+
 ## App update (done by the main chat, not by the nightly or Tuesday runs)
 
 Doctor lists in `india/doctors.json` show in the app by themselves (the pages read that file live). One thing is done by hand: every city needs a line in the distance table `AT` and `AT_STATE` in `guide.html`, or the "find the best place" flow will not offer it.
