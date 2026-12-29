@@ -1175,5 +1175,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Qatar",
+  "name": "Sidra Medicine",
+  "city": "Doha",
+  "type": "Private",
+  "postal": "",
+  "phone": "+974 4003 3333",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
