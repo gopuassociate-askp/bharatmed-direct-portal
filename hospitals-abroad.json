@@ -746,5 +746,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Malaysia",
+  "name": "Pantai Hospital Manjung",
+  "city": "Lumut",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

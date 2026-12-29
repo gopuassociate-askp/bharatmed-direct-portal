@@ -20172,6 +20172,144 @@
      "dept": "Doctor"
     }
    ]
+  },
+  {
+   "country": "Malaysia",
+   "city": "Lumut",
+   "name": "Pantai Hospital Manjung",
+   "book": "https://www.pantai.com.my/manjung/doctors",
+   "source": "https://www.pantai.com.my/manjung/doctors",
+   "note": "Names from the hospital's own Find a Doctor list, 29 Dec 2026. Specialty is not shown in that list; see the hospital page for each doctor's department. Allied health staff left out.",
+   "doctors": [
+    {
+     "name": "Dr. Adrian Yeo Han Liang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ahmad Razif Bin Omar",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Asrof Firdaus Bin Ahmad",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chandran A/L Munusamy",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chandran Sinnasamy",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ding Chin Hong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Fong Kah Yeung",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Fu Kok Wen",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Gideon Khaw Keat Ween",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Goh Yong Soon",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Hanifullah Khan Bin Wahidullah Khan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Jaya Balan A/L Valliappan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lam Jo Ee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lee Chee Hoong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Leow Aik Ming",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohd Asni Bin Alias",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohd Syahizul Nuhairy Mohd Sharial",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nga Koe Leong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ngou Chee Foo",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nor Azlina Bt Mohammed Rashid",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nora Asyikin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Rizal Bin Asidi",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Saravanan A/L Shanmugam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Shiamala Devi A/P Manikam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Susheela Subash",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. T.Kumaravadivel Dharmalingam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tang Jyh Jong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Teh Ching Sing",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Vasanthi Periasamy",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Vigneswaran Kumarasamy",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yong Kig Tsuew",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Zulkaflay Bin Abd Rahman",
+     "dept": "Doctor"
+    }
+   ]
   }
  ]
 }
