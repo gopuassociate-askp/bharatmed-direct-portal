@@ -145602,14 +145602,14 @@
    "phone": "",
    "book": "https://agmc.ac.in/view-faculty-list",
    "source": "https://agmc.ac.in/view-faculty-list",
-   "note": "Partial: taken from the college's own faculty list pages (stored copies; only about half the pages could be read, and pages overlapped) and its anaesthesiology faculty file. Surgery, orthopaedics, paediatrics, ENT, psychiatry, radiology and other departments are missing or thin because the site refused the reader for the rest and for its full faculty list of August 2025. Missing departments added on 27 Dec 2026 from the same site.",
+   "note": "Partial: taken from the college's own faculty list pages (stored copies; only about half the pages could be read, and pages overlapped) and its anaesthesiology faculty file. Surgery, orthopaedics, paediatrics, ENT, psychiatry, radiology and other departments are missing or thin because the site refused the reader for the rest and for its full faculty list of August 2025. Missing departments added on 27 Dec 2026 from the same site. Names added from the college faculty list (August 2025) on agmc.ac.in.",
    "doctors": [
     {
-     "name": "Dr. (Dr.) Subhash Ranjan Das",
+     "name": "Dr. Subhash Ranjan Das",
      "dept": "Anaesthesiology"
     },
     {
-     "name": "Dr. (Dr.) Manjushree Ray",
+     "name": "Dr. Manjushree Ray",
      "dept": "Anaesthesiology"
     },
     {
@@ -145809,7 +145809,7 @@
      "dept": "Dentistry"
     },
     {
-     "name": "Dr. (Dr.) Pradip Kumar Maiti",
+     "name": "Dr. Pradip Kumar Maiti",
      "dept": "Radiotherapy (cancer)"
     },
     {
@@ -146175,6 +146175,14 @@
     {
      "name": "Dr. Bijaya Mitra",
      "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Suchana Das",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Achinta Pal",
+     "dept": "General Medicine"
     }
    ]
   },
@@ -150622,7 +150630,7 @@
    "phone": "",
    "book": "https://gmchassam.gov.in/hospital.php",
    "source": "https://gmchassam.gov.in/downloads/GMCFACULTYDETAILS.pdf",
-   "note": "Full GMCH faculty details list (both sheets) taken for all clinical departments; pre-clinical, pathology and microbiology left out. Names written as the site gives them, mostly without \"Dr.\".",
+   "note": "Full GMCH faculty details list (both sheets) taken for all clinical departments; pre-clinical, pathology and microbiology left out. Names written as the site gives them, mostly without \"Dr.\". Names added from the college faculty list on gmchassam.gov.in (clinical and super-speciality departments; tutors and junior residents left out).",
    "doctors": [
     {
      "name": "Dr. Anamika Majumdar",
@@ -152155,6 +152163,10 @@
     {
      "name": "Dr. Suresh Sharma",
      "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Thangam",
+     "dept": "Dermatology"
     }
    ]
   },

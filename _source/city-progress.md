@@ -389,3 +389,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 07:05 IST: added K J Somaiya Hospital, Sion Mumbai (somaiya.edu faculty list Jul 2026).
 - 2026-12-30: added Al-Ameen Medical College Hospital, Vijayapura (own site faculty list Jan 2026); new city Vijayapura.
 - 2026-12-30: added GMC Udhampur (29) and MM Medical College Solan (own-site NMC faculty lists); new cities Udhampur, Solan.
+- 2026-12-30: merged new names into GMC Agartala (AGMC Aug 2025 list) and Gauhati Medical College (own site list).
