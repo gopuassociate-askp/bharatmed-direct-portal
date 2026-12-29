@@ -362,3 +362,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-29T21:47:47Z India: added Goa Medical College (132 clinical faculty) from gmcgoa.edu.in department pages. India now 433 hospitals / 48,554 doctors / 162 cities.
 - 2026-12-29 Saudi Arabia: Dr. Soliman Fakeeh Hospital Jeddah (~278 doctors, own specialty pages; dietary and speech therapy staff left out)
 - 2026-12-29 Sri Lanka: Asiri Health group consultant lists (cardiology, gynaecology, neuro, eye, ENT, ortho, paediatrics, plastic, dental, diabetes; ~360) from asirihealth.com service pages. Grande Nepal already existed (checked, no change).
+- 2026-12-29 BLOCKED: mountelizabeth.com.sg (human check page); nawaloka.com consultants page lists only ~10 resident consultants (skipped).
