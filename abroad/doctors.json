@@ -17372,6 +17372,722 @@
      "dept": "Doctor"
     }
    ]
+  },
+  {
+   "country": "Malaysia",
+   "city": "Kuala Lumpur",
+   "name": "Pantai Hospital Ampang",
+   "book": "https://www.pantai.com.my/ampang/doctors",
+   "source": "https://www.pantai.com.my/ampang/doctors",
+   "note": "Names from the hospital's own Find a Doctor list, 29 Dec 2026. Specialty is not shown in that list; see the hospital page for each doctor's department. Allied health staff left out.",
+   "doctors": [
+    {
+     "name": "Dr. Arulkanesh Devatathan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Augustine Yew Eng Guan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Charwinth A/L Kankatharan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chiang Yoong Fei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chieng Jin Yu",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Falah Akmal Zainal Ulum",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Farah Hani Bt Hassan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Geeverughese C George",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Go Eng Soon",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Goh Chun Hwee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Haslinda Binti Mohd Daud",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Hon Sai Kit",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Jolynn Low Qian Lin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Loo Wee Tze",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mah Doo Yee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohamad Hazri Bin Hamal",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohd Sabbir Bin Ahmad Borhan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohd. Ezlan Merican",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nandakumar Ramakrishnan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ng Keat Keng",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ng Yoke Mui",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nor Adina Binti Ahmad Tajudin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ong Syl Fyn",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Pavithiran A/L Vesudevan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Rajandra Kumar A/L Karupiah",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sai Sudha A/P Ram Moorthi",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Su Wei Ming",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Suhaimi Bin Isa",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sunita A/P Padmanabhan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Teck Soon",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Teo Boon Chin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Thanasegar A/L Radakrishnan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Victor Chong Xing Dao",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wan Norhasliza Bt Ishak @ Wan Ishak",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Yih Jiun",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yamuna A/P Ramadas",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Zulkarnain Ahmad Zabidin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Azliza Binti Ibrahim",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Benji Teoh Tze Yuen",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chong Wei Peng",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Eee Ching Woo",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. J. Sureinthiren A/L Jeya Raman",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Jamil Merican Bin Mohamed Yacob",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Khoo Teng Hock",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Leow Hon Keong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Li Yi",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Maizatul Azma Binti Masri",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohamed Akbar Bin Mohamed Bahari",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Noor Azleen Ahmad Tarmizi",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Razmeender Singh Kelly",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Roger bin Anthony Idi",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. S. Sukumar",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Samuel Tan Yon Xiang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Santhi A/P Nadarajan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Shamini A/P S.Arasalingam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Suraya Binti Baharudin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Teh Khai Chih",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Teoh Sze Kye",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Thong Chwee Ling",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Albert Tan Chao Chiet",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Arun Arunasalam A/L Poraviappan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Assyifaa Binti Nik Mazian",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Azar Azman Bin Abu Bakar",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Azman Raffiq",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Azrin Mohd Azidin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Cheong You Wei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chey Shin Yee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chong Kheng Ling",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chong Kheng Yaw",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Daniel Mohanaprakash bin Abdullah",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. J. R. Sathiyananthan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Khoo Kay Wai",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lee Hwee Ming",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Mei Sin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lye Jun Xiong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Maithrea Suresh Narayanan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohamad Izzat Arslan bin Che Ros",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohamad Suffian Bin Hassim",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Mohd Hafiz Bin Johari",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ng Sau Yee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Nirmala CL Kampan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ong Chun Seong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Prahbodhamuralhi A/L Selvanathan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Siti Salmah Binti Ghazali",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sivakumar Palaniappan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Suresh Sabaratnam A/L Sachi Sabaratnam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Lian Hong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Vickneswaren Thever A/L Ramasamy",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Vigneswaran Ramakrishnan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Zarina Binti Abu Kasim",
+     "dept": "Doctor"
+    }
+   ]
+  },
+  {
+   "country": "Malaysia",
+   "city": "George Town",
+   "name": "Pantai Hospital Penang",
+   "book": "https://www.pantai.com.my/penang/doctors",
+   "source": "https://www.pantai.com.my/penang/doctors",
+   "note": "Names from the hospital's own Find a Doctor list, 29 Dec 2026. Specialty is not shown in that list; see the hospital page for each doctor's department. Allied health staff left out.",
+   "doctors": [
+    {
+     "name": "Dr. Adnan Bin Ramli",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ainol Shareha Binti Sahar",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Alfred Charles Poey",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Awangku Bakhrunnuddin Bin Pengiran Ahmad Tajuddin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Balkees Binti Abdul Majeed",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Boon Kah Yoong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chan Lee Pon",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chan Tha A Hing",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chee Wei Shen",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Cheng Wern Loong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Chiam Keng Hoong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Choo Chin Yin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Elsa Jasmin Binti Roslan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Eric Tang Boon Kiat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Eric Yong Ngai Yin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Farhat Aziz Khan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Fawziah Binti Tan Sri Dato Ishak",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Gee Teak Sheng",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Git Kah Ann",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Hannah Saw Joo Ee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Hasanah Bt Ishak",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Jamaludin Bin Mohamad",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Jasvinder Kaur",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Julian Tan Li Kwang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Kan Choon Hong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Kew Chen Hui",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Khaw Chern Wern James",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Khoo Hui Ying",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lai Huey Yoke",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Law Lay Fen",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lee Kian Guan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lee Soon Kiat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Liew Chee Tat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Liew Kean Chiew",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Chee Chong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Guan Choon",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Lay Ang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Voon Lee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Lim Yueh Ni",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Liow Ying Jie",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Looi Chee Kheong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Low Keng Joo",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Neeraj Kumar N Krishna Kumar",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Neoh Khek Koun",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ng Thong Pin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Ng Yin Ping",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Noor Purdah binti Abdul Kadir",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Rm Udayar Pandian A/L Ramachandhiran",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Rosita Binti Ramli",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sanjeevan Radhakrishnan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Saravanan Krishinan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Saw Chong Beng",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. See Sze Shien",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Shahul Hamid Bin K A Ahmadsah",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Shanker A/L Ar. Sn. Sathappan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Shazril Imran Bin Shaukat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Soon Tong Oon",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Sudhagar A/L Krishinan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Ai Lian",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Boon Seang",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Chia Chia",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Jin Keat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Jin Poi",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Jun Wen",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tan Swee Wei",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Tang Chee Chuan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Terrence Cheng Yen Wee",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Thiam Chiann Ni",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Victor Lim Ban Jin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wan Mohd Ashraf bin Abdul Rauf",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. William Ong Lay Keat",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Choy Hoong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Chun Mun",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Kep Kee @ Jeffry Paul Wong",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Yee Choon",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Wong Yim Chan",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yap Soo Shu",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yeap Geok Bean",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yeoh Si Han",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yeoh Whei Chuern",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yeoh Wooi Pin",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yeoh Ze Ming",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Yew Yih Chian",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Zulkefli Bin Hussein",
+     "dept": "Doctor"
+    }
+   ]
   }
  ]
 }
