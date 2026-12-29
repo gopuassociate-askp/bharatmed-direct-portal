@@ -966,5 +966,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Sri Lanka",
+  "name": "Durdans Hospital",
+  "city": "Colombo",
+  "type": "Private",
+  "postal": "",
+  "phone": "+94 11 2 140 111",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
