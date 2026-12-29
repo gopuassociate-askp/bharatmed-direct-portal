@@ -889,5 +889,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Saudi Arabia",
+  "name": "International Medical Center",
+  "city": "Jeddah",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
