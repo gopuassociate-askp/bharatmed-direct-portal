@@ -201492,6 +201492,248 @@
      "dept": "TB and Chest Diseases"
     }
    ]
+  },
+  {
+   "ids": [
+    "h1559"
+   ],
+   "name": "Tezpur Medical College and Hospital, Bihaguri, Tezpur",
+   "city": "Tezpur",
+   "state": "Assam",
+   "phone": "",
+   "book": "https://tezpur-mch.assam.gov.in/",
+   "source": "https://tezpur-mch.assam.gov.in/",
+   "note": "Faculty names from the college department pages (professors, associate and assistant professors). Registrars and residents not listed.",
+   "doctors": [
+    {
+     "name": "Dr. Dilip Kumar Saloi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ratindra Kumar Barman",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tapan Kr. Talukdar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Plabon Hazarika",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Alangkrita Sarmah",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ananta Hazarika",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Madhusmita Urang",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Hilan Chakrabarty",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Farhana Rahman",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Arup Kr. Rabha",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Proxima Bora",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Rupam Borgohain",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Arup Jyoti Sarma",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Manas Pratim Das",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Dwijen Das",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Somnath Roy",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Giorgi Saikia",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rupam Pegu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Purabi Thaosen",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ankumoni Boruah",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sweekriti Adhikari",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Dhirendra Nath Choudhury",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Diganta Borgohain",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jon Bordoloi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bibhu Priyo Das",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rajiv Mahato",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Labanya Kumar Acharya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ankur Gopendra Das",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Riju Moni Das",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Saurabh Kr. Bhuyan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nripendra Kumar Bora",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Dhiraj Singh Sangwan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rumen Chandra Boro",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Manideepa Roy",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Purashree Sarma",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kalyan Kumar Nath",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Purabi Das",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mridusmita Majumdar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Tanuja Morang",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Munin Borgohain",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sarfraz Iman",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Manabjyoti Talukdar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Partha Pratim Das",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Manasjyoti Das",
+     "dept": "Physical Medicine and Rehabilitation"
+    },
+    {
+     "name": "Dr. Niruprabha Saharia",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Kumud Pathak",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mithun Roy",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Kapil Kashyap Bora",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Kavery Bora",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Amal Chandra Baishya",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Pranjal Jyoti Chakravarty",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Karuna Hazarika",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Sima Malakar",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Samudra Borah",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Amrita Das",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Hima Bora",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Sukanya Borthakur",
+     "dept": "TB and Chest Diseases"
+    }
+   ]
   }
  ]
 }
