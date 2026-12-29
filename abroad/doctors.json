@@ -55224,6 +55224,3132 @@
      "dept": "Pediatrics and Neonatology"
     }
    ]
+  },
+  {
+   "country": "Pakistan",
+   "city": "Karachi",
+   "name": "The Aga Khan University Hospital",
+   "book": "https://hospitals.aku.edu/pakistan/find-doctor",
+   "source": "https://hospitals.aku.edu/pakistan/find-doctor",
+   "note": "Doctor names and specialities from the hospital's own Find a Doctor page. Therapy, nutrition and nursing staff are not listed.",
+   "doctors": [
+    {
+     "name": "Dr. Aamna Sanober",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Aamna Nazish Iqbal",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Abdeali Khuzaima",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Abdul Monem",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Abdul Baqi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Abdul Ahad Chhotani",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Abdul Ghani Shaikh",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Abdullah Bin Khalid",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Abdul Rehman Qureshi",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Abdul Rehman Siyal",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Abdul Rehman Alvi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Abdul Sami Memon",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Abeer Memon",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Abid Hussain Laghari",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Abid Hussain",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Abida Khalil Sattar",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Abid Ali Jamali",
+     "dept": "Paediatric Emergency"
+    },
+    {
+     "name": "Dr. Abrar Ali",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Adeeba Zaki",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Adeel Ur Rehman",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Adeel Memon",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Adil Aziz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Adina Rihab Sheikh Sajjad",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Adnan Mirza",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Adnan Ahmed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Afia Zafar",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Afia Tariq Butt",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Aftab Ahmed Qureshi",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Ahmad Nadeem Abbasi",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Ahmed Maqsood Burq",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ahsan Ali Khan",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Aijaz Ali Bhatti",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Aimun Raees",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ainan Arshad",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Aisha Sheikh",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Aisha Ilyas",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Aisha Ambreen",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Aisha Noorullah",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Aisha Hassan Memon",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Aiysha Nasir",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ajay Kumar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Akbar Jaleel Zubairi",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Akhlaque Hussain",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Akram Majeed",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Ali Faisal Saleem",
+     "dept": "Paediatric Infectious Diseases"
+    },
+    {
+     "name": "Dr. Ali Bin Sarwar Zubairi",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Ali Sadiq",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ali Shabbir Hussain",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Alina Ahmed",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ali Sarfraz Siddiqui",
+     "dept": "Pain Medicine and Anaesthesiology"
+    },
+    {
+     "name": "Dr. Aliya Ahmed",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Aliya Begum Aziz",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Alka Rani",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Altaf Ali Laghari",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Altaf Ahmed Talpur",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Amanullah Memon",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Amber Gulamani",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Amber Bashir Ahmed",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Amber Sabeen",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ambreen Khan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Amin Ali",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Amna Subhan Butt",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Amna Hamid",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Amna Qadri",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Anam Khan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Anam Ghauri",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Ana Mehreen Rajput",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Aneeka Anwar",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Aneela Darbar",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Anis Godil",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Anita Haroon",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Anjum Afshan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Anoshia Afzal",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Anum Aziz",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Anwar Suhail",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Anwar Ahmed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Areeba Sultan",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Arif Mateen",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Arsalan Ahmed",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Arshalooz Jamila Rahman",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Arshia Javed",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Asad Latif",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Asghar Nasir",
+     "dept": "Molecular Pathology"
+    },
+    {
+     "name": "Dr. Asghar Javaid",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Asher Qarni",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Ashfaq Ahmed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Asif Ali Imam",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Asim Niaz",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Asim Hafiz",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Asma Sherazi",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Asma Muzammil",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Asma Fozia Qureshi",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Asma Khan",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Asma Ahmed",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Asma Abdul Razzak Bandhani",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Asma Bilal",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Asma Usman",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Asra Taj",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Atif Hafeez",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Atika Sher",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Ausaf Ahmed Khan",
+     "dept": "Pain Medicine and Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ayeesha Kamran Kamal",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ayesha Uquaily",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ayesha Hina",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ayesha Malik",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ayesha Khan",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Ayesha Iqbal",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Aysha Habib Khan",
+     "dept": "Chemical Pathology"
+    },
+    {
+     "name": "Dr. Aysha Almas",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Azam Jah Samdani",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Azam Shafquat",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Azfar Ahmed Mirza",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Azhar Rehman",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Aziz A Rehman Jiwani",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Aziz Sonawalla",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Aziza Kapadia",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Azizun Un Nisa",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Azmina Tajdin Valimohd",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Azra Rizwan",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Azra Amerjee",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Badar Afzal Khan",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Bashir Alidina",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Bella Khan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Bharat Kumar Saroop Chand",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Bhojo Asumal Khealani",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Bhugro Rathore",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Bilal Mazhar Qureshi",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Bushra Qaiser Qureshi",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Bushra Moiz",
+     "dept": "Anticoagulation"
+    },
+    {
+     "name": "Dr. Bushra Salim",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Bushra Jamil",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Bushra Afroze",
+     "dept": "Paediatric Genetics and Metabolics"
+    },
+    {
+     "name": "Dr. Champa Susheel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Chander Mohan Lal Raja",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Chandiram Hiromal",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Chandra Bai",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Daina Kumari",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Danish Shakeel",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Danish Abdul Aziz",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Darakhshan Shams",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Dawar Burhan Ahmed Khan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Deepak Rai",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Dileep Kumar",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Dinaz Ghandhi",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Dur E-Shahwar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Durdana Andleeb",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Dure Samin Akram",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Dureshahwar Kanwar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Durr-E-Shehwar Hussain",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Ehsan Bari",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Erum Khan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Erum Khalid",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Erum Sohail",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Erum Saleem",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Erum Ashraf",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Fahad Feroz",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Fahad Shaikh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Fahad Umer",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Faheem Uddin",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Fahim Shaikh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Faisal Mahmood",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Faisal Shamim",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Faisal Ahmed",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Faisal Wasim Ismail",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Farah Saeed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Farah Naz Qamar",
+     "dept": "Paediatric Infectious Diseases"
+    },
+    {
+     "name": "Dr. Faraz Shafiq",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Fareed Ahmed Shaikh",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Farha Naz",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Farhala Baloch",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Farhan Raza Khan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Farhana Imran",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Farhat Abbas",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Farheen Yousuf",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Fariha Sadiq Ali",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Farrah Bashir",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Farzana Arif",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Farzana Parveen",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Fateh Ali Tipoo Sultan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Fatima Mubarak",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Fatima Hasan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Fatima Zaina",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Fatima Mir",
+     "dept": "Paediatric Infectious Diseases"
+    },
+    {
+     "name": "Dr. Fatima Safdar",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Fauzan Hashmi",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Fauzia Mehdi",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Fauzia Anis Khan",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Fauzia Akhtar",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Fayaz Ahmed",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Fazal Hameed Khan",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Fazal Ur Rehman",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Feroza Saleem",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Fizza Akbar",
+     "dept": "Paediatric Genetics and Metabolics"
+    },
+    {
+     "name": "Dr. Fowzia Siddiqui",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Fozia Memon",
+     "dept": "Paediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Fozia Ghulam Nabi",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Fyezah Jehan",
+     "dept": "Paediatric Infectious Diseases"
+    },
+    {
+     "name": "Dr. Gaffar Billo",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Gauhar Afshan",
+     "dept": "Pain Medicine and Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ghazala Shahzad",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ghazala Yasmeen",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ghulam Haider",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Ghulam Mustafa",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ghulam Zainab",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ghulam Hussain Soomro",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ghulam Hussain Baloch",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Girdhari Lal",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Habiba Zaheer",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Hafiza Firdous Jindani",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Hafiza Fatima",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Hafiz Muhammad Fahad",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Hafiz Muhammad Mehmood Riaz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hafsa Shezad",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Hafsa Majid",
+     "dept": "Chemical Pathology"
+    },
+    {
+     "name": "Dr. Hafsa Zaheer",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Hajra Kiran Hasnat",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Hajrah Syndeed Pal",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Hamdan Ahmed Pasha",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Hameed Ullah",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Hamid Iqil Naqvi",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Hamida Farazdaq Millwala",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Hania Naveed",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Hareem Alam",
+     "dept": "Haematology and Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Haroon Ur Rashid",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Haroon Tayyab",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hasanat Shariff",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Hashir Majid",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Hasnain Zafar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hazim Muhammad Yousuf Brohi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Heeramani Lohana",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Hiba Kausar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Hina Shakeel",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Hina Ali",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Hina Inam",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Hina Pathan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hina Fatima",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Hina Feroz Memon",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Hira Mukhtar Hussain",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Hira Shafquat",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Hira Mannan",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Hira Silat",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Huma Aman",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Humayun Kaleem Siddiqui",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ibrahim Ali Khan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Iffat Khanum",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Iffat Ahmed",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ifrah Hambal",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Imran -Ul-Haq",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Imran Siddiqui",
+     "dept": "Chemical Pathology"
+    },
+    {
+     "name": "Dr. Imran Khan Jalbani",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Inam Pal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Intisar Ahmed",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Iram Salman",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Irfan Jeeva",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Irfan Daudi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Irfan Qamaruddin",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Irum Qamar Khan",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Ismail Hirani",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Ismat Jabeen",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Jai Parkash Molchandani",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Jai Parkash Bhojwani",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Jamil Junejo",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Jamshed Ali",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Janki Lohana",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Javaid A. Khan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Javed Majid Tai",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Jawed Akbar Dars",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Joveria Farooqi",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Juverya Naqvi",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Kamil Zafar",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Kamran Sadiq",
+     "dept": "Paediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Kamran Fazal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Karim Damji",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kashanuddin Niazi",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Kashif Murtaza",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Kashifuddin Qayoom Soomro",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Kausar Jabeen",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Khadija Nuzhat Humayun",
+     "dept": "Paediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Khairunnisa Mukhtiar",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Khalid Samad",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Khalid Maudood Siddiqui",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Khalid Ahsan",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Khalida Khanum Naqvi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Khalid Hussain Mahida",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Khalil Ahmad",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Khawaja Muhammad Salik",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Kiran Hilal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kiran Mubeen",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kiran Iqbal Masood",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Kiren Habib",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Kishore Khatri",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Kishwar Enam",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Kishwer Ali",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Krishan Lal",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Kulsoom Shaikh",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Kunwer Naveed Mukhtar",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Lena Jafri",
+     "dept": "Chemical Pathology"
+    },
+    {
+     "name": "Dr. Lubna Kamani",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Lubna Mushtaque Vohra",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Lubna Habib",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Lubna Razzak",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Lumaan Sheikh",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Luna Pereira",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Madiha Ismail",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Madiha Bilal Qureshi",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Mahdev Rajput",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Mahfooz Peshimam",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Mahrukh Nasir",
+     "dept": "Paediatric Genetics and Metabolics"
+    },
+    {
+     "name": "Dr. Mahtab Alam Khanzada",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Malika Hameed Dhanani",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Mansoor Ali Khan",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Mansur Ahmed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Maria Tariq",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Maria Nazish Memon",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Marium Mansoor",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Maryam Haider",
+     "dept": "Paediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Marzia Muhammad Hanif",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Maseeh Uz Zaman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. M Asghar Ali",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Masood Umer",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Masood uz Zaman Babbar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Masooma Aqeel",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. M. Danish Muneeb",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Meera Kumari",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mehdi Mushtaq",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Mehwish Abrar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Meisha Gul",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. M. Faisal Khan",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. M. Fazalur Rahman",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Mir Musaib Alavi",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Mirza Noor Ali Baig",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Misbah Younus Soomro",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. M. Nasir Rahman",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohammad Hamid",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Mohammad Raza",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Mohammad Zeeshan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Mohammad Wasay",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mohammad Khurshid",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Mohammad Ahraz Hussain",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Mohammad Anwar Sami",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Mohammad Asim Beg",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Mohammad Khurram Minhas",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Mohammad Sohail Awan",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Mohammad Taimur Khaild",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Mohsin Nazir Butt",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Moiz Salahuddin",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Momna Khan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. M. Qamar Masood",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. M Qamarul Hoda",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. M. Salman Arain",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Mubassar Fida",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Muhammad Tariq",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Arif",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Muhammad Afzal",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Muhammad Azhar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Ashfaq",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Muhammad Rizwan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Muhammad Irfan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Muhammad Sohaib",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Muhammad Aqeel Aslam",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Muhammad Hasan",
+     "dept": "Haematology and Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Saleem",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Muhammad Arshad",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Atif",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Azeemuddin",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Muhammad Usman",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Muhammad Abubakr Shaikh",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Muhammad Abu Kamran Pasha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Akram Shaikh",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Muhammad Anwar Arain",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Aqil Soomro",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Asad Habibi",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Muhammad Asif Naveed",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Muhammad Atif Majeed",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Muhammad Atif Waqar",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Muhammad Atiq Silat",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Hammad Deewani",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Muhammad Hamza Atiq",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Muhammad Hanif Memon",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Muhammad Hanif Mesiya",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Muhammad Haroon Khan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Hassan Shaikh",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Muhammad Kamran Younis Memon",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Muhammad Nadeem Ahmad",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Muhammad Naeem Khan",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Muhammad Naim Siddiqi",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Muhammad Nawaz Gaho",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Muhammad Owais Rashid",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Muhammad Rafiq Rajput",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Muhammad Rizwan Khan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Saad Yousuf",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Muhammad Salman Khoso",
+     "dept": "Paediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Muhammad Shafique Bughio",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Muhammad Shaheryar Ahmed",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Muhammad Shahid Mustafa",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Muhammad Shahid Khan",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Shariq Shaikh",
+     "dept": "Haematology and Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Sohail Salat",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Muhammad Tassaduq Khan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Muhammad Usman Sheikh",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Muhammad Zahid Qadri",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Zain Mushtaq",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Ziaul Islam",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Mujahid Hussain",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Mujahid Jamil",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Mukhtiar Noonari Begum",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mumtaz Ali Lakho",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Munawer Hussain Mangi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Munazza Asad",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Munazza Akhtar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Muneeba Ahsan Sayeed",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Muneeba Muhammad Amin",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Muneer Hussain Siddique",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muneeza Kanwal",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Munira Moosajee",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Murtaza Ali Gowa",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Mushtaq Memon",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Mustafa Kamal Junejo",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. M. Uzair Abdul Rauf",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. M. Zohaib Nawaz Khan",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Nabiha Saeed",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Nadeem A. Siddiqui",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Nadeem Zuberi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nadeem Ahmed Memon",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nadeem Ullah Khan",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Nadya Khuwaja",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Naghmi Majeed",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Naheed Parveen",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Naheed Kazi",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Naheed Nabi",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Naila Nadeem",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Naila Kayani",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Najia Ghanchi",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Najma Bano",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Najmul Islam",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Nand Lal Kella",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Naseem Akhtar Junejo",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nashiz Inayet",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Nasir Ali",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Nasira Sohail",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nasir Ud Din",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Natasha Bahadur Ali",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Natasha Anwar",
+     "dept": "Molecular Pathology"
+    },
+    {
+     "name": "Dr. Naureen Mushtaq",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Naureen Anjum",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Naveed Muhammad Juman",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Naveed Haroon Rashid",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Naveed ur Rehman",
+     "dept": "Paediatric Critical Care"
+    },
+    {
+     "name": "Dr. Naveen Khawaja",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Nayab Afzal",
+     "dept": "Chemical Pathology"
+    },
+    {
+     "name": "Dr. Nazia Shamim",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Nazir Ahmed Shaikh",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Nazish Butt",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Neelofur Babur",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Neeraj Kumar",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Neha Rana",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Nida Iqbal",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Nida Najmi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nigar Jabeen",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nighat Ali Shah",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Niloufer Sultan Ali",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Nisar Ahmed Rao",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Nisar Ahmed Khokhar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Noman Ali",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Noor Ulain Chishti",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Noor Ulain Idrees",
+     "dept": "Paediatric Emergency"
+    },
+    {
+     "name": "Dr. Noor Ulain Farooq",
+     "dept": "Paediatric Emergency"
+    },
+    {
+     "name": "Dr. Noreen Nasir",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nosheen Nasir",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Nousheen Iqbal",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Novera Ghayoor Chughtai",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nuruddin Mohammed",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nusrat Hidayatullah Moosa",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nusrat Nisar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nuzhat Faruqui",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Om Parkash",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Omer Bin Khalid Jamil",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Osman Faheem",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Owais Hashmat",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Partab Nanwani",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pervaiz Hashmi",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Peryanka Jagdeesh Kumar Bajaj",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Prem Chand",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Pushpa Malhi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Qadeer Ahmed",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Qalab e Abbas",
+     "dept": "Paediatric Critical Care"
+    },
+    {
+     "name": "Dr. Qamaruddin Nizami",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Qamarunissa Muhabat Khan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Qamar-Un-Nissa Mukhtar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Quratulain Memon",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rabdino Khore",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Rabeea Khalil",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Rabeeka Aftab",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Rabia Hassan",
+     "dept": "Paediatric Emergency"
+    },
+    {
+     "name": "Dr. Rabia Hammad",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rabia Jaffar",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Raeefuddin Ahmed",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rafay Iqbal",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Raheel Shaikh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Raheel Ahmad",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Raheel Sikandar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Raheela Hanif",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rahim Dhanani",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Raj Kumar",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Rajab Ali Ghirano",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Rajesh Kumar Bansari",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Rajesh Motwani",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rajesh Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rakhi Kumari",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rameesha Khalid",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Ramesh Lal",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Rao Subhan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Rasheeda Muhammad Uris Hingoro",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rashid Baig",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rashida Ahmed",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Rashid Hasan Alvi",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rashna Hoshang Sukhia",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ravi Kumar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Raziuddin Biyabani",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Reema Mirza",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rehman Siddiqui",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Riaz Hussain Lakdawala",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Riffat Rehan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rizwan Haroon Rashid",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Rizwan Ali",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Rizwan Channa",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Robia Ghafoor",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Robyna Irshad Khan",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Romana Mukhtar",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Romana Idrees",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Roshan-E-Shahid Rana",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Rozilla Sadia Khan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rozina Lassi",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Rubia Farid",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Rukhsana Mughal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rukhsana Cochinwala",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rumana Sangi",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Rumina Hasan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Rustam Khan",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Rutaba Badar",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. S. M. Munir",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Saad Akhtar Khan",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Saad Shafqat",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Saad Bin Zafar Mahmood",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Saad Farooq",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Saadat Ali",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Saadia Tabassum",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Saba Jerjees",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Sabeika Raza",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sadaf Altaf",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Sadaf Ahmed",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Sadaf Hanif",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sadaf Khan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sadia Masood",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sadia Shakoor",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Saeed Sadiq Hamid",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Saeed Ahmed Mahar",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Saeed Ismail",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Safdar Ali Shaikh",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Saima Rashid",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Saima Ghayasuddin",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Saira Furqan",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Saira Fatima",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Saira Rajani",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sajid Soofi",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Sajid Hameed",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sajida Qureshi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sajjad Jamil",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Saleem Akhtar",
+     "dept": "Paediatric Cardiology"
+    },
+    {
+     "name": "Dr. Saleem Islam",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Saleema Begum",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Saliha Ishaq",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Salim Mahar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Salma Azam",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Salman Sheikh",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Salman Kirmani",
+     "dept": "Paediatric Genetics and Metabolics"
+    },
+    {
+     "name": "Dr. Salman Naseem Adil",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Salva Nadeem",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Saman Ali",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Samar Zaki",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Samar Fatima",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Samia Aijaz",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Samie Asghar Dogar",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Samina Arshad",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Samina Mansoor Ali",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Samina Ismail",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Samina Siddique Khanani",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Samrah Nasir",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Sana Zeeshan",
+     "dept": "Breast Surgery"
+    },
+    {
+     "name": "Dr. Sana Umer Arain",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sana Saeed",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Sanam Bano",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Saniya R. Sabzwari",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Sanum Fawad",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Saqib Hamid Qazi",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Saqib Bakhshi",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Sara Sajid",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sara Khan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sara Ahmed",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Sara Hemani",
+     "dept": "Rehabilitative Medicine"
+    },
+    {
+     "name": "Dr. Sarah Kausar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sarah Mansoor",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Saroop Chand",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Sarosh Moeen",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Sarwar Siddiqui",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Saulat Hasnain Fatmi",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Sayed Ali Raza Shah Bukhari",
+     "dept": "Molecular Pathology"
+    },
+    {
+     "name": "Dr. Sayyeda Ghazala Irfan Kazi",
+     "dept": "Paediatric Emergency"
+    },
+    {
+     "name": "Dr. Sayyeda Ghazala Kazi",
+     "dept": "Paediatric Emergency"
+    },
+    {
+     "name": "Dr. Seema Zafar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Seema Irfan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Seema Suleman Jumani",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Seerat-Uz-Zehra Baqir",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Sehrish Momin",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shabbir Akhtar",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Shabbir Hussain",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Shabina Ariff Ahmed",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Shabnam Khowaja",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shafaq Saleem",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Shafique Rehman",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Shagufta Gul",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shahab Abid",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shahan Waheed",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Shahdev Mohan Lal",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Shaheen Naveed",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Shaheen Masood",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Shahid Pervez",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Shahid Ahmed Sami",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Shahid Rasheed",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Shahida Hasan",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Shahnaz Ibrahim",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Shahnaz Akhtar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shahryar Noordin",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Shahzad Memon",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shahzad Shamim",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Shahzadi Resham",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Shaista Khuwaja",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Shaista Afzal Saeed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shakeel Ahmed",
+     "dept": "Paediatric Rheumatology"
+    },
+    {
+     "name": "Dr. Shakir Hussain",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Sharif Ahmed Patel",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sharmeen Akram",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sharwan Bruho Mal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. S. Hasnain Ali Shah",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shaukat Ali Chippa",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shayan Sirat Maheen Anwar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shayana Rukhsar Hashmani",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Shazia Memon",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Shazia Masheer",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shazma Khan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Shehla Peshimam Islam",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Shehnila Feroz Ali",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Shelina Bhamani",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shemila Abbasi",
+     "dept": "Pain Medicine and Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shireen Najam",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Shujiat Ali Ghulamani",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Sibtain Ahmed",
+     "dept": "Chemical Pathology"
+    },
+    {
+     "name": "Dr. Siddiqa Ghani",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Sidra Tariq",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sidra Arshad",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Sidra Kaleem",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Sidra Ishaque",
+     "dept": "Paediatric Critical Care"
+    },
+    {
+     "name": "Dr. Sidrah Nausheen",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sobia Khan",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Sobia Ramzan",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Sobia Yasmeen",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Sobia Saeed Ghazali",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sohail Khan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sohail Thobani",
+     "dept": "Paediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Sohail Sundarani",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Sonia Yaqub",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Sonia Qureshi",
+     "dept": "Paediatric Infectious Diseases"
+    },
+    {
+     "name": "Dr. Subhana Tayyab",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sumaira Naz",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Suman Noorani",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sumerah Jabeen",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Suneel Kumar",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Suneeta Namdave",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Surraiya Bano",
+     "dept": "Paediatric Emergency"
+    },
+    {
+     "name": "Dr. Swaleha Tariq Bhombal",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Syed Shahabuddin",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Syed Zaidi",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Syedah Saira Bokhari",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Syed Ahsan Ali",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Syed Akbar Abbas",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Syeda Nazish Azim",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Syed Asad Ali",
+     "dept": "Paediatric Infectious Diseases"
+    },
+    {
+     "name": "Dr. Syeda Saima Askari",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Syeda Samia Fatima",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Syed Asim Ali Jaffery",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Syed Ather Enam",
+     "dept": "Neuro Surgery"
+    },
+    {
+     "name": "Dr. Syeda Urooj Riaz",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Syed Bilal Hashmi",
+     "dept": "Chemical Pathology"
+    },
+    {
+     "name": "Dr. Syedda Ayesha",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Syed Haroon Rashid",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Syed Jamal Raza",
+     "dept": "Paediatric Endocrinology"
+    },
+    {
+     "name": "Dr. Syed Kashif Ahsan",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Syed M. Hussain Shah",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Syed Mairajuddin Shah",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Syed Mansoor Shah",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Syed Muhammad Nazim",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Syed Muhammad Sadat",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Syed Muhammad Baqir",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Syed M. Umair Hamid",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Syed Murtaza Raza Kazmi",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Syed Riaz Ali Shah",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Syed Shabbir Ahmed",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Syed Sohail Ahmed Shah",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Syed Zeeshan Waheed",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Tabinda Ashfaq",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Tabish Chawla",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tahira Yasmeen Naru",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Tajuddin Patel",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Talha Shahzad",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Tamana Asghari",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Tamseel Javed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Tamseela Ahmed",
+     "dept": "Internal Medicine and Endocrinology"
+    },
+    {
+     "name": "Dr. Tania Nadeem",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Tanveer Baig",
+     "dept": "Pain Medicine and Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tanveer Ur Rehman",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Tanveer Ul Haq",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Tashfeen Ahmad",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Tayyabah Usman",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Tofique Ahmed Soomro",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Umer Darr",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Umm E Aiman",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Unab I. Khan",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Urooj Kashif",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Usama Iqbal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Usman Atique",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Uzma Chishti",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Uzma Imran",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Uzma Farheen Hashim",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Vaqar Bari",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Vijay Anand",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Vina Tresa",
+     "dept": "Paediatric Nephrology"
+    },
+    {
+     "name": "Dr. Wahib Inayat",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Wahid Haroon",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Wajahat Aziz",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Waleed Bin Ghaffar",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Waqar Saeed",
+     "dept": "Palliative Care"
+    },
+    {
+     "name": "Dr. Waqar Hussain Shah",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Waqar Hussain Khowaja",
+     "dept": "Paediatric Neonatology"
+    },
+    {
+     "name": "Dr. Waqas Ahmed Khan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Waris Qidwai",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Waseem Akhtar Mirza",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Wasim Ahmed Memon",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Yahya Amir",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Yasir Mohib",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Yasmin Abdul Rashid",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Yawer Saeed",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yousuf Kamal",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Zaeem Naseem Ullah",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Zafar Sajjad",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Zaheena Shamsul Islam",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Zahir Ali Khowaja",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Zahra Hasan",
+     "dept": "Molecular Pathology"
+    },
+    {
+     "name": "Dr. Zaibunnisa Muhammad Ali",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Zaibunnisa Memon",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Zaigham Abbas",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Zainab Samad",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Zainab Hussain",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Zainab Sher",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Zain Ahmad Khan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Zara Nadeem",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Zeenat Jumani",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Zeenat Isani",
+     "dept": "General Paediatrics"
+    },
+    {
+     "name": "Dr. Zeeshan Shaikh",
+     "dept": "ENT (Otolaryngology)"
+    },
+    {
+     "name": "Dr. Zeeshan Ansar Ahmed",
+     "dept": "Molecular Pathology"
+    },
+    {
+     "name": "Dr. Zeeshan Nasir Rifat",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Zeeshan Uddin",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Zehra Fadoo",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Ziaur Rehman",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Zoonish Ashfaq",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Zubaida Sirang",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Zubaida Taj",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Zubeda Amyn",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Zulfiqar Ahmed",
+     "dept": "General Anaesthesia"
+    },
+    {
+     "name": "Dr. Zulfiqar Ali Khowaja",
+     "dept": "Dermatology"
+    }
+   ]
   }
  ]
 }

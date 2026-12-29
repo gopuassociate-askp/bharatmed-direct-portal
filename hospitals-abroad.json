@@ -1252,5 +1252,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Pakistan",
+  "name": "The Aga Khan University Hospital",
+  "city": "Karachi",
+  "type": "Private",
+  "postal": "",
+  "phone": "+92 21 111 911 911",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
