@@ -37880,6 +37880,364 @@
      "dept": "Oncology"
     }
    ]
+  },
+  {
+   "country": "Qatar",
+   "city": "Doha",
+   "name": "Doha Clinic Hospital",
+   "book": "https://dohaclinichospital.com/en/doctors",
+   "source": "https://dohaclinichospital.com/en/doctors",
+   "note": "Doctor list read from the official Doctors page",
+   "doctors": [
+    {
+     "name": "Dr. Saeed Salem",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Anu Mariam Varghese",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Zied Hajjej",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Atef Galal",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Neelima Butagunta",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Samrin Tausif Sayyed",
+     "dept": "Anesthesiology"
+    },
+    {
+     "name": "Dr. Mohamed Samir",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Walid Maamoun",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sameh Badran",
+     "dept": "Spine and Neuro Surgery"
+    },
+    {
+     "name": "Dr. Ugur Dokuzlar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sami Salem Ahmad",
+     "dept": "Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Arjun Shetty",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sitwat Siddiqui",
+     "dept": "Dermatology & Laser"
+    },
+    {
+     "name": "Dr. Bebisha Joseph Chandran",
+     "dept": "Dermatology & Laser"
+    },
+    {
+     "name": "Dr. Ahmad Galal",
+     "dept": "Dermatology & Laser"
+    },
+    {
+     "name": "Dr. Khaled El-Hoshy",
+     "dept": "Dermatology & Laser"
+    },
+    {
+     "name": "Dr. Hussein Aziz",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mohamed Madkhour",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ismail Alhiraki",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Benazim Abdul Aziz",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Alaaddin Kedra",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Abdelmoneim Osman",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Marwa Mamdouh",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Amal Ahmed",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Salma Ayman Elrashidy",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Hany Farouk",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Ahmed Saeed Ali",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Jawadat Aljubori",
+     "dept": "General Practitioner Clinic"
+    },
+    {
+     "name": "Dr. Mhassin Omar",
+     "dept": "General Practitioner Clinic"
+    },
+    {
+     "name": "Dr. Morad Shenouda",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tarek Fouda",
+     "dept": "General Practitioner Clinic"
+    },
+    {
+     "name": "Dr. Tayseer Hussain",
+     "dept": "General Practitioner Clinic"
+    },
+    {
+     "name": "Dr. Ahmed El-Menoufy",
+     "dept": "General Practitioner Clinic"
+    },
+    {
+     "name": "Dr. Asmaa Monsour",
+     "dept": "Medical Commission (assessment)"
+    },
+    {
+     "name": "Dr. Daleen Ahmed",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Abbelrahman Mansour",
+     "dept": "General Practitioner Clinic"
+    },
+    {
+     "name": "Dr. Yehia Gouda",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Elsayed El Gazzar",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Medhat Assem",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Abdelaziz Elsayed Khamis",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Adel Abdelaziz Selim",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Essam Elzoheiry",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Abdelhamied El mansy",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Troy Burnos Abdurahman",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohamed Atwa",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Hatem Elawadi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mohamed Yeman Kourani",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Aytac Akbas",
+     "dept": "Spine and Neuro Surgery"
+    },
+    {
+     "name": "Dr. Fatena Watfe",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Maha Yehia",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mona Hassan",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Rafah Makki",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Rany Harara",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Natalia Klimenko",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Salma Qadhi",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Sam Thomas",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Ibrahim Mosad",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mohamad Barhoma",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rabie Tamr",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Khaled Ali Hamdan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Tissa Francis",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sami Engin",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Mohamad Zakaria",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Yasser Kablawi",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Tamer Manssour Chalhoub",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Amina Sadaoui",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Lubna Alananbeh",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Maan Mahmoud Saleh Eddin",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohamed Mahfouz",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ahlam Mohamad Albojassim",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Atef Elekiabe",
+     "dept": "General & Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Fadia Elfeki",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Zakaria Hamed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hanadi Jaber",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Gulen Topaloglu",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Nazia Aslam",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Jehan Alragheb",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Amany Askar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Abdel Baky",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Ahmed Lotfi Mohammed",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Nabil Fadel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Abdow",
+     "dept": "General Practitioner Clinic"
+    },
+    {
+     "name": "Dr. Esma Kaya Ozdemir",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ahmad Al-Sabbagh",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mehmet Ali Ergul",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mohamed Shehab",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ashraf Karara",
+     "dept": "Urology"
+    }
+   ]
   }
  ]
 }

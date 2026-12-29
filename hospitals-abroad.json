@@ -933,5 +933,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Qatar",
+  "name": "Doha Clinic Hospital",
+  "city": "Doha",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
