@@ -815,3 +815,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | NIMS Hyderabad | 186 |
 | AIIMS Bhubaneswar | 153 |
 | SCB Medical College Cuttack | 244 |
+| MKCG Medical College Berhampur | 150 |
