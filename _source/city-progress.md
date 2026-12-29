@@ -383,3 +383,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 06:10 IST: added Katihar Medical College (clinical faculty and senior residents from kmckatihar.org faculty PDF).
 - 2026-12-30 06:25 IST: KIMS Bhubaneswar topped up (+272 names from kims.kiit.ac.in NMC faculty list Aug 2026), now 519.
 - 2026-12-30 06:40 IST: added Amrita Hospital Faridabad (faculty list from webfiles.amrita.edu).
+- 2026-12-30 06:55 IST: added Saraswathi Institute of Medical Sciences, Hapur (sims.edu.in faculty list Apr 2026); new city Hapur.
