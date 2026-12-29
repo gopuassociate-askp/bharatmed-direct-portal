@@ -1230,5 +1230,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Saudi Arabia",
+  "name": "Dr. Soliman Fakeeh Hospital",
+  "city": "Jeddah",
+  "type": "Private",
+  "postal": "Palestine Street, Al Hamra, Jeddah 23323",
+  "phone": "+966 9200 12777",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
