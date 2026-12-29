@@ -193871,6 +193871,292 @@
      "dept": "ENT (ear, nose, throat)"
     }
    ]
+  },
+  {
+   "ids": [
+    "mSahyadriSuperSpecial"
+   ],
+   "name": "Sahyadri Super Speciality Hospital, Nagar Road, Pune",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "phone": "",
+   "book": "https://sahyadrihospital.com/nagar-road",
+   "source": "https://sahyadrihospital.com/doctor/nagar-road (doctor list of this branch; doctors without a listed speciality left out)",
+   "note": "Only doctors with a speciality shown on the hospital page are included.",
+   "doctors": [
+    {
+     "name": "Dr. Abhijit Agashe",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Abhijit Balkrishna Jagdale",
+     "dept": "Liver Transplant, Hepatology"
+    },
+    {
+     "name": "Dr. Ambarish Mathesul",
+     "dept": "Hand Surgery"
+    },
+    {
+     "name": "Dr. Apurv Deshpande",
+     "dept": "HPB Surgery/ GI Surgery, Liver Transplant"
+    },
+    {
+     "name": "Dr. Ashish Bhave",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Bhushan S. Bhalgat",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Damanjit Duggal",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ganesh Sanap",
+     "dept": "Radiology and Diagnostics"
+    },
+    {
+     "name": "Dr. Gauri Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Govind Kulkarni",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Harshad Prabhakar Patankar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Harshada Maindarkar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Hemant K Chaudhary",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Jayjeet Lokhande",
+     "dept": "ENT, Critical Care"
+    },
+    {
+     "name": "Dr. Jignesh Taswala",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Kalpesh Saswade",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Kannan Subramanian",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Kapil Patwardhan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Kaurabhi Zade",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Ketan Pai",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Lomesh Bhirud",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Manan Doshi",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Manoj Durairaj",
+     "dept": "Cardiac Surgery, Heart Transplant, Cardio Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Meenaz Khoja",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Milind Kulkarni",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Milind Shinde",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nasli R Icchaporia",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Nikhil Jadhav",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Nischol Raval",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Parmanand Chawan",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Pradeep Dcosta",
+     "dept": "General Medicine, Critical Care"
+    },
+    {
+     "name": "Dr. Pranav More",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Prasad Balte",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Pratik Hegde",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Priya Palimkar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Rahul Magar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rashmi Patil",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Ravindra Kiwalkar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ritu Choube",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. S. P. Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sachin Mahajan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sachin Patil",
+     "dept": "Nephrology, Kidney Transplant"
+    },
+    {
+     "name": "Dr. Sachin Tapasvi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sadique Pathan",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sameer Desai",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sanjay Agarwal",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Sanjay Kisan Pawar",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sanjay Kolte",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Santosh Kait",
+     "dept": "Pediatric Cardiology"
+    },
+    {
+     "name": "Dr. Shailesh Naik",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Shashikant Apte",
+     "dept": "Haematology, Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Sheetal Mahajani",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shrihari Dhorepatil",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shrikant Mhaskar",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Shrikanth Kurhade",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sumit Bhatti",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sumit Saxena",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Sunil Chillalshetti",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Suraj Bhujbal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sushrut Badve",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Tushar Patil",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Uday Phadke",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Vaibhavi Velangi",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Varsha Dharmadhikari",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Vikram Uttam Patil",
+     "dept": "Gastroenterology, Hepatology"
+    },
+    {
+     "name": "Dr. Vilas Shingare",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Vishal Murkute",
+     "dept": "Orthopaedics, Hand Surgery"
+    },
+    {
+     "name": "Dr. Vishvesh Agarwal",
+     "dept": "Ophthalmology (eye)"
+    }
+   ]
   }
  ]
 }
