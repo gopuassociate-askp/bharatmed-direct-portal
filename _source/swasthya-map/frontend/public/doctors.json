@@ -201734,6 +201734,185 @@
      "dept": "TB and Chest Diseases"
     }
    ]
+  },
+  {
+   "ids": [
+    "h11301",
+    "h11197"
+   ],
+   "name": "Mahatma Gandhi Memorial (M.G.M.) Medical College and Hospital, Jamshedpur",
+   "city": "Jamshedpur",
+   "state": "Jharkhand",
+   "phone": "",
+   "book": "https://mgmmedicalcollege.org/",
+   "source": "https://mgmmedicalcollege.org/faculty-directory/",
+   "note": "Faculty names from the college faculty directory. Surgery, anaesthesia and some other departments were not readable and are not listed.",
+   "doctors": [
+    {
+     "name": "Dr. Nitesh Kumar Sharma",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. M M Jamal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ajay Kumar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Seema Kumari",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kanak Lata Purti",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sanjay Kumar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Bhimsen Hansdah",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Shikha Rani",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ranju Jha",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ela Jha",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Manju Merina Bara",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Manju Kumari Choudhary",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nootan Dayal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Santwana Baske",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Darukhshan Anjum",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Usha Kumari",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Arshi Perween",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. K N Singh",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. P Sarkar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Balram Jha",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Vinay Kumar Sinha",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mangesh Dorai",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Vikram Murmu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tulika Kumari",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. G S Baraik",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. A K Barnwal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Yakub Sanga",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shashikant Suman",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Abhishek Gudia",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vibhash Chandra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ajay Raj",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Krishna Kumar Choudhary",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Shyam Lal Murmu",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Anjani Bhushan Kumar",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Simpal Shalini Minj",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Binita Nancy Khalkho",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Keshav Jee",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Durga Charan Besra",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Arun Kumar",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Amarendra Narayan Jha",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Nisha Kumari Munda",
+     "dept": "Dermatology"
+    }
+   ]
   }
  ]
 }
