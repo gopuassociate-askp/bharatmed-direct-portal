@@ -339,5 +339,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Nepal",
+  "name": "Nepal Mediciti Hospital",
+  "city": "Lalitpur",
+  "type": "Private",
+  "postal": "",
+  "phone": "+977 1 4217766",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

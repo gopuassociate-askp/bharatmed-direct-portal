@@ -3970,6 +3970,612 @@
      "dept": "Radiology"
     }
    ]
+  },
+  {
+   "country": "Nepal",
+   "city": "Lalitpur",
+   "name": "Nepal Mediciti Hospital",
+   "book": "https://www.nepalmediciti.com/doctor-mediciti/self-symptom-checker",
+   "source": "https://www.nepalmediciti.com/doctor-mediciti/self-symptom-checker",
+   "note": "Doctor list from the hospital own find-a-doctor page. Laboratory, physiotherapy and wellness staff left out; a few cards without a department were left out.",
+   "doctors": [
+    {
+     "name": "Dr. Babu Ram Pokharel",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Prakash Poudel",
+     "dept": "Nephrology & Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Gopal Raman Sharma",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Bijoy G Rajbanshi",
+     "dept": "Cardiovascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Ranjit Kumar Sharma",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shishir Lakhey",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Sunil Kumar Sharma Dhakal",
+     "dept": "General and Digestive Diseases"
+    },
+    {
+     "name": "Dr. Kajan Shrestha",
+     "dept": "Cardiovascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Raj Rana",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Sushil Rawal",
+     "dept": "General And Digestive Diseases"
+    },
+    {
+     "name": "Dr. Rishi Kumar Kafle",
+     "dept": "Nephrology & Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Satyadeep Bhattacharya",
+     "dept": "Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Umid Kumar Shrestha",
+     "dept": "Hepato-Pancreato-Biliary and Liver Transplant"
+    },
+    {
+     "name": "Dr. Pradez Sapkota",
+     "dept": "Hepato-Pancreato-Biliary and Liver Transplant"
+    },
+    {
+     "name": "Dr. Amar Narayan Shrestha",
+     "dept": "Clinical Hematology"
+    },
+    {
+     "name": "Dr. Ambuj Karn",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Pralaya Khadka",
+     "dept": "Cardiovascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Jyoti Rayamajhi",
+     "dept": "Comprehensive Breast Care"
+    },
+    {
+     "name": "Dr. Sanju Babu Shrestha",
+     "dept": "Dermato-Venereology & Cosmetology"
+    },
+    {
+     "name": "Dr. Susmita Sharma",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Toran KC",
+     "dept": "ENT-Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Aagon Krishna Shrestha",
+     "dept": "Comprehensive Breast Care"
+    },
+    {
+     "name": "Dr. Pradeep Krishna Shrestha",
+     "dept": "Internal Medicine and Endocrinology"
+    },
+    {
+     "name": "Dr. Sabina Maharjan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Sanjeet Krishna Shrestha",
+     "dept": "Pulmonary, Critical Care & Sleep Medicine"
+    },
+    {
+     "name": "Dr. Anisha Tiwari",
+     "dept": "Hepato-Pancreato-Biliary and Liver Transplant"
+    },
+    {
+     "name": "Dr. Nawli Manandhar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Neer Shobha Chitrakar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Srijana Podar",
+     "dept": "Cardiovascular and Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Dhiraj Manandhar",
+     "dept": "Nephrology & Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Mahesh Bahadur Adhikari",
+     "dept": "Urology and Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Ragess Pant",
+     "dept": "Internal Medicine and Endocrinology"
+    },
+    {
+     "name": "Dr. Srijan Malla",
+     "dept": "General And Digestive Diseases"
+    },
+    {
+     "name": "Dr. Naresh Gurung",
+     "dept": "Pulmonary, Critical Care & Sleep Medicine"
+    },
+    {
+     "name": "Dr. Suman Baral",
+     "dept": "Internal Medicine and Endocrinology"
+    },
+    {
+     "name": "Dr. Anna Sharma",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Merina Shrestha",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Satyam Rimal Upadhyay",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Rinku Joshi",
+     "dept": "Clinical Hematology"
+    },
+    {
+     "name": "Dr. Suchita Shrestha Joshi",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Sujeeta Bhandari",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Saurav Lamichhane",
+     "dept": "Dermato-Venereology & Cosmetology"
+    },
+    {
+     "name": "Dr. Anish Hirachan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Deependra Shrestha",
+     "dept": "ENT-Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Milan Gautam",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sanjaya Karki",
+     "dept": "Emergency Medicine And Pre-Hospital Care"
+    },
+    {
+     "name": "Dr. Shobha Sapkota",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Apurb Sharma",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Manish Shrestha",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sanij Singh",
+     "dept": "Emergency Medicine And Pre-Hospital Care"
+    },
+    {
+     "name": "Dr. Sumit Joshi",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ram K Ghimire",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Ritesh Shrestha",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Poonam Sharma",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Dhirendra Kumar Malla",
+     "dept": "Emergency Medicine And Pre-Hospital Care"
+    },
+    {
+     "name": "Dr. Bhuwan Kayastha",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Deen Dayalu Ghimire",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Shraddha Pradhan Gorkhali",
+     "dept": "Dermato-Venereology & Cosmetology"
+    },
+    {
+     "name": "Dr. Yuvraj Basnet",
+     "dept": "Emergency Medicine And Pre-Hospital Care"
+    },
+    {
+     "name": "Dr. Vijay Chaudhary",
+     "dept": "Emergency Medicine And Pre-Hospital Care"
+    },
+    {
+     "name": "Dr. Raju Rana Magar",
+     "dept": "Emergency Medicine And Pre-Hospital Care"
+    },
+    {
+     "name": "Dr. Lucky Sharma",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Ashish Karthak",
+     "dept": "Pulmonary, Critical Care & Sleep Medicine"
+    },
+    {
+     "name": "Dr. Namrata Mahara Rawal",
+     "dept": "Psychiatry and Clinical Psychology"
+    },
+    {
+     "name": "Dr. Sandeep Jha",
+     "dept": "Internal Medicine and Endocrinology"
+    },
+    {
+     "name": "Dr. Mika Shakya",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Kundana Rayamajhi",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Richa Amatya",
+     "dept": "Psychiatry and Clinical Psychology"
+    },
+    {
+     "name": "Dr. Nabin Bahadur Basnet",
+     "dept": "Nephrology & Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Niju Niroula",
+     "dept": "Internal Medicine and Endocrinology"
+    },
+    {
+     "name": "Dr. Sangam Rayamajhi",
+     "dept": "Plastic Surgery and Reconstruction"
+    },
+    {
+     "name": "Dr. Sanjeev Acharya",
+     "dept": "Nephrology & Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Diptesh Aryal",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Kishor Khanal",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Bipin Maharjan",
+     "dept": "Urology and Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Pawan Singh Bhat",
+     "dept": "General And Digestive Diseases"
+    },
+    {
+     "name": "Dr. Bijay Bhandari",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Apar Lamichhane",
+     "dept": "Plastic Surgery and Reconstruction"
+    },
+    {
+     "name": "Dr. Bibek Nepal",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Ruby Maharjan",
+     "dept": "Internal Medicine and Endocrinology"
+    },
+    {
+     "name": "Dr. Sujan Thapa",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Aquila Shrestha",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Amit Subedi",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Sumit Singh",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Amita Rai",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Rinky Nyachhyon",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Jeena Maharjan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Manita Maharjan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Palistha Maharjan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Sumit Acharya",
+     "dept": "Nephrology & Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Prakash Paudel",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Deepen Maharjan",
+     "dept": "Nephrology & Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Pranil Rai",
+     "dept": "General and Digestive Diseases"
+    },
+    {
+     "name": "Dr. Nirvan Rai",
+     "dept": "General and Digestive Diseases"
+    },
+    {
+     "name": "Dr. Arju Chand Singh",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Smrity Maskey",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Daman Kumar Jha",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Ganesh Dangal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Neeraj Joshi",
+     "dept": "Gastroenterology, Hepatology and Endoscopy"
+    },
+    {
+     "name": "Dr. Rabin Sharma",
+     "dept": "Gastroenterology, Hepatology and Endoscopy"
+    },
+    {
+     "name": "Dr. Lata Bajracharya",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Prajjwal Raj Bhattarai",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Rima Maharjan Malla",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Damber Bikram Shah",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sujan Singh Chhetri",
+     "dept": "ENT-Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Arun Prasad Joshi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Chandan Baranwal",
+     "dept": "ENT-Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Pabitra Maharjan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Grisuna Singh",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Samundra Shrestha",
+     "dept": "Gastroenterology, Hepatology and Endoscopy"
+    },
+    {
+     "name": "Dr. Subhash Paudel",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Hemant Adhikari",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Anup Ghimire",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Prabhat Adhikari",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Niva Chitrakar",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Jitendra Thakur",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Varsha Verma",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Amit Poudel",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Anurag Singh Thapa",
+     "dept": "Plastic Surgery and Reconstruction"
+    },
+    {
+     "name": "Dr. Nirajan Mahaseth",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Nora Ranjitkar Manandhar",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Prabesh Neupane",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rajiv Mishra",
+     "dept": "General and Digestive Diseases"
+    },
+    {
+     "name": "Dr. Ravi Kiran Gautam",
+     "dept": "Urology and Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Rosina Manandhar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ayushma Shah",
+     "dept": "Psychiatry and Clinical Psychology"
+    },
+    {
+     "name": "Dr. Bikash Khadka",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Rabindra L Pradhan",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Sabina Lamichhane",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Anjana Adhikari",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kripa Pradhan",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Manju Sharma",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rajeev Raj Manandhar",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Sucharita Tuladhar",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mandira Shrestha",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Arnav Prasad Shrestha",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Tanup Prasai",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Chandra Mani Kharel",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Grishma Uprety",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Neelima Bajracharya",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Prasanna Babu Oli",
+     "dept": "Neonatology"
+    },
+    {
+     "name": "Dr. Sukirti Baba Panta",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Subhana Dahal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ranjan Lamichhane",
+     "dept": "Anaesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Prashant Mishra",
+     "dept": "Urology and Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Saroj Poudel",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Anil Kumar Shah",
+     "dept": "Urology and Kidney Transplantation"
+    },
+    {
+     "name": "Dr. Richa Baniya",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Prasanna Karki",
+     "dept": "Neurosurgery"
+    }
+   ]
   }
  ]
 }
