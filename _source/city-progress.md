@@ -293,6 +293,7 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+29 Dec 2026 13:55 IST | doctor lists, his Dec 29 brief (CGHS hospitals, NABH first) | Jabalpur: Anant Nursing Home, Bhandari Poly Clinic, Nema Heart, Golden Heart, Kothari, Laxmi Narayan, Naik, Seth Mannulal, Swastik, Triveni, Adi Shankar; Indore: Medisquare; Mumbai: Hiranandani Powai, SevenHills Andheri, Zynova Ghatkopar, Fortis Mulund, Apex Mulund; Thane and Navi Mumbai: Horizon Prime, Kaizen, Terna Nerul, MPCT Sanpada | day round
 
 
 
