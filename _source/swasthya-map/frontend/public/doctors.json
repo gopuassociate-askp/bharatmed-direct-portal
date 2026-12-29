@@ -192045,6 +192045,244 @@
      "dept": "Surgical Gastroenterology (stomach and liver)"
     }
    ]
+  },
+  {
+   "ids": [
+    "h14492"
+   ],
+   "name": "Regional Cancer Centre (RCC), Medical College Campus, Thiruvananthapuram",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "phone": "+91-471-2442541",
+   "book": "https://www.rcctvm.gov.in/",
+   "source": "https://www.rcctvm.gov.in/",
+   "note": "Doctors of the clinical divisions, from the Doctors Profile pages on the centre's own site, read on 29 Dec 2026 in a browser. Pathology, microbiology, transfusion medicine and community oncology are left out, as is one first-name-only entry. Surgical Services covers head and neck, breast, gynaecological and general cancer surgery.",
+   "doctors": [
+    {
+     "name": "Dr. Divya Raj",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Bipin T Varghese",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Madhu Muralee",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Shaji Thomas",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Elizabeth Mathew Iype",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rema P",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Suchetha S",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kurian Cherian",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Nebu Abraham George",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Wagh Mira Sudham",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rexeena V Bhargavan",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sivaranjith J",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Dhanya Dinesh",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Manu Paul",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sarath Raveendran",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Prakash N.P",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Anoop T.M",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Lakshmi Haridas",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rona P Joseph",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sugeeth M T",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. George Abraham",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sherin P. Mathew",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sandeep T V",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sreekumar A",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Priyakumari T",
+     "dept": "Paediatric Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Binitha R",
+     "dept": "Paediatric Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Manjusha Nair",
+     "dept": "Paediatric Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Guruprasad C. S",
+     "dept": "Paediatric Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kalasekhar V S",
+     "dept": "Paediatric Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Prasanth V R",
+     "dept": "Paediatric Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sudha P",
+     "dept": "Palliative Medicine"
+    },
+    {
+     "name": "Dr. Prasanth C V",
+     "dept": "Palliative Medicine"
+    },
+    {
+     "name": "Dr. Mangaleswari V",
+     "dept": "Palliative Medicine"
+    },
+    {
+     "name": "Dr. Beela Sarah Mathew",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Aswin Kumar",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rejnish Kumar R",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sivanandan C D",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kainickal C T",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sajeed A",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Asha Arjunan",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Arun Sankar S",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Roshni S",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Malu Rafi",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rajeev K R",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. John Joseph",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Priya B",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Lijeesh A L",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Geethu Babu",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Aparna MP",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Lekha M. Nair",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Venugopal M",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Jiji V",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Anitha Sen",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Jubie Raj",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Renuka G",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Rakesh C A",
+     "dept": "Radiodiagnosis"
+    }
+   ]
   }
  ]
 }

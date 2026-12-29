@@ -819,3 +819,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | KMC and MGM Hospital Warangal | 182 |
 | AIIMS Bibinagar | 73 |
 | IGIMS Patna | 180 |
+| Regional Cancer Centre Thiruvananthapuram | 56 |
