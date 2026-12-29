@@ -2286,6 +2286,416 @@
      "dept": "Pediatric Cardiac Surgeon"
     }
    ]
+  },
+  {
+   "country": "Oman",
+   "city": "Muscat",
+   "name": "Muscat Private Hospital",
+   "book": "https://muscatprivatehospital.com/en/doctors/",
+   "source": "https://muscatprivatehospital.com/en/doctors/",
+   "note": "Doctor list from the hospital own page (103 listed; 100 read).",
+   "doctors": [
+    {
+     "name": "Dr. Raymond Nabih Elias",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Redha Moosa Al Lawati",
+     "dept": "Internal Medicine, Pulmonology"
+    },
+    {
+     "name": "Dr. Taha Mohsin Juma Al Lawati",
+     "dept": "General Surgery – Surgical Oncology"
+    },
+    {
+     "name": "Dr. Juma Al Lawati",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. Amr Abdalla Hassan",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Chitra Jha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Ayman Helmy ElSharawy",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Sameer Ismail Al Azzawi",
+     "dept": "Haematology & Internal Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Hesham Fawzy",
+     "dept": "ENT — Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Zahraa Ghanim Hussein Al Abbas",
+     "dept": "Anaesthesiology & Intensive Care"
+    },
+    {
+     "name": "Dr. Saeed Iqbal",
+     "dept": "Paediatrics and Neonatology"
+    },
+    {
+     "name": "Dr. Shahla Soliman Jahanbin",
+     "dept": "Diagnostic Radiology"
+    },
+    {
+     "name": "Dr. Najlaa K. Issa",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Maysoun Izzeldin Ahmed Elnigoumi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Zainab Ali",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Zaid Saheb Mohammed Sedaai",
+     "dept": "Internal Medicine & Pulmonology"
+    },
+    {
+     "name": "Dr. Farid Yousef Zidan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mais Emtanious Tomy",
+     "dept": "Otolaryngology"
+    },
+    {
+     "name": "Dr. Ayman Ahmad Alsamra",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmad Mohammad Nasir Al Ani",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Marwan Hani Zahr",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Alaa Mohammad Ahmad",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sara Fadly Fahmy",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mohammed Abdellatif Abdelrahman",
+     "dept": "Paediatrics and Neonatology"
+    },
+    {
+     "name": "Dr. Ahmed Mohammed Tolba Mahdi",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sahar Elkhodiry",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nezar Jaber Buniya Al Kubaisy",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Ali Abdulmunaem Ajel Alsabbagh",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Hema Tadimari",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Aws Husain Esmaeel",
+     "dept": "Paediatrics and Neonatology"
+    },
+    {
+     "name": "Dr. Shaymaa Alshammari",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ahmad Ezzat Abdelmobdy Ahmad",
+     "dept": "General Paediatrics & Neonatology"
+    },
+    {
+     "name": "Dr. Hatim Al Lawati",
+     "dept": "Adult Cardiology"
+    },
+    {
+     "name": "Dr. Humaid Al Adawi",
+     "dept": "General Surgery and Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Pratiba Verma",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nabil Al Macki",
+     "dept": "Paediatric Neurology"
+    },
+    {
+     "name": "Dr. Asma Aktar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Setareh Ahmad",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Nedhal Tariq Al-Shukri",
+     "dept": "Anaesthesia & Intensive Care"
+    },
+    {
+     "name": "Dr. Nada Kamil Khalil Alzuhairy",
+     "dept": "Anaesthesia & Intensive Care"
+    },
+    {
+     "name": "Dr. Karim Samy Mohamed",
+     "dept": "Anaesthesia & Intensive Care"
+    },
+    {
+     "name": "Dr. Sherif Soliman Mohammad Ewedh",
+     "dept": "Anaesthesia, Surgical Intensive Care & Acute Pain Management"
+    },
+    {
+     "name": "Dr. Manish V. Dhabalia",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Fatima Ansari",
+     "dept": "General, Cosmetic & Endodontic Dentistry"
+    },
+    {
+     "name": "Dr. Mohamed Khamis Al Mukhaini",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Salim Al Maskari",
+     "dept": "Paediatric Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Najib bin Zahran bin Hamoud Al Rawahi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hilal Al-Musalhi",
+     "dept": "Endocrinology and Diabetes"
+    },
+    {
+     "name": "Dr. Mahmood Nasser Al Hajiry",
+     "dept": "Vascular and Interventional Radiology"
+    },
+    {
+     "name": "Dr. Mohammed Jaffer Al Sajwani",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Masoud Ali Al Riyami",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Abdullah Mohammed Al Salti",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ali Khalil Fardoun",
+     "dept": "General, Laparoscopic and Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Salim Said Seif Al Busaidy",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Abdullah Al Harthy",
+     "dept": "Orthopaedic & Trauma Surgery"
+    },
+    {
+     "name": "Dr. Abdullah Amer Sultan Al Riyami",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Salim Omar Al Harthy",
+     "dept": "Gastroenterology & Hepatology"
+    },
+    {
+     "name": "Dr. E. B. S. Ramanathan",
+     "dept": "Orthopaedic Surgery & Sports Medicine"
+    },
+    {
+     "name": "Dr. Adil Hashim Al Kindi",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Ghusn Al Sideiri",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Faisal Alam",
+     "dept": "General and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Sheikhan Nasser Mohammed Al Hashmi",
+     "dept": "Plastic, Reconstructive and Cosmetic Surgery"
+    },
+    {
+     "name": "Dr. Mohammed Jamil Uddin Hyder",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Aadil Sulaiman Al Ghafri",
+     "dept": "Adult Rheumatology"
+    },
+    {
+     "name": "Dr. Tawfiq Taki Al Lawati",
+     "dept": "Paediatrics – Paediatric Gastroenterology"
+    },
+    {
+     "name": "Dr. Abdullah Hamood Issa Al Taie",
+     "dept": "Dermatology, Andrology & STI"
+    },
+    {
+     "name": "Dr. Yousuf Salim Nasser Al-Shaqsi",
+     "dept": "Paediatric Surgery and Paediatric Urology"
+    },
+    {
+     "name": "Dr. Ahmed Ali Al Rashidi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Tariq Amin Sheikh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Santosh D. Lad",
+     "dept": "Neurosurgery and Spine Surgery"
+    },
+    {
+     "name": "Dr. Sumaiya Juma Al Araimi",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Shaden Zakariya Al Riyami",
+     "dept": "Otorhinolaryngology, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Ziad Abdul Zaidan",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Yousuf Ali Al Saidi",
+     "dept": "Otolaryngology, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Asmara Said Al Mubarak",
+     "dept": "Dermatology and Aesthetic Medicine"
+    },
+    {
+     "name": "Dr. Mohammad Sadiq Abdurrahman Lala",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Salah Mohammed Juma Al Jabri",
+     "dept": "Hepatobiliary, Pancreatic, Liver Transplant"
+    },
+    {
+     "name": "Dr. Ghalib Al Badaai",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Yahya Hamed Al Barashdi",
+     "dept": "Radiology and Paediatric Radiology"
+    },
+    {
+     "name": "Dr. Ali Al Shirawi",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Suhaila Al-Wahaibi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Mohammed Al Sibani",
+     "dept": "Bariatric, Metabolic & General Surgery"
+    },
+    {
+     "name": "Dr. Fatma Mohamed Al-Wahaibi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Nasser Mohammed Al Tamami",
+     "dept": "Otorhinolaryngology, Head & Neck Surgery"
+    },
+    {
+     "name": "Dr. Mohammed Nasser Al Mutani",
+     "dept": "Orthopaedic Surgery — Hip, Knee & Trauma"
+    },
+    {
+     "name": "Dr. Obaid Al-Hubaishi",
+     "dept": "Orthopaedic Surgery"
+    },
+    {
+     "name": "Dr. Samaa Matwani",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Maryam Al Farsi",
+     "dept": "Breast and General Surgery"
+    },
+    {
+     "name": "Dr. Anna Rajab",
+     "dept": "Clinical Genetics"
+    },
+    {
+     "name": "Dr. Megha Venkatraman",
+     "dept": "Fetal Medicine"
+    },
+    {
+     "name": "Dr. Ahmed Khalfan Al Ghaithi",
+     "dept": "Orthopaedic Surgery - Hand & Microsurgery"
+    },
+    {
+     "name": "Dr. Intisar Mohamed Al-Hashmi",
+     "dept": "Functional, Robotic & Minimally Invasive Urology"
+    },
+    {
+     "name": "Dr. Tasleem Quddus Khan",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Jalila Mohamed Redha Mohsin",
+     "dept": "Clinical Microbiology"
+    },
+    {
+     "name": "Dr. Fatima Ahmed Mohammed",
+     "dept": "Endocrine & Metabolic Disorders"
+    },
+    {
+     "name": "Dr. Salim Al-Huseini",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Idres Mohamed Idres",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Janan Ahmed Abdullah Al Abduwani",
+     "dept": "ENT, Rhinology & Skull Base Surgery"
+    },
+    {
+     "name": "Dr. Rashid Mohammed Al-Alawi",
+     "dept": "General, Laparoscopic & Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Mustafa Mahmood Ahmed Al Balushi",
+     "dept": "Radiation Oncology, Brachytherapy"
+    }
+   ]
   }
  ]
 }
