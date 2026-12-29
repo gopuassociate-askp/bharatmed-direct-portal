@@ -376,3 +376,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-29 Abroad: Indus Hospital Karachi (consultants, indushospital.org.pk faculty page). Skipped Liaquat National, Dow, JPMC (only listing sites).
 - 2026-12-30 05:15 IST skipped: Bangkok Hospital HQ doctor list (147 pages): pages only render via full navigation, fetch and iframe both blocked; existing 81 doctors kept. Next try: AKU Nairobi department pages.
 - 2026-12-30 05:25 IST skipped: GMC Haldwani already built from the same faculty PDF (juniors deliberately excluded); AKU Nairobi department pages list no names; Raigarh faculty PDF not fetchable.
+- 2026-12-30 05:40 IST: IGMH/Tree Top/ADK Maldives already covered. GMC Rajnandgaon (+1) and Doon (+2) topped up. Skipped: GMC Jagdalpur (dept pages have no readable faculty lists; PDF links not exposed), GMC Raigarh PDF not fetchable.
