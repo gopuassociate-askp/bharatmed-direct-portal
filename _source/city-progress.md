@@ -15,21 +15,21 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 157 cities, 396 hospitals with doctor lists, 46846 doctors.
+Totals: 158 cities, 404 hospitals with doctor lists, 47371 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
 | Nagpur | 23 | 1214 | yes |
 | Jabalpur | 10 | 416 | yes |
-| Bhopal | 4 | 887 | yes |
+| Bhopal | 4 | 883 | yes |
 | Indore | 7 | 656 | yes |
-| Mumbai | 19 | 3774 | no |
-| Delhi | 22 | 3780 | no |
-| Chennai | 11 | 1688 | no |
+| Mumbai | 19 | 3774 | yes |
+| Delhi | 22 | 3780 | yes |
+| Chennai | 11 | 1688 | yes |
 | Bengaluru | 12 | 1239 | no |
 | Hyderabad | 13 | 1362 | no |
 | Kolkata | 12 | 1281 | no |
-| Pune | 7 | 1596 | no |
+| Pune | 13 | 1909 | no |
 | Ahmedabad | 8 | 634 | no |
 | Lucknow | 7 | 1046 | no |
 | Jaipur | 10 | 761 | no |
@@ -44,9 +44,9 @@ Totals: 157 cities, 396 hospitals with doctor lists, 46846 doctors.
 | Visakhapatnam | 3 | 64 | no |
 | Kochi | 5 | 896 | no |
 | Coimbatore | 4 | 570 | no |
-| Madurai | 3 | 288 | no |
+| Madurai | 4 | 320 | no |
 | Vellore | 2 | 265 | no |
-| Puducherry | 2 | 366 | no |
+| Puducherry | 2 | 393 | no |
 | Mohali | 2 | 228 | no |
 | Thiruvananthapuram | 4 | 283 | no |
 | Ludhiana | 3 | 357 | no |
@@ -125,7 +125,7 @@ Totals: 157 cities, 396 hospitals with doctor lists, 46846 doctors.
 | Miraj | 1 | 83 | no |
 | Nanded | 1 | 52 | no |
 | Ratlam | 1 | 68 | no |
-| Rewa | 1 | 44 | no |
+| Rewa | 1 | 92 | no |
 | Kollam | 2 | 349 | no |
 | Kannur | 1 | 108 | no |
 | Thanjavur | 1 | 121 | no |
@@ -142,7 +142,7 @@ Totals: 157 cities, 396 hospitals with doctor lists, 46846 doctors.
 | Karnal | 1 | 54 | no |
 | Muzaffarnagar | 1 | 202 | no |
 | Aizawl | 1 | 66 | no |
-| Agartala | 2 | 187 | no |
+| Agartala | 2 | 230 | no |
 | Gandhinagar | 1 | 66 | no |
 | Burla | 1 | 133 | no |
 | Darbhanga | 1 | 134 | no |
@@ -176,6 +176,7 @@ Totals: 157 cities, 396 hospitals with doctor lists, 46846 doctors.
 | Nuh | 1 | 48 | no |
 | Berhampur | 1 | 150 | no |
 | Bibinagar | 1 | 73 | no |
+| Raebareli | 1 | 66 | no |
 <!-- COUNTS-END -->
 
 ## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
@@ -194,6 +195,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
+Done 29 Dec night (part 67, Part C missing departments, in his Chrome): SS Medical College Rewa +48 (surgery with urology, plastic, neuro and paediatric surgeons, orthopaedics, OBG, anaesthesia, neurology); Tripura Medical College Agartala +43 (anaesthesia, dentistry, dermatology, OBG, eye, paediatrics, radiology). PGIMER Chandigarh: the OPD schedule comes only as a PDF after a form, and no faculty list was found, so it stays partial.
 Tried 29 Dec night (main chat, in his Chrome), nothing added: NMCH Patna (its listed site nmchpatna.org is now an unrelated guide site, no official site found); MGMCRI Puducherry (faculty pages show an unfilled template, no names); Mahavir Hospital Surat (no own website found, only listing sites); Goa Medical College (gmc.goa.gov.in does not answer; Goa Dental College's own list has only 9 doctors); JNIMS Imphal (no own website found). RIMS Imphal checked against its Sept 2025 list: already complete. Abroad left alone tonight because another run added abroad hospitals this evening.
 Done 29 Dec day (part 66, Part A in his Chrome): PMCH Patna 136 (department pages on patnamedicalcollege.edu.in; endocrinology list left out, it repeats other departments' names); RCC Thiruvananthapuram 56 (Doctors Profile pages on rcctvm.gov.in); IGIMS Patna 180 (each department's page on igims.org); AIIMS Bibinagar 73 (Faculty page on aiimsbibinagar.edu.in); KMC and MGM Hospital Warangal 182 (KMC's Integrated Faculty Directory, a live page, replaces the old 2022 list); MKCG Medical College Berhampur 150 (Faculties Details page on mkcgmch.odisha.gov.in); SCB Medical College Cuttack 244 (each department's faculty page on scbmch.odisha.gov.in); AIIMS Bhubaneswar 153 (each department's faculty page on aiimsbhubaneswar.nic.in); NIMS Hyderabad 186 (each department's Faculty tab on nims.edu.in); NSCB Medical College Jabalpur 180, from the college's own live department pages (current). Dermatology and Paediatric Surgery pages did not load correctly; still to add. Still missing: GMC Sagar (Bundelkhand Medical College), whose own site shows an expired security certificate even in his Chrome, so it was not opened; only listing sites carry its faculty. AIIMS Kalyani: its new site lists no departments or faculty yet (its own department list is empty). SMS Medical College Jaipur: no working address for its own site was found (the old domains do not resolve) and only listing sites carry its faculty. Kidwai Bengaluru (kmio.karnataka.gov.in): department pages mix staff with publication authors and addresses, and the surgical and medical oncology pages list no names, so nothing was added. PGIMS Rohtak: pgimsrohtak.ac.in now redirects to the university home page (uhsr.ac.in), which has no PGIMS faculty list. KLE JNMC Belagavi (jnmc.edu): department pages give history only, with no faculty list. NMCH Patna not tried this round.
 Done 29 Dec day (part 65, CGHS hospitals, collected just before the CGHS cities were handed to his own Claude): Golden Heart Jabalpur 50, SevenHills Mumbai 97, Zynova Shalby Mumbai 129, Horizon Prime Thane 125, Kaizen Thane 48. Already listed: Fortis Mulund. Tried and missing, so no need to try again: Jabalpur Anant Nursing Home, Bhandari, Nema Heart, Kothari, Laxmi Narayan, Naik, Seth Mannulal, Swastik, Triveni, Adi Shankar (no own website found); Indore Medisquare (only 4 doctors named); Hiranandani Powai (doctors page gives a server error); Apex Mulund (Mulund page refused; group page has no branch); Terna Nerul and MPCT Sanpada (only per-speciality pages, about 20 each). From now on the CGHS cities are his own Claude's; the main chat works Part A, thin states and abroad.

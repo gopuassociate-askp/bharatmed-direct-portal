@@ -821,3 +821,5 @@ Not done: Fortis Kangra (not on the Fortis site).
 | IGIMS Patna | 180 |
 | Regional Cancer Centre Thiruvananthapuram | 56 |
 | PMCH Patna | 136 |
+| SS Medical College Rewa (missing departments) | +48 |
+| Tripura Medical College Agartala (missing departments) | +43 |

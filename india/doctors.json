@@ -1,5 +1,5 @@
 {
- "checked": "28 December 2026",
+ "checked": "29 December 2026",
  "hospitals": [
   {
    "ids": [
@@ -116589,7 +116589,7 @@
    "phone": "07662-241655",
    "book": "https://ssmcrewa.ac.in/Departments.aspx",
    "source": "https://ssmcrewa.ac.in/Departments.aspx",
-   "note": "Faculty from the college's own department pages for Medicine, Paediatrics, Ophthalmology, ENT and Dermatology (pages dated Oct-Nov 2026). Partial: the Surgery, Orthopaedics, Obstetrics & Gynaecology, Anaesthesia and super-speciality pages could not be read, and one ENT row with no name was left out.",
+   "note": "Faculty from the college's own department pages (Medicine, Paediatrics, Ophthalmology, ENT and Dermatology dated Oct-Nov 2026; Surgery with its urology, plastic, neuro and paediatric surgeons, Orthopaedics, Obstetrics & Gynaecology, Anaesthesia and Neurology read on 29 Dec 2026 in a browser). Senior residents and one ENT row with no name are left out.",
    "doctors": [
     {
      "name": "Dr. Manoj Indurkar",
@@ -116766,6 +116766,198 @@
     {
      "name": "Dr. Gaurav Tripathi",
      "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Alok Pratap Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Subhash Agarwal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Rajeev Dwivedi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ravi Prakash",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Lal Pravin Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pankaj Kumar Lakhtakia",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Amit Kumar Chaurasia",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vidya Bhushan Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pradeep Kumar Verma",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rahul Kundar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jeetesh Gawande",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Dinesh Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shubham Mishra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vimal Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Nitin Pandey",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Amitabh Dwivedi",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. A.P.S. Gaharwar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rachna Gupta",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Priyank Sharma",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vinod Yedalwar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ramabhilash Dubey",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Atul Kumar Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vishnu Kumar Patel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Brijesh Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yogesh Kailasia",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Lal Mani Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Piyush Kumar Shrivastava",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ashish Pratap Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Abhilash Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shailendra Singh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mukund Pandey",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Varsha Shukla",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pushpendra Shukla",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Saurabh Saxena",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Ajay Pathak",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Dinesh Patel",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Puneet Singh Parihar",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Beenu Kushwah Singh",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Anuradha Mishra",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Padma Shukla",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kshama Vishwakarma",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sonal Agrawal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Neha Khatik",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Gunjan Goswami",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sheetal Patel",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sanghmitra Singh",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Pooja Gangwar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sarita Singh",
+     "dept": "Obstetrics and Gynaecology"
     }
    ]
   },
@@ -162198,7 +162390,7 @@
    "phone": "",
    "book": "https://tripuramedicalcollege.ac.in/",
    "source": "https://tripuramedicalcollege.ac.in/college/DeptGeneralMedicine",
-   "note": "Faculty and senior residents from the college's own department pages headed Faculty List 2025 (General Medicine, General Surgery, Orthopaedics, Psychiatry); junior residents and one first-name-only entry left out. Partial: other clinical departments (Obstetrics, Paediatrics, Anaesthesiology, ENT, Ophthalmology and others) were not read within the fetch limit. Missing departments added on 26 Dec 2026 from the same site.",
+   "note": "Faculty and senior residents from the college's own department pages headed Faculty List 2025: General Medicine, General Surgery, Orthopaedics, Psychiatry and ENT, then Anaesthesiology, Dentistry, Dermatology, Obstetrics & Gynaecology, Ophthalmology, Paediatrics and Radiology added on 29 Dec 2026 (read in a browser). Junior residents, a dental senior resident and one first-name-only entry left out. TB & Chest page holds only a placeholder row.",
    "doctors": [
     {
      "name": "Dr. Debaprasad Chakrabarti",
@@ -162375,6 +162567,178 @@
     {
      "name": "Dr. Susmita Majumder",
      "dept": "Ent"
+    },
+    {
+     "name": "Dr. Kangchai Choudhury",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Aditi Bhattacharjee",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dipankar Debnath",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ambhrin Saha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sourav Saha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Paramita Das",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Amit Lal Goswami",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Kanchan Das",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Baishali Saha",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Gautam Mazumder",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Rakesh Biswas",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Sujit Debbarma",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Bappaditya Som",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Arindam Mallik",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Joydeep Chakraborty",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. B.K. Sindhu",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Papiya Paul",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kaberi Debbarma",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sreeparna Roy",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Satadip Debroy",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sudeshna Nath",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Debabrata Kar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mampi Bhowmik",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sanghadeep Baidya",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sucharita Akter",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Teena Saha",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Amar Kanti Chakma",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Partha Chakma",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Ramkrishna Paul",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Rakesh Chakraborty",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Manik Das",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Jayanta Kumar Poddar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Chandan Debbarma",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Arijit Sen",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Chiranjit Gope",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Nilotpala Das",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Manidipa Barman",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sayan Kumar Das",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Biplab Debbarma",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Chandini Reang",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Kshitish Mallik",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Subhraneel Paul",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Pulkit Kumar Santoshi",
+     "dept": "Radiodiagnosis"
     }
    ]
   },
