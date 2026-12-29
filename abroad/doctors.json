@@ -35580,6 +35580,1828 @@
      "dept": "Cardiac Surgery"
     }
    ]
+  },
+  {
+   "country": "Saudi Arabia",
+   "city": "Al Hofuf",
+   "name": "Almoosa Health Group",
+   "book": "https://almoosahealthgroup.org/en/doctors/",
+   "source": "https://almoosahealthgroup.org/en/doctors/",
+   "note": "Doctor list of the group (Almoosa Specialist Hospital and centres in Eastern Province); read from the official find-a-doctor page",
+   "doctors": [
+    {
+     "name": "Dr. Zainab Al Moosa",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohammad Abdullah AlMuhanna",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Abdulwahab Almousa",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hassan Ahmed Alalwan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ossamah Alsowayan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abdulaziz Alsuwaiegh",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abdullah Ahmad Al Arfaj",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Danna Hassanali Al Moaber",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Abdulrahman Abdulkarim Almuhrij",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Abdulrahman Khalid Alnaim",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Abdulhamid Ali Alyousef",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Fayez Ramzi Alghamdi",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Abdullah Althani",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Abdullah Almaqhawi",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Saleh Almulhim",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Ibrahim Abdullah Al Yaeesh",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Omran Hussain Alhaddad",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ibrahim Alahmad",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Reham Salman Alshakhs",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Abdulrhman Khaled Almulla",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Khalisa Abdullah Alqassab",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Amina Eltorkey",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Saleh Ali Allowaimi",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Aqeel Sharaf Alshakhes",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Fahmi Abdullah Al Khars",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Abdulaziz Alnaim",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Saud Abdulaziz Al Naim",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ali Mohammed Al Amir",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rawah Elsamani",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Ali Hussain Alahmed",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mohammed Hussain Altulayhi",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Hassan Ibrahim Alawadh",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Median Attiah",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Zahra Ali Alsafwani",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Khalid Aljoqiman",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Ibrahim Yousef Aldarwish",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohammed Abdullatif Alfalah",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Abdulmottaleb Aldandan",
+     "dept": "Oncology & Hematology"
+    },
+    {
+     "name": "Dr. Howida Albasri",
+     "dept": "Speech Therapy"
+    },
+    {
+     "name": "Dr. Saloua Belhaj",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Ghanda Hamieh",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Mervat Ballout",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Sukaynah Hadi Alawami",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Haseena Salim",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Sadiq Abbas Alsalman",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mehad Elshenawy",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mohamed Yousef Abdou",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ali Hussain Aldawod",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Husein Ali Almubarek",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Mahmoud Yousef Badran",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Abdulaziz Ibrahim Al Wadani",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Shihanah Yousef Akashi",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Mahmoud AbouTabl",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ahmed Khalifa",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Mutayyam Hakami",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Mohamed Zakaria Shater",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Zeinab Elsayed",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Malek Baassiri",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hussein Sedky",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Monaf Talb Alkhalaf",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mahmoud Gamal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Dina Abdulsamee",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Issa Mousa",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Mahmoud Sami Aasi",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Asma Saleh Aldrees",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Wessam Fuad",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Muhammed Ibrahim",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mizyad Alrawashdeh",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Noora Radhi Ahmed",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Moataz Sabry Abdallah",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Maryam Mourad Elsayes",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mohammed Yahya",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ahmed El Serougi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Yahya Ahmed Sayed",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mohamed AlSayed Mahmoud",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Sherif Saad",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Omnia Ahmed Elsaadany",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Sami Subaih",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hussein Faisal Soliman",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hassan Chouman",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Ibrahim Alali",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Shamel Abouelsaad",
+     "dept": "Audiology"
+    },
+    {
+     "name": "Dr. Saber Abualhassan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mohammad Mattar",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Houssein Alhajj",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Mohamed Basiouny",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Housam Almoukayed",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rania Eissa",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Abdullah Bureggah",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Zainab AlAlawi",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Saleh Al Khalaf",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Naif Alhamam",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Nuha Samarah",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Salwa Elhadidi",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Aisha Shathele",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Arij Abdullah Althebaiti",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Sara Abdelmajid",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Fatima Omar",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Rania Elsherify",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Ahmed Fahmi",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Zaineh Mosleh",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Hussien Bukhamsien",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Khaled Shalaby",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Duaa Alhasan",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Wadei Elhakimi",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Abdulmohsen Aleisa",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Nihad AlKishi",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Hassan Moharram",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Khalil",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Ibrahim Bani Irshaid",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Abdulmohsen Musa Alhajri",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Heba Mohammed Al-Tamimi",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Abdulmohsen Adnan Althani",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Mariam Drayjsan Seria",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ahmad Alwabari",
+     "dept": "Oncology & Hematology"
+    },
+    {
+     "name": "Dr. Amal Alsayed Abutaleb",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Ahmed Hamdi Nasr",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mahmoud Reda Elnaggar",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Luay Ahmed Fawaz",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Osamah Abrabalrassol Alatiyah",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Huda Ghaleeb Alabdulmohsin",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Mostafa Eissa",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Areej Al Halabi",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Shaima Alessa",
+     "dept": "Clinical Nutrition"
+    },
+    {
+     "name": "Dr. Mohamed Hatahet",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Fatemh Aljassem",
+     "dept": "Clinical Nutrition"
+    },
+    {
+     "name": "Dr. Abedallatif Alsharif",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Aida Aljabri",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohammed Helyl",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Islam Seddiek",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Abdullah Al Ali",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Alaaddin Sowan",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ahmet Sukru Mercan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohamed Tameesh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Abdulrahman Tabl",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Amal Mohammed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Rasha Hseiki",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Safwat Ali Aldaabossi",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Hisham Sobheia",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Taha Mohamed Abdullah",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohamed Hussien Hassan",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Mohamad Hammoud",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Mohamed Sabry",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahlam Haroon",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Shimaa Hassan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ibrahim Mowafy",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Myssah Mohammed",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Alaa Thabit",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mohammed Meselhy Shabayek",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Moneera Ibrahim Mohammed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Iman Ali Atia",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Hasan Mohammad Al bhnasaw",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mohammed Ali Elmahalawy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Noor Fathi Shabaan",
+     "dept": "Occupational Therapy"
+    },
+    {
+     "name": "Dr. Sarah Osman",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Shima Alamin Hamed",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Rasheeda Noureldin",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mahmoud Zidan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Hussain BinAmir",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ghassan Salah",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Nirvana Elbasyoni",
+     "dept": "Audiology"
+    },
+    {
+     "name": "Dr. Amal Ali Aldawood",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ahmed Elsayed Elsayed",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shikha Moussa Alkaltham",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Khalid Al shami",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Salsabeel Alkhudairi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ahmed Issa",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Amira Mohamed Elbayoumy",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Amr Abdelfattah Abouseada",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Karim Hatab",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Emad Ali Alkhoufi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohammad Hasan Hussein",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohamed Salman Alhassan",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Intessar Hussain Al Said",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Alia Ali Alokley",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Saba Alothman",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Ahmad Ibrahim Abushady",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohamed Ismail",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Eman Salman ALhassan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mohammed Hussain",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Sahar Mohamed",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Khaled Elfokery",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Fawzan Yousef Albattat",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ali Abusrair",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Mohammed Sharaf Mohammed",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Khalid Ibrahim Al noaim",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hamsa Najib",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Eman Abdulbaqi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ahmed Ameen Alhajjy",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Sara Amin Alhaddad",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Median Alkhalaf",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mohammed Alhayyan",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Ali Ahmed Alomran",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. SUKAINAH AHMAD ALSUBAIEI",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mesk Alsaad",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Israa Alwabari",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ramiz Rizk Alhindi",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ahmed Elshahat",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Omnia Elsaadany",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Majid Aljoghaiman",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rowda Musa",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Rania Shehata",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mahmoud Abdallah Elchayah",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Yasmin Shahin",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Mohamed Qassem",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rawya Qahtan",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Ahmed Belal",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mona Ahmed Khashlana",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Amal Bakar Bukhamseen",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Wafaa Ebrahim Elbehairy",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Yara Mohammed Hijazi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abdullah Abdulateef Alomair",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mahmoud Saeed Belal",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Ibtehal Abushabab",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mostafa Mohamed Hmeed",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mahmoud Mahran",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Dina Mohamed Mohamed",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Samer ElAjouz",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Sultan Jarrar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mariam alkhaldi",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Eman Alkholy",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Islam Elsayed Mohamed Kesba",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mahmoud Hosny Barhouma",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Walaa Mohammed Ali",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mohamed Mohamed",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Hussah Abdullah Almulhim",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Mah Rukh Taha",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Hatem Hamed Mohamed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mahmoud Darwiesh",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Henna Bashir Manningayil",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Sara Abdelrahman Algammal",
+     "dept": "Audiology"
+    },
+    {
+     "name": "Dr. Lamees Abdullah Alabdulgader",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Bassam Niazi",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Mohamed Albasiouny",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Alaa Kolib",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Shaymah Abdullah Almubarak",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Amina Muhammed Esmael",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ahmed Alhammady",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mogahed Alawad",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ikram Fadul",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Samah Awad Hamid",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Osama Magdy Mostafa",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Alaa Albustami",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Doaa Hussein",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Walaa Basim Ahmed",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Ali Albather",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Rehab Bedawy",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Ahmed Alhajjy",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Haidar Alyaseen",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Hebatallah Kalawy",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Abdulqader Albaladi",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mohamed Lotfy Gabr",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Suzan Eteoui",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Mohamed Zein",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ahmed Mohammed Alsuliman",
+     "dept": "Oncology & Hematology"
+    },
+    {
+     "name": "Dr. Ahmed Al Tuwaylib",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mohamed Alhussaini",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Abdulaziz Abdullah Almulhim",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mohammed Alghafli",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Ibrahim Abouelmaaty",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Hossameldin Sharaf",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Ahmad Almudhafar",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Basil Afif Budair",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Sajedah Alghazal",
+     "dept": "Allergy & Immunology"
+    },
+    {
+     "name": "Dr. Abdullah Almulhim",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Sukaina Mohammad Al Haddad",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Eman Mohammed",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mohammed Elshamy",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Bassam Alshehab",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. DUAA SAAD ALQANBAR",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Ayman Elsheikh",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Ahmed Qenawy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ibrahim Elabd",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Luay Fawaz",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Sara Azhari",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Obada Hasan",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ibrahim Alsharaydeh",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mariam Ahmed",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Nouf Al Mousa",
+     "dept": "Clinical Nutrition"
+    },
+    {
+     "name": "Dr. Abrar Mohammed Al-Essa",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Kimy Khan",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Walid Ouanes",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Nabil Al Majhad",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohammed Alkassab",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Hussain Al jabran",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ahmed Khamis",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Abdulhameed Aldubaikal",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Ahmad Almatar",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Nafaa Ben Saleh",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Sohaila Shehata",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Mohammed Abdulkader",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Neimat Ali",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Hazem Abdelkhalek",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Heba Keshk",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Sukaina Jawad Al Dahneen",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Abdulaziz Al Ghamdi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Bassam Nusair",
+     "dept": "IVF Unit"
+    },
+    {
+     "name": "Dr. Suhail Yaghmor",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Munira Al Suwailem",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Sally Moussa",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Samiah Ali AlDawood",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Omar Mohamed Nouh",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Ali Al Ameer",
+     "dept": "Geriatric"
+    },
+    {
+     "name": "Dr. Zahrah Al mousa",
+     "dept": "Clinical Nutrition"
+    },
+    {
+     "name": "Dr. Ghazi Al Edwan",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Nasser Al Hammad",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mahmoud Selim",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Salma Hassan Abass",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Gamal Ghanem",
+     "dept": "Oncology & Hematology"
+    },
+    {
+     "name": "Dr. Sari Soukarieh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mohamed Amin",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Milad El Bittar",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Mustafa Alaghbari",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Awni Mansour",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Zeinab Bakrey",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mais Khader",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Sakina Hamid",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mahmoud Albagshi",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Wesam Elrashidy",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Hebatallah Shaheen",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Tammam Abou alfadel",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Kareman Hamad",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Abdulrahman AlSchameri",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Murtadha Abdulmajeed Alshabaan",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Ibrahim Nasser Al mulhim",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Elgasim Elmubarak",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Loai Al Binsaad",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mostafa Refaat",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Hasan Alkhalifa",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Amin Alomair",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Marwah Al saleh",
+     "dept": "Clinical Nutrition"
+    },
+    {
+     "name": "Dr. Khalid Abdulatif Alyahya",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Mohammed Yousef Al Ghamdi",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ahmed Alnewasser",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Jumanah Al karri",
+     "dept": "Diabetic Foot Center"
+    },
+    {
+     "name": "Dr. Fahad Al Mulhim",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Maan Alrashdan",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mohamed Hamed",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Hisham Khalil",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmad AlAkwaa",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Fadi Alreefi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohammad Jardaly",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Sameh Hashem",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Hassan Abed",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Mohamed Shabaan",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Gihan Magdy Mohamed",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mehmet Kaya",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohammed Yousef Al Mulhim",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Yasser Abdulmohaimen Aldabbagh",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Ibrahim Al Kadhim",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Sara Osman",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Ahmad Antar",
+     "dept": "Oncology & Hematology"
+    },
+    {
+     "name": "Dr. Omar Masri",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Ali Alsalman",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Maryam Alamri",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Hussain Alradwan",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ali Al Saad",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Abdallah Ramadan",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Ammar Saleh Alkhars",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Zuhair Almubarak",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Hiba Issa",
+     "dept": "Clinical Nutrition"
+    },
+    {
+     "name": "Dr. Mahmoud Ahmad Alhajii",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Adnan Alnahawi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Ahmad El Hajjar",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Hussain Alhajii",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Eman Al Zaain",
+     "dept": "Primary Care"
+    },
+    {
+     "name": "Dr. Mahmoud Elmeniesy",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Jaber Almazhani",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Hanan Alabdulkareem",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hussam Kallass",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Mohamed Eissa",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Nelly Alnakib",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Elsayed Hamed Youssef",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mamdouh Alnahawi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mohammad Alsaleem",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. John Infante",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kouther Hashim",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Mahmoud Mohamed Hussein",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Hassan Ibrahim Alkhamis",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Fatima Abdulelah Al Shaban",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Mohammed Taqi Al Nawaiser",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Omar Ahmed Alomair",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohamed Hassan Marshoud",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Ali Albrahim",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Ali Abdulhameed Al Mubarak",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Nada Abdalgalel Mohamed Ahmed",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Maali Al Ali",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Fahad Alhulaibi",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Nasser Saleh Alabbad",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Nihal Ali Alemam",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Amar Mohammed Al Mulhim",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Yasser Elgohoneimi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Hosam Maher Al Jehni",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ahmad Mubarak Al Ramil",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Ali Sameer Albander",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Zahra Fouad Almatouq",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Rania Albesher",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Sultan Abdulaziz Al Ahmad",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mariam Abdulmajeed Busbaih",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Mohammad Mustafa Alali",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Nasser Mohammed Al Jarah",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nawaf Mohammed Almustafa",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Fadi Radi Alhajji",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Ali Sadiq Alsahwan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ali Jawad Alabbad",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Abdullatif Khalid Almaghlouth",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Zainab Saleh Alshuaibi",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Mohammed Ahmed Alhazzaa",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Zainab Ali Alturaiki",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Abdulrahman Alabdulali",
+     "dept": "Oncology & Hematology"
+    },
+    {
+     "name": "Dr. Zainab Mohammed Aleid",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Ali Hussain Alrasasi",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mohammed Abdulraof Al Ismail",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ahmed Ali Kasem Omar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Kholoud Hassan Algurini",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Maram Alsubaiee",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Muhammed Yossof Albahrani",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Abdulrahman Ali Alsaif",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Mohammed Hussein Albodbaij",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Dhya Emad AL Mahawi",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Abdulhameed Albunyan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Reham Ibrahim Al Homoudi",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Nada Khalid Alharbi",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Ahmad Hussain Alkhamis",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Jaber Alrashidi",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. RAZAZ HABIB ABU ALHAMAYEL",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Mohamed Mahmood Nasef",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Turki Musaad Alnakhli",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Renad Fahad Alqahtani",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Mohammed Sami Alhaddad",
+     "dept": "Ear, Nose & Throat"
+    },
+    {
+     "name": "Dr. Ahmed Elshahat Khaled",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Fatima Alhamada",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Hatlan Alhatlan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Haidar Al Busror",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Abdulaziz Abdulhameed Almulhem",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Abdulmajeed Alosail",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Safa Al besher",
+     "dept": "Clinical Nutrition"
+    },
+    {
+     "name": "Dr. Nour Alabbad",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Shooq Alowaisheer",
+     "dept": "Physical Therapy"
+    },
+    {
+     "name": "Dr. Amnah Al Toraibily",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Mohamed Elgharably",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Malak Al Nuaim",
+     "dept": "Clinical Nutrition"
+    },
+    {
+     "name": "Dr. Hassan Albisher",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ali Wasel Almomen",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Zainab Ibrahim Alabdi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Lulwah Fouad Alabdulqader",
+     "dept": "Dental Department"
+    },
+    {
+     "name": "Dr. Zahra Abbas Albasri",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mohamed Zaky Asfour",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mohammed Ahmed Almanasif",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Mashael Mubarak Alquaimi",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Asem Mohammed Al Mulhem",
+     "dept": "Obstetrics & Gynecology"
+    },
+    {
+     "name": "Dr. Abdulelah Abdullah Alajyan",
+     "dept": "Physical Medicine & Rehabilitation"
+    },
+    {
+     "name": "Dr. Eman Fayez Alkishy",
+     "dept": "Endocrinology"
+    }
+   ]
   }
  ]
 }
