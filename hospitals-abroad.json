@@ -867,5 +867,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Sheikh Shakhbout Medical City",
+  "city": "Abu Dhabi",
+  "type": "Government",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
