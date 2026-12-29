@@ -779,5 +779,27 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Bangladesh",
+  "name": "LABAID Cardiac Hospital",
+  "city": "Dhaka",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "Bangladesh",
+  "name": "LABAID Specialized Hospital",
+  "city": "Dhaka",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

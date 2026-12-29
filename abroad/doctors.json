@@ -20810,6 +20810,622 @@
      "dept": "Orthopedic Surgery"
     }
    ]
+  },
+  {
+   "country": "Bangladesh",
+   "city": "Dhaka",
+   "name": "LABAID Cardiac Hospital",
+   "book": "https://labaid.com.bd/en/doctors",
+   "source": "https://labaid.com.bd/en/doctors",
+   "note": "From the hospital's own Our Doctors pages, 29 Dec 2026. Partly transcribed; some entries with unclear names were left out. Departments shortened.",
+   "doctors": [
+    {
+     "name": "Dr. Lutfor Rahman",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. A P M Sohrabuzzaman",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Baren Chakraborty",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mahbubor Rahman",
+     "dept": "Cardiology and Medicine"
+    },
+    {
+     "name": "Dr. M. Amjad Hossain",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. F. M. Siddiqui",
+     "dept": "Medicine and Chest"
+    },
+    {
+     "name": "Dr. Muhammad Rafiqul Alam",
+     "dept": "Internal Medicine and Kidney"
+    },
+    {
+     "name": "Dr. Md. Lokman Hossain",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Nur Mohammad",
+     "dept": "Cardiology and Medicine"
+    },
+    {
+     "name": "Dr. Arun Kumar Sharma",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Kazi Mohibur Rahman",
+     "dept": "Neuromedicine and Stroke"
+    },
+    {
+     "name": "Dr. Mohammad Abdus Salam",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Md. Shahidullah (Sabuj)",
+     "dept": "Neurology (Stroke)"
+    },
+    {
+     "name": "Dr. Md. Asifudduza (Asif)",
+     "dept": "Cardiology and Medicine"
+    },
+    {
+     "name": "Dr. S. Mokaddas Hossain (Sadi)",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. M. R. Islam",
+     "dept": "ENT and Head-Neck Surgery"
+    },
+    {
+     "name": "Dr. S M Mustafa Zaman",
+     "dept": "Cardiology and Chest Diseases"
+    },
+    {
+     "name": "Dr. M M Zahurul Alam Khan",
+     "dept": "Cardiology and Diabetes"
+    },
+    {
+     "name": "Dr. Sankar Narayan Das",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Md. Zia Uddin",
+     "dept": "Orthopaedics and Spine Surgery"
+    },
+    {
+     "name": "Dr. Tohid Md. Saiful Hossain (Dipu)",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Md. Habibur Rahman",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Umme Salma Chowdhury (Shanta)",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. A.K.S Zahid Mahmud Khan",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Md. Quamrul Hassan Chowdhury",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. M A Khan",
+     "dept": "Haematology and BMT"
+    },
+    {
+     "name": "Dr. Marufa Mustari",
+     "dept": "Diabetes, Thyroid and Medicine"
+    },
+    {
+     "name": "Dr. Isabela Kabir",
+     "dept": "Dermatology and Venereology"
+    },
+    {
+     "name": "Dr. Mosharraf Hossain (Shamim)",
+     "dept": "Chest and Oesophageal Surgery"
+    },
+    {
+     "name": "Dr. Mahmud Chowdhury",
+     "dept": "Dermatology and Venereology"
+    },
+    {
+     "name": "Dr. Kaniz Fatema",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Md. Shaukat Ali Khan",
+     "dept": "Urology and Andrology"
+    },
+    {
+     "name": "Dr. Sabah Uddin Ahmed",
+     "dept": "ENT and Head-Neck Surgery"
+    },
+    {
+     "name": "Dr. Shikha Ganguly",
+     "dept": "Surgery"
+    },
+    {
+     "name": "Dr. Saifun Nahar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Md Ashikuzzaman",
+     "dept": "Haematology and Medicine"
+    },
+    {
+     "name": "Dr. Tayeba Sultana",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Md. Bazlul Ghani Bhuiyan",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Md. Tariqul Islam",
+     "dept": "Physical Medicine and Rehabilitation"
+    },
+    {
+     "name": "Dr. Nur Alam",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Sharmin Ferdous (Koly)",
+     "dept": "High Risk Pregnancy"
+    },
+    {
+     "name": "Dr. Md. Shafiqul Islam",
+     "dept": "ENT and Head-Neck Surgery"
+    },
+    {
+     "name": "Dr. Shahida Bulbul",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Syed Saimul Huque",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Md. Kamrul Hasan",
+     "dept": "Medicine, Gastroenterology and Liver"
+    },
+    {
+     "name": "Dr. Amirul Islam Bhuyan",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Muhammed Ibrahim Khalilullah",
+     "dept": "Vascular and Endovascular Surgery"
+    },
+    {
+     "name": "Dr. Md. Abdul Karim",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Shamsud Doha",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Mohammad Sohel-Uzzaman",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. AKM Mustakim Billah",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Md. Khalid Bin Rahman Apourba",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Asif Yazdani",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Shafiqul Islam",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Mostak Ahmed",
+     "dept": "Consultant"
+    },
+    {
+     "name": "Dr. Shah Newaz Dewan",
+     "dept": "Kidney Diseases"
+    },
+    {
+     "name": "Dr. Akhter Hamid Parvez",
+     "dept": "Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Mohammad Abul Khayer",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rashiduz Zaman",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mohammad Ziaul Kabir",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shiblee Sadik Pathan",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Md Jaglul Kabir",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Tahmina Akter",
+     "dept": "Gynaecology, Obstetrics and Infertility"
+    },
+    {
+     "name": "Dr. Md. Arif Hossain",
+     "dept": "General, Laparoscopic and Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Md. Mohasin Uddin",
+     "dept": "Cardiology and Medicine"
+    },
+    {
+     "name": "Dr. Md. Mohsin Hossain",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Shanjana Kamal",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Md. Ashiqur Rahman",
+     "dept": "Diabetes, Thyroid and Medicine"
+    },
+    {
+     "name": "Dr. Kazi Jannat Ara",
+     "dept": "Neurology"
+    }
+   ]
+  },
+  {
+   "country": "Bangladesh",
+   "city": "Dhaka",
+   "name": "LABAID Specialized Hospital",
+   "book": "https://labaid.com.bd/en/doctors",
+   "source": "https://labaid.com.bd/en/doctors",
+   "note": "From the hospital's own Our Doctors pages, 29 Dec 2026. Partly transcribed; some entries with unclear names were left out. Departments shortened.",
+   "doctors": [
+    {
+     "name": "Dr. M Khademul Islam",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Md. Jahangir Kabir",
+     "dept": "Urology and Andrology"
+    },
+    {
+     "name": "Dr. Mariam Faruqui (Shati)",
+     "dept": "Gynaecology, Obstetrics and Infertility"
+    },
+    {
+     "name": "Dr. Ali Hossain",
+     "dept": "Medicine and Pulmonology"
+    },
+    {
+     "name": "Dr. Md. Abdul Mannan",
+     "dept": "Paediatrics (Newborn and Child)"
+    },
+    {
+     "name": "Dr. Sehereen F. Siddiqua",
+     "dept": "Senior Consultant"
+    },
+    {
+     "name": "Dr. Mohammad Moniruzzaman",
+     "dept": "Kidney Diseases and Medicine"
+    },
+    {
+     "name": "Dr. Md. Saifullah",
+     "dept": "General, Laparoscopic and Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Md. Sayedul Islam",
+     "dept": "Medicine and Chest Diseases"
+    },
+    {
+     "name": "Dr. Sirajul Haque",
+     "dept": "Neurology and Internal Medicine"
+    },
+    {
+     "name": "Dr. Shahadot Hossain Sheikh",
+     "dept": "Laparoscopic Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Md. Ashraf Ali",
+     "dept": "Medicine and Neurology"
+    },
+    {
+     "name": "Dr. Samiran Kumar Saha",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. A.S.M. Julfekar Helal",
+     "dept": "Kidney Disease and Medicine"
+    },
+    {
+     "name": "Dr. S.I.M. Khairun Nabi Khan",
+     "dept": "Neurosurgery and Spine Surgery"
+    },
+    {
+     "name": "Dr. Bimal Chandra Shil",
+     "dept": "Medicine and Gastroenterology"
+    },
+    {
+     "name": "Dr. A.F.M. Kamal Uddin",
+     "dept": "Oncology"
+    },
+    {
+     "name": "Dr. Md. Abdul Kader Akanda",
+     "dept": "Medicine and Cardiology"
+    },
+    {
+     "name": "Dr. A Z M Zahid Hossain",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Chanchal Kumar Ghosh",
+     "dept": "Gastroenterology, Liver and Medicine"
+    },
+    {
+     "name": "Dr. Swapan Chandra Dhar",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Md. Monzur Rahman (Galib)",
+     "dept": "Medicine"
+    },
+    {
+     "name": "Dr. Afzalunnessa Chowdhury",
+     "dept": "Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. M Saifuddin",
+     "dept": "Diabetes, Thyroid and Medicine"
+    },
+    {
+     "name": "Dr. Subash Kanti Dey",
+     "dept": "Neurology (Stroke)"
+    },
+    {
+     "name": "Dr. Nooruddin Ahmad",
+     "dept": "Physician and Hepatology"
+    },
+    {
+     "name": "Dr. Begum Hosne Ara",
+     "dept": "Laparoscopic Gynaecology and Obstetrics"
+    },
+    {
+     "name": "Dr. Indrajit Prasad",
+     "dept": "Medicine, Diabetes and Thyroid"
+    },
+    {
+     "name": "Dr. Haradhan Deb Nath",
+     "dept": "Neuro and Spinal Surgery"
+    },
+    {
+     "name": "Dr. Tasnim Akter",
+     "dept": "Laparoscopic Surgery, Gynaecology"
+    },
+    {
+     "name": "Dr. M. A. Hannan",
+     "dept": "Internal Medicine and Neurology"
+    },
+    {
+     "name": "Dr. Md. Rezaul Amin (Titu)",
+     "dept": "Brain and Spine Surgery"
+    },
+    {
+     "name": "Dr. Asia Khanam",
+     "dept": "Kidney Specialist"
+    },
+    {
+     "name": "Dr. Most. Bilkis Fatema",
+     "dept": "Breast, Laparoscopic and Colorectal Surgery"
+    },
+    {
+     "name": "Dr. SK Nurul Fattah Rumi",
+     "dept": "ENT and Head-Neck"
+    },
+    {
+     "name": "Dr. Abu Shahin",
+     "dept": "Medicine and Rheumatology"
+    },
+    {
+     "name": "Dr. Khwaja Nazim Uddin",
+     "dept": "Internal Medicine and Diabetology"
+    },
+    {
+     "name": "Dr. Md. Abdul Wahab",
+     "dept": "Skin and Venereology"
+    },
+    {
+     "name": "Dr. Mohammed Atiqur Rahman",
+     "dept": "Pulmonology and Medicine"
+    },
+    {
+     "name": "Dr. Syed Mozaffar Ahmed",
+     "dept": "Pain Medicine and Rheumatology"
+    },
+    {
+     "name": "Dr. Md. Sirajul Islam",
+     "dept": "Blood and Medicine"
+    },
+    {
+     "name": "Dr. Md. Abdul Jalil Chowdhury",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. A K M Salek",
+     "dept": "Pain Medicine and Rheumatology"
+    },
+    {
+     "name": "Dr. Ajmery Sultana Chowdhury",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. K. M. Mamun Murshed",
+     "dept": "ENT and Head-Neck Surgery"
+    },
+    {
+     "name": "Dr. Ansarul Huq",
+     "dept": "Laser and Vitreo-Retinal"
+    },
+    {
+     "name": "Dr. Md. Faruq Alam",
+     "dept": "Doctor"
+    },
+    {
+     "name": "Dr. Serajoom Munira",
+     "dept": "Reproductive Endocrinology"
+    },
+    {
+     "name": "Dr. Faroque Ahmed",
+     "dept": "Liver and Gastroenterology"
+    },
+    {
+     "name": "Dr. G. M. Mostafa",
+     "dept": "Eye (Cataract)"
+    },
+    {
+     "name": "Dr. Chandra Shekhar Karmakar",
+     "dept": "Anaesthesia"
+    },
+    {
+     "name": "Dr. Abed Hussain Khan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Maruf Alam Chowdhury",
+     "dept": "Burn and Plastic Surgery"
+    },
+    {
+     "name": "Dr. Khondaker Md. Masud",
+     "dept": "Senior Consultant"
+    },
+    {
+     "name": "Dr. Md. Nurul Islam",
+     "dept": "Senior Consultant"
+    },
+    {
+     "name": "Dr. Sumon Chandra Roy",
+     "dept": "Kidney and Medicine"
+    },
+    {
+     "name": "Dr. Md. Sayedur Rahman Miah",
+     "dept": "Nuclear Medicine and Thyroid"
+    },
+    {
+     "name": "Dr. Md. Sanowar Hossain",
+     "dept": "Nuclear Medicine and Thyroid"
+    },
+    {
+     "name": "Dr. A.K.M. Musa",
+     "dept": "Medicine, Diabetes and Rheumatology"
+    },
+    {
+     "name": "Dr. A. Z. Mahmudul Hasan Kanak",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. HM Ashfaq Nazmi",
+     "dept": "Vascular and Endovascular Surgery"
+    },
+    {
+     "name": "Dr. Nagib Mahfuz Khan",
+     "dept": "Vascular and Endovascular Surgery"
+    },
+    {
+     "name": "Dr. Md. Nasir Uddin",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Sheikh Forhad",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Md. Mamunur Rahman",
+     "dept": "Laparoscopic Colorectal Surgery"
+    },
+    {
+     "name": "Dr. Wali-Ur-Rahman",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Mirza Kamrul Zahid",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Kazi Monisur Rahman",
+     "dept": "Liver, Gastroenterology and Medicine"
+    },
+    {
+     "name": "Dr. B Karim",
+     "dept": "Brain and Spine Surgery"
+    },
+    {
+     "name": "Dr. Nasir Uddin (Mahmud)",
+     "dept": "Surgical Oncology and Breast Surgery"
+    },
+    {
+     "name": "Dr. Lohani Md. Tajul Islam",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mustafizur Rahman",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Akhter Ahmed (Shuvo)",
+     "dept": "General, Laparoscopic and Hepatobiliary Surgery"
+    },
+    {
+     "name": "Dr. Abu Zafor Md. Salahuddin",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Juthi Bhowmik",
+     "dept": "Infertility and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Sarwar Ahmed Sobhan",
+     "dept": "Liver, Gallbladder and Pancreatic Surgery"
+    },
+    {
+     "name": "Dr. Md. Shariful Hasan",
+     "dept": "Paediatric Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Md. Mazibur Rahman Meaji",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Muhammad Ali Siddiquee",
+     "dept": "Colorectal and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. A.K.M Ahsan Ullah",
+     "dept": "General and Laparoscopic Surgery"
+    }
+   ]
   }
  ]
 }
