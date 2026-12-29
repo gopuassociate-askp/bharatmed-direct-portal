@@ -371,3 +371,5 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-29 India: MGM Medical College Jamshedpur (41 faculty, mgmmedicalcollege.org/faculty-directory; surgery/anaesthesia tables unreadable). NE states already covered (RIMS, NEIGRIHMS, Zoram, Agartala, NIMSR). Nahan GMC: no official faculty page found.
 - 2026-12-29 Abroad: Aga Khan University Hospital Karachi (779 doctors from hospitals.aku.edu/pakistan/find-doctor; therapy/nutrition/nursing excluded). India skipped: Hazaribagh/Bhagalpur/Manipal Tata (no official readable list; only aggregators).
 - 2026-12-29 Abroad: Shaukat Khanum Memorial Cancer Hospital Lahore (physician directory from skmold.shaukatkhanum.org.pk; read via WebFetch because the browser showed an error page).
+- 2026-12-29 Skipped PGIMS Rohtak: department pages on uhsr.ac.in were last updated in 2017 (old lists). GMCH-32 Chandigarh already present.
+- 2026-12-29 Skipped: Cleopatra Hospital Cairo (booking page would not load), Lanka Hospitals Colombo (consultant panel has no readable names), Shaukat Khanum Peshawar (no names on page), Square/Apollo Dhaka and Shifa Islamabad (only listing sites found).
