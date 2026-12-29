@@ -1087,5 +1087,38 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Mediclinic Al Jowhara Hospital",
+  "city": "Al Ain",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Mediclinic Welcare Hospital",
+  "city": "Dubai",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
+ },
+ {
+  "country": "United Arab Emirates",
+  "name": "Mediclinic Al Ain Hospital",
+  "city": "Al Ain",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
