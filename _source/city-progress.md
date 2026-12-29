@@ -387,3 +387,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 06:55 IST: added Saraswathi Institute of Medical Sciences, Hapur (sims.edu.in faculty list Apr 2026); new city Hapur.
 - 2026-12-30 07:05 IST: added K J Somaiya Hospital, Sion Mumbai (somaiya.edu faculty list Jul 2026).
 - 2026-12-30: added Al-Ameen Medical College Hospital, Vijayapura (own site faculty list Jan 2026); new city Vijayapura.
+- 2026-12-30: added GMC Udhampur (29) and MM Medical College Solan (own-site NMC faculty lists); new cities Udhampur, Solan.
