@@ -367,3 +367,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-29 India: Assam Medical College and Hospital Dibrugarh (77 faculty from amch-dibrugarh.assam.gov.in; general surgery, paediatrics, nephrology, dentistry, plastic pages gave no readable faculty table).
 - 2026-12-29 India: Silchar Medical College and Hospital (80 faculty from silchar-mch.assam.gov.in). STNM Gangtok still returns 'Service Temporarily Unavailable'.
 - 2026-12-29 India: Tezpur Medical College and Hospital (57 faculty, tezpur-mch.assam.gov.in).
+- 2026-12-29 Skipped Assam colleges: Dhubri (no department list on site), Nagaon (department pages hold no readable table; nagaonmcassam.org faculty page empty), Tinsukia (tables have no clear designation column, only ~59 names, unclear who is faculty). Diphu, Nalbari, Kokrajhar-other not tried.
