@@ -58880,6 +58880,452 @@
      "dept": "Urology"
     }
    ]
+  },
+  {
+   "country": "Pakistan",
+   "city": "Karachi",
+   "name": "The Indus Hospital and Health Network",
+   "book": "https://indushospital.org.pk/",
+   "source": "https://indushospital.org.pk/our-team/our-faculty/",
+   "note": "Consultants and department heads from the hospital's own faculty page (Korangi and Sheikh Saeed campuses). Registrars are not listed.",
+   "doctors": [
+    {
+     "name": "Dr. Aamir Sikander Kazi",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Abdul Hafeez",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Abdul Nafey Kazi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Abdul Rahim Ahmed",
+     "dept": "Pediatric Critical Care"
+    },
+    {
+     "name": "Dr. Adeel Khatri",
+     "dept": "Adult Emergency Medicine"
+    },
+    {
+     "name": "Dr. Adeel Ur Rehman",
+     "dept": "Anesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Ahmed Noor",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Aiesha Faisal",
+     "dept": "Family Medicine and Community Health"
+    },
+    {
+     "name": "Dr. Aneela Hussain",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Anila Jamshaid",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Arjamand Shauq",
+     "dept": "Pediatric Cardiology (Invasive)"
+    },
+    {
+     "name": "Dr. Arshad Jamil",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Asadullah Kundi",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ashar Alam",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Asif Ali Arain",
+     "dept": "Otorhinolaryngology (E.N.T.)"
+    },
+    {
+     "name": "Dr. Ayesha Saba",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Ayesha Saeed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Mubushra Samina",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Fahad Memon",
+     "dept": "Vascular Surgery"
+    },
+    {
+     "name": "Dr. Faiza Saeed",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Farah Hameed",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Fareeha Adnan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Fatima Ambreen Imran",
+     "dept": "Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Fatima Zehra",
+     "dept": "Chemical Pathology"
+    },
+    {
+     "name": "Dr. Fivzia Farooq Hereka",
+     "dept": "Internal Medicine and Infectious Disease"
+    },
+    {
+     "name": "Dr. Fouzia Akhtar",
+     "dept": "Family Medicine and Community Health"
+    },
+    {
+     "name": "Dr. Fouzia Lateef",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Ghina Shamim Shamsi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ghulam Qadir Pathan",
+     "dept": "Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Gulshan",
+     "dept": "Family Medicine and Community Health"
+    },
+    {
+     "name": "Dr. Hamza Afroze Alam",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Hana Arbab",
+     "dept": "Pediatric General Surgery"
+    },
+    {
+     "name": "Dr. Hiba Ashraf",
+     "dept": "Family Medicine and Community Health"
+    },
+    {
+     "name": "Dr. Humaira Jurair",
+     "dept": "Pediatric Critical Care"
+    },
+    {
+     "name": "Dr. Imran Iftikhar",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Javeria Aijaz",
+     "dept": "Molecular Biology"
+    },
+    {
+     "name": "Dr. Javeria Chughtai",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Kamal Kumar",
+     "dept": "Anesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Kashif Naeem",
+     "dept": "Anesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Komal Baloch",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Lubna Abbasi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Madia Kazmi",
+     "dept": "Pediatric Infectious Diseases"
+    },
+    {
+     "name": "Dr. Manzoor Hussain",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Maryam Aftab",
+     "dept": "Pediatric General Surgery"
+    },
+    {
+     "name": "Dr. Mazhar Ali",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mehwish Mehmood",
+     "dept": "Family Medicine and Community Health"
+    },
+    {
+     "name": "Dr. Muhammad Amin Chinoy",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Faisal Aslam",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Muhammad Fareeduddin",
+     "dept": "Pediatric Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Junaid Patel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Muhammad Rafie Raza",
+     "dept": "Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Muhammad Saqib Qamar Ishaqi",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Muhammad Sarfaraz Alam",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Muhammad Shamvil Ashraf",
+     "dept": "Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Muhammad Shoaib Nasir Ali Khan",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Muhammad Yakoob Ahmedani",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Muhammad Zulqurnain Imran",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Mujahid Hussain",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Muneer Sadiq",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Naeem Jabbar",
+     "dept": "Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Naila Nizami",
+     "dept": "Neonatal Pediatrics"
+    },
+    {
+     "name": "Dr. Naveed Masood",
+     "dept": "Anesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Nazia Khursheed",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Nazia Lodhi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Neelum",
+     "dept": "Cytogenetics"
+    },
+    {
+     "name": "Dr. Nida Ilyas Shamsi",
+     "dept": "Family Medicine and Community Health"
+    },
+    {
+     "name": "Dr. Abdul Basit",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Quratulain Bushra Noor",
+     "dept": "Pediatric Emergency Medicine"
+    },
+    {
+     "name": "Dr. Quratulain Riaz",
+     "dept": "Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Quratulain Shaikh",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Rafeah Khan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ruhma Ashraf",
+     "dept": "Family Medicine and Community Health"
+    },
+    {
+     "name": "Dr. Rukhsana Syed",
+     "dept": "Pediatric Medicine"
+    },
+    {
+     "name": "Dr. Saba Laila Aslam",
+     "dept": "Pediatric Emergency Medicine"
+    },
+    {
+     "name": "Dr. Saba Shahid",
+     "dept": "Pediatric Medicine"
+    },
+    {
+     "name": "Dr. Sabiha Anis",
+     "dept": "Immunology"
+    },
+    {
+     "name": "Dr. Sadaf Saeed",
+     "dept": "Plastics and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Sadia Imran",
+     "dept": "Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Sadia Rauf",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Sadiq Mirza",
+     "dept": "Pediatric Critical Care"
+    },
+    {
+     "name": "Dr. Sahira Abrar",
+     "dept": "Pediatric Critical Care"
+    },
+    {
+     "name": "Dr. Saima Ali",
+     "dept": "Adult Emergency Medicine"
+    },
+    {
+     "name": "Dr. Saima Saeed",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Sajeer Bhura",
+     "dept": "Critical Care and Pulmonology"
+    },
+    {
+     "name": "Dr. Sajid Dhakam",
+     "dept": "Interventional Cardiology"
+    },
+    {
+     "name": "Dr. Salman Imtiaz",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Sama Mukhtar",
+     "dept": "Adult Emergency Medicine"
+    },
+    {
+     "name": "Dr. Sameera Ehtisham",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Samreen Sarfaraz",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Shahid Majid",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Shakil Akhtar Ansari",
+     "dept": "Otorhinolaryngology (E.N.T.)"
+    },
+    {
+     "name": "Dr. Sheeraz Siddiqui",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shoukat",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Sohail Akhtar",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Sumerah Jabeen",
+     "dept": "Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Syed Ahmer Hamid",
+     "dept": "Pediatric Oncology"
+    },
+    {
+     "name": "Dr. Syed Ali Anwar Jillani",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Syed Fazal-e-Karim Faisal",
+     "dept": "Anesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Syed Ghazanfar Saleem",
+     "dept": "Adult Emergency Medicine"
+    },
+    {
+     "name": "Dr. Syed Jawad Hassan",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Syed Kamran Ahmed",
+     "dept": "Orthopedics"
+    },
+    {
+     "name": "Dr. Syed Muhammad Shahnawaz Hyder",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Syed Muzaffar Saleem",
+     "dept": "Neonatal Pediatrics"
+    },
+    {
+     "name": "Dr. Tooba Malik",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Vinod Kumar",
+     "dept": "Neonatal Pediatrics"
+    },
+    {
+     "name": "Dr. Zara Rizwan",
+     "dept": "Anesthesia and Pain Management"
+    },
+    {
+     "name": "Dr. Zehra Kazmi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Zubair Ahmed Brohi",
+     "dept": "Pediatric Cardiac Surgery"
+    },
+    {
+     "name": "Dr. Zunaira Aamir",
+     "dept": "Clinical Hematology"
+    }
+   ]
   }
  ]
 }

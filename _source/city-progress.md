@@ -373,3 +373,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-29 Abroad: Shaukat Khanum Memorial Cancer Hospital Lahore (physician directory from skmold.shaukatkhanum.org.pk; read via WebFetch because the browser showed an error page).
 - 2026-12-29 Skipped PGIMS Rohtak: department pages on uhsr.ac.in were last updated in 2017 (old lists). GMCH-32 Chandigarh already present.
 - 2026-12-29 Skipped: Cleopatra Hospital Cairo (booking page would not load), Lanka Hospitals Colombo (consultant panel has no readable names), Shaukat Khanum Peshawar (no names on page), Square/Apollo Dhaka and Shifa Islamabad (only listing sites found).
+- 2026-12-29 Abroad: Indus Hospital Karachi (consultants, indushospital.org.pk faculty page). Skipped Liaquat National, Dow, JPMC (only listing sites).

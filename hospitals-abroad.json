@@ -1274,5 +1274,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Pakistan",
+  "name": "The Indus Hospital and Health Network",
+  "city": "Karachi",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]
