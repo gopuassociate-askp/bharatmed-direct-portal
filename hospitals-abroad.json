@@ -1263,5 +1263,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Pakistan",
+  "name": "Shaukat Khanum Memorial Cancer Hospital and Research Centre",
+  "city": "Lahore",
+  "type": "Private",
+  "postal": "",
+  "phone": "+92 42 35905000",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

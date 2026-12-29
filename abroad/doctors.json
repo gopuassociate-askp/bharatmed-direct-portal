@@ -58350,6 +58350,536 @@
      "dept": "Dermatology"
     }
    ]
+  },
+  {
+   "country": "Pakistan",
+   "city": "Lahore",
+   "name": "Shaukat Khanum Memorial Cancer Hospital and Research Centre",
+   "book": "https://shaukatkhanum.org.pk/",
+   "source": "https://skmold.shaukatkhanum.org.pk/find-a-doctor-at-skmchrc-lahore/",
+   "note": "Physician directory from the hospital's own site (Lahore). Some doctors work in more than one department and are listed once.",
+   "doctors": [
+    {
+     "name": "Dr. Ahsun Waqar Khan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Allah Ditta Ashfaq",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Almas Iqbal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anum Afzal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Asma Akram",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Asma Ashraf Khan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Baqir Ali",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Faisal Ehsan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Huma Saleem",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Iftikhar Ali Awan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Muhammad Rashid",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Saad Ur Rehman",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tahir Akbar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sadia Sadaqat",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ahmad Masood Akbar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Asim Riaz",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Awais Hussain Kazim",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Tehmina Kazmi",
+     "dept": "Echo-cardiography"
+    },
+    {
+     "name": "Dr. Uzma Kazmi",
+     "dept": "Echo-cardiography"
+    },
+    {
+     "name": "Dr. Ahmed Imran Siddiqi",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Sidra Aslam",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Syed Abbas Raza",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Waqas Shafiq",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Hala Mansoor",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. M. Aasim Yusuf",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Sabeen Farhan",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Amna Saeed",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Haroon Hafeez",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Irum Ghafoor",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Rabiah Haque",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Lokesh Kumar",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Saba Tufail",
+     "dept": "Hospital Medicine"
+    },
+    {
+     "name": "Dr. Aun Raza",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Azra Parveen",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Faisal Sultan",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Muhammad Shehbaz",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Salma Muhammad Abbas",
+     "dept": "Infectious Diseases"
+    },
+    {
+     "name": "Dr. Aamir Khan Babar",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Bilal Shahzad Azam Khan",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Arwa Hamayun",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Muhammad Akbar Malik",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Rashid Imran",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Khawaja Shehryar Nasir",
+     "dept": "Orofacial Pain Medicine"
+    },
+    {
+     "name": "Dr. Ayesha Naveed",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Faheem Mahmood Butt",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Imran-ul-Hassan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Mahreen Sana",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Aamna Hassan",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Ahmad Qureshy",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Humayun Bashir",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Mairah Razi",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Fareeha Sheikh",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Harris Siddiqi",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Neelam Siddiqui",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Najeeb Niamat Ullah",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Mansoor Abbas",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Sameen Bin Naeem",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Syed Abdullah Javaid Bukhari",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Syed Waqas Imam Bokhari",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Tahira Yasmeen",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Usman Ahmad",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Zeeshan Tariq",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Asad Hayat Ahmad",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Asif Loya",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Bushra Ahsan",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Hina Maqbool",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Imran Ahmed Siddiqui",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. M. Tariq Mahmood",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Mudassar Hussain",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Marium Hameed",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Nasrullah Malik",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Romena Qazi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Safana Sadaf",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sajid Mushtaq",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Summiya Nizamuddin",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Umer Nisar Sheikh",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Usman Hassan",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Zeyd Ahmad Ali Merenkov",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Aqeela Rashid",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Alina Sadaf",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Haleema Saeed",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Mohammed Adil Akhter",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Najma Shaheen",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Naeem Akram Butt",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Rabia Muhammad Wali",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Sadia Omer",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Saliha Sarfraz",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Seemal Iftikhar",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Sumera Abdul Karim",
+     "dept": "Paediatric Oncology"
+    },
+    {
+     "name": "Dr. Asma Rashid",
+     "dept": "Clinical and Radiation Oncology"
+    },
+    {
+     "name": "Dr. Mazhar Ali Shah",
+     "dept": "Clinical and Radiation Oncology"
+    },
+    {
+     "name": "Dr. Sadia Abdullah",
+     "dept": "Clinical and Radiation Oncology"
+    },
+    {
+     "name": "Dr. Tabinda Sadaf",
+     "dept": "Clinical and Radiation Oncology"
+    },
+    {
+     "name": "Dr. Zaheer Abbas",
+     "dept": "Clinical and Radiation Oncology"
+    },
+    {
+     "name": "Dr. Anis Ur Rehman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Asma Usman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aamer Iftikhar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ayesha Afzal",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Islah Ud Din",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mahreen Rasool",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Muhammad Asad Ullah",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Muhammad Asif Khan Mateen",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Awais Ahmed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kashif Siddique",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Khalid Javed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Muhammad Atif Naveed",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Muhammad Omer Altaf",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sana Akhter",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Amina I. Khan",
+     "dept": "Surgical Oncology (Breast and Endocrine Surgery)"
+    },
+    {
+     "name": "Dr. Aun Jamal",
+     "dept": "Surgical Oncology (Breast Surgery)"
+    },
+    {
+     "name": "Dr. Sidra Afzal",
+     "dept": "Surgical Oncology (Breast Surgery)"
+    },
+    {
+     "name": "Dr. Ali Raza Khan",
+     "dept": "Cardio Thoracic Surgery"
+    },
+    {
+     "name": "Dr. Farhan Javed",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Salman Ashraf Khan",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Aamir Ali Syed",
+     "dept": "Endocrine, GI and Gynaecologic Surgery"
+    },
+    {
+     "name": "Dr. Shahid Khattak",
+     "dept": "GI / Hepato Pancreatico Biliary Surgery"
+    },
+    {
+     "name": "Dr. Asma Mushtaq",
+     "dept": "Ophthalmic Surgery"
+    },
+    {
+     "name": "Dr. Hussain Ahmad Khaqan",
+     "dept": "Ophthalmic Surgery"
+    },
+    {
+     "name": "Dr. Fauzan Hashmi",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Kamran Hussain",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Irfan Yousaf",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Saad Bin Anis",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Muhammad Faisal",
+     "dept": "Oral Maxillo Facial Surgery"
+    },
+    {
+     "name": "Dr. Syed Raza Hussain",
+     "dept": "Oral Maxillo Facial Surgery"
+    },
+    {
+     "name": "Dr. Ilyas Rafi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Muhammad Ali Sheikh",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Tariq Latif",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Muhammad Omar Afzal",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Khurram Mir",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Mohammad Usman Khan",
+     "dept": "Urology"
+    }
+   ]
   }
  ]
 }
