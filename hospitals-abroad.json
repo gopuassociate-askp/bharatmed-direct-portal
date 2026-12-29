@@ -944,5 +944,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Kuwait",
+  "name": "Kuwait Hospital",
+  "city": "Kuwait City",
+  "type": "Private",
+  "postal": "",
+  "phone": "",
+  "email": "",
+  "verified": true,
+  "price": ""
  }
 ]

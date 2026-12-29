@@ -38238,6 +38238,344 @@
      "dept": "Urology"
     }
    ]
+  },
+  {
+   "country": "Kuwait",
+   "city": "Kuwait City",
+   "name": "Kuwait Hospital",
+   "book": "https://kuwaithospital.com.kw/find-a-doctor/",
+   "source": "https://kuwaithospital.com.kw/find-a-doctor/",
+   "note": "Doctor list read from the official Find a Doctor pages",
+   "doctors": [
+    {
+     "name": "Dr. Abdulaziz Al-Mudaires",
+     "dept": "Internal Medicine Gastroenterology and Advanced Endoscopy"
+    },
+    {
+     "name": "Dr. Abdulaziz Al-Qattan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Abdulaziz Al-Rasheed",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Abdulaziz AlRashed",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Abdullah Al-Harkan",
+     "dept": "Oral and Maxillofacial surgery"
+    },
+    {
+     "name": "Dr. Abdullah Al-Motawaah",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Abdullah Al-Shukry",
+     "dept": "ENT and Face and Neck Surgery"
+    },
+    {
+     "name": "Dr. Abdulrahman Al-Serri",
+     "dept": "OBGYN and IVF"
+    },
+    {
+     "name": "Dr. Abeer Al-Kanderi",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Abeer Al-Nejadah",
+     "dept": "Diagnostic and Investigative Immunologist"
+    },
+    {
+     "name": "Dr. Abrar Al-Hussaini",
+     "dept": "Vascular Lab"
+    },
+    {
+     "name": "Dr. Adnan Al-Khuraibet",
+     "dept": "Clinical Neurophysiologist"
+    },
+    {
+     "name": "Dr. Ahmed Al-Mugharbil",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ahmed El-Nahas",
+     "dept": "Physical Medicine and Rehabilitation"
+    },
+    {
+     "name": "Dr. Alaa Al-Qudah",
+     "dept": "Radiology and MRI"
+    },
+    {
+     "name": "Dr. Ali Behbehani",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Amal Kamal",
+     "dept": "Obstetrics and Gynecology"
+    },
+    {
+     "name": "Dr. Amira Abdelmoaty",
+     "dept": "OB-GYN"
+    },
+    {
+     "name": "Dr. Anas Babiker",
+     "dept": "Cardiology and Cardiac Catheterization"
+    },
+    {
+     "name": "Dr. Asmahan Al-Mulla",
+     "dept": "Intensive Care Acute and Chronic Pain Treatment"
+    },
+    {
+     "name": "Dr. Ayoub Dakson",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Baher Ashiesh",
+     "dept": "Orthopedic"
+    },
+    {
+     "name": "Dr. Basant Farghaly",
+     "dept": "Pediatrics and Neonatal"
+    },
+    {
+     "name": "Dr. Bashaer Abdullah",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Dana Al-Shatti",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Deyaa Kayed",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Dony Mathaikutty",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ehab Ahmed",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Eleni Tsianaka",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Essam Zaher",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Fahad Al-Ajmi",
+     "dept": "Internal Medicine Endocrinology and Metabolism"
+    },
+    {
+     "name": "Dr. Fahad Al-Kandari",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Faisal Al-Hajeri",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Fatima Srour",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Hazim El-Mustafa",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Hussain Al-Shammari",
+     "dept": "Clinical Microbiologist"
+    },
+    {
+     "name": "Dr. Inas El-Shazly",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Jafar Husain",
+     "dept": "General and Cardiac Pediatrician"
+    },
+    {
+     "name": "Dr. Jamal Al-Harbi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Jarrah Al-Kandari",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Jassem Bastaki",
+     "dept": "Specialist"
+    },
+    {
+     "name": "Dr. Jumanah Karim",
+     "dept": "Pediatrics Allergy and Immunology"
+    },
+    {
+     "name": "Dr. Khaled Ellisy",
+     "dept": "Anesthesia and Intensive Care Unit Medicine"
+    },
+    {
+     "name": "Dr. Khaleel Mohammad",
+     "dept": "General Surgery - Bariatric Endoscopy"
+    },
+    {
+     "name": "Dr. Lujain Al-Benali",
+     "dept": "Adult and Pediatric Dermatology"
+    },
+    {
+     "name": "Dr. Magda Hussein",
+     "dept": "Anesthesia"
+    },
+    {
+     "name": "Dr. Mahmoud Abdelatey",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Mansour Sadeqi",
+     "dept": "Orthopedic Surgery Joint Replacement Lower Limb Fractures and Arthroscopy"
+    },
+    {
+     "name": "Dr. Merlyn Akash",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Mohamed El-Alem",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohammad Al-Rashidi",
+     "dept": "Internal Medicine and Cardiology"
+    },
+    {
+     "name": "Dr. Mohammad Al-Rukaibi",
+     "dept": "Internal Medicine Gastroenterology and Hepatology"
+    },
+    {
+     "name": "Dr. Mohammad Al-Safi",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Mohammad Al-Sayegh",
+     "dept": "Diagnostic and Interventional Musculoskeletal Imaging"
+    },
+    {
+     "name": "Dr. Mohammad Al-Swaiti",
+     "dept": "Orthopedic"
+    },
+    {
+     "name": "Dr. Mohammad Doghaim",
+     "dept": "Neurosurgery and Spine Surgery"
+    },
+    {
+     "name": "Dr. Mohammad Shamsah",
+     "dept": "Anesthesia Intensive Care and Pain Management"
+    },
+    {
+     "name": "Dr. Mohammad Shehab",
+     "dept": "Internal Medicine and Gastroenterology"
+    },
+    {
+     "name": "Dr. Mohsen Al-Hashemi",
+     "dept": "General Surgery and Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Mouza Al-Ghanim",
+     "dept": "Obstetrics and Gynecology Infertility and IVF"
+    },
+    {
+     "name": "Dr. Muna Al-Rasheed",
+     "dept": "Hematology"
+    },
+    {
+     "name": "Dr. Namareq Al-Jarki",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Naser Al-Quraini",
+     "dept": "Family Medicine Geriatrics Geriatric Oncology and Palliative Medicine"
+    },
+    {
+     "name": "Dr. Niyaz Muhammed",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Omar Al-Hadlaq",
+     "dept": "Internal Medicine Diabetes and Endocrinology"
+    },
+    {
+     "name": "Dr. Omar Mandani",
+     "dept": "Orthopedic Surgery"
+    },
+    {
+     "name": "Dr. Othman Mishref",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Reham Aly",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Saad Al-Dousari",
+     "dept": "Urology Surgery"
+    },
+    {
+     "name": "Dr. Salam Al-Amin",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Salem Alayyad",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Senad Bandzovic",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Shabir Kunhammad",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Shahid Zubair",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shamlan Al-Qinai",
+     "dept": "General Surgery and Upper GI"
+    },
+    {
+     "name": "Dr. Shatha Al-Najdey",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sulaiman Khadadah",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Talal Al-Quraini",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tarek Mowafy",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Yousef Al-Safi",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Yousef Al-Shemali",
+     "dept": "Internal Medicine Gastroenterology and Therapeutic Endoscopy"
+    },
+    {
+     "name": "Dr. Yousef Bukhamseen",
+     "dept": "Emergency Department"
+    }
+   ]
   }
  ]
 }
