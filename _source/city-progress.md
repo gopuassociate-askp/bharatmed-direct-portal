@@ -15,7 +15,7 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 155 cities, 387 hospitals with doctor lists, 45519 doctors.
+Totals: 155 cities, 388 hospitals with doctor lists, 45672 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Totals: 155 cities, 387 hospitals with doctor lists, 45519 doctors.
 | Raipur | 5 | 403 | no |
 | Varanasi | 2 | 208 | no |
 | Patna | 7 | 554 | no |
-| Bhubaneswar | 7 | 815 | no |
+| Bhubaneswar | 8 | 968 | no |
 | Guwahati | 6 | 623 | no |
 | Surat | 3 | 230 | no |
 | Vadodara | 2 | 250 | no |
@@ -192,7 +192,7 @@ Done 25 Dec 2026 (part 28): NMCH Patna, GMC Srinagar/SMHS, CNCI Kolkata, SVMC Ru
 Filled 25 Dec (part 29): Kilpauk (still unread: dentistry, diabetology, rheumatology, emergency, PMR, microsurgery, anaesthesia, radiology), Stanley (still unread: OBG PDF has no text, second ENT page, emergency, paediatric neurology, anaesthesia; cardiology, neurology, nephrology, medicine unreadable), NRS (still unread: cardiac anaesthesia, PMR). Kottayam missing departments collected (110 names) but held back: several pages say last updated 12-06-2023.
 Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), JJ (still unread: cardiology, skin, ENT; pages need JavaScript), Rajaji Madurai (still unread: anaesthesia, radiology, chest, emergency, vascular, neonatology, PMR), BJMC Civil Ahmedabad (anaesthesia shows 25 of 34).
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
-Done 29 Dec day (part 66, Part A in his Chrome): NIMS Hyderabad 186 (each department's Faculty tab on nims.edu.in); NSCB Medical College Jabalpur 180, from the college's own live department pages (current). Dermatology and Paediatric Surgery pages did not load correctly; still to add.
+Done 29 Dec day (part 66, Part A in his Chrome): AIIMS Bhubaneswar 153 (each department's faculty page on aiimsbhubaneswar.nic.in); NIMS Hyderabad 186 (each department's Faculty tab on nims.edu.in); NSCB Medical College Jabalpur 180, from the college's own live department pages (current). Dermatology and Paediatric Surgery pages did not load correctly; still to add.
 Done 29 Dec day (part 65, CGHS hospitals, collected just before the CGHS cities were handed to his own Claude): Golden Heart Jabalpur 50, SevenHills Mumbai 97, Zynova Shalby Mumbai 129, Horizon Prime Thane 125, Kaizen Thane 48. Already listed: Fortis Mulund. Tried and missing, so no need to try again: Jabalpur Anant Nursing Home, Bhandari, Nema Heart, Kothari, Laxmi Narayan, Naik, Seth Mannulal, Swastik, Triveni, Adi Shankar (no own website found); Indore Medisquare (only 4 doctors named); Hiranandani Powai (doctors page gives a server error); Apex Mulund (Mulund page refused; group page has no branch); Terna Nerul and MPCT Sanpada (only per-speciality pages, about 20 each). From now on the CGHS cities are his own Claude's; the main chat works Part A, thin states and abroad.
 Done 29 Dec night (part 64, Part B, Ahmedabad): GCS Medical College Hospital 173 (college's live faculty page, undated), SAL Hospital 44 (Load More not opened, maybe a few short), Narayana Multispeciality Ahmedabad 20 (partial: list loads on scrolling, about 140 on the site). Missing: HCG Mithakhali and Marengo CIMS (lists need a browser).
 Done 29 Dec night (part 63): Omega Hospitals Gachibowli Hyderabad 49; DY Patil Pimpri +78 (now 360; only Endocrinology page left). Missing: Kamineni King Koti (Load More needs a browser), Omega Banjara Hills (only 9 doctors), Renova Century (group list of 19 pages with no branch split).
