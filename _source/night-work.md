@@ -15,3 +15,6 @@ Rules
 Work list, in order
 - Abroad: Tree Top and IGMH (Maldives); more Nepal, Bangladesh, Sri Lanka, Kenya, Nigeria, Iraq, Uzbekistan, Oman hospitals that list doctors on one page.
 - India: government medical colleges and thin states (Goa, Meghalaya, Mizoram, Nagaland, Tripura, Himachal, Uttarakhand, Jharkhand, Haryana, Chhattisgarh, Bihar, Assam), hospital phone numbers, then CGHS hospitals from the end of the city order.
+
+## Ping interval (29 Dec 19:00 IST)
+The user wants the keep-going ping every 10 minutes (not 15), starting 19:05 IST, until 07:00 IST.
