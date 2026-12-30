@@ -23712,7 +23712,7 @@
    "phone": "+91-011 2616 5060",
    "book": "https://vmmc-sjh.mohfw.gov.in/faculty-departmental",
    "source": "https://vmmc-sjh.mohfw.gov.in/faculty-departmental",
-   "note": "Clinical faculty from the hospital's own departmental faculty directory, plus its faculty PDFs for Surgery, Urology and Endocrinology. Partial: Anaesthesia, Critical Care, Medical Oncology and most of Neurology are given only as PDFs that could not be read, so those doctors are missing. Missing departments added on 27 Dec 2026 from the same site.",
+   "note": "Clinical faculty from the hospital's own departmental faculty directory, plus its faculty PDFs for Surgery, Urology and Endocrinology. Partial: Anaesthesia, Critical Care, Medical Oncology and most of Neurology are given only as PDFs that could not be read, so those doctors are missing. Missing departments added on 27 Dec 2026 from the same site. Faculty additions from official VMMC & Safdarjung Hospital staff list (2025).",
    "doctors": [
     {
      "name": "Dr Anjali Sharma",
@@ -25561,6 +25561,370 @@
     {
      "name": "Dr. Saurabh Kumar",
      "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Vandana Mehta",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Hitendra Loh",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Jasbir Kaur",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Bindusar Kalita",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Prabhat Goel",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Puja Chauhan",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Rashmoni Jana",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Mahendra Kathole",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Renu Baliyan Jeph",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Pooja Jain",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Monalisa",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Swati Gandhi Bangia",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Jigyasa Passey",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Charanjeet Kaur",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Anita Rani",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Amita Yadav",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Rajni Saijpaul",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Rajni Dawar",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Megha Arora",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Shilpa Suneja",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Surabhi Yadav",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Vandana Saini",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Nalini Kaushik",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Sukanya Gangopadhyay",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Vibha Uppal",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Deepa Haldar",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Khageshwar Mahato",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Janvie Manhas",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Jugal Kishore",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Anita Khokhar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Richa Kapoor",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Poornima Tiwari",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Anita Verma",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. V.P. Gautam",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Geeta Yadav",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Shalini Smanla",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Shveta Lukhmana",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sneha Kumari",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Jeevan Jyoti Meena",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sahadev Santra",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. S. K. Tandon",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. G. V. Jain",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Manish Kumath",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Yogesh Tyagi",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Monisha Pradhan",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Mohit Gupta",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Sanjay Kumar",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Shashank Tyagi",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Manav Sharma",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Rajni Gaind",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Pragyan Swagatika Panda",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Geetika Khanna",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Rajni",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Amit Kumar Yadav",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sparsh Gupta",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Veena Verma",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. A. Sangeetha Lakshmi",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Preeta Kaur Chugh",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Kamlesh Garg",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Vikram Patil",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Biacin Babu",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Himani Ahluwalia",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Renuka Sharma",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Soumen Manna",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Manpreet Kaur",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Preeti Tyagi",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Shweta",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Mamta Mohan",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Shalini Rajaram",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Reeta",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Pradeep Kr Debata",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Satish Kr. Meena",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Amitabh",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. S.S. Mina",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Srinivasa Varadan",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Bharti",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Asma Shaheen",
+     "dept": "Pediatrics"
+    },
+    {
+     "name": "Dr. Priti Lal",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Neena Chaudhary",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Deepak Kr. Gupta",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Isha Preet Tuli",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Avani Jain",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. N K Gupta",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. M. Abid Geelani",
+     "dept": "CTVS"
+    },
+    {
+     "name": "Dr. G.M. Bhardwaj",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Anurag Jain",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Parul Muteneja",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Sandip Rajan",
+     "dept": "Dental Surgery"
+    },
+    {
+     "name": "Dr. Sandeep Sharma",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Swarna",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. M Sarthak Swaroop",
+     "dept": "Radiodiagnosis"
     }
    ]
   },
