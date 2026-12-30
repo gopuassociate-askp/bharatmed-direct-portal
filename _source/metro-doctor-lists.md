@@ -859,3 +859,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Sterling Hospital Vadodara | 38 |
 | Sterling Hospital Rajkot | 31 |
 | Sterling Cancer Hospital Vadodara | 24 |
+| Manipal Hospital Mysuru | 50 |
