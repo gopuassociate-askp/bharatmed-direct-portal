@@ -14,17 +14,23 @@
   "state": "Maharashtra",
   "district": "Nashik",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 3,
+  "doctors": 219,
+  "doctor_cities": [
+   "Nashik"
+  ],
+  "by_district": true
  },
  "120": {
   "state": "Haryana",
   "district": "Faridabad",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 4,
+  "doctors": 405,
+  "doctor_cities": [
+   "Faridabad"
+  ],
+  "by_district": true
  },
  "121": {
   "state": "Haryana",
@@ -50,25 +56,32 @@
   "state": "Haryana",
   "district": "Rewari",
   "hospitals": 133,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Rewari"
+  ]
  },
  "124": {
   "state": "Haryana",
   "district": "Rohtak",
   "hospitals": 126,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Rohtak"
+  ],
+  "by_district": true
  },
  "125": {
   "state": "Haryana",
   "district": "Hisar",
   "hospitals": 259,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 66,
+  "doctor_cities": [
+   "Hisar"
+  ]
  },
  "126": {
   "state": "Haryana",
@@ -82,25 +95,33 @@
   "state": "Haryana",
   "district": "Bhiwani",
   "hospitals": 69,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Bhiwani"
+  ],
+  "by_district": true
  },
  "131": {
   "state": "Haryana",
   "district": "Sonipat",
   "hospitals": 95,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 19,
+  "doctor_cities": [
+   "Sonipat"
+  ],
+  "by_district": true
  },
  "132": {
   "state": "Haryana",
   "district": "Panipat",
   "hospitals": 198,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 17,
+  "doctor_cities": [
+   "Panipat"
+  ]
  },
  "133": {
   "state": "Haryana",
@@ -116,9 +137,11 @@
   "state": "Haryana",
   "district": "Panchkula",
   "hospitals": 121,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 60,
+  "doctor_cities": [
+   "Panchkula"
+  ]
  },
  "135": {
   "state": "Haryana",
@@ -132,17 +155,23 @@
   "state": "Haryana",
   "district": "Kurukshetra",
   "hospitals": 80,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Kurukshetra"
+  ],
+  "by_district": true
  },
  "140": {
   "state": "Punjab",
   "district": "Rupnagar",
   "hospitals": 99,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 228,
+  "doctor_cities": [
+   "Mohali"
+  ],
+  "by_district": true
  },
  "141": {
   "state": "Punjab",
@@ -158,9 +187,12 @@
   "state": "Punjab",
   "district": "Moga",
   "hospitals": 49,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 6,
+  "doctor_cities": [
+   "Moga"
+  ],
+  "by_district": true
  },
  "143": {
   "state": "Punjab",
@@ -186,17 +218,22 @@
   "state": "Punjab",
   "district": "Gurdaspur",
   "hospitals": 38,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Gurdaspur"
+  ],
+  "by_district": true
  },
  "146": {
   "state": "Punjab",
   "district": "Hoshiarpur",
   "hospitals": 37,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 18,
+  "doctor_cities": [
+   "Hoshiarpur"
+  ]
  },
  "147": {
   "state": "Punjab",
@@ -212,9 +249,12 @@
   "state": "Punjab",
   "district": "Barnala",
   "hospitals": 76,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Barnala"
+  ],
+  "by_district": true
  },
  "151": {
   "state": "Punjab",
@@ -231,9 +271,12 @@
   "state": "Punjab",
   "district": "Firozpur",
   "hospitals": 82,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Firozpur (Ferozepur)"
+  ],
+  "by_district": true
  },
  "160": {
   "state": "Chandigarh",
@@ -268,9 +311,12 @@
   "state": "Himachal Pradesh",
   "district": "Solan",
   "hospitals": 42,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 138,
+  "doctor_cities": [
+   "Solan"
+  ],
+  "by_district": true
  },
  "174": {
   "state": "Himachal Pradesh",
@@ -321,25 +367,34 @@
   "state": "Jammu and Kashmir",
   "district": "Jammu",
   "hospitals": 5,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 44,
+  "doctor_cities": [
+   "Jammu"
+  ],
+  "by_district": true
  },
  "182": {
   "state": "Jammu and Kashmir",
   "district": "Udhampur",
   "hospitals": 4,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 34,
+  "doctor_cities": [
+   "Udhampur"
+  ],
+  "by_district": true
  },
  "184": {
   "state": "Jammu and Kashmir",
   "district": "Kathua",
   "hospitals": 5,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 47,
+  "doctor_cities": [
+   "Kathua"
+  ],
+  "by_district": true
  },
  "190": {
   "state": "Jammu and Kashmir",
@@ -363,9 +418,12 @@
   "state": "Jammu and Kashmir",
   "district": "Anantnag",
   "hospitals": 7,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 75,
+  "doctor_cities": [
+   "Anantnag"
+  ],
+  "by_district": true
  },
  "193": {
   "state": "Jammu and Kashmir",
@@ -401,33 +459,45 @@
   "state": "Uttar Pradesh",
   "district": "Bulandshahr",
   "hospitals": 66,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Bulandshahr"
+  ],
+  "by_district": true
  },
  "204": {
   "state": "Uttar Pradesh",
   "district": "Hathras",
   "hospitals": 12,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Hathras"
+  ],
+  "by_district": true
  },
  "205": {
   "state": "Uttar Pradesh",
   "district": "Mainpuri",
   "hospitals": 11,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Mainpuri"
+  ],
+  "by_district": true
  },
  "206": {
   "state": "Uttar Pradesh",
   "district": "Etawah",
   "hospitals": 30,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Etawah"
+  ],
+  "by_district": true
  },
  "207": {
   "state": "Uttar Pradesh",
@@ -461,9 +531,11 @@
   "state": "Uttar Pradesh",
   "district": "Banda",
   "hospitals": 30,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Banda"
+  ]
  },
  "211": {
   "state": "Uttar Pradesh",
@@ -479,9 +551,12 @@
   "state": "Uttar Pradesh",
   "district": "Fatehpur",
   "hospitals": 48,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Fatehpur"
+  ],
+  "by_district": true
  },
  "215": {
   "state": "Uttar Pradesh",
@@ -495,16 +570,19 @@
   "state": "Uttar Pradesh",
   "district": "Lucknow",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 7,
+  "doctors": 1046,
+  "doctor_cities": [
+   "Lucknow"
+  ],
+  "by_district": true
  },
  "221": {
   "state": "Uttar Pradesh",
   "district": "Varanasi",
   "hospitals": 257,
   "doctor_hospitals": 1,
-  "doctors": 196,
+  "doctors": 195,
   "doctor_cities": [
    "Varanasi"
   ]
@@ -513,33 +591,45 @@
   "state": "Uttar Pradesh",
   "district": "Jaunpur",
   "hospitals": 56,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Jaunpur"
+  ],
+  "by_district": true
  },
  "223": {
   "state": "Uttar Pradesh",
   "district": "Jaunpur",
   "hospitals": 6,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Jaunpur"
+  ],
+  "by_district": true
  },
  "224": {
   "state": "Uttar Pradesh",
   "district": "Ambedkar Nagar",
   "hospitals": 54,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 47,
+  "doctor_cities": [
+   "Ambedkar Nagar"
+  ],
+  "by_district": true
  },
  "225": {
   "state": "Uttar Pradesh",
   "district": "Barabanki",
   "hospitals": 27,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Barabanki"
+  ],
+  "by_district": true
  },
  "226": {
   "state": "Uttar Pradesh",
@@ -555,9 +645,12 @@
   "state": "Uttar Pradesh",
   "district": "Lucknow",
   "hospitals": 17,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 7,
+  "doctors": 1046,
+  "doctor_cities": [
+   "Lucknow"
+  ],
+  "by_district": true
  },
  "228": {
   "state": "Uttar Pradesh",
@@ -571,57 +664,78 @@
   "state": "Uttar Pradesh",
   "district": "Raebareli",
   "hospitals": 32,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 66,
+  "doctor_cities": [
+   "Raebareli"
+  ],
+  "by_district": true
  },
  "230": {
   "state": "Uttar Pradesh",
   "district": "Pratapgarh",
   "hospitals": 23,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Pratapgarh"
+  ],
+  "by_district": true
  },
  "231": {
   "state": "Uttar Pradesh",
   "district": "Mirzapur",
   "hospitals": 34,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Mirzapur"
+  ],
+  "by_district": true
  },
  "232": {
   "state": "Uttar Pradesh",
   "district": "Chandauli",
   "hospitals": 24,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 5,
+  "doctor_cities": [
+   "Chandauli"
+  ],
+  "by_district": true
  },
  "233": {
   "state": "Uttar Pradesh",
   "district": "Ghazipur",
   "hospitals": 6,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Ghazipur"
+  ],
+  "by_district": true
  },
  "241": {
   "state": "Uttar Pradesh",
   "district": "Hardoi",
   "hospitals": 11,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Hardoi"
+  ],
+  "by_district": true
  },
  "242": {
   "state": "Uttar Pradesh",
   "district": "Shahjahanpur",
   "hospitals": 27,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 5,
+  "doctor_cities": [
+   "Shahjahanpur"
+  ],
+  "by_district": true
  },
  "243": {
   "state": "Uttar Pradesh",
@@ -637,17 +751,23 @@
   "state": "Uttar Pradesh",
   "district": "Moradabad",
   "hospitals": 190,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 21,
+  "doctor_cities": [
+   "Moradabad"
+  ],
+  "by_district": true
  },
  "245": {
   "state": "Uttar Pradesh",
   "district": "Ghaziabad",
   "hospitals": 40,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 278,
+  "doctor_cities": [
+   "Ghaziabad"
+  ],
+  "by_district": true
  },
  "246": {
   "state": "Uttar Pradesh",
@@ -663,9 +783,12 @@
   "state": "Uttar Pradesh",
   "district": "Saharanpur",
   "hospitals": 130,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Saharanpur"
+  ],
+  "by_district": true
  },
  "248": {
   "state": "Uttarakhand",
@@ -681,9 +804,10 @@
   "state": "Uttarakhand",
   "district": "Haridwar",
   "hospitals": 70,
-  "doctor_hospitals": 1,
-  "doctors": 140,
+  "doctor_hospitals": 2,
+  "doctors": 149,
   "doctor_cities": [
+   "Haridwar",
    "Rishikesh"
   ]
  },
@@ -711,17 +835,23 @@
   "state": "Uttar Pradesh",
   "district": "Sitapur",
   "hospitals": 18,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Sitapur"
+  ],
+  "by_district": true
  },
  "262": {
   "state": "Uttar Pradesh",
   "district": "Kheri",
   "hospitals": 84,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Kheri (Lakhimpur)"
+  ],
+  "by_district": true
  },
  "263": {
   "state": "Uttarakhand",
@@ -747,9 +877,12 @@
   "state": "Uttar Pradesh",
   "district": "Basti",
   "hospitals": 33,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Basti"
+  ],
+  "by_district": true
  },
  "273": {
   "state": "Uttar Pradesh",
@@ -773,9 +906,12 @@
   "state": "Uttar Pradesh",
   "district": "Mau",
   "hospitals": 15,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Mau"
+  ],
+  "by_district": true
  },
  "276": {
   "state": "Uttar Pradesh",
@@ -791,17 +927,22 @@
   "state": "Uttar Pradesh",
   "district": "Ballia",
   "hospitals": 13,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Ballia"
+  ]
  },
  "281": {
   "state": "Uttar Pradesh",
   "district": "Mathura",
   "hospitals": 75,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Mathura"
+  ],
+  "by_district": true
  },
  "282": {
   "state": "Uttar Pradesh",
@@ -835,9 +976,12 @@
   "state": "Uttar Pradesh",
   "district": "Jalaun",
   "hospitals": 13,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Jalaun (Orai)"
+  ],
+  "by_district": true
  },
  "301": {
   "state": "Rajasthan",
@@ -861,9 +1005,12 @@
   "state": "Rajasthan",
   "district": "Jaipur",
   "hospitals": 92,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 10,
+  "doctors": 922,
+  "doctor_cities": [
+   "Jaipur"
+  ],
+  "by_district": true
  },
  "304": {
   "state": "Rajasthan",
@@ -1141,9 +1288,11 @@
   "state": "Gujarat",
   "district": "Kachchh",
   "hospitals": 100,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 9,
+  "doctor_cities": [
+   "Kachchh (Gandhidham)"
+  ]
  },
  "380": {
   "state": "Gujarat",
@@ -1185,25 +1334,33 @@
   "state": "Gujarat",
   "district": "Banas kantha",
   "hospitals": 106,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 127,
+  "doctor_cities": [
+   "Banaskantha (Palanpur)"
+  ],
+  "by_district": true
  },
  "387": {
   "state": "Gujarat",
   "district": "Kheda",
   "hospitals": 104,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 122,
+  "doctor_cities": [
+   "Kheda (Nadiad)"
+  ],
+  "by_district": true
  },
  "388": {
   "state": "Gujarat",
   "district": "Anand",
   "hospitals": 176,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 45,
+  "doctor_cities": [
+   "Anand"
+  ]
  },
  "389": {
   "state": "Gujarat",
@@ -1227,9 +1384,12 @@
   "state": "Gujarat",
   "district": "Vadodara",
   "hospitals": 70,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 5,
+  "doctors": 442,
+  "doctor_cities": [
+   "Vadodara"
+  ],
+  "by_district": true
  },
  "392": {
   "state": "Gujarat",
@@ -1251,9 +1411,12 @@
   "state": "Gujarat",
   "district": "Surat",
   "hospitals": 93,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 3,
+  "doctors": 271,
+  "doctor_cities": [
+   "Surat"
+  ],
+  "by_district": true
  },
  "395": {
   "state": "Gujarat",
@@ -1289,17 +1452,25 @@
   "state": "Maharashtra",
   "district": "Thane",
   "hospitals": 239,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 6,
+  "doctors": 534,
+  "doctor_cities": [
+   "Kalyan",
+   "Navi Mumbai",
+   "Thane"
+  ],
+  "by_district": true
  },
  "402": {
   "state": "Maharashtra",
   "district": "Raigarh",
   "hospitals": 63,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 56,
+  "doctor_cities": [
+   "Kharghar, Raigarh"
+  ],
+  "by_district": true
  },
  "403": {
   "state": "Goa",
@@ -1335,9 +1506,12 @@
   "state": "Maharashtra",
   "district": "Pune",
   "hospitals": 148,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 7,
+  "doctors": 1678,
+  "doctor_cities": [
+   "Pune"
+  ],
+  "by_district": true
  },
  "413": {
   "state": "Maharashtra",
@@ -1353,9 +1527,13 @@
   "state": "Maharashtra",
   "district": "Ahmednagar",
   "hospitals": 143,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 181,
+  "doctor_cities": [
+   "Ahmednagar (Sangamner)",
+   "Loni"
+  ],
+  "by_district": true
  },
  "415": {
   "state": "Maharashtra",
@@ -1401,17 +1579,22 @@
   "state": "Maharashtra",
   "district": "Nashik",
   "hospitals": 33,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 3,
+  "doctors": 219,
+  "doctor_cities": [
+   "Nashik"
+  ],
+  "by_district": true
  },
  "424": {
   "state": "Maharashtra",
   "district": "Dhule",
   "hospitals": 86,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 58,
+  "doctor_cities": [
+   "Dhule"
+  ]
  },
  "425": {
   "state": "Maharashtra",
@@ -1435,9 +1618,12 @@
   "state": "Tamil Nadu",
   "district": "Vellore",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 297,
+  "doctor_cities": [
+   "Vellore"
+  ],
+  "by_district": true
  },
  "440": {
   "state": "Maharashtra",
@@ -1481,9 +1667,12 @@
   "state": "Maharashtra",
   "district": "Amravati",
   "hospitals": 148,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 212,
+  "doctor_cities": [
+   "Amravati"
+  ],
+  "by_district": true
  },
  "445": {
   "state": "Maharashtra",
@@ -1497,26 +1686,32 @@
   "state": "Madhya Pradesh",
   "district": "Burhanpur",
   "hospitals": 26,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Burhanpur"
+  ],
+  "by_district": true
  },
  "451": {
   "state": "Madhya Pradesh",
   "district": "Khargone",
   "hospitals": 37,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 6,
+  "doctor_cities": [
+   "Khargone"
+  ]
  },
  "452": {
   "state": "Madhya Pradesh",
   "district": "Indore",
   "hospitals": 267,
-  "doctor_hospitals": 6,
-  "doctors": 616,
+  "doctor_hospitals": 7,
+  "doctors": 621,
   "doctor_cities": [
-   "Indore"
+   "Indore",
+   "Shahdol"
   ]
  },
  "453": {
@@ -1533,41 +1728,55 @@
   "state": "Madhya Pradesh",
   "district": "Dhar",
   "hospitals": 29,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Dhar"
+  ],
+  "by_district": true
  },
  "455": {
   "state": "Madhya Pradesh",
   "district": "Dewas",
   "hospitals": 40,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Dewas"
+  ]
  },
  "456": {
   "state": "Madhya Pradesh",
   "district": "Ujjain",
   "hospitals": 44,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 160,
+  "doctor_cities": [
+   "Ujjain"
+  ],
+  "by_district": true
  },
  "457": {
   "state": "Madhya Pradesh",
   "district": "Ratlam",
   "hospitals": 29,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 68,
+  "doctor_cities": [
+   "Ratlam"
+  ],
+  "by_district": true
  },
  "458": {
   "state": "Madhya Pradesh",
   "district": "Neemuch",
   "hospitals": 34,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Neemuch"
+  ],
+  "by_district": true
  },
  "459": {
   "state": "Chhattisgarh",
@@ -1581,17 +1790,23 @@
   "state": "Madhya Pradesh",
   "district": "Betul",
   "hospitals": 13,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Betul"
+  ],
+  "by_district": true
  },
  "461": {
   "state": "Madhya Pradesh",
   "district": "Hoshangabad",
   "hospitals": 24,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Hoshangabad (Narmadapuram)"
+  ],
+  "by_district": true
  },
  "462": {
   "state": "Madhya Pradesh",
@@ -1607,57 +1822,76 @@
   "state": "Madhya Pradesh",
   "district": "Vidisha",
   "hospitals": 13,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Vidisha"
+  ],
+  "by_district": true
  },
  "465": {
   "state": "Madhya Pradesh",
   "district": "Shajapur",
   "hospitals": 21,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Shajapur"
+  ],
+  "by_district": true
  },
  "466": {
   "state": "Madhya Pradesh",
   "district": "Sehore",
   "hospitals": 17,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Sehore"
+  ],
+  "by_district": true
  },
  "470": {
   "state": "Madhya Pradesh",
   "district": "Sagar",
   "hospitals": 27,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 5,
+  "doctor_cities": [
+   "Sagar"
+  ]
  },
  "471": {
   "state": "Madhya Pradesh",
   "district": "Chhatarpur",
   "hospitals": 8,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 5,
+  "doctor_cities": [
+   "Chhatarpur"
+  ]
  },
  "472": {
   "state": "Madhya Pradesh",
   "district": "Tikamgarh",
   "hospitals": 7,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Tikamgarh"
+  ],
+  "by_district": true
  },
  "473": {
   "state": "Madhya Pradesh",
   "district": "Guna",
   "hospitals": 10,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 6,
+  "doctor_cities": [
+   "Guna"
+  ],
+  "by_district": true
  },
  "474": {
   "state": "Madhya Pradesh",
@@ -1673,41 +1907,55 @@
   "state": "Madhya Pradesh",
   "district": "Datia",
   "hospitals": 4,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 6,
+  "doctor_cities": [
+   "Datia"
+  ],
+  "by_district": true
  },
  "476": {
   "state": "Madhya Pradesh",
   "district": "Morena",
   "hospitals": 9,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Morena"
+  ]
  },
  "477": {
   "state": "Madhya Pradesh",
   "district": "Bhind",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Bhind"
+  ],
+  "by_district": true
  },
  "480": {
   "state": "Madhya Pradesh",
   "district": "Chhindwara",
   "hospitals": 12,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 39,
+  "doctor_cities": [
+   "Chhindwara"
+  ],
+  "by_district": true
  },
  "481": {
   "state": "Madhya Pradesh",
   "district": "Balaghat",
   "hospitals": 9,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Balaghat"
+  ],
+  "by_district": true
  },
  "482": {
   "state": "Madhya Pradesh",
@@ -1723,65 +1971,87 @@
   "state": "Madhya Pradesh",
   "district": "Katni",
   "hospitals": 16,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Katni"
+  ]
  },
  "484": {
   "state": "Madhya Pradesh",
   "district": "Shahdol",
   "hospitals": 10,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 5,
+  "doctor_cities": [
+   "Shahdol"
+  ],
+  "by_district": true
  },
  "485": {
   "state": "Madhya Pradesh",
   "district": "Satna",
   "hospitals": 22,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Satna"
+  ]
  },
  "486": {
   "state": "Madhya Pradesh",
   "district": "Rewa",
   "hospitals": 27,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 92,
+  "doctor_cities": [
+   "Rewa"
+  ],
+  "by_district": true
  },
  "487": {
   "state": "Madhya Pradesh",
   "district": "Narsinghpur",
   "hospitals": 3,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 6,
+  "doctor_cities": [
+   "Narsinghpur"
+  ],
+  "by_district": true
  },
  "488": {
   "state": "Madhya Pradesh",
   "district": "Panna",
   "hospitals": 2,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Panna"
+  ],
+  "by_district": true
  },
  "490": {
   "state": "Chhattisgarh",
   "district": "Durg",
   "hospitals": 37,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 89,
+  "doctor_cities": [
+   "Durg"
+  ],
+  "by_district": true
  },
  "491": {
   "state": "Chhattisgarh",
   "district": "Durg",
   "hospitals": 67,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 89,
+  "doctor_cities": [
+   "Durg"
+  ],
+  "by_district": true
  },
  "492": {
   "state": "Chhattisgarh",
@@ -1807,9 +2077,12 @@
   "state": "Chhattisgarh",
   "district": "Bastar",
   "hospitals": 27,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Bastar (Jagdalpur)"
+  ],
+  "by_district": true
  },
  "495": {
   "state": "Chhattisgarh",
@@ -1833,9 +2106,12 @@
   "state": "Chhattisgarh",
   "district": "Surguja",
   "hospitals": 25,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Surguja (Ambikapur)"
+  ],
+  "by_district": true
  },
  "500": {
   "state": "Telangana",
@@ -1851,9 +2127,12 @@
   "state": "Telangana",
   "district": "Ranga Reddy",
   "hospitals": 30,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 4,
+  "doctors": 310,
+  "doctor_cities": [
+   "Hyderabad"
+  ],
+  "by_district": true
  },
  "502": {
   "state": "Telangana",
@@ -1867,9 +2146,12 @@
   "state": "Telangana",
   "district": "Nizamabad",
   "hospitals": 66,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 25,
+  "doctor_cities": [
+   "Nizamabad"
+  ],
+  "by_district": true
  },
  "504": {
   "state": "Telangana",
@@ -1893,17 +2175,22 @@
   "state": "Telangana",
   "district": "Warangal",
   "hospitals": 129,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 3,
+  "doctors": 228,
+  "doctor_cities": [
+   "Warangal"
+  ],
+  "by_district": true
  },
  "507": {
   "state": "Telangana",
   "district": "Khammam",
   "hospitals": 84,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 185,
+  "doctor_cities": [
+   "Khammam"
+  ]
  },
  "508": {
   "state": "Telangana",
@@ -1973,9 +2260,12 @@
   "state": "Andhra Pradesh",
   "district": "Krishna",
   "hospitals": 54,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 3,
+  "doctors": 250,
+  "doctor_cities": [
+   "Vijayawada"
+  ],
+  "by_district": true
  },
  "522": {
   "state": "Andhra Pradesh",
@@ -1992,10 +2282,12 @@
  "523": {
   "state": "Andhra Pradesh",
   "district": "Prakasam",
-  "hospitals": 111,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "hospitals": 112,
+  "doctor_hospitals": 1,
+  "doctors": 25,
+  "doctor_cities": [
+   "Prakasam (Ongole)"
+  ]
  },
  "524": {
   "state": "Andhra Pradesh",
@@ -2011,9 +2303,12 @@
   "state": "Kerala",
   "district": "Palakkad",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 43,
+  "doctor_cities": [
+   "Palakkad (Nemmara)"
+  ],
+  "by_district": true
  },
  "530": {
   "state": "Andhra Pradesh",
@@ -2029,17 +2324,23 @@
   "state": "Andhra Pradesh",
   "district": "Visakhapatnam",
   "hospitals": 26,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 4,
+  "doctors": 246,
+  "doctor_cities": [
+   "Visakhapatnam"
+  ],
+  "by_district": true
  },
  "532": {
   "state": "Andhra Pradesh",
   "district": "Srikakulam",
   "hospitals": 50,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 34,
+  "doctor_cities": [
+   "Srikakulam"
+  ],
+  "by_district": true
  },
  "533": {
   "state": "Andhra Pradesh",
@@ -2064,32 +2365,41 @@
   "state": "Andhra Pradesh",
   "district": "Vizianagaram",
   "hospitals": 43,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 24,
+  "doctor_cities": [
+   "Vizianagaram"
+  ],
+  "by_district": true
  },
  "541": {
   "state": "Tamil Nadu",
   "district": "Tiruppur",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 41,
+  "doctor_cities": [
+   "Tiruppur"
+  ],
+  "by_district": true
  },
  "550": {
   "state": "Karnataka",
   "district": "Bengaluru Urban",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 22,
+  "doctors": 2379,
+  "doctor_cities": [
+   "Bengaluru"
+  ],
+  "by_district": true
  },
  "560": {
   "state": "Karnataka",
   "district": "Bengaluru Urban",
-  "hospitals": 1133,
-  "doctor_hospitals": 20,
-  "doctors": 2152,
+  "hospitals": 1136,
+  "doctor_hospitals": 23,
+  "doctors": 2455,
   "doctor_cities": [
    "Bengaluru"
   ]
@@ -2108,9 +2418,12 @@
   "state": "Karnataka",
   "district": "Bengaluru Rural",
   "hospitals": 73,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 27,
+  "doctor_cities": [
+   "Doddaballapur"
+  ],
+  "by_district": true
  },
  "563": {
   "state": "Karnataka",
@@ -2136,9 +2449,11 @@
   "state": "Karnataka",
   "district": "Mandya",
   "hospitals": 101,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 130,
+  "doctor_cities": [
+   "Mandya (B.G. Nagara)"
+  ]
  },
  "572": {
   "state": "Karnataka",
@@ -2162,9 +2477,12 @@
   "state": "Karnataka",
   "district": "Dakshina Kannada",
   "hospitals": 70,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 4,
+  "doctors": 782,
+  "doctor_cities": [
+   "Mangaluru"
+  ],
+  "by_district": true
  },
  "575": {
   "state": "Karnataka",
@@ -2253,9 +2571,12 @@
   "state": "Karnataka",
   "district": "Vijayapura",
   "hospitals": 47,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 214,
+  "doctor_cities": [
+   "Vijayapura"
+  ],
+  "by_district": true
  },
  "587": {
   "state": "Karnataka",
@@ -2271,17 +2592,22 @@
   "state": "Karnataka",
   "district": "Belagavi",
   "hospitals": 75,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 217,
+  "doctor_cities": [
+   "Belagavi"
+  ]
  },
  "591": {
   "state": "Karnataka",
   "district": "Belagavi",
   "hospitals": 64,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 217,
+  "doctor_cities": [
+   "Belagavi"
+  ],
+  "by_district": true
  },
  "600": {
   "state": "Tamil Nadu",
@@ -2297,17 +2623,23 @@
   "state": "Tamil Nadu",
   "district": "Tiruvallur",
   "hospitals": 8,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 88,
+  "doctor_cities": [
+   "Chennai"
+  ],
+  "by_district": true
  },
  "602": {
   "state": "Tamil Nadu",
   "district": "Tiruvallur",
   "hospitals": 27,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 88,
+  "doctor_cities": [
+   "Chennai"
+  ],
+  "by_district": true
  },
  "603": {
   "state": "Tamil Nadu",
@@ -2389,25 +2721,34 @@
   "state": "Tamil Nadu",
   "district": "Thanjavur",
   "hospitals": 22,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 121,
+  "doctor_cities": [
+   "Thanjavur"
+  ],
+  "by_district": true
  },
  "613": {
   "state": "Tamil Nadu",
   "district": "Thanjavur",
   "hospitals": 40,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 121,
+  "doctor_cities": [
+   "Thanjavur"
+  ],
+  "by_district": true
  },
  "614": {
   "state": "Tamil Nadu",
   "district": "Thanjavur",
   "hospitals": 25,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 121,
+  "doctor_cities": [
+   "Thanjavur"
+  ],
+  "by_district": true
  },
  "620": {
   "state": "Tamil Nadu",
@@ -2423,9 +2764,12 @@
   "state": "Tamil Nadu",
   "district": "Tiruchirappalli",
   "hospitals": 56,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 5,
+  "doctors": 390,
+  "doctor_cities": [
+   "Tiruchirappalli"
+  ],
+  "by_district": true
  },
  "622": {
   "state": "Tamil Nadu",
@@ -2447,9 +2791,12 @@
   "state": "Tamil Nadu",
   "district": "Dindigul",
   "hospitals": 71,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 19,
+  "doctor_cities": [
+   "Dindigul"
+  ],
+  "by_district": true
  },
  "625": {
   "state": "Tamil Nadu",
@@ -2499,17 +2846,21 @@
   "state": "Tamil Nadu",
   "district": "Sivaganga",
   "hospitals": 45,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 12,
+  "doctor_cities": [
+   "Sivaganga (Karaikudi)"
+  ]
  },
  "631": {
   "state": "Tamil Nadu",
   "district": "Kanchipuram",
   "hospitals": 33,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 143,
+  "doctor_cities": [
+   "Kanchipuram"
+  ]
  },
  "632": {
   "state": "Tamil Nadu",
@@ -2525,9 +2876,11 @@
   "state": "Tamil Nadu",
   "district": "Krishnagiri",
   "hospitals": 73,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 38,
+  "doctor_cities": [
+   "Krishnagiri (Hosur)"
+  ]
  },
  "636": {
   "state": "Tamil Nadu",
@@ -2543,17 +2896,22 @@
   "state": "Tamil Nadu",
   "district": "Namakkal",
   "hospitals": 60,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 48,
+  "doctor_cities": [
+   "Namakkal"
+  ],
+  "by_district": true
  },
  "638": {
   "state": "Tamil Nadu",
   "district": "Erode",
   "hospitals": 191,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 13,
+  "doctor_cities": [
+   "Erode"
+  ]
  },
  "639": {
   "state": "Tamil Nadu",
@@ -2579,33 +2937,45 @@
   "state": "Tamil Nadu",
   "district": "Coimbatore",
   "hospitals": 56,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 4,
+  "doctors": 570,
+  "doctor_cities": [
+   "Coimbatore"
+  ],
+  "by_district": true
  },
  "643": {
   "state": "Tamil Nadu",
   "district": "The Nilgiris",
   "hospitals": 17,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 71,
+  "doctor_cities": [
+   "Theni"
+  ],
+  "by_district": true
  },
  "670": {
   "state": "Kerala",
   "district": "Kannur",
   "hospitals": 75,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 108,
+  "doctor_cities": [
+   "Kannur"
+  ],
+  "by_district": true
  },
  "671": {
   "state": "Kerala",
   "district": "Kasaragod",
   "hospitals": 38,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Kasaragod"
+  ],
+  "by_district": true
  },
  "673": {
   "state": "Kerala",
@@ -2621,32 +2991,40 @@
   "state": "Kerala",
   "district": "Malappuram",
   "hospitals": 35,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 108,
+  "doctor_cities": [
+   "Malappuram"
+  ],
+  "by_district": true
  },
  "678": {
   "state": "Kerala",
   "district": "Palakkad",
   "hospitals": 38,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 43,
+  "doctor_cities": [
+   "Palakkad (Nemmara)"
+  ]
  },
  "679": {
   "state": "Kerala",
   "district": "Malappuram",
   "hospitals": 46,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 108,
+  "doctor_cities": [
+   "Malappuram"
+  ],
+  "by_district": true
  },
  "680": {
   "state": "Kerala",
   "district": "Thrissur",
   "hospitals": 90,
   "doctor_hospitals": 3,
-  "doctors": 926,
+  "doctors": 925,
   "doctor_cities": [
    "Thrissur"
   ]
@@ -2655,9 +3033,10 @@
   "state": "Kerala",
   "district": "Ernakulam",
   "hospitals": 123,
-  "doctor_hospitals": 4,
+  "doctor_hospitals": 5,
   "doctors": 862,
   "doctor_cities": [
+   "Ernakulam",
    "Kochi"
   ]
  },
@@ -2701,9 +3080,11 @@
   "state": "Kerala",
   "district": "Pathanamthitta",
   "hospitals": 52,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 161,
+  "doctor_cities": [
+   "Pathanamthitta (Thiruvalla)"
+  ]
  },
  "690": {
   "state": "Kerala",
@@ -2784,17 +3165,23 @@
   "state": "West Bengal",
   "district": "Bankura",
   "hospitals": 55,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 116,
+  "doctor_cities": [
+   "Bankura"
+  ],
+  "by_district": true
  },
  "723": {
   "state": "West Bengal",
   "district": "Purulia",
   "hospitals": 13,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 74,
+  "doctor_cities": [
+   "Purulia"
+  ],
+  "by_district": true
  },
  "731": {
   "state": "West Bengal",
@@ -2842,9 +3229,12 @@
   "state": "West Bengal",
   "district": "Cooch Behar",
   "hospitals": 23,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 62,
+  "doctor_cities": [
+   "Cooch Behar"
+  ],
+  "by_district": true
  },
  "737": {
   "state": "Sikkim",
@@ -2876,9 +3266,12 @@
   "state": "West Bengal",
   "district": "24 Paraganas South",
   "hospitals": 111,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 102,
+  "doctor_cities": [
+   "Diamond Harbour"
+  ],
+  "by_district": true
  },
  "744": {
   "state": "Andaman and Nicobar Islands",
@@ -2895,7 +3288,7 @@
   "district": "Khordha",
   "hospitals": 89,
   "doctor_hospitals": 7,
-  "doctors": 1138,
+  "doctors": 1137,
   "doctor_cities": [
    "Bhubaneswar"
   ]
@@ -2904,9 +3297,12 @@
   "state": "Odisha",
   "district": "Puri",
   "hospitals": 120,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 62,
+  "doctor_cities": [
+   "Puri"
+  ],
+  "by_district": true
  },
  "753": {
   "state": "Odisha",
@@ -2922,49 +3318,62 @@
   "state": "Odisha",
   "district": "Cuttack",
   "hospitals": 70,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 282,
+  "doctor_cities": [
+   "Cuttack"
+  ],
+  "by_district": true
  },
  "755": {
   "state": "Odisha",
   "district": "Jajapur",
   "hospitals": 21,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Jajapur"
+  ]
  },
  "756": {
   "state": "Odisha",
   "district": "Baleswar",
   "hospitals": 50,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Baleswar (Balasore)"
+  ]
  },
  "757": {
   "state": "Odisha",
   "district": "Mayurbhanj",
   "hospitals": 44,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Mayurbhanj (Baripada)"
+  ]
  },
  "758": {
   "state": "Odisha",
   "district": "Kendujhar",
   "hospitals": 23,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Kendujhar (Keonjhar)"
+  ]
  },
  "759": {
   "state": "Odisha",
   "district": "Dhenkanal",
   "hospitals": 40,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Dhenkanal"
+  ]
  },
  "760": {
   "state": "Odisha",
@@ -2980,83 +3389,112 @@
   "state": "Odisha",
   "district": "Ganjam",
   "hospitals": 42,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 150,
+  "doctor_cities": [
+   "Berhampur"
+  ],
+  "by_district": true
  },
  "762": {
   "state": "Odisha",
   "district": "Kandhamal",
   "hospitals": 18,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Kandhamal (Phulbani)"
+  ],
+  "by_district": true
  },
  "763": {
   "state": "Odisha",
   "district": "Koraput",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Koraput"
+  ],
+  "by_district": true
  },
  "764": {
   "state": "Odisha",
   "district": "Koraput",
   "hospitals": 31,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Koraput"
+  ],
+  "by_district": true
  },
  "765": {
   "state": "Odisha",
   "district": "Rayagada",
   "hospitals": 21,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Rayagada"
+  ],
+  "by_district": true
  },
  "766": {
   "state": "Odisha",
   "district": "Kalahandi",
   "hospitals": 25,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Kalahandi (Bhawanipatna)"
+  ]
  },
  "767": {
   "state": "Odisha",
   "district": "Balangir",
   "hospitals": 33,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Balangir (Bolangir)"
+  ],
+  "by_district": true
  },
  "768": {
   "state": "Odisha",
   "district": "Sambalpur",
   "hospitals": 83,
-  "doctor_hospitals": 1,
-  "doctors": 133,
+  "doctor_hospitals": 2,
+  "doctors": 134,
   "doctor_cities": [
-   "Burla"
+   "Burla",
+   "Sambalpur"
   ]
  },
  "769": {
   "state": "Odisha",
   "district": "Sundargarh",
   "hospitals": 19,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 28,
+  "doctor_cities": [
+   "Rourkela",
+   "Sundargarh"
+  ],
+  "by_district": true
  },
  "770": {
   "state": "Odisha",
   "district": "Sundargarh",
   "hospitals": 5,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 28,
+  "doctor_cities": [
+   "Rourkela",
+   "Sundargarh"
+  ],
+  "by_district": true
  },
  "781": {
   "state": "Assam",
@@ -3081,9 +3519,12 @@
   "state": "Assam",
   "district": "Bongaigaon",
   "hospitals": 15,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Bongaigaon"
+  ],
+  "by_district": true
  },
  "784": {
   "state": "Assam",
@@ -3119,9 +3560,12 @@
   "state": "Assam",
   "district": "Lakhimpur",
   "hospitals": 8,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 71,
+  "doctor_cities": [
+   "North Lakhimpur"
+  ],
+  "by_district": true
  },
  "788": {
   "state": "Assam",
@@ -3181,9 +3625,12 @@
   "state": "Mizoram",
   "district": "Aizawl",
   "hospitals": 86,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 98,
+  "doctor_cities": [
+   "Aizawl"
+  ],
+  "by_district": true
  },
  "797": {
   "state": "Nagaland",
@@ -3235,33 +3682,45 @@
   "state": "Bihar",
   "district": "Buxar",
   "hospitals": 25,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Buxar"
+  ],
+  "by_district": true
  },
  "803": {
   "state": "Bihar",
   "district": "Nalanda",
   "hospitals": 51,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Nalanda (Bihar Sharif)"
+  ],
+  "by_district": true
  },
  "804": {
   "state": "Bihar",
   "district": "Jehanabad",
   "hospitals": 16,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Jehanabad"
+  ],
+  "by_district": true
  },
  "805": {
   "state": "Bihar",
   "district": "Nawada",
   "hospitals": 24,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Nawada"
+  ],
+  "by_district": true
  },
  "807": {
   "state": "Jharkhand",
@@ -3275,25 +3734,34 @@
   "state": "Bihar",
   "district": "Munger",
   "hospitals": 57,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Munger"
+  ],
+  "by_district": true
  },
  "812": {
   "state": "Bihar",
   "district": "Bhagalpur",
   "hospitals": 42,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 3,
+  "doctor_cities": [
+   "Bhagalpur"
+  ],
+  "by_district": true
  },
  "813": {
   "state": "Bihar",
   "district": "Banka",
   "hospitals": 11,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Banka"
+  ],
+  "by_district": true
  },
  "814": {
   "state": "Jharkhand",
@@ -3331,9 +3799,12 @@
   "state": "Bihar",
   "district": "Muzaffarpur",
   "hospitals": 1,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 98,
+  "doctor_cities": [
+   "Muzaffarpur"
+  ],
+  "by_district": true
  },
  "821": {
   "state": "Bihar",
@@ -3381,9 +3852,12 @@
   "state": "Jharkhand",
   "district": "Dhanbad",
   "hospitals": 24,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 41,
+  "doctor_cities": [
+   "Dhanbad"
+  ],
+  "by_district": true
  },
  "827": {
   "state": "Jharkhand",
@@ -3425,9 +3899,12 @@
   "state": "Jharkhand",
   "district": "East Singhbhum",
   "hospitals": 11,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 2,
+  "doctors": 62,
+  "doctor_cities": [
+   "Jamshedpur"
+  ],
+  "by_district": true
  },
  "833": {
   "state": "Jharkhand",
@@ -3442,7 +3919,7 @@
   "district": "Ranchi",
   "hospitals": 127,
   "doctor_hospitals": 3,
-  "doctors": 371,
+  "doctors": 370,
   "doctor_cities": [
    "Ranchi"
   ]
@@ -3461,9 +3938,12 @@
   "state": "Bihar",
   "district": "Siwan",
   "hospitals": 52,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Siwan"
+  ],
+  "by_district": true
  },
  "842": {
   "state": "Bihar",
@@ -3479,25 +3959,33 @@
   "state": "Bihar",
   "district": "Sitamarhi",
   "hospitals": 28,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Sitamarhi"
+  ],
+  "by_district": true
  },
  "844": {
   "state": "Bihar",
   "district": "Vaishali",
   "hospitals": 49,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 2,
+  "doctor_cities": [
+   "Vaishali (Hajipur)"
+  ]
  },
  "845": {
   "state": "Bihar",
   "district": "East Champaran",
   "hospitals": 78,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "East Champaran (Motihari)"
+  ],
+  "by_district": true
  },
  "846": {
   "state": "Bihar",
@@ -3513,33 +4001,45 @@
   "state": "Bihar",
   "district": "Madhubani",
   "hospitals": 27,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Madhubani"
+  ],
+  "by_district": true
  },
  "848": {
   "state": "Bihar",
   "district": "Samastipur",
   "hospitals": 22,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Samastipur"
+  ],
+  "by_district": true
  },
  "851": {
   "state": "Bihar",
   "district": "Begusarai",
   "hospitals": 64,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 4,
+  "doctor_cities": [
+   "Begusarai"
+  ],
+  "by_district": true
  },
  "852": {
   "state": "Bihar",
   "district": "Saharsa",
   "hospitals": 39,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Saharsa"
+  ],
+  "by_district": true
  },
  "854": {
   "state": "Bihar",
@@ -3553,8 +4053,11 @@
   "state": "Bihar",
   "district": "Kishanganj",
   "hospitals": 19,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 1,
+  "doctor_cities": [
+   "Kishanganj"
+  ],
+  "by_district": true
  }
 }
