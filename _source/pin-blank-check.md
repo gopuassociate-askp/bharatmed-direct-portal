@@ -269,3 +269,5 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | Dimapur | Nagaland | 797 | 9 |
 | Daman | Daman and Diu | 369 | 5 |
 | Tawang | Arunachal Pradesh | 790 | 2 |
+
+30 Dec 2026 9:20 AM: 165 of 411 three-digit PIN prefixes still show no doctors (was 261 at 7:52 AM). 30 of these already have doctors under another city name (Kochi/Ernakulam style) and need the site's PIN matching to use the register district; 135 are truly empty. Count made with work/pinblank.py logic, which copies the site's own name matching (brackets and words like district ignored).
