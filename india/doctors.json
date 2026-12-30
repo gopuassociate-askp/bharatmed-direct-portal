@@ -250721,6 +250721,57 @@
      "dept": "Nephrology (kidney)"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP24P66027",
+    "i855"
+   ],
+   "name": "Sterling Ramkrishna Speciality Hospital, near YMCA, Gandhidham",
+   "city": "Kachchh (Gandhidham)",
+   "state": "Gujarat",
+   "phone": "",
+   "book": "",
+   "source": "https://www.sterlinghospitals.com/gandhidham/doctors",
+   "note": "All 9 doctors on Sterling's own Gandhidham doctor page, read on 30 Dec 2026 in a browser. A short list, kept because the Kachchh PIN area had no doctors.",
+   "doctors": [
+    {
+     "name": "Dr. Jaymin Somani",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Harsh Ajit Tilwani",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Mohit Modi",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ravi Rajani",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Adit Zota",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Hardik Solanki",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Udit Raval",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aakash Patel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hardik Shukla",
+     "dept": "Neurosurgery"
+    }
+   ]
   }
  ]
 }
