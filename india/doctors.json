@@ -159750,7 +159750,7 @@
    "phone": "",
    "book": "https://www.gmcs.ac.in/",
    "source": "https://www.gmcs.ac.in/Photos/03-24-2609-48-05-GMC-Faculty List.pdf",
-   "note": "Clinical faculty from the college's own faculty list dated 12 March 2026 (anatomy, physiology, biochemistry, pharmacology, pathology, microbiology, blood bank, forensic and community medicine left out). Faculty serve SMHS and the college's other associated hospitals; the list does not say which hospital each doctor sits in. Two different doctors named Dr. Shazia Jeelani (Dermatology and Obstetrics & Gynecology) are listed; only one could be kept.",
+   "note": "Clinical faculty from the college's own faculty list dated 12 March 2026 (anatomy, physiology, biochemistry, pharmacology, pathology, microbiology, blood bank, forensic and community medicine left out). Faculty serve SMHS and the college's other associated hospitals; the list does not say which hospital each doctor sits in. Two different doctors named Dr. Shazia Jeelani (Dermatology and Obstetrics & Gynecology) are listed; only one could be kept. Clinical faculty merged from the college's own faculty list dated 12 Mar 2026.",
    "doctors": [
     {
      "name": "Dr. Rukhsana Najeeb",
@@ -160631,6 +160631,10 @@
     {
      "name": "Dr. Javvid Muzamil",
      "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Robina Nazir",
+     "dept": "Anaesthesiology"
     }
    ]
   },
