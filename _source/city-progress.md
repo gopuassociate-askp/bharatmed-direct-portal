@@ -416,3 +416,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: NCR Institute of Medical Sciences Meerut added (new, ~150 clinical faculty, own April 2026 pro-forma; OCR note).
 - 2026-12-30: Narayan MCH Sasaram merged +11 (246) from own June 2026 list.
 - 2026-12-30: GMC Amritsar merged +27 (145) from own faculty list (Sept 2026).
+- 2026-12-30: AIIMS Delhi merged +59 (550) from own faculty list 1 Mar 2026.

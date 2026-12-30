@@ -6789,7 +6789,7 @@
    "phone": "+91 11 2658 8500",
    "book": "https://www.aiims.edu/index.php/en/departments-and-centers/departments",
    "source": "https://www.aiims.edu/images/pdf/notice/facutlycell-20-4-26.pdf",
-   "note": "Regular faculty of the clinical departments and centres (including the Cardiothoracic, Neurosciences, Dr. R.P. Eye, Dr. B.R.A. Cancer and JPN Apex Trauma centres) from AIIMS's own department-wise faculty list as on 1 March 2026; residents, pre-clinical, laboratory and administrative departments and the Jhajjar cancer institute are left out. A few different doctors share the same name across departments (for example Dr. Rakesh Kumar in Anaesthesia, Nuclear Medicine and ENT).",
+   "note": "Regular faculty of the clinical departments and centres (including the Cardiothoracic, Neurosciences, Dr. R.P. Eye, Dr. B.R.A. Cancer and JPN Apex Trauma centres) from AIIMS's own department-wise faculty list as on 1 March 2026; residents, pre-clinical, laboratory and administrative departments and the Jhajjar cancer institute are left out. A few different doctors share the same name across departments (for example Dr. Rakesh Kumar in Anaesthesia, Nuclear Medicine and ENT). Merged with the institute own faculty list dated 1 March 2026.",
    "doctors": [
     {
      "name": "Dr. Ganga Prasad",
@@ -8754,6 +8754,242 @@
     {
      "name": "Dr. Suvashish Dash",
      "dept": "Burns & Plastic Surgery (JPN Apex Trauma Centre)"
+    },
+    {
+     "name": "Dr. Sulagna Bhattacharjee",
+     "dept": "Anaesthesiology and Critical Care"
+    },
+    {
+     "name": "Dr. Abhishek N.",
+     "dept": "Anaesthesiology and Critical Care"
+    },
+    {
+     "name": "Dr. Deepika Mishra",
+     "dept": "Dentistry (CDER)"
+    },
+    {
+     "name": "Dr. Varun Surya",
+     "dept": "Dentistry (CDER)"
+    },
+    {
+     "name": "Dr. Harsh Priya",
+     "dept": "Dentistry (CDER)"
+    },
+    {
+     "name": "Dr. Bharathi M. Purohit",
+     "dept": "Dentistry (CDER)"
+    },
+    {
+     "name": "Dr. Ashutosh Kumar Arya",
+     "dept": "Endocrinology"
+    },
+    {
+     "name": "Dr. Baibaswata Nayak",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Jasmita",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Ganesh Kumar V.",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Richa Chauhan",
+     "dept": "Haematology"
+    },
+    {
+     "name": "Dr. Hem Chandra Pandey",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Gopal Kumar Patidar",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Rahul Chaurasia",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Divyani Garg",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Jasmine Parihar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Abhinav Singal",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Kalpa Jyoti Das",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Love Kapoor",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shrijith M.B.",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Smriti Panda",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Manish Verma",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Manaswita Roy",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. D.K. Sharma",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Praveen Vashisht",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Senjam Suraj Singh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Vivek Gupta",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sumit Grover",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Deepsekhar Das",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Lalit Takia",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Rachna Pasi",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Varsha Mishra",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Aparna Sinha",
+     "dept": "Plastic and Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Sanjay Kumar Meena",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Ritu Gupta",
+     "dept": "Pathology and Oncopathology"
+    },
+    {
+     "name": "Dr. Sanjeev Kumar Gupta",
+     "dept": "Pathology and Oncopathology"
+    },
+    {
+     "name": "Dr. Anita Chopra",
+     "dept": "Pathology and Oncopathology"
+    },
+    {
+     "name": "Dr. Pranay Tanwar",
+     "dept": "Pathology and Oncopathology"
+    },
+    {
+     "name": "Dr. Amar Ranjan Singh",
+     "dept": "Pathology and Oncopathology"
+    },
+    {
+     "name": "Dr. G. Smeeta",
+     "dept": "Pathology and Oncopathology"
+    },
+    {
+     "name": "Dr. Aman Sharma",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Supriya Mallick",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Karun Kamboj",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Akash Kumar",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Babita",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Aparna Sharma",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Jyoti Sharma",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Naveen Kumar",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Amitabha Mandal",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Jyoutishman Saikia",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Sridhar P.",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Prashant Singh",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Anuja Pandit",
+     "dept": "Anaesthesiology (NCI Jhajjar)"
+    },
+    {
+     "name": "Dr. Sourabh Vij",
+     "dept": "Anaesthesiology (NCI Jhajjar)"
+    },
+    {
+     "name": "Dr. Shweta Arun Bhopale",
+     "dept": "Anaesthesiology (NCI Jhajjar)"
+    },
+    {
+     "name": "Dr. Balbir Kumar",
+     "dept": "Anaesthesiology (NCI Jhajjar)"
+    },
+    {
+     "name": "Dr. Prashant Sirohiya",
+     "dept": "Anaesthesiology (NCI Jhajjar)"
+    },
+    {
+     "name": "Dr. Raghav Gupta",
+     "dept": "Anaesthesiology (NCI Jhajjar)"
+    },
+    {
+     "name": "Dr. Diptiranjan Rout",
+     "dept": "Transfusion Medicine"
     }
    ]
   },
