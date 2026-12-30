@@ -59356,6 +59356,68 @@
      "dept": "Paediatric Cardiology"
     }
    ]
+  },
+  {
+   "country": "Kenya",
+   "city": "Nairobi",
+   "name": "The Karen Hospital",
+   "book": "https://karenhospital.org/service/find-a-doctor/",
+   "source": "https://karenhospital.org/service/find-a-doctor/",
+   "note": "From the hospital own Find a Doctor page; page loads more on request so list may be partial.",
+   "doctors": [
+    {
+     "name": "Dr. MB King",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Quincy Monga're",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Maureen Wahinya",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Thomas Amuti",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Husein Jivanji",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Chemai Kirwa Victor",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Dorcas J. Koech",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Lydia Patrick",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Dan K. Gikonyo",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Anthony Gikonyo",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Premanand Ponoth",
+     "dept": "Cardiothoracic Surgery"
+    },
+    {
+     "name": "Dr. Shrikant Panchal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Lance Gerry Mayabi",
+     "dept": "General Surgery"
+    }
+   ]
   }
  ]
 }

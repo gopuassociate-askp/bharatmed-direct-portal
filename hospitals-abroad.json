@@ -1285,5 +1285,16 @@
   "email": "",
   "verified": true,
   "price": ""
+ },
+ {
+  "country": "Kenya",
+  "name": "The Karen Hospital",
+  "city": "Nairobi",
+  "type": "Private",
+  "postal": "",
+  "phone": "+254 709 382 000",
+  "email": "info@karenhospital.org",
+  "verified": true,
+  "price": ""
  }
 ]

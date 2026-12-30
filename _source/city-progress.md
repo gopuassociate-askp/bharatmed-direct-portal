@@ -408,3 +408,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: merged new names for GMC Kathua (Mar 2026 list).
 - 2026-12-30: merged new names for Agartala GMC (Aug 2025 list).
 - 2026-12-30: abroad: Badr Al Samaa Hospital Oman (5 doctors, partial). Royal Hospital Oman and Kenyatta: no doctor list on own site.
+- 2026-12-30: abroad: The Karen Hospital, Nairobi (new hospital + 13 consultants from own Find a Doctor page, partial). Tashkent Intl Clinic, Lagoon, Mediheal: no own-site doctor list readable.
