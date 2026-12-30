@@ -247149,7 +247149,7 @@
    "doctors": [
     {
      "name": "Dr. Shyam Nandan Prasad",
-     "dept": "General Surgery"
+     "dept": "Medical Officer (administration)"
     },
     {
      "name": "Dr. Manish Kumar Roushan",
@@ -247319,7 +247319,7 @@
    "doctors": [
     {
      "name": "Dr. Shivshankar Mehta",
-     "dept": "ENT"
+     "dept": "Medical Officer (administration)"
     }
    ]
   },
@@ -247338,7 +247338,7 @@
    "doctors": [
     {
      "name": "Dr. Grish Kumar",
-     "dept": "ENT"
+     "dept": "Medical Officer (administration)"
     }
    ]
   },
@@ -247356,7 +247356,7 @@
    "doctors": [
     {
      "name": "Dr. Mukesh Kumar",
-     "dept": "ENT"
+     "dept": "Medical Officer (administration)"
     }
    ]
   },
@@ -247379,6 +247379,150 @@
     {
      "name": "Dr. Anup Kumar Dubey",
      "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP3G80765"
+   ],
+   "name": "Civil Hospital, Barnala",
+   "city": "Barnala",
+   "state": "Punjab",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/punjab.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Karandeep Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Deeplekh Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rishu Garg",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP3G81037"
+   ],
+   "name": "Civil Hospital, Ferozepur",
+   "city": "Ferozepur (Firozpur)",
+   "state": "Punjab",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/punjab.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Rajesh Kumar",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Karaj Singh",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Abhijit Singh",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP3G81396"
+   ],
+   "name": "Civil Hospital, Gurdaspur",
+   "city": "Gurdaspur",
+   "state": "Punjab",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/punjab.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Sharandeep Kaur",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP3G81054"
+   ],
+   "name": "Civil Hospital, Moga",
+   "city": "Moga",
+   "state": "Punjab",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/punjab.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Kuldeep Kumar",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Sanjeev Gaba",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Ajwinder Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kuldeep Kaur",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Ekamjeet Singh",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Arshdeep Kaur",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP32G92888"
+   ],
+   "name": "General Hospital, Kasaragod",
+   "city": "Kasaragod",
+   "state": "Kerala",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/kerala.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Janardhana Naik CH",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "on7153255087"
+   ],
+   "name": "Civil Hospital, Bongaigaon",
+   "city": "Bongaigaon",
+   "state": "Assam",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/assam.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Kishor Kr. Nath",
+     "dept": "Medical Officer (administration)"
     }
    ]
   }
