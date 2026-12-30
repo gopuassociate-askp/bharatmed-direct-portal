@@ -30,10 +30,15 @@ for h in DH:
     keys.add((h['state'].lower(),'city:'+nm(h['city'])))
     for k in keys:
         b=bydist[k];b['doctors']+=len(h['doctors']);b['doctor_hospitals']+=1;b['cities'].add(h['city'])
+# Old or other names for a district that the doctors file uses as a city name (checked by hand, 30 Dec 2026).
+ALIAS={('karnataka','gulbarga'):['kalaburagi'],('telangana','medak'):['siddipet','sangareddy']}
 def district_doctors(state,dist):
     st=state.lower();dn=nmb(dist);dc=nm(dist)
     m=bydist.get((st,dn))
     if m: return m
+    for a in ALIAS.get((st,dist.lower()),[]):
+        m=bydist.get((st,'city:'+a))
+        if m: return m
     best=None
     for (s2,k),v in bydist.items():
         if s2!=st or not k.startswith('city:'): continue

@@ -1,5 +1,5 @@
 {
- "checked": "30 December 2026",
+ "checked": "28 December 2026",
  "hospitals": [
   {
    "ids": [
@@ -251425,6 +251425,48 @@
     {
      "name": "Dr. Pawan Verma",
      "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP27G13893"
+   ],
+   "name": "Government Medical College and Hospital, Civil Hospital Campus, Jalgaon",
+   "city": "Jalgaon",
+   "state": "Maharashtra",
+   "phone": "",
+   "book": "",
+   "source": "https://www.gmcjalgaon.org/assets/pdf/NMC-Mandate/department/anaesthesia.pdf",
+   "note": "Teaching faculty of the anaesthesiology department from the college's own NMC Annexure I list dated August 2026, read on 30 Dec 2026; four senior residents left out. The college's other department lists are either from 2023, scanned or split so the names cannot be read reliably, so only this department is in for now.",
+   "doctors": [
+    {
+     "name": "Dr. Ramakant Govindrao Alapure",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Rupali Sitaram Patil",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Amit Ananda Hiwarkar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ruturaj Rameshwar Kakad",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Harshad Mangaldas Mahajan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Chetankumar Vishwanath Adrat",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vaibhav Mohansing Solanke",
+     "dept": "Anaesthesiology"
     }
    ]
   }

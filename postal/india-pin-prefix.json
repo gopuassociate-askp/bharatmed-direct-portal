@@ -1600,9 +1600,12 @@
   "state": "Maharashtra",
   "district": "Jalgaon",
   "hospitals": 202,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 7,
+  "doctor_cities": [
+   "Jalgaon"
+  ],
+  "by_district": true
  },
  "431": {
   "state": "Maharashtra",
@@ -2138,9 +2141,12 @@
   "state": "Telangana",
   "district": "Medak",
   "hospitals": 82,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 194,
+  "doctor_cities": [
+   "Siddipet"
+  ],
+  "by_district": true
  },
  "503": {
   "state": "Telangana",
@@ -2563,9 +2569,12 @@
   "state": "Karnataka",
   "district": "Gulbarga",
   "hospitals": 114,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 119,
+  "doctor_cities": [
+   "Kalaburagi"
+  ],
+  "by_district": true
  },
  "586": {
   "state": "Karnataka",
