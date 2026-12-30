@@ -247525,6 +247525,114 @@
      "dept": "Medical Officer (administration)"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP6G03262"
+   ],
+   "name": "Civil Hospital, Bhiwani",
+   "city": "Bhiwani",
+   "state": "Haryana",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/haryana.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Balwan Singh",
+     "dept": "Medical Officer (administration)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP6G02954"
+   ],
+   "name": "Civil Hospital, Kurukshetra",
+   "city": "Kurukshetra",
+   "state": "Haryana",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/haryana.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Sarah Aggarwal",
+     "dept": "Medical Officer (administration)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h10116"
+   ],
+   "name": "Civil Hospital, Rewari",
+   "city": "Rewari",
+   "state": "Haryana",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/haryana.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Surender Kumar Yadav",
+     "dept": "Medical Officer (administration)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP6G02913"
+   ],
+   "name": "Civil Hospital, Rohtak",
+   "city": "Rohtak",
+   "state": "Haryana",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/haryana.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Renu Bhamboo",
+     "dept": "Medical Officer (administration)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHS22015035"
+   ],
+   "name": "District Hospital, Bastar",
+   "city": "Bastar (Jagdalpur)",
+   "state": "Chhattisgarh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/chhatisgarh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Virendra Thakur",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "on7150511512"
+   ],
+   "name": "District Hospital, Surguja",
+   "city": "Surguja (Ambikapur)",
+   "state": "Chhattisgarh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/chhatisgarh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Lalit Agrawal",
+     "dept": "Internal Medicine"
+    }
+   ]
   }
  ]
 }
