@@ -246,8 +246,12 @@
  {
   "country": "Cabo Verde",
   "iso": "CV",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "NNNN",
+  "example": "7600",
+  "tells_city": "7600 Praia",
+  "level": "island + area",
+  "verified": false
  },
  {
   "country": "Cambodia",
@@ -587,13 +591,17 @@
   "country": "Guinea",
   "iso": "GN",
   "has_code": null,
-  "note": "not yet researched"
+  "note": "not confirmed; needs checking against an official source"
  },
  {
   "country": "Guinea-Bissau",
   "iso": "GW",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Bissau",
+  "level": "area",
+  "verified": false
  },
  {
   "country": "Guyana",
@@ -877,7 +885,7 @@
   "country": "Malawi",
   "iso": "MW",
   "has_code": null,
-  "note": "not yet researched"
+  "note": "not confirmed; needs checking against an official source"
  },
  {
   "country": "Malaysia",
@@ -918,8 +926,12 @@
  {
   "country": "Marshall Islands",
   "iso": "MH",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "NNNNN (US ZIP)",
+  "example": "96960",
+  "tells_city": "96960 Majuro",
+  "level": "US ZIP system",
+  "verified": false
  },
  {
   "country": "Mauritania",
@@ -950,8 +962,12 @@
  {
   "country": "Micronesia",
   "iso": "FM",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "NNNNN (US ZIP)",
+  "example": "96941",
+  "tells_city": "96941 Pohnpei",
+  "level": "US ZIP system",
+  "verified": false
  },
  {
   "country": "Moldova",
@@ -1083,7 +1099,7 @@
   "country": "Niger",
   "iso": "NE",
   "has_code": null,
-  "note": "not yet researched"
+  "note": "not confirmed; needs checking against an official source"
  },
  {
   "country": "Nigeria",
@@ -1144,8 +1160,12 @@
  {
   "country": "Palau",
   "iso": "PW",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "NNNNN (US ZIP)",
+  "example": "96940",
+  "tells_city": "96940 Koror",
+  "level": "US ZIP system",
+  "verified": false
  },
  {
   "country": "Palestine",
@@ -1269,31 +1289,43 @@
   "country": "Saint Kitts and Nevis",
   "iso": "KN",
   "has_code": null,
-  "note": "not yet researched"
+  "note": "not confirmed; needs checking against an official source"
  },
  {
   "country": "Saint Lucia",
   "iso": "LC",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "LC NN NNN",
+  "example": "LC01 101",
+  "tells_city": "LC01 = Castries area",
+  "level": "area",
+  "verified": false
  },
  {
   "country": "Saint Vincent and the Grenadines",
   "iso": "VC",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "VCNNNN",
+  "example": "VC0100",
+  "tells_city": "VC0100 Kingstown",
+  "level": "area",
+  "verified": false
  },
  {
   "country": "Samoa",
   "iso": "WS",
   "has_code": null,
-  "note": "not yet researched"
+  "note": "not confirmed; needs checking against an official source"
  },
  {
   "country": "San Marino",
   "iso": "SM",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "47890",
+  "tells_city": "47890 San Marino",
+  "level": "single area code",
+  "verified": false
  },
  {
   "country": "São Tomé and Príncipe",
@@ -1314,8 +1346,12 @@
  {
   "country": "Senegal",
   "iso": "SN",
-  "has_code": null,
-  "note": "not yet researched"
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10000",
+  "tells_city": "10000 Dakar",
+  "level": "area",
+  "verified": false
  },
  {
   "country": "Serbia",
@@ -1379,7 +1415,7 @@
   "country": "Somalia",
   "iso": "SO",
   "has_code": null,
-  "note": "not yet researched"
+  "note": "not confirmed; needs checking against an official source"
  },
  {
   "country": "South Africa",

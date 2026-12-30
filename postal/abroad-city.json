@@ -163,7 +163,12 @@
  "Malaysia": {
   "Kuala Lumpur": {
    "hospitals": 5,
-   "postal_codes": []
+   "postal_codes": [
+    "50450",
+    "55100",
+    "56100",
+    "59100"
+   ]
   },
   "George Town": {
    "hospitals": 2,
