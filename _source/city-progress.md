@@ -498,3 +498,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 2026-12-30 07:5x abroad: Reddington Hospital Lagos +2 doctors (own page lists only 2). Skipped: Shox Tashkent, Hargeisa Intl (robots unreachable); medihealgroup.com is a template site with placeholder names, not used.
 2026-12-30 07:5x abroad tries with no data: Yemen German Hospital, Saudi German Yemen, Faruk Medical City (robots unreachable); PAR Hospital domain is for sale (guessed URL wrong).
 2026-12-30 07:5x clean-up: removed 11 same-person same-department duplicate doctor lines (Amrita Kochi, KIMS Bhubaneswar, Amala, RIMS Ranchi, Sir Sunderlal, Zoram x6). 58,899 doctors now. Kept 16 same-name lines in different departments.
+2026-12-30 08:5x built: search.html (one box India+abroad+visitor+self-added, dates, add-me, online search button); server /live capped at 100 calls/day (LIVE_DAILY_MAX), cached 30 days; update-server.sh

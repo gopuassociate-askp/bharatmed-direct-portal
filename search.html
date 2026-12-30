@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find a doctor or hospital - BharatMed Direct</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:680px;margin:0 auto;padding:16px;color:#1d2b2a}h1{font-size:1.3rem;margin:.2em 0}input,button,a.b{font:inherit;padding:12px;width:100%;box-sizing:border-box;margin:6px 0;min-height:44px;border:1px solid #9bb;border-radius:8px;display:block;text-align:center;text-decoration:none}button,a.b{background:#0b6b5e;color:#fff;border:0}a.b.alt,button.alt{background:#fff;color:#0b6b5e;border:1px solid #0b6b5e}.c{border:1px solid #cde;border-radius:10px;padding:12px;margin:10px 0}.s{color:#566;font-size:.9rem}.tag{display:inline-block;font-size:.8rem;border-radius:6px;padding:1px 8px;background:#e6f2ef;color:#0b6b5e}.warn{background:#fff6e0;border:1px solid #e8c36a;border-radius:8px;padding:8px;margin-top:8px;font-size:.9rem}[hidden]{display:none!important}</style></head><body>
+<h1>Find a doctor or hospital</h1>
+<p class="s">Type a doctor's name or a hospital's name. We search India and other countries together.</p>
+<form id="f" role="search"><input id="q" type="search" inputmode="search" autocomplete="off" maxlength="100" placeholder="e.g. Dr Sharma, or Apollo Chennai" aria-label="Doctor or hospital name"><button type="submit">Search</button></form>
+<div id="st" class="s" aria-live="polite"></div>
+<div id="o"></div>
+<div id="nf" hidden>
+ <div class="c"><b id="nft">We have no match for this yet.</b><br><span class="s">You can search online right now, or add the details yourself.</span>
+ <button id="live" type="button">Search online now</button>
+ <a class="b alt" id="addme" href="join.html">I am this doctor or hospital: add me</a>
+ <a class="b alt" href="contribute.html">I know where this doctor works: send details</a></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const norm=s=>String(s||'').toLowerCase().replace(/\bdr\b\.?|\bprof\b\.?/g,' ').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const toks=s=>norm(s).split(' ').filter(Boolean);
+let IDX=null,loading=null,lastQ='';
+const LIVE='/api/found-doctors/';
+function get(u,dflt){return fetch(u).then(r=>r.ok?r.json():dflt).catch(()=>dflt)}
+function load(){
+  if(IDX)return Promise.resolve(IDX);
+  if(loading)return loading;
+  $('st').textContent='Loading the lists (first time only)...';
+  loading=Promise.all([get('india/doctors.json',{hospitals:[]}),get('abroad/doctors.json',{hospitals:[]}),get('hospitals-abroad.json',[]),get(LIVE+'listed.json',[]),get(LIVE+'contributed.json',[]),get(LIVE+'live-found.json',[])]).then(([ind,ab,abl,listed,contrib,live])=>{
+    const docs=[],hosp=[];
+    const addH=(h,country,date)=>{const hi=hosp.length;hosp.push({name:h.name,city:h.city||'',place:[h.city,h.state,country].filter(Boolean).join(', '),phone:h.phone||'',book:h.book||'',source:h.source||'',n:(h.doctors||[]).length,date,t:toks(h.name+' '+(h.city||'')+' '+(h.state||'')+' '+country)});
+      for(const d of h.doctors||[])docs.push({name:d.name,dept:d.dept||'',h:hi,kind:'list',t:toks(d.name)});};
+    (ind.hospitals||[]).forEach(h=>addH(h,'India',ind.checked));
+    const abMap={};(abl||[]).forEach(h=>abMap[h.country+'|'+h.name]=h);
+    (ab.hospitals||[]).forEach(h=>{const m=abMap[h.country+'|'+h.name]||{};addH({...h,phone:m.phone},h.country,ab.checked)});
+    for(const c of contrib||[]){const hi=hosp.length;hosp.push({name:c.hospital,city:c.city,place:[c.city,c.country].filter(Boolean).join(', '),phone:'',book:'',source:c.source,n:c.doctors.length,date:c.date,t:toks(c.hospital+' '+c.city+' '+c.country),visitor:true});for(const d of c.doctors)docs.push({name:d.name,dept:d.dept||'',h:hi,kind:'visitor',t:toks(d.name)})}
+    for(const r of live||[]){const hi=hosp.length;hosp.push({name:r.hospital||'(hospital not named)',city:r.city,place:r.city||'',phone:'',book:'',source:r.source,n:1,date:r.date,t:toks((r.hospital||'')+' '+(r.city||'')),found:true});docs.push({name:r.name,dept:r.dept||'',h:hi,kind:'found',t:toks(r.name)})}
+    for(const r of listed||[]){if(r.kind=='hospital'){hosp.push({name:r.name,city:r.city,place:[r.city,r.state,r.country].filter(Boolean).join(', '),phone:r.phone||'',book:r.website||'',source:'',n:0,date:r.date,t:toks(r.name+' '+r.city+' '+r.country),self:true,verified:r.verified})}
+      else{const hi=hosp.length;hosp.push({name:r.place||'(place not given)',city:r.city,place:[r.city,r.state,r.country].filter(Boolean).join(', '),phone:r.phone||'',book:r.website||'',source:'',n:1,date:r.date,t:toks((r.place||'')+' '+r.city),self:true,verified:r.verified});docs.push({name:r.name,dept:r.speciality||'',h:hi,kind:'self',t:toks(r.name)})}}
+    IDX={docs,hosp};$('st').textContent='';return IDX}).catch(()=>{loading=null;$('st').textContent='The lists could not load. Check your network and try again.';throw 0});
+  return loading;
+}
+function match(q,t){return q.every(w=>t.some(x=>x.startsWith(w)))}
+function label(d){return d.kind=='found'?'<span class="tag" style="background:#fff6e0;color:#8a5a00">Found online just now</span>':d.kind=='visitor'?'<span class="tag" style="background:#fff6e0;color:#8a5a00">Sent by a visitor, found on a public page</span>':d.kind=='self'?'<span class="tag" style="background:#fff6e0;color:#8a5a00">Self-added</span>':'<span class="tag">From the hospital\'s own list</span>'}
+function show(q,res){
+  const {docs,hosp}=IDX,qt=toks(q);
+  const dm=docs.filter(d=>match(qt,d.t)),hm=hosp.filter(h=>match(qt,h.t)&&!h.found);
+  const nameHits=dm.slice(0,40),hospHits=hm.slice(0,20);
+  let h='';
+  nameHits.forEach(d=>{const H=hosp[d.h];h+=`<div class="c"><b>Dr. ${esc(d.name.replace(/^dr\.?\s*/i,''))}</b>${d.dept?' - '+esc(d.dept):''}<br>${esc(H.name)}<br><span class="s">${esc(H.place)}</span><br>${label(d)}${H.date?` <span class="s">Data collected: ${esc(H.date)}</span>`:''}${d.kind=='found'||d.kind=='visitor'?`<div class="warn">Not yet checked by us. Please confirm with the hospital.</div>`:''}${H.source?`<br><a href="${esc(H.source)}" target="_blank" rel="noopener">Source page</a>`:''}${H.phone?` · <a href="tel:${esc(H.phone.replace(/[^+\d]/g,''))}">${esc(H.phone)}</a>`:''}</div>`});
+  hospHits.forEach(H=>{h+=`<div class="c"><b>${esc(H.name)}</b><br><span class="s">${esc(H.place)}</span><br>${H.n?H.n+' doctors listed':'No doctor list yet'}${H.date?` · <span class="s">Data collected: ${esc(H.date)}</span>`:''}${H.self&&!H.verified?'<div class="warn">Self-added, not yet verified.</div>':''}${H.phone?`<br><a href="tel:${esc(H.phone.replace(/[^+\d]/g,''))}">${esc(H.phone)}</a>`:''}${H.book?` · <a href="${esc(H.book)}" target="_blank" rel="noopener">Hospital website</a>`:''}</div>`});
+  const more=dm.length>40?`<p class="s">Showing 40 of ${dm.length} doctors. Add more letters or a city to narrow it.</p>`:'';
+  $('o').innerHTML=res+h+more;
+  const none=!nameHits.length&&!hospHits.length;
+  $('nf').hidden=false;
+  $('nft').textContent=none?'We have no match for "'+q+'" yet.':'Not the one you want? You can search online or add details.';
+  $('addme').href='join.html?name='+encodeURIComponent(q);
+}
+$('f').onsubmit=async e=>{e.preventDefault();const q=$('q').value.trim();lastQ=q;$('o').innerHTML='';$('nf').hidden=true;
+  if(toks(q).join('').length<3){$('st').textContent='Please type at least 3 letters.';return}
+  try{await load()}catch(e){return}
+  $('st').textContent='';show(q,'')};
+$('live').onclick=async()=>{const q=lastQ;if(!q)return;const b=$('live');b.disabled=true;b.textContent='Searching online... this can take 20 seconds';
+  try{const r=await fetch(LIVE+'live',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q})});const j=await r.json();
+    if(j.rows&&j.rows.length){let h='<div class="warn"><b>Found online just now.</b> Not yet checked by us. Please confirm with the hospital before you go.</div>';
+      j.rows.forEach(x=>{h+=`<div class="c"><b>Dr. ${esc(x.name)}</b>${x.dept?' - '+esc(x.dept):''}<br>${esc(x.hospital||'')}${x.city?', '+esc(x.city):''}<br><span class="tag" style="background:#fff6e0;color:#8a5a00">Found online just now</span> <span class="s">${esc(x.date)}</span><br><a href="${esc(x.source)}" target="_blank" rel="noopener">Source page</a></div>`});
+      $('o').insertAdjacentHTML('afterbegin',h)}
+    else $('st').textContent=j.message||'We found nothing we could confirm online.';
+  }catch(e){$('st').textContent='Online search could not run. Please try again later.'}
+  b.disabled=false;b.textContent='Search online now'};
+</script></body></html>
