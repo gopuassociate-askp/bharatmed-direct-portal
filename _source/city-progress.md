@@ -327,6 +327,7 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+30 Dec 2026 08:00 IST | hospital register rows (his ask) | india/hdata/index.json and india/hdata/states/karnataka.json, andhra-pradesh.json (and the public copies): add 4 records x8 to x11 (Manipal Kanakapura Road, Electronic City, Yelahanka; Aster Ramesh Ongole) | main chat round
 30 Dec 2026 07:55 IST | PIN code blank districts (see _source/pin-blank-check.md), private hospitals with their own doctor pages | Erode, Hassan, Ballari, Tuticorin, Virudhunagar, Kanchipuram, Khammam, Nalgonda, Jalgaon, Kolhapur area | main chat round
 
 
