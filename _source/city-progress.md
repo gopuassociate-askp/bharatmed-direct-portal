@@ -399,3 +399,5 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: added Sree Gokulam Medical College, Thiruvananthapuram (own-site NMC list Jun 2025). Skipped Amala Thrissur (already 221).
 - 2026-12-30: added Chettinad Hospital and Research Institute, Kelambakkam (own-site Aug 2025 list; general medicine part may be partial). Skipped PSG (exists), Saveetha (PDF link not readable), Stanley (per-dept PDFs, exists).
 - 2026-12-30: added Bharati Vidyapeeth Medical College and Hospital, Sangli (own-site May 2026 list); new city Sangli.
+- 2026-12-30: skipped Krishna Institute Karad July 2026 list (site client_error; Karad already 197).
+- 2026-12-30: RIMS Imphal re-check against Aug 2025 list: +1 name only (already complete). Skipped Sikkim CRH (no readable faculty list).

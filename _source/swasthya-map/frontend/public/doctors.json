@@ -98638,7 +98638,7 @@
    "phone": "",
    "book": "https://www.rims.edu.in/",
    "source": "https://www.rims.edu.in/secure/wp-content/uploads/Faculties-details-Sept-2025.pdf",
-   "note": "Clinical department faculty from the institute's own faculty list (September 2025 PDF); pre-clinical and lab departments left out. The list has no dentistry, neurosurgery, gastroenterology or oncology-surgery faculty.",
+   "note": "Clinical department faculty from the institute's own faculty list (September 2025 PDF); pre-clinical and lab departments left out. The list has no dentistry, neurosurgery, gastroenterology or oncology-surgery faculty. Also merged names from the RIMS faculty list (Aug 2025) on its own site.",
    "doctors": [
     {
      "name": "Dr. Sudhiranjan Thingbaijam",
@@ -99203,6 +99203,10 @@
     {
      "name": "Dr. Ngangbam Sonamani",
      "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Nicola C. Langdoh Iangrai",
+     "dept": "ENT"
     }
    ]
   },
