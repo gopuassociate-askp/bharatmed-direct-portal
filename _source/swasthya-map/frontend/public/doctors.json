@@ -222229,6 +222229,384 @@
      "dept": "Radiology"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP33G16891"
+   ],
+   "name": "Government Dharmapuri Medical College and Hospital, Dharmapuri",
+   "city": "Dharmapuri",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "https://dharmapurimedicalcollege.in/page/department",
+   "source": "https://dharmapurimedicalcollege.in/page/department",
+   "note": "From the college's own department pages (Professor, Associate and Assistant Professor only; Urology and Cardiology pages had no names). Page dates not shown; some doctors may have moved.",
+   "doctors": [
+    {
+     "name": "Dr. J. A. Vasanthakumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. R. Kumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. K. Sureshkumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. G. Indhumathi",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. P. Ravikumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. M. Karthikeyan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. T. Gowri",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. D. Johny Abraham",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. M. Saravanan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. R. Reka",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. K. Harikrishnan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. R. Banurekha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. M. P. Aravind",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. C. Suresh Babu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. A.P. Deebapriya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. V. Jaya Prakash",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. K. Kanimozhi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. T. Kathiravan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. S. Sivamanthiraraj",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. K. Selvam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. V. Malathi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. M. Saravanan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. M. Chandrasekar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. S. Radhi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. P.L. Thirumanikandan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. S. Senthil Kumaran",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. R. Siva",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. G. Suji",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. B. Rameshbabu",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. N. Tamilarasu",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. P. Kumar",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. G. Ramesh",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. M. Arulganesh",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. P. Sathya",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. A. Nithya Priya",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. N. Inbarasan",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. T. Karikalan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. P. Magesh Babu",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. S. Selvakumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. K. Ramesh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. R. Kathiresan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. N. Vinoth Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. K.S. Raja",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. A. Anand Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. P. Sivakumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. M. Elangovan",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. M. Sivaraman",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. T. Kumaravel",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. P. Bavaannipreetti",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Anitha Thamaraiselvi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. R. Padmapriya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. S. Bindu",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. C. Saritha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. K. Shanmugapriya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Susithra Saravanan",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. T. Shanmuga Shanthini",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. N. Shanmugapriya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. V. Poonguzhali",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. R. Sivapriya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. M. Niveditha",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. S. Meera",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. A. Vijayalakshmi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. R. Rajasaraswathi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. K. Rajamani",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. M. Kirthiga",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. R. Aarthikarasi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. K. Murugesan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. P. Rajkumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. M. Bhaskar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. A. Rajendran",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. P. Ramesh Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S. Ramnath",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S. Manoj Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. A. Ranipriya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. M. Karthikeyan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. F. Agnes Evangleen",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. C.R. Arun Kumar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. N. Shanthala",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. M. Prabakaran",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. K. Narashimman",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. R. Akila",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. P. Sudha",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. T. Preetha",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Arun Subramanian",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. R. Arunachalam",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. K. Rajarajan",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. S. Aravindh",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. G. Raghul Raj",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. V. Rajkumar",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. P. Kalaivani",
+     "dept": "Physical Medicine and Rehabilitation"
+    },
+    {
+     "name": "Dr. S. Dhinagaran",
+     "dept": "Geriatrics"
+    }
+   ]
   }
  ]
 }

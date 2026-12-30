@@ -433,3 +433,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 30 Dec 2026: GMC Namakkal new (+ guide.html city Namakkal), 48 clinical faculty from own NMC list Aug 2024. (Earlier log lines for JIPMER/LNMC/NMCH were stamped by estimate; real clock was about 06:05-06:15 IST.)
 - 30 Dec 2026: GMC Ariyalur new (+ guide.html city Ariyalur), from own faculty list 4 Dec 2023, clinical depts
 - 30 Dec 2026: Government Theni Medical College new (+ guide.html city Theni), own NMC list July 2024, clinical depts (no General Surgery)
+- 30 Dec 2026: Government Dharmapuri Medical College new (+ guide.html city Dharmapuri), own department pages
