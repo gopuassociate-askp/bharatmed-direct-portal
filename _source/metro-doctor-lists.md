@@ -898,3 +898,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Jindal Institute of Medical Sciences Hisar | 66 |
 | Adichunchanagiri Hospital, B.G. Nagara (Mandya) | 130 |
 | Dr. N. D. Desai Medical College and Hospital, Nadiad | 122 |
+| Banas Medical College and Research Institute, Palanpur | 127 |
