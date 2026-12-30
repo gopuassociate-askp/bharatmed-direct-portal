@@ -247633,6 +247633,24 @@
      "dept": "Internal Medicine"
     }
    ]
+  },
+  {
+   "ids": [
+    "h13836"
+   ],
+   "name": "General Hospital, Ernakulam",
+   "city": "Ernakulam",
+   "state": "Kerala",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/kerala.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Anu C Kochukunju",
+     "dept": "Internal Medicine"
+    }
+   ]
   }
  ]
 }
