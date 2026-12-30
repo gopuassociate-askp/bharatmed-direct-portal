@@ -893,3 +893,5 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Park Nidaan Hospital Sonipat | 19 |
 | Paras Health Panchkula | 60 |
 | Zydus Hospital Anand | 45 |
+| ACPM Medical College and Hospital Dhule | 58 |
+| Mamata General Hospital Khammam | 185 |

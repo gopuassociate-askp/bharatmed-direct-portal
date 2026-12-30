@@ -83,7 +83,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | Virudhunagar | Tamil Nadu | 626 | 234 |
 | Junagadh | Gujarat | 362 | 232 |
 | Nadia | West Bengal | 741 | 226 |
-| Khammam | Telangana | 507 | 223 |
+| Khammam | Telangana | 507 | 223 | filled 30 Dec |
 | Saharanpur | Uttar Pradesh | 247 | 222 |
 | Yavatmal | Maharashtra | 445 | 222 |
 | Ballari | Karnataka | 583 | 220 |
@@ -92,7 +92,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | Tuticorin | Tamil Nadu | 628 | 217 |
 | Valsad | Gujarat | 396 | 215 |
 | Bulandshahr | Uttar Pradesh | 203 | 214 |
-| Dhule | Maharashtra | 424 | 214 |
+| Dhule | Maharashtra | 424 | 214 | filled 30 Dec |
 | Idukki | Kerala | 685 | 214 |
 | Palakkad | Kerala | 527, 678 | 211 |
 | Hooghly | West Bengal | 712 | 211 |
