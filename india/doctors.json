@@ -250039,6 +250039,186 @@
      "dept": "Obstetrics and Gynaecology"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP33P19412",
+    "h25520"
+   ],
+   "name": "Apollo Reach Hospital, Madurai Main Road, Managiri, Karaikudi",
+   "city": "Sivaganga (Karaikudi)",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "https://apollohospitals.com/book-doctor-appointment/karaikudi",
+   "source": "https://apollohospitals.com/book-doctor-appointment/karaikudi",
+   "note": "All 12 doctors on Apollo's own Karaikudi doctor page, read on 30 Dec 2026. A short list, kept because the Sivaganga PIN area had no doctors.",
+   "doctors": [
+    {
+     "name": "Dr. Thirupathy Sankaralingam",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Satheess S",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Lloyds E",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Gayathri N",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Thanigai Sakthi Vadivel R",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Aravind Kumar Kr",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sameera Buruhanudeen",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Muthamil Selvan K",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Velarasan K",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Krupa S",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Saravana Kumar",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Mohamed Azeem S",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h24688"
+   ],
+   "name": "KMCH Speciality Hospital, 16 GH Palaniappa Street, NGGO Colony, Erode",
+   "city": "Erode",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://kmchhospitals.com/kmch-speciality-hospital/",
+   "note": "All doctors on the hospital's own Erode page, read on 30 Dec 2026, apart from one single-name entry. A short list, kept because the Erode PIN area had no doctors.",
+   "doctors": [
+    {
+     "name": "Dr. M. Mohan",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. M. Prabhu",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. P. Prabhu",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Devimeena Prabhu",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. N. V. Mohan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. V. Ajay Vidyasagar",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Prabhu Murugesan",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. M. Mohammed Ismail Matheen",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Gayathri Periasami",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. S. Thiyaneshwaran",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. S. Navaneetha Krishnan",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. G. Ponnusami",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. G. Sathya Vignesh",
+     "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i4209",
+    "aHOSP5P02235"
+   ],
+   "name": "Metro Hospital and Heart Institute, Plot F-1, Sector 6A, SIDCUL, Haridwar",
+   "city": "Haridwar",
+   "state": "Uttarakhand",
+   "phone": "",
+   "book": "",
+   "source": "https://metrohospitals.com/hospital/metro-hospital-and-heart-institute-haridwar-uttrakhand",
+   "note": "Doctors on the hospital's own Haridwar page whose specialty the page gives, read on 30 Dec 2026; four names shown without a specialty left out. A short list, kept because the Haridwar PIN area had no doctors.",
+   "doctors": [
+    {
+     "name": "Dr. Praveen Kumar Bansal",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Nikhil Agarwal",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Salil Mahajan",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Parul Goyal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Vimal Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Deepak Kumar",
+     "dept": "Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. Gaurav Gupta",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Rakesh Kumar Yadav",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Vikas Chandel",
+     "dept": "Nephrology (kidney)"
+    }
+   ]
   }
  ]
 }
