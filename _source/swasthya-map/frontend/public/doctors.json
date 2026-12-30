@@ -176046,7 +176046,7 @@
    "phone": "",
    "book": "https://www.bhu.ac.in/SiteAttachments/OPD%20(Schedule)202621316474037.pdf",
    "source": "https://www.bhu.ac.in/SiteAttachments/OPD%20(Schedule)202621316474037.pdf",
-   "note": "Partial: doctors from the hospital's own Modern Medicine OPD schedule on bhu.ac.in, dated 4 September 2025; each doctor is listed once under the OPD the schedule gives (several sit in more than one clinic). Orthopaedics, psychiatry, plastic surgery and radiology are not in that schedule; the Ayurveda (Indian Medicine) OPDs and names given with only one name were left out.",
+   "note": "Partial: doctors from the hospital's own Modern Medicine OPD schedule on bhu.ac.in, dated 4 September 2025; each doctor is listed once under the OPD the schedule gives (several sit in more than one clinic). Orthopaedics, psychiatry, plastic surgery and radiology are not in that schedule; the Ayurveda (Indian Medicine) OPDs and names given with only one name were left out. Merged with the university Faculty of Medicine list (undated).",
    "doctors": [
     {
      "name": "Dr. D.P. Yadav",
@@ -176551,6 +176551,286 @@
     {
      "name": "Dr. Neville J.F",
      "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Pushkar Ranjan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S K Mathur",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. G K Sinha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ram Badan Ram",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ghanshyam Yadav",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Yashpal Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sandeep Loha",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Arvind Bhalekar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Abhinay Jayanthi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Badri Prasad Das",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ashish Kumar",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Satyendra Kumar Singh",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. VK Dixit",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Dawesh Prakash Yadav",
+     "dept": "Gastroenterology"
+    },
+    {
+     "name": "Dr. Mumtaz Ansari",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Puneet",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shubhabrata Banerjee",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ravi Tandon",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Madhukar Rai",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Lalit Prashant Meena",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Deepak Kumar Gautam",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sankha Shubhhra Chakrabarti",
+     "dept": "Geriatric Medicine"
+    },
+    {
+     "name": "Dr. Kulwant Singh Bhaikhel",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Madhu Jain",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nisharani Agrawal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Lavina Chaubey",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mamta",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shikha Sachhan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mahendra Kumar Singh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Virendra Pratap Singh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. S.K. Saraf",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. G.N. Khare",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Amit Rastogi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Saurabh Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shivam Sinha",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ajit Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sanjay Yadav",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Abhijeet Kunwar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Birju Manjhi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Amrita Ghosh Kar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Vijai Tilak",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sandip Kumar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Neeraj Dhameja",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Deepa Rani",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Anju Bharti",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sarita Choudhary",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. S.K. Upadhyay",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ashok Kumar",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sunil Kumar Rao",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Rimjhim Sonowal",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Umesh Kumar",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Vaibhav Jain",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Adya Shanker Srivastava",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Sanjay Gupta",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Mona Srivastava",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Pankaj Sureka",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Pankaj Kumar Gupta",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Amit N.D. Dwivedi",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Ashish Verma",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Ishan Kumar",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Ritu Ojha",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Shivi Jain",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Uday Pratap Shahi",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Lalit Mohan Aggarwal",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Sunil Choudhary",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Abhijit Mandal",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. J.F. Neville",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Udai Shankar Dwivedi",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Govind Narayan Srivastava",
+     "dept": "TB and Chest"
+    },
+    {
+     "name": "Dr. Deepak Shah",
+     "dept": "TB and Chest"
     }
    ]
   },
