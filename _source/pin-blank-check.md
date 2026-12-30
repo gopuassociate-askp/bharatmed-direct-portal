@@ -57,7 +57,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | District | State | PIN prefixes | Directory hospitals |
 |---|---|---|---|
 | Jalgaon | Maharashtra | 425 | 520 |
-| Erode | Tamil Nadu | 638 | 432 |
+| Erode | Tamil Nadu | 638 | 432 | Medway Erode has 12 doctors only |
 | Belagavi | Karnataka | 590, 591 | 430 | filled 30 Dec (KLE) |
 | Kurnool | Andhra Pradesh | 518 | 414 |
 | Prakasam | Andhra Pradesh | 523 | 407 |
@@ -74,7 +74,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | Hisar | Haryana | 125 | 269 |
 | Jaunpur | Uttar Pradesh | 222, 223 | 268 |
 | Buldhana | Maharashtra | 443 | 262 |
-| Hoshiarpur | Punjab | 146 | 258 |
+| Hoshiarpur | Punjab | 146 | 258 | filled 30 Dec |
 | Medinipur East | West Bengal | 721 | 255 |
 | Hassan | Karnataka | 573 | 253 |
 | Sabar kantha | Gujarat | 383 | 250 |
@@ -107,9 +107,9 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | Nizamabad | Telangana | 503 | 189 |
 | Mathura | Uttar Pradesh | 281 | 185 |
 | Rohtak | Haryana | 124 | 182 |
-| Panipat | Haryana | 132 | 182 |
+| Panipat | Haryana | 132 | 182 | filled 30 Dec |
 | Jhunjhunu | Rajasthan | 333 | 182 |
-| Sonipat | Haryana | 131 | 181 |
+| Sonipat | Haryana | 131 | 181 | filled 30 Dec |
 | Haridwar | Uttarakhand | 249 | 181 |
 | Murshidabad | West Bengal | 742 | 181 |
 | Ajmer | Rajasthan | 305 | 180 |
@@ -159,7 +159,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | Barabanki | Uttar Pradesh | 225 | 108 |
 | Bhagalpur | Bihar | 812 | 108 |
 | Kheri | Uttar Pradesh | 262 | 107 |
-| Panchkula | Haryana | 134 | 105 |
+| Panchkula | Haryana | 134 | 105 | filled 30 Dec |
 | Barmer | Rajasthan | 344 | 105 |
 | Firozpur | Punjab | 152 | 102 |
 | Churu | Rajasthan | 331 | 102 |

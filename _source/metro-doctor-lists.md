@@ -888,3 +888,7 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Kauvery Hospital Hosur | 38 |
 | KLES Dr. Prabhakar Kore Hospital Belagavi | 197 |
 | KLE Centenary Charitable Hospital Belagavi | 20 |
+| Livasa Hospital Hoshiarpur | 18 |
+| Park Hospital Panipat | 17 |
+| Park Nidaan Hospital Sonipat | 19 |
+| Paras Health Panchkula | 60 |

@@ -244350,6 +244350,523 @@
      "dept": "Anaesthesiology"
     }
    ]
+  },
+  {
+   "ids": [
+    "s6448",
+    "i2871",
+    "on7859894298"
+   ],
+   "name": "Livasa Hospital Hoshiarpur (formerly Ivy Hospital)",
+   "city": "Hoshiarpur",
+   "state": "Punjab",
+   "phone": "",
+   "book": "",
+   "source": "https://www.livasahospitals.com/hospital/livasa-hospital-hoshiarpur",
+   "note": "Doctors listed on the hospital's own Hoshiarpur page, read on 30 Dec 2026 in a browser.",
+   "doctors": [
+    {
+     "name": "Dr. Harinder K Bali",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Mayank Kapoor",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Suhasini Gupta",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Tirath Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohd Umair",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Ravi Kumar V",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Pardeep Dhingra",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Harpreet Singh Bhatia",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Ridip Saikia",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Neha Rai",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Gurminder Singh",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Mukesh Kumar",
+     "dept": "Gastroenterology (stomach and liver), Hepatology"
+    },
+    {
+     "name": "Dr. Anil Kumar",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Sumit Toor",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Manvir Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Manish Garg",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Shekhar Baweja",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Krishanu Kusum",
+     "dept": "Interventional Cardiology (heart)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "on14098530787"
+   ],
+   "name": "Park Nidaan Hospital, Sonipat",
+   "city": "Sonipat",
+   "state": "Haryana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.parkhospital.in/doctor",
+   "note": "Doctors listed for Park Nidaan Hospital, Sonipat in the hospital group's own doctor finder, read on 30 Dec 2026 in a browser.",
+   "doctors": [
+    {
+     "name": "Dr. Ajay Kapoor",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Ajay Sharma",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ankita Rai",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Anurag Mittal",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Ayushi Negi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Chand Kishore",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Gaurav Kamra",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Gautam Arora",
+     "dept": "Neurology and Neurosciences (brain and nerves)"
+    },
+    {
+     "name": "Dr. Harleen Singh Pabla",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nasir Malik",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Nirdosh Kumar Chhabra",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Pawan Chauhan",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Sana Parvez",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sandeep Kumar Gaur",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sayeed Rahim",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Shashikant Sen",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sonu Kumar",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Vishal Dahiya",
+     "dept": "Pain Management"
+    },
+    {
+     "name": "Dr. Yash Verma",
+     "dept": "ENT"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "s2560",
+    "i1124",
+    "aHOSP6P01621"
+   ],
+   "name": "Park Hospital, Panipat",
+   "city": "Panipat",
+   "state": "Haryana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.parkhospital.in/doctor",
+   "note": "Doctors listed for Park Hospital, Panipat in the hospital group's own doctor finder, read on 30 Dec 2026 in a browser; one pathology entry and one single-name entry left out.",
+   "doctors": [
+    {
+     "name": "Dr. Adil Dara Jokhi",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Ajai Kumar Dubey",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Ajay Jolly",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Ajay Kapoor",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Ajit Kumar Srivastava",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Gaurav Relhan",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Gyatri Abrol",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jai Karan",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Kapil Dadheech",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Pankaj Pawar",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Preeti Sharma",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rajeev Dhiman",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Randhir Singh Kundu",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Ritesh Nandwani",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sachin Abrol",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Sameep H. Koshti",
+     "dept": "Neurology and Neurosciences (brain and nerves)"
+    },
+    {
+     "name": "Dr. Vipul Goyal",
+     "dept": "Surgical Oncology (cancer)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i1171",
+    "j1906"
+   ],
+   "name": "Paras Health, Panchkula",
+   "city": "Panchkula",
+   "state": "Haryana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.parashospitals.com/panchkula/doctor-near-me",
+   "note": "Doctors listed on the hospital's own Panchkula doctor page, read on 30 Dec 2026 in a browser; one single-name entry left out.",
+   "doctors": [
+    {
+     "name": "Dr. Ravi Kumar Gupta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Anurag Sharma",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Deepak Puri",
+     "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
+    },
+    {
+     "name": "Dr. Naveen Aggarwal",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Rajeshwar Singh",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Ankur Garg",
+     "dept": "Liver Transplant and GI Surgery"
+    },
+    {
+     "name": "Dr. Amit Kumar Mandal",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Deepak Gupta",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Ajay Sharma",
+     "dept": "Haematology and Haemato-oncology (cancer)"
+    },
+    {
+     "name": "Dr. Gurwinder Singh Sethi",
+     "dept": "Urology and Kidney Transplant (urinary tract)"
+    },
+    {
+     "name": "Dr. Anurag Lamba",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Ashish Arora",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Chitresh Aggarwal",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Gautam Mullick",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Sumesh Kaistha",
+     "dept": "Liver Transplant and GI Surgery"
+    },
+    {
+     "name": "Dr. Manish Singla",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Navjit Sidhu",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Rajan Sahu",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rajeev Goel",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rajiv Gupta",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Rakesh Kochhar",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Sumit Jain",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Vaibhaw Kumar",
+     "dept": "Liver Transplant and GI Surgery"
+    },
+    {
+     "name": "Dr. Amit Bansal",
+     "dept": "General and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Chetan Goel",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Dushiant Sharma",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Gaurav Palikhe",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Jagandeep Virk",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Karan Midha",
+     "dept": "GI Surgery"
+    },
+    {
+     "name": "Dr. Mohnish Kataria",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Ranjana Bhatt",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Robin Gupta",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Pradeep Gupta",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Karamvir Chandel",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Manan Bedi",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Mohit Bhutani",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Navneet Arora",
+     "dept": "Infectious Disease"
+    },
+    {
+     "name": "Dr. Parneet Singh",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Sunil Malhotra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vandana Mittal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Aakash Aggarwal",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Amber Aggrwal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Anshul Goel",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Arpna Bansal",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Gaurav Sharma",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Ishaan Allahabadi",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kriti Anand",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Nikita Dhar",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Nitesh Anand",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Raghav Mehan",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rajan Gupta",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Romeeta Trehan",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Aditya Gupta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ankit Amar Gupta",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Anup Roy",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Diksha Taneja",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Karan Dang",
+     "dept": "Interventional Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Raghav Bansal",
+     "dept": "Liver Transplant and GI Surgery"
+    },
+    {
+     "name": "Dr. Shilpa Bansal",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Sourav Sarkar",
+     "dept": "Plastic Surgery"
+    }
+   ]
   }
  ]
 }
