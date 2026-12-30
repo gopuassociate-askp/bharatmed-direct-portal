@@ -247009,6 +247009,378 @@
      "dept": "Internal Medicine"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06721"
+   ],
+   "name": "Sadar Hospital, Banka",
+   "city": "Banka",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Dharmveer Bharti",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vijay Kumar",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06688",
+    "on7120431113"
+   ],
+   "name": "Sadar Hospital, Begusarai",
+   "city": "Begusarai",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Rahul Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ravi Kumar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Brajesh Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vimlesh Kumar Vimal",
+     "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06689"
+   ],
+   "name": "Sadar Hospital, Bhagalpur",
+   "city": "Bhagalpur",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Abhishek Kumar",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Ramashekhar Suman",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Kumari Rashmi",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06367"
+   ],
+   "name": "Sadar Hospital, Buxar",
+   "city": "Buxar",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Sanjay Kumar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Amlesh Kumar",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Pankaj Kumar",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06724"
+   ],
+   "name": "Sadar Hospital, Motihari",
+   "city": "Motihari (East Champaran)",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Subhas Chandra Bosh",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h2560",
+    "aHOSP10G06687",
+    "on12595041738"
+   ],
+   "name": "Sadar Hospital, Hajipur",
+   "city": "Hajipur (Vaishali)",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Shyam Nandan Prasad",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Manish Kumar Roushan",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06404",
+    "ow334472151"
+   ],
+   "name": "Sadar Hospital, Jehanabad",
+   "city": "Jehanabad",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Randhir Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Md Ambar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rajesh Kumar",
+     "dept": "General Surgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06332",
+    "on7114866738"
+   ],
+   "name": "Sadar Hospital, Kaimur (Bhabua)",
+   "city": "Kaimur (Bhabua)",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Vinay Kumar Tiwari",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Sitesh Kumar",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06720",
+    "on7154436165"
+   ],
+   "name": "Sadar Hospital, Kishanganj",
+   "city": "Kishanganj",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Sahanwaz Rizwi",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06762",
+    "on7115206984"
+   ],
+   "name": "Sadar Hospital, Madhubani",
+   "city": "Madhubani",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Santosh Kumar",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06429"
+   ],
+   "name": "Sadar Hospital, Munger",
+   "city": "Munger",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Raman Kumar",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06432"
+   ],
+   "name": "Sadar Hospital, Bihar Sharif",
+   "city": "Bihar Sharif (Nalanda)",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Prashant Kumar",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06764",
+    "on7120220717"
+   ],
+   "name": "Sadar Hospital, Nawada",
+   "city": "Nawada",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Niraj Kumar",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. S. K. Chaudhary",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06701",
+    "on7122700723"
+   ],
+   "name": "Sadar Hospital, Saharsa",
+   "city": "Saharsa",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Shivshankar Mehta",
+     "dept": "ENT"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06402",
+    "on7156181010"
+   ],
+   "name": "Sadar Hospital, Samastipur",
+   "city": "Samastipur",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Grish Kumar",
+     "dept": "ENT"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06728"
+   ],
+   "name": "Sadar Hospital, Sitamarhi",
+   "city": "Sitamarhi",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Mukesh Kumar",
+     "dept": "ENT"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP10G06713"
+   ],
+   "name": "Sadar Hospital, Siwan",
+   "city": "Siwan",
+   "state": "Bihar",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/bihar.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Sunil Kumar",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Anup Kumar Dubey",
+     "dept": "Medical Officer"
+    }
+   ]
   }
  ]
 }
