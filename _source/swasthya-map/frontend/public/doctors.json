@@ -215876,6 +215876,90 @@
     {
      "name": "Dr. Nanditha S",
      "dept": "Cardiac Anaesthesia"
+    },
+    {
+     "name": "Dr. Akshay Rao",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Divya Prabhu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mohammed Suhail K.",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sagar Z.",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nancy Jeniffer V.",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ajoy S.M.",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Archana S.",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Y. Ksheeraja",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Arun Bhatti",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hemendra Singh",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Pavithra L.S.",
+     "dept": "Radio Diagnosis"
+    },
+    {
+     "name": "Dr. Anish Mehta",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Pradeep R.",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Shabari Girishan K.V.",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Rakshith Srinivasa",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Puvvada Sandeep",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Manjunath K.N.",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Sunmathi B.P.",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Neehar Patil",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Vikas K.N.",
+     "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. K. Pramod",
+     "dept": "Neuroanaesthesia"
     }
    ]
   },
