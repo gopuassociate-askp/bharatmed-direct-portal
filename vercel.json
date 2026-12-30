@@ -41,6 +41,14 @@
     {
       "source": "/api/found-doctors/contributed.json",
       "destination": "http://189.72.180.193:8787/contributed.json"
+    },
+    {
+      "source": "/api/found-doctors/live-found.json",
+      "destination": "http://189.72.180.193:8787/live-found.json"
+    },
+    {
+      "source": "/api/found-doctors/live",
+      "destination": "http://189.72.180.193:8787/live"
     }
   ],
   "headers": [

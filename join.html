@@ -70,6 +70,7 @@ const tabs=()=>document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{$('kind').value=b.dataset.kind;$('kind').onchange()});
 const q=new URLSearchParams(location.search);
 if(q.get('kind')=='hospital')$('kind').value='hospital';
+if(q.get('name')) f.name.value=q.get('name');
 if(q.get('place')) f.place.value=q.get('place');
 if(q.get('city')) f.city.value=q.get('city');
 if(q.get('state')) f.state.value=q.get('state');
