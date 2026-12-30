@@ -99995,7 +99995,7 @@
    "phone": "+91 836 247 7777",
    "book": "https://sdmucmsh.edu.in/nmc-2",
    "source": "https://sdmucmsh.edu.in/nmc-2",
-   "note": "Professors, associate and assistant professors of 19 clinical departments from the medical college's own department-wise faculty lists (October 2026 PDFs); residents, pre-clinical and laboratory departments, hospital administration and one entry with only a first name left out. The Narayana Hrudayalaya heart centre and the SDM dental college on the same campus are separate places.",
+   "note": "Professors, associate and assistant professors of 19 clinical departments from the medical college's own department-wise faculty lists (October 2026 PDFs); residents, pre-clinical and laboratory departments, hospital administration and one entry with only a first name left out. The Narayana Hrudayalaya heart centre and the SDM dental college on the same campus are separate places. Pre-clinical, para-clinical and medicine additions from the college department-wise NMC faculty PDFs (March to July 2026).",
    "doctors": [
     {
      "name": "Dr. Kiran R. Aithal",
@@ -100668,6 +100668,166 @@
     {
      "name": "Dr. Prathibha Nag",
      "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Veena V. Kulkarni",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Nagaraj Mallashetty",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Suresh Managutti",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Roshni Sadashiv",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Ajantha G. S.",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Raghavendra D. Kulkarni",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Praveen C. Shetty",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Anuradha S. Kalabhavi",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Manjunath A. Hosamani",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Sughosh S Kulkarni",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Amith Joshi",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Shubhada C.",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Pavithra Jain",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Priya Shodan",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Radhika M. Sherkhane",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Korde Rupa",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Pratibha Omkar",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Kamagonda Jalikar",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Anupama Dhavaleshwar",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Swathy A R",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Sudhindra Prathap A.",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Nagalakshmi V",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Vidya Nadiger",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Vithalasa H. Khode",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Ashwini R. Doyizode",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Satish G. Patil",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Swetha",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Komal G. Ruikar",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Swapna Kanyadari",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Abhishek Shivappa Kulugeri",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Shreerang P. Kulkarni",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Vidya Shankargouda Patil",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Rakesh T. Mudaraddi",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Vijayetha P. Patil",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Shilpasree A S",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Bargale Anil B",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Sneha Prakash Allannavar",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Venkatesh Maled",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Pratibha R Kulkarni",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Pratima R Bhat",
+     "dept": "Forensic Medicine"
     }
    ]
   },
