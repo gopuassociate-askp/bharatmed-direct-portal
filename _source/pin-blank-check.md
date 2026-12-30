@@ -58,7 +58,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 |---|---|---|---|
 | Jalgaon | Maharashtra | 425 | 520 |
 | Erode | Tamil Nadu | 638 | 432 |
-| Belagavi | Karnataka | 590, 591 | 430 |
+| Belagavi | Karnataka | 590, 591 | 430 | filled 30 Dec (KLE) |
 | Kurnool | Andhra Pradesh | 518 | 414 |
 | Prakasam | Andhra Pradesh | 523 | 407 |
 | Malappuram | Kerala | 676, 679 | 391 |
@@ -128,7 +128,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | Jamnagar | Gujarat | 361 | 149 |
 | Raigarh | Chhattisgarh | 496 | 149 |
 | Sagar | Madhya Pradesh | 470 | 146 |
-| Krishnagiri | Tamil Nadu | 635 | 146 |
+| Krishnagiri | Tamil Nadu | 635 | 146 | Kauvery Hosur added 30 Dec; needs alias Krishnagiri to Hosur |
 | Tiruvannamalai | Tamil Nadu | 606 | 144 |
 | Ramanathapuram | Tamil Nadu | 623 | 144 |
 | Rewari | Haryana | 123 | 143 |

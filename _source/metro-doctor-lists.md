@@ -885,3 +885,6 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Medicover Hospitals Nizamabad | 25 |
 | KIMS Saveera Hospital Anantapur | 71 |
 | Believers Church Medical College Hospital Thiruvalla | 161 |
+| Kauvery Hospital Hosur | 38 |
+| KLES Dr. Prabhakar Kore Hospital Belagavi | 197 |
+| KLE Centenary Charitable Hospital Belagavi | 20 |
