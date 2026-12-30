@@ -220494,6 +220494,120 @@
      "dept": "Psychiatry"
     }
    ]
+  },
+  {
+   "ids": [
+    "m4"
+   ],
+   "name": "L.N. Medical College and J K Hospital, Bhopal",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "https://lnctu.ac.in/",
+   "source": "https://lnctu.ac.in/wp-content/uploads/Medical-Faculty-list.pdf",
+   "note": "Partial: only the General Medicine faculty could be matched to a department from the college's own undated faculty list. Other departments not added. Some doctors may have moved.",
+   "doctors": [
+    {
+     "name": "Dr. Devendra P.S. Rajput",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Bhupendra K Ratre",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Narmada Prasad Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Apurva Khare",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tariq Jalaly",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Satish Kumar Ramkteke",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Makrand Hirve",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ashutosh Kumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Jai Kumar Gavali",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Adarsh Bajpai",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Avadhesh Narayan Khare",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mustufa Malik",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Anand Jat",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ishan Verma",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Vivek Tripathi",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Jisha Antony",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Mohit Sikka",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shashank Singh",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ravi Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Prakhar Gupta",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ankur Sharma",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rajendra Chouhan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Pankaj Kathana",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ansh Chugh",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Premlata Solanki",
+     "dept": "General Medicine"
+    }
+   ]
   }
  ]
 }
