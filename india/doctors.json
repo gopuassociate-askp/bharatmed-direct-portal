@@ -34316,7 +34316,7 @@
    "phone": "0172-2601023",
    "book": "https://gmch.gov.in/opdlab-schedule",
    "source": "https://gmch.gov.in/faculties",
-   "note": "Faculty of all clinical departments from GMCH's own department-wise faculty pages (read 17 Dec 2026; some stored copies from Sept 2026). Pre-clinical, laboratory and administrative departments, centre-of-excellence psychology and social-work staff, and first-name-only entries are left out; the Pulmonary Medicine page would not load (only its head is listed) and the Urology page shows no faculty.",
+   "note": "Faculty of all clinical departments from GMCH's own department-wise faculty pages (read 17 Dec 2026; some stored copies from Sept 2026). Pre-clinical, laboratory and administrative departments, centre-of-excellence psychology and social-work staff, and first-name-only entries are left out; the Pulmonary Medicine page would not load (only its head is listed) and the Urology page shows no faculty. Faculty merged from the college's own seniority list (approved 2023, undated; may be out of date).",
    "doctors": [
     {
      "name": "Dr. Robin Kaushik",
@@ -34717,6 +34717,290 @@
     {
      "name": "Dr. Sapna Singla",
      "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Jasbinder Kaur",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Sushumna Sood",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Shivani Jaswal",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Seema",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Mayangalambam Chingkheilemba",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Tarun Kumar Sharma",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. A. K. Attri",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Usha Rani Dalai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mayank Jayant",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. A. K. Dalai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mahesh Chandra",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rajesh Kumar Bansiwal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sudhir Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Parmanand Gupta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rohit Jindal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. G. P. Thami",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Dasari Harish",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Amandeep Singh",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Mohit Chauhan",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Kanchan Kapoor",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Mahesh Kumar Sharma",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Avinash Abhaya",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Anshu Sharma",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Jyotsna",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. N. K. Goel",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Munesh Kumar Sharma",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sonia Puri",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Dinesh Kumar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Deepak Sharma",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Ravi Rohilla",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Meenu Kalia",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sukanya Mitra",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Swati Jindal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Subodh Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ravneet Kaur",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Gagandeep Kaur",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Paramjit Kaur",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Kshitija Mittal",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Pankaj",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Alka Sehgal",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sunita",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Uma Handa",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Rajpal S. Punia",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Anita Tahian",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Anshu Palta",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ranjeev Bhagat",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Phiza Aggarwal",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Manveen Kaur",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Anita S. Malhotra",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Gurjit Kaur",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Kiran Prakash",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Anumeha Bhagat",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Varinder Saini",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Mandeep Kaur Sodhi",
+     "dept": "Pulmonary Medicine"
+    },
+    {
+     "name": "Dr. Sudesh Kumar Arya",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Tanu Bharat Singh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rekha",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Sarabmeet Singh Lehl",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Varsha Gupta",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Nidhi Singla",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Lipika Gautam",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Neelam Gulati",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Ajeet Kumar Sidana",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Manoj Kumar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Lippi Uppal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Jaskaran Singh Gujral",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Rajiv Kumar",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Sangeeta Bhanwra",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Jagjit Singh",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Harmanjit Singh",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Awdhesh Kumar Pandey",
+     "dept": "Radiotherapy"
     }
    ]
   },
