@@ -250772,6 +250772,661 @@
      "dept": "Neurosurgery"
     }
    ]
+  },
+  {
+   "ids": [
+    "h27885",
+    "aHOSP9G18831"
+   ],
+   "name": "District Hospital, Ballia",
+   "city": "Ballia",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Vinod Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. R.D. Ram",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. S.N. Rai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Dharmendra Kumar",
+     "dept": "Ophthalmology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h27903",
+    "aHOSP9G06088"
+   ],
+   "name": "District Hospital, Banda",
+   "city": "Banda",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Rajendra Kumar Gupta",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. S.N. Mishra",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Mukesh Kumar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Hriday Patel",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G06026"
+   ],
+   "name": "District Hospital, Barabanki",
+   "city": "Barabanki",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Rajiv Kumar Singh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rajesh Kushwaha",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Manoj Aarya",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pankaj Chaudhary",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05687",
+    "on7164707109",
+    "on7494190250"
+   ],
+   "name": "District Hospital, Basti",
+   "city": "Basti",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Anil Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ajay Kumar Malla",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ramji Soni",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Sarib Suhail",
+     "dept": "Ophthalmology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05644"
+   ],
+   "name": "District Hospital, Bijnor",
+   "city": "Bijnor",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Rajneesh Kumar Sharma",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rajesh Kumar Dabre",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Yagvendra Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Manoj Sain",
+     "dept": "Medical Officer (administration)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05324",
+    "on7169879468"
+   ],
+   "name": "District Hospital, Bulandshahr",
+   "city": "Bulandshahr",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. P.K. Jha",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Raj Bahadur",
+     "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G06869",
+    "on7189948403"
+   ],
+   "name": "District Hospital, Chandauli",
+   "city": "Chandauli",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Pramod Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Jai Prakash Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pavin Kumar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Manju Kumar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Deepak Mehta",
+     "dept": "Ophthalmology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05063"
+   ],
+   "name": "Dr. B. R. Ambedkar Combined Hospital, Etawah",
+   "city": "Etawah",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Deepak Gupta",
+     "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G02842"
+   ],
+   "name": "Dr. Ram Manohar Lohia Hospital, Farrukhabad",
+   "city": "Farrukhabad",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Ajay Sharma",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Umesh Chandra Verma",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Prabhat Verma",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Amar Nath",
+     "dept": "General Surgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05718"
+   ],
+   "name": "District Hospital, Fatehpur",
+   "city": "Fatehpur",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Bhupendra Singh",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "on7189211497"
+   ],
+   "name": "District Hospital, Ghazipur",
+   "city": "Ghazipur",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Narayan Pandey",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05581",
+    "on7511120050"
+   ],
+   "name": "District Hospital, Gonda",
+   "city": "Gonda",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Mohd. Shakeel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. P.N. Rai",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Arun Mishra",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Atul Singh",
+     "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G04765"
+   ],
+   "name": "District Hospital, Hardoi",
+   "city": "Hardoi",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Pratik Nalwa",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Devarishi Gupta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Khushboo Verma",
+     "dept": "Obstetrics and Gynaecology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G04196",
+    "on7201046477"
+   ],
+   "name": "District Hospital, Hathras",
+   "city": "Hathras",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Krishna Kumar Sharma",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Varun Chaudhary",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Awadhesh Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Gopal Verma",
+     "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G04974"
+   ],
+   "name": "District Hospital, Jalaun (Orai)",
+   "city": "Jalaun (Orai)",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Vinay Prakash Agarwal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Kapil Dev Gupta",
+     "dept": "Medical Officer (administration)"
+    },
+    {
+     "name": "Dr. Anil Kumar Shakya",
+     "dept": "Medical Officer (administration)"
+    },
+    {
+     "name": "Dr. Dinesh Vardiya",
+     "dept": "Medical Officer (administration)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05326"
+   ],
+   "name": "District Hospital, Jaunpur",
+   "city": "Jaunpur",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. S.P. Aggarwal",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Saif Hussain Khan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ashok Kumar Yadav",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shiv Dev Rajak",
+     "dept": "Ophthalmology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G04635"
+   ],
+   "name": "District Hospital, Kheri (Lakhimpur)",
+   "city": "Kheri (Lakhimpur)",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Santosh Kumar Mishra",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Pulkit Prakash",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Atul Dwivedi",
+     "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05750"
+   ],
+   "name": "District Hospital, Mainpuri",
+   "city": "Mainpuri",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Sumit Pal",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G06833",
+    "on7188358316"
+   ],
+   "name": "District Hospital, Mathura",
+   "city": "Mathura",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Neeraj Agarwal",
+     "dept": "Cardiology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05877"
+   ],
+   "name": "District Hospital, Mau",
+   "city": "Mau",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Anil Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. MK Pandey",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. SP Narayan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. RK Gupta",
+     "dept": "General Surgery"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "on7204041776"
+   ],
+   "name": "District Hospital, Mirzapur",
+   "city": "Mirzapur",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Devarshi Pathak",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "on7170040431"
+   ],
+   "name": "District Hospital, Pratapgarh",
+   "city": "Pratapgarh",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Manisha Khatri",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G05249"
+   ],
+   "name": "District Hospital, Saharanpur",
+   "city": "Saharanpur",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Anand Prakash",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Abhinav Kumar",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Pradeep Guthalia",
+     "dept": "Pulmonology"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "on7172783877"
+   ],
+   "name": "District Hospital, Shahjahanpur",
+   "city": "Shahjahanpur",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Amit Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Seraj Ahmad",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Karunesh Chandra Verma",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Naipal Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Saroj Kumar",
+     "dept": "Orthopaedics"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP9G03193"
+   ],
+   "name": "District Hospital, Sitapur",
+   "city": "Sitapur",
+   "state": "Uttar Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra2025/DoctorsList/UP%20Revised%201.5.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2025 list of authorised doctors for Uttar Pradesh (jksasb.nic.in), read on 30 Dec 2026; the 2026 Uttar Pradesh list is a scanned picture. A short certificate list from 2025, not the hospital's full staff list; only names placed in the same district by two separate readings of the table were kept.",
+   "doctors": [
+    {
+     "name": "Dr. Jitendra Srivastava",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Pawan Verma",
+     "dept": "Orthopaedics"
+    }
+   ]
   }
  ]
 }
