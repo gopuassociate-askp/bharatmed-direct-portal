@@ -237668,7 +237668,9 @@
    ]
   },
   {
-   "ids": [],
+   "ids": [
+    "x8"
+   ],
    "name": "Manipal Hospital Kanakapura Road, Bengaluru",
    "city": "Bengaluru",
    "state": "Karnataka",
@@ -238140,7 +238142,9 @@
    ]
   },
   {
-   "ids": [],
+   "ids": [
+    "x9"
+   ],
    "name": "Manipal Hospital Electronic City, Bengaluru",
    "city": "Bengaluru",
    "state": "Karnataka",
@@ -240654,7 +240658,9 @@
    ]
   },
   {
-   "ids": [],
+   "ids": [
+    "x10"
+   ],
    "name": "Manipal Hospital Yelahanka, Bengaluru",
    "city": "Bengaluru",
    "state": "Karnataka",
@@ -241715,7 +241721,9 @@
    ]
   },
   {
-   "ids": [],
+   "ids": [
+    "x11"
+   ],
    "name": "Aster Ramesh Hospital, Ongole (Prakasam district)",
    "city": "Ongole",
    "state": "Andhra Pradesh",
