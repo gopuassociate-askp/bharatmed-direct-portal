@@ -218545,7 +218545,7 @@
    "phone": "",
    "book": "https://www.ymc.yenepoya.edu.in/",
    "source": "https://www.ymc.yenepoya.edu.in/img/pdf/Annexure%20-%20I%20Faculty%20Details%20-%20as%20on%2031.07.2026.pdf",
-   "note": "Faculty and senior residents of clinical departments from the college Annexure-I list (31 July 2026) on its own site; tutors, junior residents, blood transfusion and non-clinical departments left out.",
+   "note": "Faculty and senior residents of clinical departments from the college Annexure-I list (31 July 2026) on its own site; tutors, junior residents, blood transfusion and non-clinical departments left out. Faculty additions from the college Annexure I faculty details as on 31 July 2026. Tutors and residents not included.",
    "doctors": [
     {
      "name": "Dr. Shankaranarayana P",
@@ -219478,6 +219478,322 @@
     {
      "name": "Dr. Vignesh Sampath Iyer",
      "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Smita Musti",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Meera Jacob",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Qudusia Sultana",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Ramakrishna Avadhani",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Shivarama Bhat P",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Ashwini S Shetty",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Divya C",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Nidhi S",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Shaheena Yassir",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Ganesh Prasad V",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Nivedita L Rao",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Vinitha R Pai",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Khalida Parveen Basha N",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Rahinaz",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Akshaya K M",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Nirgude Abhay Subhashrao",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Naik Poonam Ramesh",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Madhavi Bhargava",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Imaad Mohammed Ismail",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Navya N",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Hrushikesh Udupa",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Pavithra H",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Muhammed Sali K K",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Basma Reem Ameer",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Malavika Sachith",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Anupama Nair",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Vineetha S.",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Harsha S",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Spandana P Hegde",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sham Kishore K",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Kishor Kumar B",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Vina Ravi Vaswani",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Venkatakrishna Shenoy M",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Kavitha Radhakrishnan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Rouchelle Charmaine Tellis",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Vidya",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Preethishree P",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Amar Sunil Lobo",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Tariq Ahmad Shah",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Faseela T.S.",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Anjali Nair V",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Malathi M",
+     "dept": "Onco Pathology"
+    },
+    {
+     "name": "Dr. Madan K",
+     "dept": "Onco Pathology"
+    },
+    {
+     "name": "Dr. Loretta Ann Pereira",
+     "dept": "Onco Pathology"
+    },
+    {
+     "name": "Dr. Soujanya K",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Sharat Balemane",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Mubeena",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ramanath Mahale",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Indira S Puthran",
+     "dept": "Immuno Haematology & Blood Transfusion"
+    },
+    {
+     "name": "Dr. Vidya Rekha R Kamath",
+     "dept": "Immuno Haematology & Blood Transfusion"
+    },
+    {
+     "name": "Dr. Mohamed Hafeezulla Shariff",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Krishnaraj Upadhyaya",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Prema Carmella Saldanha",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Swaroop Raj B V",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Supriya P",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Renuka Patil",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Akib Avaru",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Gloria Venissa Quadros",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Shabeera Shamsuddin",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Vasudeva Prabhu M",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Hiba Jaleel",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Mary Netheya",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Nagapati Prabhakar Bhat",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Roopa P Nayak",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Megha Rani N",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Sridevi K",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Navyashree R",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Bhagyashree A",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Chaitra S R",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Shefeek S N",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Nadira Noushida",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Shobith Bangera",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Aswini Dutt R",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Kahkashan Azeez",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Ahrsia V F",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Nabeel Beeran Abdul Rahiman",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Kusuma Sachin",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Divyashree N Uchil",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Ganesh Kini K",
+     "dept": "Psychiatry"
     }
    ]
   },
