@@ -250219,6 +250219,192 @@
      "dept": "Nephrology (kidney)"
     }
    ]
+  },
+  {
+   "ids": [
+    "i5781"
+   ],
+   "name": "Avitis Super Speciality Hospital, Pollachi Main Road, Nemmara",
+   "city": "Palakkad (Nemmara)",
+   "state": "Kerala",
+   "phone": "",
+   "book": "",
+   "source": "https://avitishospital.com/",
+   "note": "Doctors from the hospital's own Meet Our Doctors list, read on 30 Dec 2026; a psychologist, a pathologist, non-doctor staff and one single-name entry left out; the page carries no date.",
+   "doctors": [
+    {
+     "name": "Dr. Suresh Gopalan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Anjali Prakash",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Narayana Murthy G R",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Peethambaran M S",
+     "dept": "Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. Sreekala S S",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sandheep Janardhanan",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. S Hima",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Muhammad Sabir N K",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Anwar Shareef K K",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Sanila K V",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Shalabha D",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Madhavi Mala R",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shahnas K",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Salih S",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Ramita Ramesh",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Thomas Cyriac",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Varun Sankar T R",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Shweta Dharmarajan",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Aniket Kamble",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Emil Thachil",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Warun Jose",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Thomas Devasia",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Shamim Hyder Kalenchira",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sanjeev Shivashankaran",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Odaiyappan K",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Mythini N I",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Dhanya T S",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sajad M",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Rajkamal R R",
+     "dept": "Gastrointestinal Surgery"
+    },
+    {
+     "name": "Dr. Aravind Venkitaramanan",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Sreejesh A S",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sankar Viswanath",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Thamaraic Kannan D",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Vishnu Venkatachalapathy P R",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. P S Aneesh",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Manu Sam Mathew",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Shanmuga Sundaram M",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Rajay Ragunath",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Karthiga R",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ragesh Chandran",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. K Radhakrishnan",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Pravish B",
+     "dept": "Family Medicine"
+    },
+    {
+     "name": "Dr. Abdul Raziq V A",
+     "dept": "Radiology"
+    }
+   ]
   }
  ]
 }
