@@ -217483,7 +217483,7 @@
    "phone": "",
    "book": "https://www.msrmc.ac.in/",
    "source": "https://www.msrmc.ac.in/uploads/images/NMC%20faculty%20list%20-September,%202026.pdf",
-   "note": "Faculty and senior residents of clinical departments from the college NMC faculty list (September 2026) on its own site; tutors, junior residents and non-clinical departments left out.",
+   "note": "Faculty and senior residents of clinical departments from the college NMC faculty list (September 2026) on its own site; tutors, junior residents and non-clinical departments left out. Faculty additions from the college faculty list as on September 2026. Tutors and residents not included.",
    "doctors": [
     {
      "name": "Dr. Vijayashree Thyagaraj",
@@ -218556,6 +218556,278 @@
     {
      "name": "Dr. K. Pramod",
      "dept": "Neuroanaesthesia"
+    },
+    {
+     "name": "Dr. Komala N",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Shailaja Shetty",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Ashwini CA",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Veena Vidya Shankar",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Jyothi K.C.",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Anupama K.",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Radhika P.M.",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Shylaja D.K.",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Vijayadas",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Roopakala M S",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Preethi BL",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Jyothi S",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Shanthala Herlekar",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Hemalatha P.",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Afshan Zainab Hasan",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Krishna Murthy U",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Vanitha Gowda M.N.",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. K.S.Meera",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Navikala K.",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Cukku Sara Benny",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Rakshitha Gowda B.H.",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Isha Raaj",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Sulatha M Kamath",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Clement Wilfred",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Rashmi K.",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Usha M.",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Padma Priya Kusukurti",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Gowthami N.",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ashwini K.T.",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sobhna Mattoo",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Seema Anandtheerth Umarji",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Prajwala Nagaraju",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Laxmi Ronada",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Beena",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Prathab AG",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Banashankari GS",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Naik Shalini Ashok",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Abhilasha Dalal",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Betu Rama Soujanya",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Megha G.",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Anuradha HV",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Mukunda N",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Rathai Rajagopalan",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Sneha C.",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Shankar A.S.",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Manjushree A.",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Lakshitha Niyatee Rao K.",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Basappa Hugar",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Girish Chandra YP",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Praveen S",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Anitha S.",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Arjunan Isaac",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Hemanth T",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Lalitha K",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Gadicherla Suman",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Nanda Kumar BS",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Dinesh Rajaram",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Babitha Rajan",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Shivaraj NS",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Pavithra Cheluvaraj",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Ananth Ram V.",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Raghavendra Swamy R.N.",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Ranjith Viswanath",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Kadambari Nanmaran",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sharanabasavesh",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Navdeep",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Reeja Raju",
+     "dept": "Hospital Administration"
+    },
+    {
+     "name": "Dr. Thejeswini",
+     "dept": "Critical Care Medicine"
     }
    ]
   },
