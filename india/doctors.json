@@ -249452,6 +249452,593 @@
      "dept": "Dental"
     }
    ]
+  },
+  {
+   "ids": [
+    "h24916",
+    "s8857"
+   ],
+   "name": "Meenakshi Medical College Hospital and Research Institute, Enathur, Kanchipuram",
+   "city": "Kanchipuram",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "",
+   "source": "https://mmchri.ac.in/wp-content/uploads/2026/02/Teaching-faculty-list-February-2026.pdf",
+   "note": "Teaching faculty (assistant professor and above) of the clinical departments, from the college's own February 2026 teaching staff list; read on 30 Dec 2026. Pre-clinical and para-clinical departments, tutors, 18 doctors whose department the list leaves blank, two dental-degree entries and nine single-name entries left out.",
+   "doctors": [
+    {
+     "name": "Dr. Anbarasu Duraisamy",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Anbazhagan Govindaraj",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Srinivasagalu Krishnasamy",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohanraj Perumal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ravikeerthy M",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Madine Subbaramu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Jayannan J",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tirumala Naresh Arava",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Goli Rajesh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Venkatesh T",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Senthil Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. N R Vaikunth",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Meyyammai Chidambaram",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Hareesh A",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Pugazhendhi A V",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nishanth S",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Gopisrikanth Prathipati",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bairi Vinod Reddy",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bandreddi Gowtham Krishna",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bin Remakanthan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Vignesh Jagannathan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Keerthana Batyala",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sathya Narayanan Madhavan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sivakumar S",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rajesh Rajagopal",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Sivayogana R",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Anbumalar M",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. D Vellapandi",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Ravikanth Punniyakoti",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. M Ardhanaari",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Shashanka Vunnam",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Atibha Veerapandian",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Saravanan P S",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ganesan M",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Anita Harry",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Umapathi P",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. B Suresh",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Suresh Babu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ravi R",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jayaprakash Subramani",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. K Sri Harsha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. V Sriram",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Dipen Balaji Ilango",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Aravind P",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Amit Kumar Rai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ganesh Kumar Sambasivam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Santhanagopal Lakshmipathy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ramraghull Ravichandiran",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. V S Moonish",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. B Sai Sujeeth Kumar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Akshaya Gurusamy",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jangam Sandhya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. S Soundarya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Madhuri K V",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Harish Challa",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shashikumar J",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vijaya Suriya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Chowdam Praveen Kumar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Manoj Priyan Chockalingam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Thulasi Raman Dheenadayalan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Parthasarathy M P",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rajadurai Shanmugasundaram",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vinay Narmala",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Thiyageswaran J",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Deepak D Chitragar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rajesh Rajavelu",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Premregis P A",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. S Jeeva",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Hiemesh Babu R",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Aravindasamy M",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Edwin Joe S",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jacquline Rupavathi E",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Saravanan Raja",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Madhavan Paramanantham",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. G Santhoshraj",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Namitha Bhuvaneswari",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Santhana Lakshmi Ramapandian",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Indhu C",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Velram R",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Meghana G R",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Manjunathan K S",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Lakshmi Pradeesha Natukula",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Rekha P",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Muthubabu Kasiviswanathan",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Puvvada Sravanthi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sreenivasulu Matcha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. P Vignadutt",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Parameshwaran Arumugam",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Kolatur Rashmitha Reddy",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Thirumaaran U G",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S A Namasivayam",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Srikanth Siripi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ajay Sriram A",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. R Surya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Maddala Sai Kishore",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Gowtham Kumar Reddy Karnati",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. P Sivatharshini",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Priya H",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Janani S K",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Arunprasath Thiyagarajan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. J Arunkumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Akshaya C S M",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Swathy S Iyengar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Krithika Umapathy",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Murali Krishnan P",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Kumaran S S",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Harish Paleti",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Mansoor Elahi Shaik",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Chithra Santhana Krishnan",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Pradeep Yekollu",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Jayakumar P",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Ubaidur Rahman H",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Hariharan Sankar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Arungeethan A",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Thiyagharajan Manohar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Vasanth Perumal",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Seethalakshmi K B",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Aryama Aniruddhan Jayantha Padmanabhan",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sundararajan S",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Rajasekhar K V",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Premkumar G",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nivya Mary A",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sasidharan Sakthikumar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Govinda Raju B T",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Gunalan Ganesan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Parameshwar Keerthi Boopathi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Maghiben M",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Jayanthi R",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. A Kala",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Gayathri Chellappan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Chintam Reddy Uma Devi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Bijjam Jyothsna Reddy",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Amrin S A",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shanma E",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nishanthini Sengeetha Kilvani Sengottayan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ramisetty Geetharani",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Gadi Madhavi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Moneekha Priyadarshini K",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Bharathi P",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Betty Janice Arul Samraj",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Chindoja Asokan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Polaki Harika",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. A Damodara Velayudham",
+     "dept": "Obstetrics and Gynaecology"
+    }
+   ]
   }
  ]
 }
