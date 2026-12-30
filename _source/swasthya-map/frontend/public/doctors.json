@@ -157912,6 +157912,122 @@
     {
      "name": "Dr. Tanweer Qamar",
      "dept": "Critical Care Medicine"
+    },
+    {
+     "name": "Dr. Gurumukh Prasad",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Prabhanjan Kumar Choudhary",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Akhilesh Kumar Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vikas Shankar",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Pooja Nupur",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Khushboo Rani",
+     "dept": "Nephrology"
+    },
+    {
+     "name": "Dr. Baidyanath Kumar",
+     "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Sudhanshu Shekhar Prasad",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Shachindra Kumar Astik",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Bishwajit Prasad Azad",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Bibhu Prasad",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rajeev Kumar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Pranava Dutta Verma",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Manawor Ahsan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Meet Verma",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Santosh Kumar Sharma",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Abhishek Tiwari",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rabindra Kumar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Puja Priyadarshini",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Arti Kumari",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Tabassum Ahmed",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Rajeev Kumar Roy",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pravin Kumar Sahu",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Bir Prakash Jaiswal",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Mohammad Athar Ansari",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Devanshu Kumar",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Md Nasim Ahmed",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Ramjee Prasad Gupta",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Sushil Kumar Pathak",
+     "dept": "Paediatrics"
     }
    ]
   },
