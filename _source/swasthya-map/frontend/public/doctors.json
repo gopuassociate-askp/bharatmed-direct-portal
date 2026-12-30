@@ -135754,7 +135754,7 @@
    "phone": "",
    "book": "https://rimsranchi.ac.in/",
    "source": "https://rimsranchi.ac.in/odwbrms/about/pdf/mci/dctr_list_2026.pdf",
-   "note": "Faculty, medical officers and senior residents of the clinical departments from the institute's own staff list updated 8 Jan 2026; junior residents and pre-clinical, pathology and microbiology staff left out. Names were written in capitals on the list and 'Dr.' was added; the site lists two anaesthesiologists named Mukesh Kumar, shown once here.",
+   "note": "Faculty, medical officers and senior residents of the clinical departments from the institute's own staff list updated 8 Jan 2026; junior residents and pre-clinical, pathology and microbiology staff left out. Names were written in capitals on the list and 'Dr.' was added; the site lists two anaesthesiologists named Mukesh Kumar, shown once here. Faculty merged from RIMS's own faculty list updated 8 Jan 2026.",
    "doctors": [
     {
      "name": "Dr. Sunil Kumar",
@@ -136687,6 +136687,210 @@
     {
      "name": "Dr. Sayani Roy",
      "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Dharmendra Kumar",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Kumari Sandhya",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Aradhana Sanga",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Babita Kujur",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Rajiv Ranjan",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Rita Kumari",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Mary Pushpa Bara",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Mukul Chandra Gope",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Mani Bhushan Kumar Sinha",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Rajendra Kumar",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Rajesh Kumar Sinha",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Shishir Kumar Mahto",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Santosh Kumar",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Bela Rose Ekka",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Anupa Prasad",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Ganesh Chauhan",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Mukesh Kumar Niraj",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Saket Verma",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Tarique Aziz",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Shishir Kumar",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Abha Kumari",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Umashanker Prasad Keshri",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Lakhan Majhee",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Kusum Kumari",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Mary Sunita Toppo",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Mohammad Shadab Alam",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Shalini Sunderam",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Vidya Sagar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Mithilesh Kumar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Shashi Bhushan Singh",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Kumari Asha Kiran",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Dewesh Kumar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Anit Kujur",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Manisha Kujur",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Neha Priya",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Manoj Kumar",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Ashok Kumar Sharma",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Kumari Seema",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Manju Boipai",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Sunil Kumar Mahto",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Manoj Kumar Paswan",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sushma Kumari",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Amit Kumar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Anshu Jamaiyar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Pushpanjali",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Deepali Tirkey",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Usha Saroj",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Bhoopendra Singh",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Kumar Shubhendu",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Sawan Mundri",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Bharati",
+     "dept": "Anaesthesiology"
     }
    ]
   },
