@@ -300,6 +300,7 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+30 Dec 2026 06:00 IST | doctor lists, Part C (short lists, in his Chrome) | Bhailal Amin Vadodara; VPS Lakeshore Kochi; Aster Ramesh Vijayawada; Ruban Patna; Naruvi Vellore | main chat round
 30 Dec 2026 05:50 IST | doctor lists, Part C (short lists, in his Chrome) | Meenakshi Mission Madurai; Zydus Ahmedabad; KIMS Rajahmundry; Narayana Jaipur and Guwahati; Fortis Rajajinagar Bengaluru; Paras HEC Ranchi | main chat round
 30 Dec 2026 05:45 IST | doctor lists, thin states (in his Chrome) | Sikkim Manipal (SMIMS and Central Referral Hospital) Gangtok; TRIHMS Naharlagun; ANIIMS / GB Pant Port Blair; SNM Leh | main chat round
 30 Dec 2026 05:35 IST | doctor lists, Part C (short lists, in his Chrome) | Manipal EM Bypass Kolkata; Manipal Jaipur; Manipal Bhubaneswar; Manipal Vijayawada; Manipal Ranchi; Manipal Goa; Manipal Salem | main chat round
