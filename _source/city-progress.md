@@ -457,3 +457,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 30 Dec 2026: Zoram Medical College Aizawl merged from official July 2026 faculty list
 - 30 Dec 2026: SMIMS Gangtok merged from official department pages
 - 30 Dec 2026: GMC Srinagar merged from official faculty list 12 Mar 2026
+- 30 Dec 2026: GMC Anantnag merged from official faculty list

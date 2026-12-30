@@ -171292,7 +171292,7 @@
    "phone": "01932-227625",
    "book": "https://gmcanantnag.ac.in/PDFs/OPD%20Schedule.pdf",
    "source": "https://gmcanantnag.ac.in/PDFs/FacultyList.pdf",
-   "note": "Clinical faculty from the college's own faculty list (pages dated 1 April 2026); pre-clinical, pathology and microbiology staff left out. The college list also covers its maternity and child hospital (MCCH), a separate place. Clinical faculty also checked against the college faculty list (April 2026).",
+   "note": "Clinical faculty from the college's own faculty list (pages dated 1 April 2026); pre-clinical, pathology and microbiology staff left out. The college list also covers its maternity and child hospital (MCCH), a separate place. Clinical faculty also checked against the college faculty list (April 2026). Faculty merged from the college's own list dated 1 Apr 2026.",
    "doctors": [
     {
      "name": "Dr. Anjum Shamim",
@@ -171492,6 +171492,106 @@
     },
     {
      "name": "Dr. Syed Maqbool Ahmad Shah",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Mudasir Ahmad Khan",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Gousia Nisa",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Saima Mushtaq",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Fouzia Nazir",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Mahbooba Rasool",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Irfa Naqshbandi",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Tajali Nazir Shora",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Rouf Hussain Rather",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Azia Manzoor Bhat",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Rubina Hakak",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Abiroo Jan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Tufail Ahmed Wani",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Shuaeb Bhat",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Showkat Ahmad Mir",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Jibran Amin",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Saymah Rasheed",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sami Manzoor Magray",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Nasreen Jan",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Junaid Ahmed Ahangar",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Mehak Mufti",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Shaugfta Aara",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Reqaya Hameed",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Showkat Hussain Shah",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shamim Iqbal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Shahood Ajaz Kakroo",
      "dept": "Cardiology"
     }
    ]
