@@ -431,3 +431,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 30 Dec 2026 06:10 IST: L.N. Medical College Bhopal new, 25 General Medicine only (own undated list lnctu.ac.in; other depts not matched)
 - 30 Dec 2026 06:20 IST: JIPMER Puducherry new, clinical departments from own department pages (dated 2022-2024)
 - 30 Dec 2026: GMC Namakkal new (+ guide.html city Namakkal), 48 clinical faculty from own NMC list Aug 2024. (Earlier log lines for JIPMER/LNMC/NMCH were stamped by estimate; real clock was about 06:05-06:15 IST.)
+- 30 Dec 2026: GMC Ariyalur new (+ guide.html city Ariyalur), from own faculty list 4 Dec 2023, clinical depts

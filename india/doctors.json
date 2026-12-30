@@ -221777,6 +221777,160 @@
      "dept": "Ophthalmology"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP33G16872"
+   ],
+   "name": "Government Medical College and Hospital, Ariyalur",
+   "city": "Ariyalur",
+   "state": "Tamil Nadu",
+   "phone": "",
+   "book": "https://www.gmcariyalur.tn.gov.in/",
+   "source": "https://www.gmcariyalur.tn.gov.in/wp-content/uploads/2024/01/Faculty-04.12.2023-3.pdf",
+   "note": "From the college's own faculty list dated 4 December 2023 (Associate and Assistant Professors in clinical departments). Four names with no clear department were left out. Some doctors may have moved.",
+   "doctors": [
+    {
+     "name": "Dr. N. Ramesh",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Jacinth Preethi J",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. U. Nagarajan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. S. Settu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. P. Sinrasu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. K. Sivakumaran",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. V. Manikandan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. E. Varun Kumar",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. R. Radhakrishnan",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. P. Rajaraman",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. B. Amala",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. A.S. Senthil Kumar",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. H. Ahamadu Nisha",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. R. Pandiyan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. R. Arivuselvam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. E. Bharath",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. K. Manivannan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. M. Buvana",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. S. Prabhakaran",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. A.V. Shabi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. M. Bharathidasan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. D. Praveenkumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. V. Suresh Kumar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. R. Karthikeyan",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. A. Amudha",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. L. Nithya",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. N. Prasanna",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. P. Suganthi",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. P. Priya Sharon",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. P. Abinaya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. S. Ramya",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Poovarasu",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. K. Ilavarasan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. A. Mohamed Riaz",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. A. Alexander",
+     "dept": "Dentistry"
+    }
+   ]
   }
  ]
 }
