@@ -473,3 +473,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 Sangli Bharati MCH: merge from faculty list 2025-26
 - 2026-12-30 Mumbai Grant GMC and Sir JJ: merge from official faculty page
 - 2026-12-30 Mangaluru Yenepoya MCH: merge from faculty Annexure I, 31 Jul 2026
+- 2026-12-30 Vijayapura Al-Ameen MCH: merge from NMC faculty list Jan 2026

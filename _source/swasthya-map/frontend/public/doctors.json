@@ -215895,7 +215895,7 @@
    "phone": "",
    "book": "https://www.alameenmedical.org/",
    "source": "https://www.alameenmedical.org/pdf/Faculty%20NMC%20Update%20January%202026.pdf",
-   "note": "Faculty and senior residents of clinical departments from the college faculty list (January 2026) on its own site; casualty medical officers, tutors, junior residents and non-clinical departments left out.",
+   "note": "Faculty and senior residents of clinical departments from the college faculty list (January 2026) on its own site; casualty medical officers, tutors, junior residents and non-clinical departments left out. Faculty additions from the college NMC faculty list, January 2026.",
    "doctors": [
     {
      "name": "Dr. Bilal B Abdullah",
@@ -216556,6 +216556,202 @@
     {
      "name": "Dr. Sayeda Asma Jahagirdar",
      "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. A.M.Kazi",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. V.A. Kanabur",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Usmanganishah Makandar",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Sayed Abdul Latheef Kazi",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Gangadhar S Sansuddi",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Saikrishna",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Hemant G Kulkarni",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. K Basheer Ahamad",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Zeenat Begum",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Shivaleela Biradar",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Sangamesh",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Mohamed Siddiq",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Salim A. Dhundasi",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Manjunatha Aithala",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Swati N. Tikare",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Anita Deshpande",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Nanda Chauvan",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Saeed Yendigeri",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Nasheen Fathima",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Nida Nausheen",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Girija Patil",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Renuka Patil",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Afiya Anjum Zari",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sadiya Mirji",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sunil B Gudaganatti",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Nazia Aslam Hungund",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Jamal Hanifi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sayeda Yasmeen Khadri",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Irfan Itagi",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Asmabegaum Biradar",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Ravindra Totad",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Rasika Deshpande",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Hajra Tasneem Masali",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Shobha Huilgol",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Nisharani B Jadhav",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Akkamma Dadibhanvi",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Vijayalaxmi Uppin",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Fouzia M",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Khatijatul Kubra Nameera",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Sayed Yunus Khadri",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. S R Kakkeri",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. M A Bagali",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Farooq",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. S S Yarnal",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Jameela Fatema",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Mujeeb Ur Rahman Mujahid",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Shweta Sanadi",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Bagyalaxmi Hirehanamantagoudar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Nazeer Ahmed K",
+     "dept": "Anaesthesiology"
     }
    ]
   },
