@@ -397,3 +397,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: skipped Lanka Hospitals Colombo (consultant panel page loads names dynamically; none readable).
 - 2026-12-30: added Yenepoya Medical College Hospital, Mangaluru (own-site Annexure-I 31 Jul 2026).
 - 2026-12-30: added Sree Gokulam Medical College, Thiruvananthapuram (own-site NMC list Jun 2025). Skipped Amala Thrissur (already 221).
+- 2026-12-30: added Chettinad Hospital and Research Institute, Kelambakkam (own-site Aug 2025 list; general medicine part may be partial). Skipped PSG (exists), Saveetha (PDF link not readable), Stanley (per-dept PDFs, exists).
