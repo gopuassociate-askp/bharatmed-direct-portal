@@ -15,56 +15,56 @@ A run that is doing one job does not edit the other job's file. Both jobs use th
 ## Counts (rewritten by `python3 _source/city-progress.py`, do not edit by hand)
 
 <!-- COUNTS-START -->
-Totals: 158 cities, 404 hospitals with doctor lists, 47371 doctors.
+Totals: 181 cities, 475 hospitals with doctor lists, 54919 doctors.
 
 | City | Doctor lists: hospitals | Doctors | Facility card (city-hospitals.json) |
 |---|---|---|---|
 | Nagpur | 23 | 1214 | yes |
 | Jabalpur | 10 | 416 | yes |
-| Bhopal | 4 | 883 | yes |
+| Bhopal | 5 | 908 | yes |
 | Indore | 7 | 656 | yes |
-| Mumbai | 19 | 3774 | yes |
-| Delhi | 22 | 3780 | yes |
-| Chennai | 11 | 1688 | yes |
-| Bengaluru | 12 | 1239 | no |
-| Hyderabad | 13 | 1362 | no |
-| Kolkata | 12 | 1281 | no |
+| Mumbai | 20 | 3886 | yes |
+| Delhi | 22 | 3839 | yes |
+| Chennai | 21 | 2386 | yes |
+| Bengaluru | 15 | 1588 | no |
+| Hyderabad | 16 | 1689 | no |
+| Kolkata | 13 | 1820 | no |
 | Pune | 13 | 1909 | no |
-| Ahmedabad | 8 | 634 | no |
+| Ahmedabad | 11 | 1024 | no |
 | Lucknow | 7 | 1046 | no |
-| Jaipur | 10 | 761 | no |
+| Jaipur | 11 | 949 | no |
 | Chandigarh | 2 | 145 | no |
-| Raipur | 5 | 403 | no |
-| Varanasi | 2 | 208 | no |
-| Patna | 9 | 870 | no |
-| Bhubaneswar | 8 | 968 | no |
-| Guwahati | 6 | 623 | no |
-| Surat | 3 | 230 | no |
-| Vadodara | 2 | 250 | no |
-| Visakhapatnam | 3 | 64 | no |
-| Kochi | 5 | 896 | no |
+| Raipur | 5 | 463 | no |
+| Varanasi | 2 | 278 | no |
+| Patna | 9 | 899 | no |
+| Bhubaneswar | 8 | 1291 | no |
+| Guwahati | 7 | 778 | no |
+| Surat | 3 | 271 | no |
+| Vadodara | 5 | 442 | no |
+| Visakhapatnam | 3 | 95 | no |
+| Kochi | 6 | 1015 | no |
 | Coimbatore | 4 | 570 | no |
-| Madurai | 4 | 320 | no |
-| Vellore | 2 | 265 | no |
-| Puducherry | 2 | 393 | no |
+| Madurai | 4 | 358 | no |
+| Vellore | 2 | 297 | no |
+| Puducherry | 3 | 630 | no |
 | Mohali | 2 | 228 | no |
-| Thiruvananthapuram | 4 | 283 | no |
+| Thiruvananthapuram | 5 | 495 | no |
 | Ludhiana | 3 | 357 | no |
-| Dehradun | 4 | 479 | no |
-| Mangaluru | 1 | 77 | no |
+| Dehradun | 4 | 486 | no |
+| Mangaluru | 2 | 310 | no |
 | Mysuru | 2 | 250 | no |
 | Srinagar | 2 | 299 | no |
 | Jammu | 2 | 100 | no |
-| Vijayawada | 3 | 246 | no |
-| Ranchi | 4 | 344 | no |
-| Gurugram | 4 | 574 | no |
-| Navi Mumbai | 1 | 95 | no |
-| Faridabad | 1 | 38 | no |
+| Vijayawada | 3 | 250 | no |
+| Ranchi | 4 | 361 | no |
+| Gurugram | 6 | 693 | no |
+| Navi Mumbai | 2 | 180 | no |
+| Faridabad | 4 | 356 | no |
 | Bathinda | 2 | 99 | no |
 | Kanpur | 2 | 223 | no |
-| Noida | 2 | 215 | no |
+| Noida | 3 | 271 | no |
 | Ghaziabad | 1 | 223 | no |
-| Amritsar | 2 | 158 | no |
+| Amritsar | 2 | 185 | no |
 | Kalyan | 1 | 64 | no |
 | Greater Noida | 1 | 46 | no |
 | Rishikesh | 1 | 140 | no |
@@ -74,8 +74,8 @@ Totals: 158 cities, 404 hospitals with doctor lists, 47371 doctors.
 | Gorakhpur | 2 | 218 | no |
 | Mangalagiri | 1 | 146 | no |
 | Bilaspur (HP) | 1 | 65 | no |
-| Panaji | 1 | 83 | no |
-| Tiruchirappalli | 4 | 340 | no |
+| Panaji | 2 | 215 | no |
+| Tiruchirappalli | 5 | 390 | no |
 | Salem | 1 | 33 | no |
 | Deoghar | 1 | 66 | no |
 | Kottayam | 2 | 305 | no |
@@ -85,19 +85,19 @@ Totals: 158 cities, 404 hospitals with doctor lists, 47371 doctors.
 | Wardha | 2 | 408 | no |
 | Karad | 1 | 197 | no |
 | Tirupati | 2 | 530 | no |
-| Imphal | 1 | 141 | no |
+| Imphal | 1 | 142 | no |
 | Shillong | 1 | 63 | no |
 | Aligarh | 1 | 183 | no |
 | Udaipur | 1 | 62 | no |
-| Nashik | 1 | 38 | no |
+| Nashik | 2 | 57 | no |
 | Aurangabad | 2 | 133 | no |
 | Thane | 3 | 290 | no |
 | Kolhapur | 1 | 65 | no |
 | Solapur | 1 | 396 | no |
 | Agra | 2 | 249 | no |
-| Meerut | 2 | 274 | no |
+| Meerut | 3 | 405 | no |
 | Prayagraj | 1 | 152 | no |
-| Rajkot | 2 | 139 | no |
+| Rajkot | 3 | 170 | no |
 | Ujjain | 1 | 160 | no |
 | Bareilly | 1 | 130 | no |
 | Moradabad | 1 | 21 | no |
@@ -107,13 +107,13 @@ Totals: 158 cities, 404 hospitals with doctor lists, 47371 doctors.
 | Kalaburagi | 1 | 119 | no |
 | Tirunelveli | 1 | 75 | no |
 | Tiruppur | 1 | 41 | no |
-| Warangal | 2 | 202 | no |
-| Jamshedpur | 1 | 21 | no |
+| Warangal | 3 | 228 | no |
+| Jamshedpur | 2 | 62 | no |
 | Dhanbad | 1 | 41 | no |
 | Durgapur | 1 | 108 | no |
 | Asansol | 1 | 47 | no |
 | Howrah | 1 | 53 | no |
-| Nellore | 1 | 262 | no |
+| Nellore | 2 | 291 | no |
 | Guntur | 2 | 278 | no |
 | Cuttack | 2 | 282 | no |
 | Bilaspur (CG) | 2 | 94 | no |
@@ -134,29 +134,29 @@ Totals: 158 cities, 404 hospitals with doctor lists, 47371 doctors.
 | Davangere | 1 | 313 | no |
 | Tumakuru | 1 | 161 | no |
 | Shivamogga | 1 | 347 | no |
-| Kakinada | 1 | 167 | no |
-| Rajahmundry | 1 | 28 | no |
-| Karimnagar | 1 | 111 | no |
+| Kakinada | 2 | 171 | no |
+| Rajahmundry | 1 | 30 | no |
+| Karimnagar | 2 | 118 | no |
 | Haldwani | 1 | 73 | no |
 | Ambala | 1 | 197 | no |
 | Karnal | 1 | 54 | no |
 | Muzaffarnagar | 1 | 202 | no |
 | Aizawl | 1 | 66 | no |
-| Agartala | 2 | 230 | no |
+| Agartala | 2 | 235 | no |
 | Gandhinagar | 1 | 66 | no |
 | Burla | 1 | 133 | no |
 | Darbhanga | 1 | 134 | no |
-| Rajnandgaon | 1 | 47 | no |
+| Rajnandgaon | 1 | 48 | no |
 | Durg | 1 | 89 | no |
 | Kokrajhar | 1 | 67 | no |
 | Barpeta | 1 | 85 | no |
 | North Lakhimpur | 1 | 71 | no |
 | Jorhat | 1 | 55 | no |
-| Kohima | 1 | 30 | no |
+| Kohima | 1 | 37 | no |
 | Kangra | 1 | 210 | no |
 | Srinagar (Garhwal) | 1 | 51 | no |
-| Kathua | 1 | 45 | no |
-| Anantnag | 1 | 44 | no |
+| Kathua | 1 | 47 | no |
+| Anantnag | 1 | 50 | no |
 | Chamba | 1 | 38 | no |
 | Balasore | 1 | 74 | no |
 | Gwalior | 1 | 246 | no |
@@ -172,11 +172,34 @@ Totals: 158 cities, 404 hospitals with doctor lists, 47371 doctors.
 | Purulia | 1 | 74 | no |
 | Diamond Harbour | 1 | 102 | no |
 | Patiala | 1 | 143 | no |
-| Faridkot | 1 | 110 | no |
+| Faridkot | 1 | 115 | no |
 | Nuh | 1 | 48 | no |
 | Berhampur | 1 | 150 | no |
 | Bibinagar | 1 | 73 | no |
 | Raebareli | 1 | 66 | no |
+| Rourkela | 1 | 27 | no |
+| Karur | 1 | 10 | no |
+| Aragonda | 1 | 2 | no |
+| Dibrugarh | 1 | 76 | no |
+| Silchar | 1 | 79 | no |
+| Tezpur | 1 | 57 | no |
+| Sasaram | 1 | 246 | no |
+| Katihar | 1 | 169 | no |
+| Hapur | 1 | 271 | no |
+| Vijayapura | 1 | 165 | no |
+| Udhampur | 1 | 34 | no |
+| Solan | 1 | 138 | no |
+| Raichur | 1 | 39 | no |
+| Sangli | 1 | 192 | no |
+| Handwara | 1 | 25 | no |
+| Gangtok | 1 | 53 | no |
+| Port Blair | 1 | 48 | no |
+| Puri | 1 | 62 | no |
+| Namakkal | 1 | 48 | no |
+| Ariyalur | 1 | 35 | no |
+| Theni | 1 | 71 | no |
+| Dharmapuri | 1 | 91 | no |
+| Dindigul | 1 | 19 | no |
 <!-- COUNTS-END -->
 
 ## Priority now (from 24 Dec 2026 2:42 PM, replaces the order below until done)
@@ -197,6 +220,8 @@ Filled 25 Dec (part 30): Nair (still unread: radiation oncology, rheumatology), 
 Done 25 Dec (part 31): KAPV Tiruchirappalli, Guntur GMC (partial: ENT, eye, skin, psychiatry, chest, anaesthesia, radiology, dental not taken), CIMS Bilaspur (partial: ortho and paediatrics staff lists are scanned images; surgery head differs between the site's own pages).
 Done 29 Dec night (part 67, Part C missing departments, in his Chrome): SS Medical College Rewa +48 (surgery with urology, plastic, neuro and paediatric surgeons, orthopaedics, OBG, anaesthesia, neurology); Tripura Medical College Agartala +43 (anaesthesia, dentistry, dermatology, OBG, eye, paediatrics, radiology). PGIMER Chandigarh: the OPD schedule comes only as a PDF after a form, and no faculty list was found, so it stays partial. NIMSR Kohima and GMC Jammu not tried. WAITING: Vercel answered "Deployment rate limited, retry in 24 hours" for commit 8f6724c (29 Dec about 11:15 PM IST), after many pushes today; the data is in git and goes live with the next deployment that Vercel accepts. Fewer, larger pushes would help until then.
 Tried 29 Dec night (main chat, in his Chrome), nothing added: NMCH Patna (its listed site nmchpatna.org is now an unrelated guide site, no official site found); MGMCRI Puducherry (faculty pages show an unfilled template, no names); Mahavir Hospital Surat (no own website found, only listing sites); Goa Medical College (gmc.goa.gov.in does not answer; Goa Dental College's own list has only 9 doctors); JNIMS Imphal (no own website found). RIMS Imphal checked against its Sept 2025 list: already complete. Abroad left alone tonight because another run added abroad hospitals this evening.
+Done 30 Dec early morning (part 68, main chat round in his Chrome, his plan credit allowed until 7 AM): 2,054 doctors. Short lists and missing departments filled (24): Nagaland Institute of Medical Science and Research Kohima +7; All India Institute of Medical Sciences Guwahati +15; Sterling Hospital Ahmedabad +36; Continental Hospitals Hyderabad +129; CARE Hospitals Bhubaneswar +51; CARE Hospitals Hyderabad +83; CARE Hospitals Visakhapatnam +31; Ramkrishna CARE Hospitals Raipur +60; Manipal Hospitals Salt Lake Kolkata +135; Manipal Hospitals Dhakuria Kolkata +133; Manipal Hospitals Broadway Kolkata +145; Manipal Hospitals EM Bypass Kolkata +98; Sree Chitra Tirunal Institute for Medical Sciences and Technology Thiruvananthapuram +34; Meenakshi Mission Hospital and Research Centre Madurai +38; Zydus Hospital Ahmedabad +129; Paras HEC Hospital Ranchi +17; KIMS Hospital Rajahmundry +2; VPS Lakeshore Hospital Kochi +75; Bhailal Amin General Hospital Vadodara +17; Aster Ramesh Hospital Vijayawada +4; Naruvi Hospitals Vellore +32; Medicover Hospitals Warangal +11; Sunshine Global Hospital Surat +41; Nemcare Hospital Guwahati +72. New hospitals (12): Central Referral Hospital Gangtok 53; G B Pant Hospital Port Blair 48; Paras Hospital Gurugram 79; Marengo Asia Hospitals Gurugram 40; Marengo Asia Hospitals Faridabad 38; Asian Hospital Faridabad 83; Marengo CIMS Hospital Ahmedabad 85; HCG Hospitals Ahmedabad 19; KD Hospital Ahmedabad 121; Sterling Hospital Vadodara 38; Sterling Hospital Rajkot 31; Sterling Cancer Hospital Vadodara 24. Balco Raipur and Manipal Jaipur and Bhubaneswar checked: already complete.
+Tried 30 Dec early morning (main chat, in his Chrome), nothing added: GMC Jammu (gmcjammu.nic.in does not resolve); GMC Surat (site does not load); Gleneagles Lakdi-ka-pul Hyderabad (page never loads in Chrome); MIOT Chennai (speciality pages load by script, no Meet the Doctors links readable); MGM Medical College Jamshedpur (faculty only in downloadable PDFs, directory page has empty tables); Ruban Memorial Patna (certificate error, not bypassed); Narayana Jaipur, Guwahati and Ahmedabad (finder shows only a few cards, names not tied to the unit); Wockhardt Nagpur (site shows 12, fewer than listed); Tata Main Hospital Jamshedpur (MTMC faculty page redirects to the college home page); TRIHMS Naharlagun and SNM Leh (no own doctor list found); Sarvodaya Faridabad and Shalby Ahmedabad (group lists do not say which hospital each doctor is at); Apollo Health City Visakhapatnam (search shows 20 of 84); Eternal Sanganer, HCG Nagpur, CARE Nagpur, Kauvery Heartcity Trichy (already complete).
 Done 29 Dec day (part 66, Part A in his Chrome): PMCH Patna 136 (department pages on patnamedicalcollege.edu.in; endocrinology list left out, it repeats other departments' names); RCC Thiruvananthapuram 56 (Doctors Profile pages on rcctvm.gov.in); IGIMS Patna 180 (each department's page on igims.org); AIIMS Bibinagar 73 (Faculty page on aiimsbibinagar.edu.in); KMC and MGM Hospital Warangal 182 (KMC's Integrated Faculty Directory, a live page, replaces the old 2022 list); MKCG Medical College Berhampur 150 (Faculties Details page on mkcgmch.odisha.gov.in); SCB Medical College Cuttack 244 (each department's faculty page on scbmch.odisha.gov.in); AIIMS Bhubaneswar 153 (each department's faculty page on aiimsbhubaneswar.nic.in); NIMS Hyderabad 186 (each department's Faculty tab on nims.edu.in); NSCB Medical College Jabalpur 180, from the college's own live department pages (current). Dermatology and Paediatric Surgery pages did not load correctly; still to add. Still missing: GMC Sagar (Bundelkhand Medical College), whose own site shows an expired security certificate even in his Chrome, so it was not opened; only listing sites carry its faculty. AIIMS Kalyani: its new site lists no departments or faculty yet (its own department list is empty). SMS Medical College Jaipur: no working address for its own site was found (the old domains do not resolve) and only listing sites carry its faculty. Kidwai Bengaluru (kmio.karnataka.gov.in): department pages mix staff with publication authors and addresses, and the surgical and medical oncology pages list no names, so nothing was added. PGIMS Rohtak: pgimsrohtak.ac.in now redirects to the university home page (uhsr.ac.in), which has no PGIMS faculty list. KLE JNMC Belagavi (jnmc.edu): department pages give history only, with no faculty list. NMCH Patna not tried this round.
 Done 29 Dec day (part 65, CGHS hospitals, collected just before the CGHS cities were handed to his own Claude): Golden Heart Jabalpur 50, SevenHills Mumbai 97, Zynova Shalby Mumbai 129, Horizon Prime Thane 125, Kaizen Thane 48. Already listed: Fortis Mulund. Tried and missing, so no need to try again: Jabalpur Anant Nursing Home, Bhandari, Nema Heart, Kothari, Laxmi Narayan, Naik, Seth Mannulal, Swastik, Triveni, Adi Shankar (no own website found); Indore Medisquare (only 4 doctors named); Hiranandani Powai (doctors page gives a server error); Apex Mulund (Mulund page refused; group page has no branch); Terna Nerul and MPCT Sanpada (only per-speciality pages, about 20 each). From now on the CGHS cities are his own Claude's; the main chat works Part A, thin states and abroad.
 Done 29 Dec night (part 64, Part B, Ahmedabad): GCS Medical College Hospital 173 (college's live faculty page, undated), SAL Hospital 44 (Load More not opened, maybe a few short), Narayana Multispeciality Ahmedabad 20 (partial: list loads on scrolling, about 140 on the site). Missing: HCG Mithakhali and Marengo CIMS (lists need a browser).
@@ -300,20 +325,6 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-30 Dec 2026 06:20 IST | doctor lists, Part B (hospitals with no list, in his Chrome) | Sterling Race Course Vadodara | main chat round
-30 Dec 2026 06:15 IST | doctor lists, Part B (hospitals with no list, in his Chrome) | KD Hospital, HCG and Shalby Ahmedabad; Sarvodaya Faridabad | main chat round
-30 Dec 2026 06:10 IST | doctor lists, Part B (hospitals with no list, in his Chrome) | Marengo CIMS Ahmedabad; Marengo Asia Vadodara | main chat round
-30 Dec 2026 06:15 IST | doctor lists, Part B (hospitals with no list, in his Chrome) | Paras Gurugram; Marengo Asia Gurugram; Asian Hospital Faridabad; Tata Main Hospital Jamshedpur | main chat round
-30 Dec 2026 06:10 IST | doctor lists, Part C (short lists, in his Chrome) | Nagpur: Hope, Arihant, Midas, HCG, Arneja, Viveka, Suretech | main chat round
-30 Dec 2026 06:05 IST | doctor lists, Part C (short lists, in his Chrome) | Sunshine Global Surat; Nemcare Guwahati; Medicover Warangal; Eternal Sanganer Jaipur | main chat round
-30 Dec 2026 06:00 IST | doctor lists, Part C (short lists, in his Chrome) | Bhailal Amin Vadodara; VPS Lakeshore Kochi; Aster Ramesh Vijayawada; Ruban Patna; Naruvi Vellore | main chat round
-30 Dec 2026 05:50 IST | doctor lists, Part C (short lists, in his Chrome) | Meenakshi Mission Madurai; Zydus Ahmedabad; KIMS Rajahmundry; Narayana Jaipur and Guwahati; Fortis Rajajinagar Bengaluru; Paras HEC Ranchi | main chat round
-30 Dec 2026 05:45 IST | doctor lists, thin states (in his Chrome) | Sikkim Manipal (SMIMS and Central Referral Hospital) Gangtok; TRIHMS Naharlagun; ANIIMS / GB Pant Port Blair; SNM Leh | main chat round
-30 Dec 2026 05:35 IST | doctor lists, Part C (short lists, in his Chrome) | Manipal EM Bypass Kolkata; Manipal Jaipur; Manipal Bhubaneswar; Manipal Vijayawada; Manipal Ranchi; Manipal Goa; Manipal Salem | main chat round
-30 Dec 2026 05:25 IST | doctor lists, Part C (short lists, in his Chrome) | Manipal Salt Lake, Dhakuria and Broadway Kolkata; Gleneagles Lakdi-ka-pul Hyderabad | main chat round
-30 Dec 2026 05:55 IST | doctor lists, Part C (short lists, in his Chrome) | CARE Nagpur; CARE Banjara Hills Hyderabad; CARE Ramnagar Visakhapatnam; Ramkrishna CARE Raipur; Apollo Health City Visakhapatnam; Kauvery Heartcity Tiruchirappalli | main chat round
-30 Dec 2026 05:35 IST | doctor lists, Part C (short lists, in his Chrome) | MIOT International Chennai; Sree Chitra Tirunal Thiruvananthapuram; Continental Hyderabad; Sterling Gurukul Ahmedabad; CARE Bhubaneswar; MGM Jamshedpur | main chat round
-30 Dec 2026 05:10 IST | doctor lists, Part C (missing departments, in his Chrome) | GMC Jammu; GMC Surat; NIMSR Kohima; AIIMS Madurai; AIIMS Guwahati; GMC Kathua; GMC Anantnag | main chat round
 
 
 
@@ -348,6 +359,7 @@ New cities waiting for the app table (added 24 Dec 2026): Nashik, Aurangabad, Th
 New cities waiting for the app table (added 25 Dec 2026): Burla.
 New cities waiting for the app table (added 26 Dec 2026): Darbhanga, Rajnandgaon, Durg, Kokrajhar, Barpeta, North Lakhimpur, Jorhat, Kohima, Kangra, Srinagar (Garhwal), Kathua, Anantnag, Chamba, Balasore, Gwalior, Chhindwara, Siddipet, Bankura, Bardhaman, Ambedkar Nagar, Kannauj, Azamgarh, Talcher, Cooch Behar, Purulia, Diamond Harbour, Patiala, Faridkot, Nuh.
 New cities waiting for the app table (added 29 Dec 2026): Berhampur, Bibinagar.
+New cities waiting for the app table (added 30 Dec 2026): Gangtok, Port Blair.
 
 ## City files (automatic)
 

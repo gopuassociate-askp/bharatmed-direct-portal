@@ -823,3 +823,39 @@ Not done: Fortis Kangra (not on the Fortis site).
 | PMCH Patna | 136 |
 | SS Medical College Rewa (missing departments) | +48 |
 | Tripura Medical College Agartala (missing departments) | +43 |
+| Nagaland Institute of Medical Science and Research Kohima (short list filled) | +7 |
+| All India Institute of Medical Sciences Guwahati (short list filled) | +15 |
+| Sterling Hospital Ahmedabad (short list filled) | +36 |
+| Continental Hospitals Hyderabad (short list filled) | +129 |
+| CARE Hospitals Bhubaneswar (short list filled) | +51 |
+| CARE Hospitals Hyderabad (short list filled) | +83 |
+| CARE Hospitals Visakhapatnam (short list filled) | +31 |
+| Ramkrishna CARE Hospitals Raipur (short list filled) | +60 |
+| Manipal Hospitals Salt Lake Kolkata (short list filled) | +135 |
+| Manipal Hospitals Dhakuria Kolkata (short list filled) | +133 |
+| Manipal Hospitals Broadway Kolkata (short list filled) | +145 |
+| Manipal Hospitals EM Bypass Kolkata (short list filled) | +98 |
+| Sree Chitra Tirunal Institute for Medical Sciences and Technology Thiruvananthapuram (short list filled) | +34 |
+| Meenakshi Mission Hospital and Research Centre Madurai (short list filled) | +38 |
+| Zydus Hospital Ahmedabad (short list filled) | +129 |
+| Paras HEC Hospital Ranchi (short list filled) | +17 |
+| KIMS Hospital Rajahmundry (short list filled) | +2 |
+| VPS Lakeshore Hospital Kochi (short list filled) | +75 |
+| Bhailal Amin General Hospital Vadodara (short list filled) | +17 |
+| Aster Ramesh Hospital Vijayawada (short list filled) | +4 |
+| Naruvi Hospitals Vellore (short list filled) | +32 |
+| Medicover Hospitals Warangal (short list filled) | +11 |
+| Sunshine Global Hospital Surat (short list filled) | +41 |
+| Nemcare Hospital Guwahati (short list filled) | +72 |
+| Central Referral Hospital Gangtok | 53 |
+| G B Pant Hospital Port Blair | 48 |
+| Paras Hospital Gurugram | 79 |
+| Marengo Asia Hospitals Gurugram | 40 |
+| Marengo Asia Hospitals Faridabad | 38 |
+| Asian Hospital Faridabad | 83 |
+| Marengo CIMS Hospital Ahmedabad | 85 |
+| HCG Hospitals Ahmedabad | 19 |
+| KD Hospital Ahmedabad | 121 |
+| Sterling Hospital Vadodara | 38 |
+| Sterling Hospital Rajkot | 31 |
+| Sterling Cancer Hospital Vadodara | 24 |
