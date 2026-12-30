@@ -892,3 +892,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Park Hospital Panipat | 17 |
 | Park Nidaan Hospital Sonipat | 19 |
 | Paras Health Panchkula | 60 |
+| Zydus Hospital Anand | 45 |

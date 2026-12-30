@@ -244867,6 +244867,201 @@
      "dept": "Plastic Surgery"
     }
    ]
+  },
+  {
+   "ids": [
+    "i819",
+    "h6244"
+   ],
+   "name": "Zydus Hospital, Anand",
+   "city": "Anand",
+   "state": "Gujarat",
+   "phone": "",
+   "book": "",
+   "source": "https://zydushospitals.com/doctors/anand",
+   "note": "Doctors listed for Zydus Hospital Anand on the hospital's own doctor page, by department, read on 30 Dec 2026 in a browser; laboratory medicine left out.",
+   "doctors": [
+    {
+     "name": "Dr. Kunal Chandwar",
+     "dept": "Rheumatology and Clinical Immunology"
+    },
+    {
+     "name": "Dr. Rutvik Trivedi",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Raushan Ranjan",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Yogesh Shukla",
+     "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
+    },
+    {
+     "name": "Dr. Shukan Kapadia",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Bhumi Chauhan",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Pratik Agrawal",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Kamlesh Gohel",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Mihir Acharya",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Chirag Navapura",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Alok Anand",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Dhvani Shah",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ajay Choksey",
+     "dept": "Gastroenterology and Liver Transplant Physician (stomach and liver)"
+    },
+    {
+     "name": "Dr. Pratik Shah",
+     "dept": "GI and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Jignesh Rathod",
+     "dept": "GI and Laparoscopic Surgery"
+    },
+    {
+     "name": "Dr. Devank Shah",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Jimmy Patel",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Khanjan Shah",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Dhruv Upadhyay",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Divyesh Dadhania",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Saketh Rao",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Ketan Makwana",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Maulik Shah",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Arpit Joshi",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Siddharth Mistry",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Soaham Desai",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Priyank Patel",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sachin Udwani",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Kavya Patel",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Prina Bhavshar",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Venkat Banerjee",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Vilkesh Patel",
+     "dept": "Orthopaedics and Joint Replacement"
+    },
+    {
+     "name": "Dr. Vivek Parikh",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Suja K Ghoghara",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Viren H Shah",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mehulkumar Prajapati",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Savan Shah",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Rajiv Paliwal",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Darpan Gandhi",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Utkarsh Patel",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Divyesh Sarvaiya",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Bhooshan Dodia",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Nilesh Tank",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dipal Thakkar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Punit Rawal",
+     "dept": "Anaesthesiology"
+    }
+   ]
   }
  ]
 }

@@ -56,7 +56,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 
 | District | State | PIN prefixes | Directory hospitals |
 |---|---|---|---|
-| Jalgaon | Maharashtra | 425 | 520 |
+| Jalgaon | Maharashtra | 425 | 520 | DUPMC faculty lists are pictures only |
 | Erode | Tamil Nadu | 638 | 432 | Medway Erode has 12 doctors only |
 | Belagavi | Karnataka | 590, 591 | 430 | filled 30 Dec (KLE) |
 | Kurnool | Andhra Pradesh | 518 | 414 |
@@ -70,7 +70,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | West Godavari | Andhra Pradesh | 534 | 328 |
 | Alwar | Rajasthan | 301 | 309 |
 | Kanniyakumari | Tamil Nadu | 629 | 277 |
-| Anand | Gujarat | 388 | 274 |
+| Anand | Gujarat | 388 | 274 | filled 30 Dec |
 | Hisar | Haryana | 125 | 269 |
 | Jaunpur | Uttar Pradesh | 222, 223 | 268 |
 | Buldhana | Maharashtra | 443 | 262 |
