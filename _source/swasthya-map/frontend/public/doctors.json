@@ -227922,6 +227922,362 @@
      "dept": "General Medicine"
     }
    ]
+  },
+  {
+   "ids": [
+    "i409",
+    "j1145",
+    "k1231"
+   ],
+   "name": "Rajiv Gandhi Cancer Institute and Research Centre, Rohini, Delhi",
+   "city": "Delhi",
+   "state": "Delhi",
+   "phone": "+91 11 47022222",
+   "book": "https://rgcirc.org/find-a-doctor/",
+   "source": "https://rgcirc.org/find-a-doctor/",
+   "note": "Doctors named on the hospital's own Find a Doctor pages (undated); 97 are listed there, department shown for the ones included here.",
+   "doctors": [
+    {
+     "name": "Dr. Vineet Talwar",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Sudhir Kumar Rawal",
+     "dept": "Uro Oncology"
+    },
+    {
+     "name": "Dr. A.K. Dewan",
+     "dept": "Head & Neck Surgical Oncology"
+    },
+    {
+     "name": "Dr. D.C. Doval",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Arvind K Chaturvedi",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Gauri Kapoor",
+     "dept": "Paediatric Haematology and Oncology"
+    },
+    {
+     "name": "Dr. Anurag Mehta",
+     "dept": "Laboratory and Transfusion Services"
+    },
+    {
+     "name": "Dr. Partha S Choudhury",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Dinesh Bhurani",
+     "dept": "Haemato-Oncology and Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Munish Gairola",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Rajiv Chawla",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shivendra Singh",
+     "dept": "GI Onco Surgery and Liver Transplant"
+    },
+    {
+     "name": "Dr. Ishwar Chandra Premsagar",
+     "dept": "Brain and Spine Neuro Oncology"
+    },
+    {
+     "name": "Dr. Ullas Batra",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Sumit Goyal",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Mudit Agarwal",
+     "dept": "Head & Neck Surgical Oncology"
+    },
+    {
+     "name": "Dr. L.M. Darlong",
+     "dept": "Thoracic Oncology"
+    },
+    {
+     "name": "Dr. Kundan Singh Chufal",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Jaskaran Singh Sethi",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Rajan Arora",
+     "dept": "Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Rajat Saha",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Sandeep Jain",
+     "dept": "Paediatric Haematology and Oncology"
+    },
+    {
+     "name": "Dr. Shalini Mishra",
+     "dept": "Paediatric Surgical Oncology"
+    },
+    {
+     "name": "Dr. Vandana Jain",
+     "dept": "Gynaecologic Oncology"
+    },
+    {
+     "name": "Dr. Ayushi Tyagi",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Renuka Gupta",
+     "dept": "Gynaecologic Oncology"
+    },
+    {
+     "name": "Dr. Narendra Agrawal",
+     "dept": "Haemato-Oncology and Bone Marrow Transplant"
+    },
+    {
+     "name": "Dr. Manoj Gupta",
+     "dept": "Nuclear Medicine"
+    },
+    {
+     "name": "Dr. Amitabh Singh",
+     "dept": "Uro Oncology"
+    },
+    {
+     "name": "Dr. Pankaj Goyal",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Parveen Kaur",
+     "dept": "Medical ICU and HDU"
+    },
+    {
+     "name": "Dr. Mansi Sharma",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Garima Daga",
+     "dept": "Breast Surgical Oncology"
+    },
+    {
+     "name": "Dr. Sunny Malik",
+     "dept": "Pain and Palliative Care"
+    },
+    {
+     "name": "Dr. Payal Malhotra",
+     "dept": "Paediatric Haematology and Oncology"
+    },
+    {
+     "name": "Dr. Varun Goel",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Kripa Shanker Mishra",
+     "dept": "Reconstructive Surgery"
+    },
+    {
+     "name": "Dr. Bharat Gupta",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Neelam Sachdeva",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Gurudutt Gupta",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Rupinder Singh Baweja",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Sunil Pasricha",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Anila Sharma",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Garima Durga",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Amardeep Pathak",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Manoj Bhardwaj",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mamta Dubey",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shagun Bhatia Shah",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Soumi Pathak",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nitesh Goel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Meenakshi Kamboj",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Amit Kumar Mittal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kapil Goyal",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Arpit Jain",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Kaviraj Kaushik",
+     "dept": "Brain and Spine Neuro Oncology"
+    },
+    {
+     "name": "Dr. Naveen Kumar Kushwaha",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Vishal Yadav",
+     "dept": "Head & Neck Surgical Oncology"
+    },
+    {
+     "name": "Dr. Indu Aggarwal",
+     "dept": "Preventive Oncology"
+    },
+    {
+     "name": "Dr. Shashi Rakheja",
+     "dept": "Preventive Oncology"
+    },
+    {
+     "name": "Dr. Mahendra Km",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Narender Tejwani",
+     "dept": "Haematopathology"
+    },
+    {
+     "name": "Dr. Sarthak Tandon",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Divya Bansal",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Devasis Panda",
+     "dept": "Haematopathology"
+    },
+    {
+     "name": "Dr. Himanshi Dewan",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Prerna Chadha",
+     "dept": "Histopathology"
+    },
+    {
+     "name": "Dr. Harsha Agarwal",
+     "dept": "Psycho Oncology"
+    },
+    {
+     "name": "Dr. Rajeev Ranjan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Divya Gupta",
+     "dept": "Medical ICU and HDU"
+    },
+    {
+     "name": "Dr. Prashant Singh",
+     "dept": "Surgical ICU"
+    },
+    {
+     "name": "Dr. Adhip Arora",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Nikhil Bhasin",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bikram Jyoti",
+     "dept": "Surgical ICU"
+    },
+    {
+     "name": "Dr. Aditi Gupta",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Sarbartha Kumar Pratihar",
+     "dept": "Uro Oncology"
+    },
+    {
+     "name": "Dr. Ashish Khanna",
+     "dept": "Uro Oncology"
+    },
+    {
+     "name": "Dr. Prerna Garg",
+     "dept": "Radiology and Imaging"
+    },
+    {
+     "name": "Dr. Richa",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Rashmi Bansal",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Amol Bansal",
+     "dept": "Pain and Palliative Care"
+    },
+    {
+     "name": "Dr. Abhinav Dewan",
+     "dept": "Medical Oncology"
+    },
+    {
+     "name": "Dr. Prerit Sharma",
+     "dept": "Surgical Oncology"
+    },
+    {
+     "name": "Dr. Vibhu Ranjan Sahni",
+     "dept": "Head & Neck Surgical Oncology"
+    },
+    {
+     "name": "Dr. Mayank Soni",
+     "dept": "Clinical Haematology"
+    },
+    {
+     "name": "Dr. Sanjay Thulkar",
+     "dept": "Radiology and Imaging"
+    }
+   ]
   }
  ]
 }
