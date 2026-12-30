@@ -877,3 +877,5 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Manipal Hospital Patiala | 47 |
 | Manipal Hospital Siliguri | 43 |
 | Manipal Hospital Doddaballapur | 27 |
+| Aster MIMS Hospital Kottakkal (Malappuram) | 108 |
+| Aster Ramesh Hospital Ongole | 25 |
