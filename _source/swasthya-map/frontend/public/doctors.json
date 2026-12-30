@@ -246343,6 +246343,672 @@
      "dept": "Nuclear Medicine"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02153"
+   ],
+   "name": "District Hospital, Balaghat",
+   "city": "Balaghat",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Anup Singh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ankit Rana",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Geeta Bokade",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02603"
+   ],
+   "name": "District Hospital, Betul",
+   "city": "Betul",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Ranu Verma",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Tarun Sahu",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02055",
+    "ow1153423552"
+   ],
+   "name": "District Hospital, Bhind",
+   "city": "Bhind",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Vineet Gupta",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Neetesh Mudgal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sanjeev Kumar Dharmesh",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mamsi Dhakre",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02196"
+   ],
+   "name": "District Hospital, Burhanpur",
+   "city": "Burhanpur",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Rajesh Solanki",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Imran Ulhak",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ikram Ul Haque",
+     "dept": "Medical Officer"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15488"
+   ],
+   "name": "District Hospital, Chhatarpur",
+   "city": "Chhatarpur",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Gaurav Agrawal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sharad Mishra",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Raj Kumar Awasthi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Anshuman Tiwari",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mohammad Shyob Raza",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02083"
+   ],
+   "name": "District Hospital, Datia",
+   "city": "Datia",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. S.N. Shakya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. D.S. Tomar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Harendra Jadon",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sajjan Kumar Dangi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Avneesh Gaur",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Purnank Khare",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h14883",
+    "aHOSP23G02066"
+   ],
+   "name": "District Hospital, Dewas",
+   "city": "Dewas",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Kush Narayan Gangoriya",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02046",
+    "on7103460536"
+   ],
+   "name": "District Hospital, Dhar",
+   "city": "Dhar",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Himanshu Varmandle",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Manish Modi",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G07132",
+    "on7288957728"
+   ],
+   "name": "District Hospital, Guna",
+   "city": "Guna",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Sovan Rao",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rahul Raghuvanshi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Aditya Shrivastava",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Mahendra Singh Kirar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ram Baran Singh Rajpoot",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Gourav Tiwari",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15352",
+    "aHOSP23G02069"
+   ],
+   "name": "District Hospital, Katni",
+   "city": "Katni",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Pritosh Soni",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Amit Pyasi",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15536",
+    "aHOSP23G02079",
+    "on7096029758"
+   ],
+   "name": "District Hospital, Khargone",
+   "city": "Khargone",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Mayank Patidar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Chanchal Gupta",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Aashis Awasiya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Lakhan Patidar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Pawan Nigwal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ajay Patidar",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15379",
+    "aHOSP23G02098"
+   ],
+   "name": "District Hospital, Morena",
+   "city": "Morena",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Pramod Yadav",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shree Krishna Yadav",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Anil Vyas",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Yogesh Tiwari",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02136"
+   ],
+   "name": "District Hospital, Narmadapuram",
+   "city": "Narmadapuram (Hoshangabad)",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Sandeep Kumar Sahu",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Satish Tiwari",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02339"
+   ],
+   "name": "District Hospital, Narsinghpur",
+   "city": "Narsinghpur",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Rahul Nema",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sunil Patel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Himanshu Pathariya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Veerendra Singh Patel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Brijesh Patel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Adiya Raguwanshi",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02128"
+   ],
+   "name": "District Hospital, Neemuch",
+   "city": "Neemuch",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Satish Choudhary",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rani Thani",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02056"
+   ],
+   "name": "District Hospital, Panna",
+   "city": "Panna",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Pradeep Kumar Dwivedi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Satish Kumar Tripathi",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02439"
+   ],
+   "name": "District Hospital, Sagar",
+   "city": "Sagar",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Jitendra Saraf",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Santosh Patel",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bharat Ahirwar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Manish Saraf",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Lipsa Dhar",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15452",
+    "aHOSP23G02163"
+   ],
+   "name": "District Hospital, Satna",
+   "city": "Satna",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. V.K. Gautam",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Vinay Mohan Tiwari",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Laxmi Mohnani",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Piyush Singh",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02061"
+   ],
+   "name": "District Hospital, Sehore",
+   "city": "Sehore",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. R.K. Singhal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Rahul Sharma",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Umesh Shrivastava",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ramesh Kumar Verma",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h15120",
+    "aHOSP23G02087"
+   ],
+   "name": "District Hospital, Shahdol",
+   "city": "Shahdol",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Ganga Tandiya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. V.S. Pandey",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Abdul Waseem",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Bhagwati Charan Pandey",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Gangesh Tandiya",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02063",
+    "on7113000506"
+   ],
+   "name": "District Hospital, Shajapur",
+   "city": "Shajapur",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Alok Saxena",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. J P Sharma",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Jitendra Mourya",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02068",
+    "on7096050446"
+   ],
+   "name": "District Hospital, Tikamgarh",
+   "city": "Tikamgarh",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Yogesh Yadav",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Ajit Jain",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Amit Shukla",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP23G02053"
+   ],
+   "name": "District Hospital, Vidisha",
+   "city": "Vidisha",
+   "state": "Madhya Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://jksasb.nic.in/Yatra%202026/Doctors_List/madhya_pradesh.pdf",
+   "note": "Doctors named for this district hospital in the Shri Amarnathji Shrine Board's official 2026 list of authorised doctors (jksasb.nic.in), read on 30 Dec 2026. A short certificate list, not the hospital's full staff list; the hospital has no doctor list of its own online.",
+   "doctors": [
+    {
+     "name": "Dr. Rajkumar Verma",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Amit Kumar Gupta",
+     "dept": "Medical Officer"
+    },
+    {
+     "name": "Dr. Santosh Kirar",
+     "dept": "Internal Medicine"
+    }
+   ]
   }
  ]
 }
