@@ -404,3 +404,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: skipped Manipal Tata Jamshedpur (monthly list links not readable), Madras Medical College (robots unreachable), Kozhikode/Kottayam (no readable current list), Vydehi/Saveetha (no readable list).
 - 2026-12-30: added GMERS Medical College and Hospital, Gotri, Vadodara (own-site Aug 2025 list). Skipped Patiala (exists), Rohtak PGIMS (only 2017 pages), Bikaner/Kota (no official list found).
 - 2026-12-30: merged new names for GMC Anantnag (Apr 2026 list) and Kokrajhar MCH (Jan 2026 list). Skipped GMC Rajnandgaon Aug 2025 PDF (unreadable), Dhanbad/Bikaner/Kota/Hamirpur/Haldwani (no readable current own-site list).
+- 2026-12-30: added GMC Handwara (own faculty page), new city Handwara.
