@@ -227215,6 +227215,429 @@
      "dept": "Nephrology (kidney)"
     }
    ]
+  },
+  {
+   "ids": [
+    "h25218",
+    "aHOSP33P19356"
+   ],
+   "name": "Aravind Eye Hospital, Anna Nagar, Madurai",
+   "city": "Madurai",
+   "state": "Tamil Nadu",
+   "phone": "+91 452 435 6100",
+   "book": "https://aravind.org/hospitals/madurai",
+   "source": "https://aravind.org/?p=1525",
+   "note": "Eye specialists and physicians listed on the hospital's own Madurai doctors page (undated). Names not rechecked individually.",
+   "doctors": [
+    {
+     "name": "Dr. Madhu Shekhar",
+     "dept": "Cataract Services"
+    },
+    {
+     "name": "Dr. Aruna Pai",
+     "dept": "Cataract Services"
+    },
+    {
+     "name": "Dr. H.S. Banumathi",
+     "dept": "Cataract Services"
+    },
+    {
+     "name": "Dr. Anooj Asif P.A.",
+     "dept": "Cataract Services"
+    },
+    {
+     "name": "Dr. MD Albanuddin",
+     "dept": "Cataract Services"
+    },
+    {
+     "name": "Dr. Shashwat Porwal",
+     "dept": "Cataract Services"
+    },
+    {
+     "name": "Dr. Prayagini S",
+     "dept": "Cataract Services"
+    },
+    {
+     "name": "Dr. Sudha Priyadharsini N",
+     "dept": "Cataract Services"
+    },
+    {
+     "name": "Dr. Ashwin B",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. M. Srinivasan",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. N. Venkatesh Prajna",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. Manoranjan Das",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. Sankalp Singh Sharma",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. C. Abinaya",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. Prabhleen Kochar",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. Tejaswi Prasad P.V",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. R. Vigneshwaran",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. Ninad Mudaraddi",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. Abinaya Krishnan",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. Monikha T",
+     "dept": "Cornea & Refractive Surgery"
+    },
+    {
+     "name": "Dr. Pamona Samson",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. V.P. Meeralakshmi",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Sivadharshini S.M",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Sruthi M",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Suganya B",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Srinandhini S",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Vijayaprabha R",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Meghana Grandhi",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Sabarinath A",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Prabhu Krishna",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Mounika P",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Youvavisuda S",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Lakshmi Pradha A",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Shakeera Banu A.J.",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Naveena M",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Aparajitha Bondili",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Sangeetha S",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. A.G. Akshaya",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Rajabharani R",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Vishalini G",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Rihana A",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Rekha S",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Priyadharshini P.V",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Manjuroja T",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Leenu Jeris W",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Pitti Sravya",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Tamil Selvi S",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Ambika S",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. Najma Salim",
+     "dept": "General Ophthalmology"
+    },
+    {
+     "name": "Dr. George Varghese Puthuran",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. S.R. Krishnadas",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. Manju R Pillai",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. R. Sharmila",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. H. Kasthuri Bai",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. S. Vidya Raja",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. Deeba Ishrath",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. A. Vijayalakshmi",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. Raji Koshy Daniel",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. Peethala Maheswari",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. Sahana K",
+     "dept": "Glaucoma Services"
+    },
+    {
+     "name": "Dr. S. Mahesh Kumar",
+     "dept": "Neuro-Ophthalmology"
+    },
+    {
+     "name": "Dr. A. Kowsalya",
+     "dept": "Neuro-Ophthalmology"
+    },
+    {
+     "name": "Dr. K.N. Jayasri",
+     "dept": "Neuro-Ophthalmology"
+    },
+    {
+     "name": "Dr. Usha Kim",
+     "dept": "Oculoplasty & Ocular Oncology"
+    },
+    {
+     "name": "Dr. Meghana Tanwar",
+     "dept": "Oculoplasty & Ocular Oncology"
+    },
+    {
+     "name": "Dr. Vinitha L Rashme",
+     "dept": "Oculoplasty & Ocular Oncology"
+    },
+    {
+     "name": "Dr. P. Vijayalakshmi",
+     "dept": "Paediatric Ophthalmology & Strabismus"
+    },
+    {
+     "name": "Dr. Shashikant Shetty",
+     "dept": "Paediatric Ophthalmology & Strabismus"
+    },
+    {
+     "name": "Dr. A. Rupa",
+     "dept": "Paediatric Ophthalmology & Strabismus"
+    },
+    {
+     "name": "Dr. B. Sahithya",
+     "dept": "Paediatric Ophthalmology & Strabismus"
+    },
+    {
+     "name": "Dr. Nithya Sridharan",
+     "dept": "Paediatric Ophthalmology & Strabismus"
+    },
+    {
+     "name": "Dr. M. Elackiya",
+     "dept": "Paediatric Ophthalmology & Strabismus"
+    },
+    {
+     "name": "Dr. Antony Arokiadass B",
+     "dept": "Paediatric Ophthalmology & Strabismus"
+    },
+    {
+     "name": "Dr. K. Naresh Babu",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. T.P. Vignesh",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Renu P Rajan",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Girish V Baliga",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. S. Bhavani",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. V. Muthukrishnan",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Ramya J",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Sivaraman G",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Athul S. Puthalath",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Aravindh K",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Konduru Rishitha",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Rajiv Pardasani",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Shreyas Sunder Gore",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. M. Nivedita",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. Harshini G.V",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. R. Kim",
+     "dept": "Retina-Vitreous"
+    },
+    {
+     "name": "Dr. S.R. Rathinam",
+     "dept": "Uvea Services"
+    },
+    {
+     "name": "Dr. T. Radhika",
+     "dept": "Uvea Services"
+    },
+    {
+     "name": "Dr. R. Vedhanayaki",
+     "dept": "Uvea Services"
+    },
+    {
+     "name": "Dr. S. Anjana",
+     "dept": "Uvea Services"
+    },
+    {
+     "name": "Dr. E. Rajashree",
+     "dept": "Uvea Services"
+    },
+    {
+     "name": "Dr. Lisa Sunny",
+     "dept": "Uvea Services"
+    },
+    {
+     "name": "Dr. S. Lalitha Prajna",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. A. Ravichandar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jelliffe J",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. R. Banushree",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. A.P. Arun Prakaash",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Jayanthnath R.",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Krishnarajan P.",
+     "dept": "General Medicine"
+    }
+   ]
   }
  ]
 }
