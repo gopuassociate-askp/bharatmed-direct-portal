@@ -896,4 +896,5 @@ Not done: Fortis Kangra (not on the Fortis site).
 | ACPM Medical College and Hospital Dhule | 58 |
 | Mamata General Hospital Khammam | 185 |
 | Jindal Institute of Medical Sciences Hisar | 66 |
-| Adichunchanagiri Hospital, B.G. Nagara (Mandya) | https://bgsaims.edu.in/nmc-staff-list-aims/ | 130 | 30 Dec 2026 |
+| Adichunchanagiri Hospital, B.G. Nagara (Mandya) | 130 |
+| Dr. N. D. Desai Medical College and Hospital, Nadiad | 122 |
