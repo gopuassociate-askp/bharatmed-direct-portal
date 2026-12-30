@@ -207902,6 +207902,26 @@
     {
      "name": "Dr. Zubair Ahmad Dand",
      "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Lubna Naseer",
+     "dept": "Immunohaematology and Blood Transfusion"
+    },
+    {
+     "name": "Dr. Mahima Sharma",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Shiffali Sarngal",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Himanshu Rana",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ravi Kumar",
+     "dept": "Pathology"
     }
    ]
   },
