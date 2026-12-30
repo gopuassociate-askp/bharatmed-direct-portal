@@ -104669,7 +104669,7 @@
    "phone": "",
    "book": "https://www.neigrihms.gov.in/department.html",
    "source": "https://www.neigrihms.gov.in/authorityMedicalcollege.html",
-   "note": "Clinical faculty from the institute's medical college faculty list, with extra names from its own pages for Cardiology, Orthopaedics, Obstetrics, Anaesthesiology, Burns & Plastic and Paediatric Surgery. Other department pages were not opened, so the list may be partial; two entries giving only a first name were left out. Missing departments added on 26 Dec 2026 from the same site.",
+   "note": "Clinical faculty from the institute's medical college faculty list, with extra names from its own pages for Cardiology, Orthopaedics, Obstetrics, Anaesthesiology, Burns & Plastic and Paediatric Surgery. Other department pages were not opened, so the list may be partial; two entries giving only a first name were left out. Missing departments added on 26 Dec 2026 from the same site. Extra names added from the institute's own medical college page (undated).",
    "doctors": [
     {
      "name": "Dr. Kyrshanlang G. Lynrah",
@@ -104922,6 +104922,26 @@
     {
      "name": "Dr. Mahendra Thakre",
      "dept": "Neurology"
+    },
+    {
+     "name": "Dr. Y. Khonglah",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Jaya Mishra",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Evarisalin Marbaniang",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Biswajit Dey",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Shikha",
+     "dept": "Dermatology"
     }
    ]
   },
