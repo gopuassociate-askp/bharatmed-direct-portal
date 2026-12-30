@@ -871,3 +871,9 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Manipal Hospital Kanakapura Road, Bengaluru | 115 |
 | Manipal Hospital Electronic City, Bengaluru | 68 |
 | Manipal Hospital Gurugram | 69 |
+| Manipal Hospital Yelahanka, Bengaluru | 120 |
+| Manipal Hospital Mangaluru (KMC Ambedkar Circle) | 132 |
+| Manipal Hospital Ghaziabad | 55 |
+| Manipal Hospital Patiala | 47 |
+| Manipal Hospital Siliguri | 43 |
+| Manipal Hospital Doddaballapur | 27 |
