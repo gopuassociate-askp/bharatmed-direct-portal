@@ -325,7 +325,7 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
-30 Dec 2026 06:25 IST | doctor lists, Part B (hospitals with no list, in his Chrome) | Manipal Bengaluru units (Whitefield, Yeshwanthpur, Hebbal, Sarjapur Road); Manipal Gurugram | main chat round
+30 Dec 2026 06:25 IST (widened 06:35) | doctor lists, Part B (hospitals with no list, in his Chrome) | Manipal units: Bengaluru (Whitefield, Yeshwanthpur, Hebbal, Sarjapur Road, Varthur Road, Jayanagar, Malleshwaram, Millers Road, Kanakapura Road, Electronic City, Yelahanka, Doddaballapur), Mangaluru, Ghaziabad, Patiala, Siliguri, Gangtok Rangapani; Manipal Gurugram | main chat round
 
 
 
