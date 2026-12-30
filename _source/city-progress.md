@@ -406,3 +406,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: merged new names for GMC Anantnag (Apr 2026 list) and Kokrajhar MCH (Jan 2026 list). Skipped GMC Rajnandgaon Aug 2025 PDF (unreadable), Dhanbad/Bikaner/Kota/Hamirpur/Haldwani (no readable current own-site list).
 - 2026-12-30: added GMC Handwara (own faculty page), new city Handwara.
 - 2026-12-30: merged new names for GMC Kathua (Mar 2026 list).
+- 2026-12-30: merged new names for Agartala GMC (Aug 2025 list).

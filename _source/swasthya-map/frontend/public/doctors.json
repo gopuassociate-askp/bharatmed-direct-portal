@@ -145605,8 +145605,8 @@
    "state": "Tripura",
    "phone": "",
    "book": "https://agmc.ac.in/view-faculty-list",
-   "source": "https://agmc.ac.in/view-faculty-list",
-   "note": "Partial: taken from the college's own faculty list pages (stored copies; only about half the pages could be read, and pages overlapped) and its anaesthesiology faculty file. Surgery, orthopaedics, paediatrics, ENT, psychiatry, radiology and other departments are missing or thin because the site refused the reader for the rest and for its full faculty list of August 2025. Missing departments added on 27 Dec 2026 from the same site. Names added from the college faculty list (August 2025) on agmc.ac.in.",
+   "source": "https://agmc.ac.in/view-faculty-list ; https://agmc.ac.in/sites/default/files/documents/Faculty%20List%20%28August%202025%29.pdf",
+   "note": "Partial: taken from the college's own faculty list pages (stored copies; only about half the pages could be read, and pages overlapped) and its anaesthesiology faculty file. Surgery, orthopaedics, paediatrics, ENT, psychiatry, radiology and other departments are missing or thin because the site refused the reader for the rest and for its full faculty list of August 2025. Missing departments added on 27 Dec 2026 from the same site. Names added from the college faculty list (August 2025) on agmc.ac.in. Also checked against the college faculty list (Aug 2025).",
    "doctors": [
     {
      "name": "Dr. Subhash Ranjan Das",
@@ -146187,6 +146187,18 @@
     {
      "name": "Dr. Achinta Pal",
      "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sanjana Goswami",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Prasenjit Majumder",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Bhupati Ranjan Reang",
+     "dept": "Transfusion Medicine"
     }
    ]
   },
