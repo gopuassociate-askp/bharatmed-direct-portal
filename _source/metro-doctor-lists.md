@@ -901,3 +901,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Banas Medical College and Research Institute, Palanpur | 127 |
 | Meenakshi Medical College Hospital, Kanchipuram | 143 |
 | Avitis Super Speciality Hospital, Nemmara (Palakkad) | 43 |
+| Medicover Hospitals Navi Mumbai, Kharghar | 56 |

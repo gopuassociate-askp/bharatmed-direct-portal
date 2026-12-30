@@ -250405,6 +250405,244 @@
      "dept": "Radiology"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP27P26197510"
+   ],
+   "name": "Medicover Hospitals Navi Mumbai (Bharati Vidyapeeth Medicover), Sector 10, Kharghar",
+   "city": "Kharghar, Raigarh",
+   "state": "Maharashtra",
+   "phone": "",
+   "book": "",
+   "source": "https://www.medicoverhospitals.in/doctors/navi-mumbai",
+   "note": "Doctors from Medicover's own Navi Mumbai doctor list (its one Navi Mumbai hospital is at Kharghar), read on 30 Dec 2026 in a browser; the page carries no date. City name follows the PIN register's spelling of Raigad district.",
+   "doctors": [
+    {
+     "name": "Dr. Nitin Dasharath Tawte",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vanita Mande",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Yogini Shah",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Himani Gupta",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sameer Purushottam Mande",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Prashant D Purkar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Piyush Singhania",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Pramod Tukaram Bhor",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Amar Kulkarni",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Kalpaana Gupta",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Pawan Ojha",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Arvind J Vatkar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Amit Nagrik",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Vijeta Kishor Bagade",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Nishu Ojha",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sameer Vankar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Tamiruddin Dawande",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Rahulkumar Narayan Chavan",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rohan Bhiwgade",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vrukshal Shamkuwar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Rajendra Waghela",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rahul Davari",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Anuranjita Pallavi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Pooja Pardhi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Shriram Nawade",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Keshav Dada Kale",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Amol R Jadhav",
+     "dept": "Liver Transplant Surgery"
+    },
+    {
+     "name": "Dr. Harish Naik",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Shahid Patel",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Josna Dhammdeep Humane",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sawan Kumar Pawar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Anup Mahajani",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Aishwarya Vishal Bandewar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tanmesh Kumar Sahu",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Binota Singh",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Sarang Paramhans Bajpai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Chirag Vaja",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vikas Dayanand Bhise",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Bhooshan Gondse",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Meghana Choudhary Sharma",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Raosaheb Taru Rathod",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Varun Agarwal",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Swapnil Patil",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Dipak Ahire",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Sajal Rajkumar Mahajan",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Jayendra Giridhar Yadav",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Shireesha Gugloth",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Badal Shivnarayan Taori",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Prashant Gaikwad",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. Vikram Anil Dharap",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Sai Mehta",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Md Shahabuddin",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Alamgir Khan",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Muralidaran C",
+     "dept": "Haematology (blood)"
+    },
+    {
+     "name": "Dr. Marwa Rafique Deshmukh",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Tanay Sinha",
+     "dept": "Pulmonology"
+    }
+   ]
   }
  ]
 }
