@@ -412,3 +412,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: abroad: The Karen Hospital, Nairobi (new hospital + 13 consultants from own Find a Doctor page, partial). Tashkent Intl Clinic, Lagoon, Mediheal: no own-site doctor list readable.
 - 2026-12-30: abroad: AKUH Nairobi merged with own PDF (+1).
 - 2026-12-30: GMC Udhampur merged +5 (34) from own NMC May 2026 list.
+- 2026-12-30: NCR Institute of Medical Sciences Meerut added (new, ~150 clinical faculty, own April 2026 pro-forma; OCR note).
