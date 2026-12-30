@@ -162336,7 +162336,7 @@
    "phone": "",
    "book": "https://kokrajharmch.assam.gov.in/contact-us",
    "source": "https://kokrajharmch.assam.gov.in/sites/default/files/public_utility/Faculty%20Details%20as%20of%20Jan%2726_0.pdf",
-   "note": "Clinical departments from the college's own faculty details list as of January 2026; pre-clinical, pathology and microbiology left out, and one entry with only an initial for a surname left out.",
+   "note": "Clinical departments from the college's own faculty details list as of January 2026; pre-clinical, pathology and microbiology left out, and one entry with only an initial for a surname left out. Clinical faculty also checked against the college faculty list (Jan 2026).",
    "doctors": [
     {
      "name": "Dr. Chandana Kakati",
@@ -165272,7 +165272,7 @@
    "phone": "01932-227625",
    "book": "https://gmcanantnag.ac.in/PDFs/OPD%20Schedule.pdf",
    "source": "https://gmcanantnag.ac.in/PDFs/FacultyList.pdf",
-   "note": "Clinical faculty from the college's own faculty list (pages dated 1 April 2026); pre-clinical, pathology and microbiology staff left out. The college list also covers its maternity and child hospital (MCCH), a separate place.",
+   "note": "Clinical faculty from the college's own faculty list (pages dated 1 April 2026); pre-clinical, pathology and microbiology staff left out. The college list also covers its maternity and child hospital (MCCH), a separate place. Clinical faculty also checked against the college faculty list (April 2026).",
    "doctors": [
     {
      "name": "Dr. Anjum Shamim",
@@ -165449,6 +165449,30 @@
     {
      "name": "Dr. Mohammad Saleem Dar",
      "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Syed Nawaz Ahmad",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shahid Bashir Wani",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Ishtiyaq Ahmad Dar",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Ashfaq Ahmad Naqash",
+     "dept": "Radiation Oncology"
+    },
+    {
+     "name": "Dr. Ather Hafiz",
+     "dept": "Transfusion Medicine"
+    },
+    {
+     "name": "Dr. Syed Maqbool Ahmad Shah",
+     "dept": "Cardiology"
     }
    ]
   },
