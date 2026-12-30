@@ -71,7 +71,7 @@ These need a district-to-city match in the app (for example Gurgaon district to 
 | Alwar | Rajasthan | 301 | 309 |
 | Kanniyakumari | Tamil Nadu | 629 | 277 |
 | Anand | Gujarat | 388 | 274 | filled 30 Dec |
-| Hisar | Haryana | 125 | 269 |
+| Hisar | Haryana | 125 | 269 | filled 30 Dec |
 | Jaunpur | Uttar Pradesh | 222, 223 | 268 |
 | Buldhana | Maharashtra | 443 | 262 |
 | Hoshiarpur | Punjab | 146 | 258 | filled 30 Dec |

@@ -895,3 +895,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Zydus Hospital Anand | 45 |
 | ACPM Medical College and Hospital Dhule | 58 |
 | Mamata General Hospital Khammam | 185 |
+| Jindal Institute of Medical Sciences Hisar | 66 |

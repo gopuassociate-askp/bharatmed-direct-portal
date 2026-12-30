@@ -246063,6 +246063,286 @@
      "dept": "Cardiology (heart)"
     }
    ]
+  },
+  {
+   "ids": [
+    "h9692",
+    "h9628",
+    "j1847"
+   ],
+   "name": "Jindal Institute of Medical Sciences (N. C. Jindal), Hisar",
+   "city": "Hisar",
+   "state": "Haryana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.ncjims.org/departments.html",
+   "note": "Doctors listed under each department on the hospital's own departments page, read on 30 Dec 2026; physiotherapy and two single-name entries left out. The page carries no date.",
+   "doctors": [
+    {
+     "name": "Dr. Satya Narayan",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Deepak Garg",
+     "dept": "Medical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Rajat Kamra",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Naveen Saini",
+     "dept": "Surgical Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Abhijeet Tiwari",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Neeraj Monga",
+     "dept": "Cardiac Anaesthesia (heart)"
+    },
+    {
+     "name": "Dr. Animesh Agarwal",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Deepak Bhardwaj",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Vijay Kumar",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mayank Mathur",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Jayesh Gupta",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Manisha Sharma",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sunil Goel",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Parikh Sankalp",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Neha Garg",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Jagbir Singh",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Disha Arora",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Ritu Sangwan",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Raj Kumar Sharma",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Sahil Punia",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Vikas Jain",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Deepak Mittal",
+     "dept": "General and Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Ravi Hissaria",
+     "dept": "General and Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Jatin Bedi",
+     "dept": "General and Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Inderjeet Khurana",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sandeep Chaudhary",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Renu Duhan",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Naveen Kumar",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Pranav Singhal",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sidharth Baheti",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vishal Gupta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sahil Girdhar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Astha Jain",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Anjali Bisht",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Manu Siddharth",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sunil Agrawal",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Parveen Monga",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Sundeep Pannu",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Kumika Kansal",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Ritika Baheti",
+     "dept": "ENT, Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Mohit Vashisth",
+     "dept": "ENT, Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Vashi Gupta",
+     "dept": "ENT, Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Nitin Singh",
+     "dept": "ENT, Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Shilpa Khetarpal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shaveta Aggarwal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Shilpa Kumari",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Devinder Jasuja",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Shubham Mehta",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Ritu Chopra",
+     "dept": "Anaesthesia, Critical Care and Pain"
+    },
+    {
+     "name": "Dr. Varun Gupta",
+     "dept": "Anaesthesia, Critical Care and Pain"
+    },
+    {
+     "name": "Dr. Monica Goyal",
+     "dept": "Anaesthesia, Critical Care and Pain"
+    },
+    {
+     "name": "Dr. Varuna Singal",
+     "dept": "Anaesthesia, Critical Care and Pain"
+    },
+    {
+     "name": "Dr. Shinjini Lahari",
+     "dept": "Anaesthesia, Critical Care and Pain"
+    },
+    {
+     "name": "Dr. Vinay Rohilla",
+     "dept": "Anaesthesia, Critical Care and Pain"
+    },
+    {
+     "name": "Dr. Soni Khurana",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Teenu Singh",
+     "dept": "Radiology and Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Pankaj Kumar",
+     "dept": "Radiology and Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Anu Sharma",
+     "dept": "Radiology and Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Chiranji Lal Goel",
+     "dept": "Radiology and Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Parveen Raheja",
+     "dept": "Radiology and Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Himanshu Pruthi",
+     "dept": "Radiology and Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Lalit Mohan",
+     "dept": "Radiology and Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Nirvan Sharma",
+     "dept": "Radiology and Interventional Neuroradiology"
+    },
+    {
+     "name": "Dr. Gaurav Prashar",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Alka Bishnoi",
+     "dept": "Endocrinology (diabetes, hormones)"
+    },
+    {
+     "name": "Dr. M S Senthilnathan",
+     "dept": "Nuclear Medicine"
+    }
+   ]
   }
  ]
 }
