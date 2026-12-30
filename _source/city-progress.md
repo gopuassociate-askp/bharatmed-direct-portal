@@ -338,6 +338,7 @@ Done 28 Dec 2026 (Chrome on his computer, official PDF): Jabalpur, list as on 05
 
 Before starting a hospital or a city, add one line below, commit and push it to main first. Remove the line when the batch is merged.
 Ignore a claim older than 3 hours (that run probably stopped). Format: `date time IST | job | city or hospital | who`.
+30 Dec 2026 18:20 IST | blank PIN prefixes: step 1 postal district mapping (postal/india-pin-prefix.json, _source/tools/build-postal-index.py), then step 2 empty districts | all | Claude Duet rounds thread
 
 
 
