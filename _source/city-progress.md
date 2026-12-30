@@ -436,3 +436,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 30 Dec 2026: Government Theni Medical College new (+ guide.html city Theni), own NMC list July 2024, clinical depts (no General Surgery)
 - 30 Dec 2026: Government Dharmapuri Medical College new (+ guide.html city Dharmapuri), own department pages
 - 30 Dec 2026: M S Ramaiah Medical Teaching Hospital merged from own NMC faculty list Sept 2026 (clinical depts)
+- 30 Dec 2026: GMC Dindigul new (partial: General Medicine + General Surgery only) + guide.html city Dindigul
