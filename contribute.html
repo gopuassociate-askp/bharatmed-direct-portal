@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help us complete the directory</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:#f8fafc;color:#0f172a;line-height:1.5}
+header{background:#312e81;color:#fff;padding:14px 16px;display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}header a{color:#fff;font-size:14px}
+header b{font-size:17px}.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}h1{font-size:26px;line-height:1.25;margin:8px 0 6px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px;margin-top:16px}
+label{display:block;font-size:14px;font-weight:600;margin-top:14px}input[type=text],input[type=tel],input[type=url],input[type=search],input[type=password],textarea,select{width:100%;margin-top:6px;padding:11px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;font-weight:400;background:#fff}
+button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:600;background:#4338ca;color:#fff;cursor:pointer;text-decoration:none}button:disabled{background:#94a3b8}
+.muted{color:#475569;font-size:13px}.note{background:#fffbeb;border:1px solid #fde68a;color:#713f12;border-radius:12px;padding:14px;font-size:13px;margin-top:16px}
+.tab{background:#fff;color:#312e81;border:2px solid #c7d2fe;min-height:72px}.tab.on{background:#4338ca;color:#fff;border-color:#4338ca}.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px}.ok{background:#d1fae5;color:#065f46}.self{background:#fef3c7;color:#78350f}
+#msg{margin-top:14px;font-weight:600}[hidden]{display:none!important}</style><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#9a3412"><script src="/app.js" defer></script>
+</head><body>
+<header><b>BharatMed Direct · Swasthya Map</b><span><a href="/india?view=in">India</a> &nbsp;·&nbsp; <a href="/?view=world">International</a></span></header>
+<div class="wrap">
+<h1>Help us complete the directory</h1>
+<p>Know a hospital or doctor that is missing? Anyone can add one: a patient, a doctor, hospital staff or a student. It is free and takes two minutes.</p>
+<p lang="hi">कोई अस्पताल या डॉक्टर सूची में नहीं है? कोई भी जोड़ सकता है: मरीज़, डॉक्टर, अस्पताल का स्टाफ़ या छात्र। निःशुल्क, दो मिनट।</p>
+<form class="card" id="f">
+<label>I am a *<select name="role" required><option value="">Choose</option><option>Patient or family member</option><option>Doctor</option><option>Hospital staff</option><option>Student</option><option>Someone else</option></select></label>
+<label>Hospital or clinic name *<input type="text" name="hospital" required maxlength="160"></label>
+<label>City or town *<input type="text" name="city" required maxlength="80"></label>
+<label>State or region<input type="text" name="state" maxlength="80"></label>
+<label>Country *<select name="country" id="country" required><option value="">Choose</option></select></label>
+<label>Page where the doctors are listed (the hospital's own website or a government page)<input type="url" name="source" maxlength="300" placeholder="https://"></label>
+<label>Doctors you know there, one per line: name, then speciality<textarea name="doctors" rows="5" maxlength="2000" placeholder="Dr. A Sharma - Urology&#10;Dr. B Jain - ENT"></textarea></label>
+<label>Hospital phone, if you know it<input type="tel" name="phone" maxlength="20"></label>
+<label style="font-weight:400;display:flex;gap:10px;align-items:flex-start"><input type="checkbox" name="consent" id="consent" required style="margin-top:5px"><span id="ctext">I agree that what I send may be shown in this directory after an automatic check. I will not send private health details about any patient.</span></label>
+<p><button id="go">Send</button></p>
+<div id="msg" role="status"></div>
+</form>
+<div class="note"><strong>How it works</strong>
+<ol><li>We check each submission automatically: the hospital must be real and the page you give must show the same names.</li>
+<li>Please send only information that is public: names, specialities, a hospital phone number. Do not send personal mobile numbers or any patient information.</li>
+<li>Nothing here is a ranking, recommendation or medical advice.</li>
+<li>You can ask us to remove a name at any time.</li></ol></div>
+<p><a href="/join">Are you the doctor or hospital? List yourself here →</a></p>
+</div>
+<script>
+const $=id=>document.getElementById(id), f=$('f');
+fetch('/countries.json').then(r=>r.json()).then(l=>{for(const c of l){const o=document.createElement('option');o.value=c.name;o.textContent=c.name;$('country').appendChild(o)}$('country').value='India'}).catch(()=>{});
+const rule={India:'Under India\'s Digital Personal Data Protection Act, 2023, I agree that the names and public details I send may be shown here. I send no patient information.',
+ 'United Kingdom':'I agree, under UK data protection law, that the public details I send may be shown here. I send no patient information.',
+ Germany:'I agree, under the EU GDPR, that the public details I send may be shown here. I send no patient information.'};
+$('country').onchange=()=>{$('ctext').textContent=rule[$('country').value]||$('ctext').textContent};
+f.onsubmit=async e=>{e.preventDefault();$('go').disabled=true;$('msg').textContent='Checking, this takes a few seconds...';
+ const d=Object.fromEntries(new FormData(f));d.consent=$('consent').checked;
+ try{const r=await fetch('/api/found-doctors/contribute',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+  const j=await r.json();$('msg').textContent=j.message||'Could not send. Please try again.';if(j.ok)f.reset()}
+ catch(x){$('msg').textContent='Could not send. Check your internet and try again, or use the form on the listing page.'}
+ $('go').disabled=false};
+</script></body></html>

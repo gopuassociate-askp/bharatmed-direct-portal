@@ -9,6 +9,10 @@
       "destination": "http://189.72.180.193:8787/listed.json"
     },
     {
+      "source": "/api/found-doctors/contribute",
+      "destination": "http://189.72.180.193:8787/contribute"
+    },
+    {
       "source": "/api/found-doctors/join",
       "destination": "http://189.72.180.193:8787/join"
     },
