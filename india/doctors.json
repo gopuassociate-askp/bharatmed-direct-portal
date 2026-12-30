@@ -241868,6 +241868,801 @@
      "dept": "Critical Care"
     }
    ]
+  },
+  {
+   "ids": [
+    "i5400",
+    "aHOSP29P163233",
+    "j205"
+   ],
+   "name": "Medicover Hospitals Kurnool, near RTC Bus Stand, Kurnool",
+   "city": "Kurnool",
+   "state": "Andhra Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://www.medicoverhospitals.in/doctors/kurnool",
+   "note": "Doctors from the hospital group's own Kurnool doctor page, read on 30 Dec 2026 in a browser; one single-name entry left out.",
+   "doctors": [
+    {
+     "name": "Dr. M Naga Suresh",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. N Chaitanya Kumar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. B S Praveen Kumar",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. C A Santosh Varma",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ganesh Kumar Reddy Mundla",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. C Manjunath",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. T V Sunil Yadav",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. S Abdul Samad",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Bala Praveen Kumar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Jyotsna T",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Vishwa Kumar K S",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sarayu Reddy",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. C S Theja Nandan Reddy",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Bhargava Vyas A N",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nikhila G Shetty",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. P Abdul Samad",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Suvarna lakshmi Kalli",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Y Raghu Nandini",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Srujana A",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Shashi Kiran Somala",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. K Sindhura",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Siddharth Herur",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Sharath YG",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Neeli Siva Phaneendra",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. T Aamarasimha Reddy",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. YSN Chandra Sekhar",
+     "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP28P139615",
+    "j374"
+   ],
+   "name": "Medicover Hospitals Srikakulam, Byravanipeta, Srikakulam",
+   "city": "Srikakulam",
+   "state": "Andhra Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://www.medicoverhospitals.in/doctors/srikakulam",
+   "note": "Doctors from the hospital group's own Srikakulam doctor page, read on 30 Dec 2026 in a browser; a pathologist left out.",
+   "doctors": [
+    {
+     "name": "Dr. Karunakara Padhy",
+     "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
+    },
+    {
+     "name": "Dr. Daneti Sridhar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. B Annaji Rao",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. P Muralidhara Rao",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Siva Prasad Annepu",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Manchu Chaithanya",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Reddy Vara Prasad Babu",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Vidyasagar Korla",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Anirudh Kumar Paidi",
+     "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
+    },
+    {
+     "name": "Dr. Rayapureddi Ranganadha Rao",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Manoj Kumar Sistu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. S Sandeep Varma Kosuri",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Sridhar Balaga",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Sriranga Modalavalasa",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Yogesh Boddepalli",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Malla Phanindra",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Kuntilla Amulya",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Usha Kumari Tamminaina",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Kalyani Hanumanthu",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sateesh Pydi",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Swarnalatha Gummadi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Balaga Rajani",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Bala Surya Prakash Kota",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Paila Ramesh",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Amara Karteek",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Rangumudri Swamy Naidu",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Sanath Kumar Bolimera",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Alla Bhagyaraj",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Bendi Srinivasa Rao",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Gunta E C Vidyasagar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pragada Susmitha",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Gowthami Kamminana",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sampathi Rao Srinivas",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Nimmakayala Preetam",
+     "dept": "Critical Care"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "j581"
+   ],
+   "name": "Tirumala Medicover Hospitals, near RTC Complex, Vizianagaram",
+   "city": "Vizianagaram",
+   "state": "Andhra Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://www.medicoverhospitals.in/doctors/vizianagaram",
+   "note": "Doctors from the hospital group's own Vizianagaram doctor page, read on 30 Dec 2026 in a browser.",
+   "doctors": [
+    {
+     "name": "Dr. Kodali Tirumala Prasad",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Imandi Krishna Shanthi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Godi Venkata Rajya Lakshmi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Dharmarao Naidu",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. K Taraka Ravi Kiran",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Reddi Sudheer Naidu",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Reddi Durga Sai Kumar",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Reddi Sivakumar",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Chukka Sanyasi Naidu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. S Chandra Kumari",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Jaswanth Kumar Dola",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. J Sri Kiran",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Chappa Bhavani Shankar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Veluvarthi Vijay",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. R V Durga Prasad",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kota Gandhi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jagadeeswara Rao Amballa",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Sandeep Naidu Pathivada",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. V Raja Ram Naidu",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Manju Bhargavi Chappa",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Chokkakula Suneetha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Bendi Srinivasa Rao",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Poojitha Pathivada",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sireesha Budumuru",
+     "dept": "Internal Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP36P133370",
+    "j6595"
+   ],
+   "name": "Medicover Hospitals Nizamabad, beside LIC Office, Yellammagutta, Nizamabad",
+   "city": "Nizamabad",
+   "state": "Telangana",
+   "phone": "",
+   "book": "",
+   "source": "https://www.medicoverhospitals.in/doctors/nizamabad",
+   "note": "Doctors from the hospital group's own Nizamabad doctor page, read on 30 Dec 2026 in a browser.",
+   "doctors": [
+    {
+     "name": "Dr. Suresh Jaju",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sadanand Reddy",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Bolisetti Ramesh",
+     "dept": "Critical Care"
+    },
+    {
+     "name": "Dr. Vanu Aleti",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. A Sathish Yadav",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Ajaykumar Vishwanath Patil",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. CH Nagaraju",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Alok N Rathi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Malu Anand Nandkishore",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sandeep Rao",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Srikrishnaditya Manne",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. G Ravi Kiran",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Manoj Kumar D",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Chaitanya Kumar",
+     "dept": "Radiation Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Anyapu Deepak",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Anumalla Phani Krishna",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Samir Jaju",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Rekulapalli Manideep Reddy",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Rakesh Kumar Kodakandla",
+     "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
+    },
+    {
+     "name": "Dr. Billa Sharanya",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rahul Gundem",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. C Sai Charan Gupta",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Jagadeesh Chandra Bose Y",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. K Dilip Kumar",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Mohd Moseen",
+     "dept": "Neurology (brain and nerves)"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "i5853",
+    "aHOSP28P96158"
+   ],
+   "name": "KIMS Saveera Hospital, Sri Nagar Colony, Anantapur",
+   "city": "Anantapur",
+   "state": "Andhra Pradesh",
+   "phone": "",
+   "book": "",
+   "source": "https://www.kimshospitals.com/anantapur/",
+   "note": "Doctors from the speciality pages of the hospital's own KIMS Anantapur site, read on 30 Dec 2026 in a browser; laboratory, pathology and physiotherapy staff left out.",
+   "doctors": [
+    {
+     "name": "Dr. P Venkata Simha",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Gorla Vishnu Priyanka",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Mopuri Chaitanya Kumar Reddy",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Kalyan Kumar K",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Mahaboob Basha Syed",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Tammineni Medara Suma",
+     "dept": "Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Pradeep Krishna G",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Spandana Komma",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Pervez Nawaz Sanakhan",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sudeep Varma",
+     "dept": "Paediatric Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Mohammed Farooq Kunde",
+     "dept": "Paediatric Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Sandeep Reddy K",
+     "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
+    },
+    {
+     "name": "Dr. Gazula Pavan",
+     "dept": "CTVS (Cardiothoracic and Vascular Surgery)"
+    },
+    {
+     "name": "Dr. Dinesh Muthuluru",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Gajjala Ramesh Reddy",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Manoj Boda",
+     "dept": "Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. S Abeeb Raja",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. Raghavendra Chowdary",
+     "dept": "Surgical Gastroenterology (stomach and liver)"
+    },
+    {
+     "name": "Dr. R Srinivas Reddy",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Penchula Pradeep Batta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sai Sujith Kora",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. K R Adithya",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. P Karthik Reddy",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. Abhishek C",
+     "dept": "Neurology (brain and nerves)"
+    },
+    {
+     "name": "Dr. C Anil",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Mohana Murali Krishna N",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Badarinath Reddy V",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Sameer Jan Guttur",
+     "dept": "Nephrology (kidney)"
+    },
+    {
+     "name": "Dr. Durga Prasad",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. M G Dhanush Yadav",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. A Mahesh",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Manohar Gandhi C",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Mounika Reddy Kanduluru",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Swetha Komma",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. N Geetha Rani",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Pothireddy Sruthi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. B Mounika",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. C Ravi Shankar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Chandra Sekhar Talari Sree",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sai Suraj",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Karanam Sandhya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mohammad Ayesha Shabreen",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Swathi T",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Avaneesh Sandupatla",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sathyala Kavyapranavi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Aparna Losari",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tejonath K",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kurugodu Jeevana",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. P Kalyan Ram",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. B Yogeswar",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. T Jayaprakash Reddy Tatigutla",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Yasho Vardhan Mangisetty",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Koripi Kondala Rao",
+     "dept": "Pulmonology"
+    },
+    {
+     "name": "Dr. Veera Venkata Sri Krishna Nunna",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Y Madhu Madhav Reddy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. T Harish Reddy",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Chinnapolu Deepa",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Pritviraj S K",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. R Raghavendra Reddy",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ravirala Roja",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Aparna A",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. S Praveen",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Kammiti Varuntez",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. C Guru Vijay",
+     "dept": "Rheumatology"
+    },
+    {
+     "name": "Dr. Jampanapalli Snigdha",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Y Mahesh Babu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. M Vaibhav",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Audhitya Thallam",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Sunil Kumar N",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Harish Mullaguri",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Thota Bandhavi",
+     "dept": "Dentistry"
+    }
+   ]
   }
  ]
 }

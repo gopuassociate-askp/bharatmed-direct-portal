@@ -879,3 +879,8 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Manipal Hospital Doddaballapur | 27 |
 | Aster MIMS Hospital Kottakkal (Malappuram) | 108 |
 | Aster Ramesh Hospital Ongole | 25 |
+| Medicover Hospitals Kurnool | 26 |
+| Medicover Hospitals Srikakulam | 34 |
+| Tirumala Medicover Hospitals Vizianagaram | 24 |
+| Medicover Hospitals Nizamabad | 25 |
+| KIMS Saveera Hospital Anantapur | 71 |

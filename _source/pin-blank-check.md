@@ -4,7 +4,7 @@ How the site works: a PIN code's first 3 digits (india/hdata/pin3.json) give a s
 
 PIN prefixes checked: 411.
 
-Update 30 Dec 7:10 AM: Malappuram filled (Aster MIMS Hospital Kottakkal), so PIN 676 and 679 show doctors once the city files rebuild. Aster Ramesh Hospital Ongole added under Ongole; PIN 523 (Prakasam) now belongs in list A. Expected count still showing no doctors after the rebuild: 266. Showing no doctors: 268.
+Update 30 Dec 7:10 AM: Malappuram filled (Aster MIMS Hospital Kottakkal), so PIN 676 and 679 show doctors once the city files rebuild. Aster Ramesh Hospital Ongole added under Ongole; PIN 523 (Prakasam) now belongs in list A. Then filled: Kurnool (518), Srikakulam (532), Vizianagaram (535), Nizamabad (503), Anantapur (515). Expected count still showing no doctors after the rebuild: 261. Showing no doctors: 268.
 
 ## A. Doctors exist but the district name does not match the city name (40 PIN prefixes)
 These need a district-to-city match in the app (for example Gurgaon district to Gurugram), not new data. Not changed here, because rounds write only to india/doctors.json.
