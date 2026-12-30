@@ -214005,7 +214005,7 @@
    "phone": "",
    "book": "https://www.amritahospitals.org/faridabad",
    "source": "https://webfiles.amrita.edu/2025/12/sZydMfCY-nmc-faculty-details-fbd-2025-2026.pdf",
-   "note": "Faculty and senior residents of clinical departments from the medical college faculty list (2025-26) on the Amrita site; tutors, junior residents and non-clinical departments left out.",
+   "note": "Faculty and senior residents of clinical departments from the medical college faculty list (2025-26) on the Amrita site; tutors, junior residents and non-clinical departments left out. Faculty additions from the Amrita NMC faculty list 2025-26 (Faridabad). Tutors and residents not included.",
    "doctors": [
     {
      "name": "Dr. Aayush Chawla",
@@ -214794,6 +214794,202 @@
     {
      "name": "Dr. Suman M S",
      "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Prabhat Kumar Choudhary",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vandana Dave",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Bhadra Kishore Mishra",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Meetu Agarwal",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Sandeep Saluja",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Saroj Sharma",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Sushil Kumar",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Arun Kumar Harith",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Arjun Kumar Singhal",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. M Diravyaseelan",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Pratip Jana",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Abhishek Singh Chauhan",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Chitrangada Mistry",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Satya Vir Singh",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Nitesh Chauhan",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Pratish Kumar Tyagi",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Ritika Bakshi",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Tushar Prabhakar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Ujjwal Sourav",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sahil Sharma",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Satish Kumar Verma",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Shri Bhagwan",
+     "dept": "Forensic Medicine & Toxicology"
+    },
+    {
+     "name": "Dr. Mohit Bhutani",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Anubhav Pandey",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Rahul Ranjan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Sadia Khan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Sharmila Sengupta",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Tabindah Jahan",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Twishi Shrimali",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Shomeshwar Singh",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Nidhi Gupta",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Amit Kumar Dinda",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Gaurav Khanna",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Khushi Ram Rathi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Kusum Gupta",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Moushumi Suryavanshi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Nupur Das",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Swati Pabbi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Arvind Narwat",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Jaspreet Kaur Sidhu",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Meghna Pandey",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Rahul Kumar Bhati",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Sachin Manocha",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Shweta Sharma",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Neelam Vaney",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Praveena Sinha",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Ritvija Dixit",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Shah Zinkal Atul",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Surinderpal Singh",
+     "dept": "Physiology"
     }
    ]
   },
