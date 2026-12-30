@@ -150954,7 +150954,7 @@
    "phone": "",
    "book": "https://zmc.edu.in/",
    "source": "https://zmc.edu.in/storage/faculty-list-for-website-new-format-for-jan-2026-CxTj.pdf",
-   "note": "Clinical and hospital-service faculty and senior residents from the college's own faculty list of January 2026; pre-clinical departments left out. Three different doctors share the name Dr. Vanlalhruaii (General Medicine, Ophthalmology, Pharmacology); only the General Medicine one could be kept.",
+   "note": "Clinical and hospital-service faculty and senior residents from the college's own faculty list of January 2026; pre-clinical departments left out. Three different doctors share the name Dr. Vanlalhruaii (General Medicine, Ophthalmology, Pharmacology); only the General Medicine one could be kept. Faculty merged from the college's own July 2026 NMC faculty list.",
    "doctors": [
     {
      "name": "Dr. Lalnunmawii Sailo",
@@ -151219,6 +151219,158 @@
     {
      "name": "Dr. S.T. Lalhriatpuii",
      "dept": "Transfusion Medicine & Immuno-Haematology (blood)"
+    },
+    {
+     "name": "Dr. Swati M. Patki",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Manoj Balaji Patki",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. C. Vankhuma",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sangzuala",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Vanlalduhsaki",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Lalrinmawii Khiangte",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. E. Vanlalhriatpuii",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Dev Ashis Ramu Damu",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Lynda B. Zohlupuii",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Lalthafala",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Swagnik Roy",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Gracy Laldinmawii",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Jacinta Lalhmunsangi",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Rebecca Lalngaihzuali",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Vanlalhruaii",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. C. Zonunsanga",
+     "dept": "PMR"
+    },
+    {
+     "name": "Dr. Lalhmingmawii",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Lalthasangi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Laltlanzovi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Zothansangi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Hmingthanzuali Ralte",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Zothanmawii",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Lalnunsangi Sailo",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Lalrinzuali Sailo",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Cotti Dinesh Manoharrao Naidu",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Vanlalhruaii",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Christina Zosangpuii",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Lalromawii",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Wendy L. Ralte",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Hannah L. Khiangte",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Lalthanpari",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Nirensingh Koch",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Lalchamliani Khiangte",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. C. Lalrindiki",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Bhabajyoti Bora",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Benjamin Lalrinpuia",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Lalhruaia Ralte",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. C. Biakhlupuii",
+     "dept": "Physiology"
     }
    ]
   },
