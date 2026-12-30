@@ -466,3 +466,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 30 Dec 2026: GMC Haldwani merged from official list Dec 2024
 - 30 Dec 2026: GMCH Chandigarh merged from official seniority list (2023)
 - 2026-12-30 Safdarjung Delhi: +added from official staff list 2025
+- 2026-12-30 JIPMER duplicate entry merged into one
