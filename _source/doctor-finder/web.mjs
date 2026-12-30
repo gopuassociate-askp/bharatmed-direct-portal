@@ -4,6 +4,10 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import { timingSafeEqual, createHash, randomUUID } from 'node:crypto';
+import dns from 'node:dns/promises';
+import net from 'node:net';
+import { createRequire } from 'node:module';
+const { check: checkContribution } = createRequire(import.meta.url)('./contribute-check.js');
 const E = process.env, dir = E.DF_PUBLIC || '/www';
 const GEMINI = E.GEMINI_URL || 'https://generativelanguage.googleapis.com/v1beta';
 const SERPER = E.SERPER_URL || 'https://google.serper.dev/search';
@@ -131,16 +135,60 @@ Reply as JSON:
   listed.unshift(row); saveListed();
   return [200, { added: true, message: found ? 'Thank you! We found you online as well, and your listing is now live.' : 'Thank you! Your listing is now live, marked \u201cself-added, not yet verified\u201d. Your phone number will appear once we can verify it.' }];
 }
+
+// Contributions from the /contribute page (any country). Checked by contribute-check.js, then each name is looked for on the public source page.
+// Names found on the source page go to contributed.json (public); the rest go to contributed-held.json (never served).
+let contributed = [], heldList = [];
+try { contributed = JSON.parse(fs.readFileSync(`${dir}/contributed.json`)); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+try { heldList = JSON.parse(fs.readFileSync(`${dir}/contributed-held.json`)); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+const writeJson = (f, v) => { fs.writeFileSync(`${dir}/${f}.tmp`, JSON.stringify(v)); fs.renameSync(`${dir}/${f}.tmp`, `${dir}/${f}`); };
+if (!fs.existsSync(`${dir}/contributed.json`)) writeJson('contributed.json', contributed);
+const privateIp = ip => net.isIPv4(ip) ? /^(10\.|127\.|0\.|169\.254\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.)/.test(ip) : !net.isIPv6(ip) || /^(::1?$|f[cd]|fe[89ab]|::ffff:)/i.test(ip);
+async function readSource(url) {
+  // Public pages only. Refuses addresses that point inside a network, so the form cannot be used to probe the server's own network.
+  const u = new URL(url);
+  if (!/^https?:$/.test(u.protocol) || (u.port && !['80', '443'].includes(u.port))) return '';
+  const addrs = await dns.lookup(u.hostname, { all: true });
+  if (!addrs.length || addrs.some(a => privateIp(a.address))) return '';
+  const r = await fetch(u, { redirect: 'manual', signal: AbortSignal.timeout(15000), headers: { 'User-Agent': 'BharatMedBot/1.0 (contribution check)' } });
+  if (!r.ok || !/text\/(html|plain)/.test(r.headers.get('content-type') || '')) return '';
+  const t = (await r.text()).slice(0, 2 * MB);
+  return words(t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' '));
+}
+async function contribute(p) {
+  const r = checkContribution(p);
+  if (!r.ok) return [400, { ok: false, message: r.message }];
+  let page = '';
+  if (r.source) { try { page = await readSource(r.source); } catch (e) { console.log('source check:', e.message); } }
+  const seen = [], notSeen = [];
+  for (const d of r.doctors) { const w = words(d.name.replace(/^dr\.?\s+/i, '')).split(' ').filter(x => x.length > 1); (page && w.length >= 2 && w.every(x => page.includes(x)) ? seen : notSeen).push(d); }
+  const base = { ref: randomUUID(), hospital: r.hospital, city: r.city, state: r.state, country: r.country, source: r.source, role: r.role, date: new Date().toISOString().slice(0, 10) };
+  let shown = 0;
+  if (seen.length) {
+    const i = contributed.findIndex(x => words(x.hospital) === words(r.hospital) && words(x.city) === words(r.city) && x.country === r.country);
+    const row = i < 0 ? { ...base, doctors: [] } : contributed[i];
+    for (const d of seen) if (!row.doctors.some(x => key(x.name) === key(d.name)) && row.doctors.length < 400) { row.doctors.push(d); shown++; }
+    if (i < 0) { if (contributed.length >= 20000) return [503, { ok: false, message: 'We cannot take new contributions just now.' }]; contributed.unshift(row); }
+    writeJson('contributed.json', contributed);
+  }
+  if (notSeen.length || r.phone) {
+    heldList.unshift({ ...base, phone: r.phone, doctors: notSeen, reasons: r.hold.concat(r.source && !page ? ['source page could not be read'] : []) });
+    heldList = heldList.slice(0, 5000); writeJson('contributed-held.json', heldList);
+  }
+  const msg = shown ? `Thank you! ${shown} ${shown === 1 ? 'name' : 'names'} found on the public page you gave and added.` + (notSeen.length ? ` ${notSeen.length} could not be matched to that page and are held.` : '')
+    : 'Thank you. We could not match these names to a public page yet, so they are held and not shown.';
+  return [200, { ok: true, message: msg }];
+}
 function send(res, code, obj) {
   res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
   res.end(typeof obj === 'string' ? obj : JSON.stringify(obj));
 }
 const server = http.createServer((req, res) => {
   const path = new URL(req.url, 'http://x').pathname;
-  if (req.method === 'GET' && ['/bhopal.json', '/photos.json', '/listed.json'].includes(path)) {
+  if (req.method === 'GET' && ['/bhopal.json', '/photos.json', '/listed.json', '/contributed.json'].includes(path)) {
     return fs.readFile(dir + path, 'utf8', (e, t) => e ? send(res, 404, {}) : send(res, 200, t));
   }
-  if (req.method !== 'POST' || !['/upload', '/join', '/remove', '/qa', '/usage', '/budget'].includes(path)) return send(res, 404, {});
+  if (req.method !== 'POST' || !['/upload', '/join', '/contribute', '/remove', '/qa', '/usage', '/budget'].includes(path)) return send(res, 404, {});
   const chunks = []; let size = 0;
   req.on('data', c => { size += c.length; if (size <= 6 * MB) chunks.push(c); });
   req.on('end', async () => {
@@ -191,6 +239,10 @@ const server = http.createServer((req, res) => {
       if (path === '/join') {
         if (!allow('join:' + ip, 6, HOUR) || !allow('join', 150, DAY)) return send(res, 429, { message: 'We have received many listings. Please try again later.' });
         return send(res, ...(await listing(p)));
+      }
+      if (path === '/contribute') {
+        if (!allow('contrib:' + ip, 8, HOUR) || !allow('contrib', 300, DAY)) return send(res, 429, { ok: false, message: 'We have received many contributions. Please try again later.' });
+        return send(res, ...(await contribute(p)));
       }
       if (path === '/remove') {
         if (!allow('password', 60, HOUR)) return send(res, 429, { message: 'Too many tries. Try again in an hour.' });

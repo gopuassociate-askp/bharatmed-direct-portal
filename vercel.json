@@ -1,7 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "regions": ["bom1"],
+  "regions": [
+    "bom1"
+  ],
   "trailingSlash": false,
   "rewrites": [
     {
@@ -35,16 +37,30 @@
     {
       "source": "/api/found-doctors/bhopal.json",
       "destination": "http://189.72.180.193:8787/bhopal.json"
+    },
+    {
+      "source": "/api/found-doctors/contributed.json",
+      "destination": "http://189.72.180.193:8787/contributed.json"
     }
   ],
   "headers": [
     {
       "source": "/india/(doctors|city-hospitals|hospital-facilities).json",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=600, stale-while-revalidate=86400" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=600, stale-while-revalidate=86400"
+        }
+      ]
     },
     {
       "source": "/india/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/(.*)",
