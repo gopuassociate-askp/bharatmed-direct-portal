@@ -250643,6 +250643,84 @@
      "dept": "Pulmonology"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP27P78927"
+   ],
+   "name": "Medicover Hospital, Gunjalwadi Road, Sangamner",
+   "city": "Ahmednagar (Sangamner)",
+   "state": "Maharashtra",
+   "phone": "",
+   "book": "",
+   "source": "https://www.medicoverhospitals.in/doctors/sangamner",
+   "note": "Doctors from Medicover's own Sangamner doctor list, read on 30 Dec 2026 in a browser; one pathologist left out; the page carries no date.",
+   "doctors": [
+    {
+     "name": "Dr. Digvijay Shinde",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Amit Mohan Raut",
+     "dept": "Paediatric Surgery (children)"
+    },
+    {
+     "name": "Dr. Rahul Gutte",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Abhijit Korade",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Amit Surve",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pravin Dilip Kokate",
+     "dept": "Dental"
+    },
+    {
+     "name": "Dr. Pankaj Nandagawali",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jagdish Wable",
+     "dept": "Internal Medicine"
+    },
+    {
+     "name": "Dr. Udaykumar Ramrao Badhe",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Sagar Kotkar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Ameya Ashok Ithape",
+     "dept": "Cardiology (heart)"
+    },
+    {
+     "name": "Dr. Atul Rohidas Pawar",
+     "dept": "Urology (urinary tract)"
+    },
+    {
+     "name": "Dr. Nikhil Rahangdale",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sanika Suryawanshi",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Snehal Shivaji Jagtap",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Kajal Vijay Darandale",
+     "dept": "Nephrology (kidney)"
+    }
+   ]
   }
  ]
 }
