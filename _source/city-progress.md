@@ -407,3 +407,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: added GMC Handwara (own faculty page), new city Handwara.
 - 2026-12-30: merged new names for GMC Kathua (Mar 2026 list).
 - 2026-12-30: merged new names for Agartala GMC (Aug 2025 list).
+- 2026-12-30: abroad: Badr Al Samaa Hospital Oman (5 doctors, partial). Royal Hospital Oman and Kenyatta: no doctor list on own site.

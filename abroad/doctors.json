@@ -59326,6 +59326,36 @@
      "dept": "Clinical Hematology"
     }
    ]
+  },
+  {
+   "country": "Oman",
+   "city": "Muscat",
+   "name": "Badr Al Samaa Hospital",
+   "book": "https://badralsamaahospitals.com/",
+   "source": "https://badralsamaahospitals.com/",
+   "note": "Only a few doctors shown on the group home page (Ruwi branch). Full list is on the hospital site, so this list is partial.",
+   "doctors": [
+    {
+     "name": "Dr. Benny Panakkal",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Ranjan Babu",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Poornima Kabad",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. R Ganesan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Abdullah Al Bulushi",
+     "dept": "Paediatric Cardiology"
+    }
+   ]
   }
  ]
 }
