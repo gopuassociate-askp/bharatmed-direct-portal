@@ -172,39 +172,58 @@
   },
   "George Town": {
    "hospitals": 2,
-   "postal_codes": []
+   "postal_codes": [
+    "10050",
+    "11900"
+   ]
   },
   "Johor Bahru": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "79250"
+   ]
   },
   "Melaka": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "75450"
+   ]
   },
   "Klang": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "41100"
+   ]
   },
   "Kota Kinabalu": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "88100"
+   ]
   },
   "Ipoh": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "31400"
+   ]
   },
   "Batu Pahat": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "83000"
+   ]
   },
   "Lumut": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "32040"
+   ]
   },
   "Sungai Petani": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "08000"
+   ]
   }
  },
  "Thailand": {
