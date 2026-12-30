@@ -884,3 +884,4 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Tirumala Medicover Hospitals Vizianagaram | 24 |
 | Medicover Hospitals Nizamabad | 25 |
 | KIMS Saveera Hospital Anantapur | 71 |
+| Believers Church Medical College Hospital Thiruvalla | 161 |
