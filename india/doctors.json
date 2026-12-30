@@ -175386,7 +175386,7 @@
    "phone": "",
    "book": "https://ggsmch.org/",
    "source": "https://ggsmch.org/wp-content/uploads/2024/11/Final-Updated-list-Faculty-details-2.pdf",
-   "note": "Clinical and hospital-laboratory faculty from the college's own List of Faculty Members as on 29 Nov 2024 (pre-clinical departments left out). Seventeen entries with only one name were left out, and a second Dr Harpreet Kaur (Obs & Gynae) is merged with the one in Medicine because the names are identical.",
+   "note": "Clinical and hospital-laboratory faculty from the college's own List of Faculty Members as on 29 Nov 2024 (pre-clinical departments left out). Seventeen entries with only one name were left out, and a second Dr Harpreet Kaur (Obs & Gynae) is merged with the one in Medicine because the names are identical. Merged with the college faculty list dated 9 Aug 2024 (ggsmch.org).",
    "doctors": [
     {
      "name": "Dr. Jasbir kaur",
@@ -175827,6 +175827,26 @@
     {
      "name": "Dr. Aditya Sood",
      "dept": "Sport Medicine (Orthopedics)"
+    },
+    {
+     "name": "Dr. Deeksha Sharma",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Simmi Jindal",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Radhe Shyam",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sandeep Jain",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Sunit Tandon",
+     "dept": "Urology"
     }
    ]
   },

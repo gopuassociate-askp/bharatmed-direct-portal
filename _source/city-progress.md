@@ -419,3 +419,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: AIIMS Delhi merged +59 (550) from own faculty list 1 Mar 2026.
 - 2026-12-30: SJ Medical College Puri added (new city Puri, 71 doctors, own undated staff table).
 - 2026-12-30: IMS BHU Varanasi merged +70 (196) from university Faculty of Medicine list (undated); initial-only names matching existing surnames skipped.
+- 2026-12-30: GGS Medical College Faridkot merged from own faculty list of 9 Aug 2024 (single-word names skipped).
