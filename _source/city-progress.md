@@ -452,3 +452,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 30 Dec 2026: M S Ramaiah Medical Teaching Hospital merged from own NMC faculty list Sept 2026 (clinical depts)
 - 30 Dec 2026: GMC Dindigul new (partial: General Medicine + General Surgery only) + guide.html city Dindigul
 - 30 Dec 2026: NEIGRIHMS Shillong merged from own medical college page (undated)
+- 30 Dec 2026: AGMC Agartala merged from official Faculty List Aug 2025 PDF
