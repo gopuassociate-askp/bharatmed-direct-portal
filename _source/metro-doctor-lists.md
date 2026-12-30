@@ -860,3 +860,14 @@ Not done: Fortis Kangra (not on the Fortis site).
 | Sterling Hospital Rajkot | 31 |
 | Sterling Cancer Hospital Vadodara | 24 |
 | Manipal Hospital Mysuru | 50 |
+| Manipal Hospital Whitefield, Bengaluru | 121 |
+| Manipal Hospital Yeshwanthpur, Bengaluru | 96 |
+| Manipal Hospital Hebbal, Bengaluru | 114 |
+| Manipal Hospital Sarjapur Road, Bengaluru | 107 |
+| Manipal Hospital Varthur Road, Bengaluru | 107 |
+| Manipal Hospital Malleshwaram, Bengaluru | 78 |
+| Manipal Hospital Jayanagar, Bengaluru | 76 |
+| Manipal Hospital Millers Road, Bengaluru | 95 |
+| Manipal Hospital Kanakapura Road, Bengaluru | 115 |
+| Manipal Hospital Electronic City, Bengaluru | 68 |
+| Manipal Hospital Gurugram | 69 |
