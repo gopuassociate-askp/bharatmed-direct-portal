@@ -1,0 +1,289 @@
+{
+ "Bangladesh": {
+  "Dhaka": {
+   "hospitals": 5,
+   "postal_codes": [
+    "1205",
+    "1212",
+    "1229"
+   ]
+  }
+ },
+ "Iraq": {
+  "Erbil": {
+   "hospitals": 2,
+   "postal_codes": []
+  },
+  "Sulaymaniyah": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Uzbekistan": {
+  "Tashkent": {
+   "hospitals": 3,
+   "postal_codes": [
+    "100105",
+    "100174",
+    "100180"
+   ]
+  }
+ },
+ "Oman": {
+  "Muscat": {
+   "hospitals": 4,
+   "postal_codes": [
+    "112",
+    "133"
+   ]
+  }
+ },
+ "Kenya": {
+  "Nairobi": {
+   "hospitals": 4,
+   "postal_codes": [
+    "00100",
+    "00202"
+   ]
+  }
+ },
+ "Somalia": {
+  "Mogadishu": {
+   "hospitals": 2,
+   "postal_codes": []
+  },
+  "Hargeisa": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Turkmenistan": {
+  "Ashgabat": {
+   "hospitals": 2,
+   "postal_codes": [
+    "744036"
+   ]
+  }
+ },
+ "Nigeria": {
+  "Lagos": {
+   "hospitals": 3,
+   "postal_codes": []
+  }
+ },
+ "Yemen": {
+  "Sanaa": {
+   "hospitals": 3,
+   "postal_codes": []
+  }
+ },
+ "Maldives": {
+  "Hulhumale": {
+   "hospitals": 1,
+   "postal_codes": [
+    "23000"
+   ]
+  },
+  "Male": {
+   "hospitals": 2,
+   "postal_codes": [
+    "20040",
+    "20402"
+   ]
+  }
+ },
+ "Nepal": {
+  "Kathmandu": {
+   "hospitals": 3,
+   "postal_codes": []
+  },
+  "Lalitpur": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "United Arab Emirates": {
+  "Dubai": {
+   "hospitals": 17,
+   "postal_codes": []
+  },
+  "Abu Dhabi": {
+   "hospitals": 3,
+   "postal_codes": []
+  },
+  "Sharjah": {
+   "hospitals": 2,
+   "postal_codes": []
+  },
+  "Al Ain": {
+   "hospitals": 2,
+   "postal_codes": []
+  }
+ },
+ "Turkey": {
+  "Bursa": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Izmir": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Istanbul": {
+   "hospitals": 11,
+   "postal_codes": []
+  },
+  "Kayseri": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Adana": {
+   "hospitals": 2,
+   "postal_codes": []
+  },
+  "Ankara": {
+   "hospitals": 2,
+   "postal_codes": []
+  },
+  "Bodrum": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Eskisehir": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Uganda": {
+  "Kampala": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Malaysia": {
+  "Kuala Lumpur": {
+   "hospitals": 5,
+   "postal_codes": []
+  },
+  "George Town": {
+   "hospitals": 2,
+   "postal_codes": []
+  },
+  "Johor Bahru": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Melaka": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Klang": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Kota Kinabalu": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Ipoh": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Batu Pahat": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Lumut": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Sungai Petani": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Thailand": {
+  "Bangkok": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Singapore": {
+  "Singapore": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Saudi Arabia": {
+  "Jeddah": {
+   "hospitals": 3,
+   "postal_codes": [
+    "Palestine Street, Al Hamra, Jeddah 23323"
+   ]
+  },
+  "Al Hofuf": {
+   "hospitals": 1,
+   "postal_codes": []
+  },
+  "Riyadh": {
+   "hospitals": 1,
+   "postal_codes": [
+    "13321"
+   ]
+  },
+  "Madinah": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Pakistan": {
+  "Lahore": {
+   "hospitals": 2,
+   "postal_codes": []
+  },
+  "Karachi": {
+   "hospitals": 2,
+   "postal_codes": []
+  }
+ },
+ "Jordan": {
+  "Amman": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Qatar": {
+  "Doha": {
+   "hospitals": 2,
+   "postal_codes": []
+  }
+ },
+ "Kuwait": {
+  "Kuwait City": {
+   "hospitals": 1,
+   "postal_codes": []
+  }
+ },
+ "Bahrain": {
+  "Manama": {
+   "hospitals": 2,
+   "postal_codes": []
+  }
+ },
+ "Sri Lanka": {
+  "Colombo": {
+   "hospitals": 2,
+   "postal_codes": [
+    "181 Kirula Road, Colombo 05"
+   ]
+  }
+ },
+ "United Kingdom": {
+  "London": {
+   "hospitals": 1,
+   "postal_codes": [
+    "SW3 6JJ"
+   ]
+  }
+ }
+}

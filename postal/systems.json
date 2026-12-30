@@ -1,0 +1,1696 @@
+[
+ {
+  "country": "Afghanistan",
+  "iso": "AF",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1001",
+  "tells_city": "Kabul 1001",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Albania",
+  "iso": "AL",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1001",
+  "tells_city": "Tirana 1001",
+  "level": "zone",
+  "verified": false
+ },
+ {
+  "country": "Algeria",
+  "iso": "DZ",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "16000",
+  "tells_city": "Algiers 16000",
+  "level": "wilaya + area",
+  "verified": false
+ },
+ {
+  "country": "Andorra",
+  "iso": "AD",
+  "has_code": true,
+  "format": "ANNN",
+  "example": "AD500",
+  "tells_city": "AD500 Andorra la Vella",
+  "level": "parish",
+  "verified": false
+ },
+ {
+  "country": "Angola",
+  "iso": "AO",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Antigua and Barbuda",
+  "iso": "AG",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Argentina",
+  "iso": "AR",
+  "has_code": true,
+  "format": "ANNNNAAA (old NNNN)",
+  "example": "C1425",
+  "tells_city": "C1425 = Buenos Aires",
+  "level": "province letter + block",
+  "verified": false
+ },
+ {
+  "country": "Armenia",
+  "iso": "AM",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "0010",
+  "tells_city": "Yerevan 0010",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Australia",
+  "iso": "AU",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "2000",
+  "tells_city": "2000 Sydney, 3000 Melbourne",
+  "level": "suburb group; first digit = state",
+  "verified": false
+ },
+ {
+  "country": "Austria",
+  "iso": "AT",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1010",
+  "tells_city": "1010 Vienna",
+  "level": "town / Vienna district",
+  "verified": false
+ },
+ {
+  "country": "Azerbaijan",
+  "iso": "AZ",
+  "has_code": true,
+  "format": "AZ NNNN",
+  "example": "AZ1000",
+  "tells_city": "AZ1000 Baku",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Bahamas",
+  "iso": "BS",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Bahrain",
+  "iso": "BH",
+  "has_code": true,
+  "format": "NNN or NNNN",
+  "example": "317",
+  "tells_city": "Manama 3xx",
+  "level": "block",
+  "verified": false
+ },
+ {
+  "country": "Bangladesh",
+  "iso": "BD",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1212",
+  "tells_city": "1212 Gulshan, Dhaka",
+  "level": "post office / area; 1000-1360 = Dhaka",
+  "verified": false
+ },
+ {
+  "country": "Barbados",
+  "iso": "BB",
+  "has_code": true,
+  "format": "BB NNNNN",
+  "example": "BB11000",
+  "tells_city": "Bridgetown",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Belarus",
+  "iso": "BY",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "220030",
+  "tells_city": "220xxx Minsk",
+  "level": "post office",
+  "verified": false
+ },
+ {
+  "country": "Belgium",
+  "iso": "BE",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Brussels",
+  "level": "municipality",
+  "verified": false
+ },
+ {
+  "country": "Belize",
+  "iso": "BZ",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Benin",
+  "iso": "BJ",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Bhutan",
+  "iso": "BT",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11001",
+  "tells_city": "11001 Thimphu",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Bolivia",
+  "iso": "BO",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "iso": "BA",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "71000",
+  "tells_city": "71000 Sarajevo",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "Botswana",
+  "iso": "BW",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Brazil",
+  "iso": "BR",
+  "has_code": true,
+  "format": "NNNNN-NNN",
+  "example": "01310-100",
+  "tells_city": "01310 = Sao Paulo Av. Paulista",
+  "level": "region/city (5 digits) + street (3)",
+  "verified": false
+ },
+ {
+  "country": "Brunei",
+  "iso": "BN",
+  "has_code": true,
+  "format": "AANNNN",
+  "example": "BS8711",
+  "tells_city": "BS8711 Bandar Seri Begawan",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Bulgaria",
+  "iso": "BG",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Sofia",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "Burkina Faso",
+  "iso": "BF",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Burundi",
+  "iso": "BI",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Cabo Verde",
+  "iso": "CV",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Cambodia",
+  "iso": "KH",
+  "has_code": true,
+  "format": "NNNNNN (5 in practice)",
+  "example": "12000",
+  "tells_city": "12000 Phnom Penh",
+  "level": "province + district",
+  "verified": false
+ },
+ {
+  "country": "Cameroon",
+  "iso": "CM",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Canada",
+  "iso": "CA",
+  "has_code": true,
+  "format": "ANA NAN",
+  "example": "M5G 1X5",
+  "tells_city": "M = Toronto, V = Vancouver",
+  "level": "forward sortation area (first 3) + delivery unit",
+  "verified": false
+ },
+ {
+  "country": "Central African Republic",
+  "iso": "CF",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Chad",
+  "iso": "TD",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Chile",
+  "iso": "CL",
+  "has_code": true,
+  "format": "NNNNNNN",
+  "example": "8320000",
+  "tells_city": "832xxxx Santiago",
+  "level": "commune",
+  "verified": false
+ },
+ {
+  "country": "China",
+  "iso": "CN",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "100000",
+  "tells_city": "100000 Beijing, 200000 Shanghai",
+  "level": "province, city, district",
+  "verified": false
+ },
+ {
+  "country": "Colombia",
+  "iso": "CO",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "110111",
+  "tells_city": "1101xx Bogota",
+  "level": "city/zone",
+  "verified": false
+ },
+ {
+  "country": "Comoros",
+  "iso": "KM",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Costa Rica",
+  "iso": "CR",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10101",
+  "tells_city": "10101 San Jose",
+  "level": "province, canton, district",
+  "verified": false
+ },
+ {
+  "country": "Côte d'Ivoire",
+  "iso": "CI",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Croatia",
+  "iso": "HR",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10000",
+  "tells_city": "10000 Zagreb",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "Cuba",
+  "iso": "CU",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10400",
+  "tells_city": "10400 Havana",
+  "level": "municipality",
+  "verified": false
+ },
+ {
+  "country": "Cyprus",
+  "iso": "CY",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1010",
+  "tells_city": "1010 Nicosia",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Czechia",
+  "iso": "CZ",
+  "has_code": true,
+  "format": "NNN NN",
+  "example": "110 00",
+  "tells_city": "110 00 Prague",
+  "level": "post office",
+  "verified": false
+ },
+ {
+  "country": "Denmark",
+  "iso": "DK",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1050",
+  "tells_city": "1050 Copenhagen",
+  "level": "town / area",
+  "verified": false
+ },
+ {
+  "country": "Djibouti",
+  "iso": "DJ",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Dominica",
+  "iso": "DM",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Dominican Republic",
+  "iso": "DO",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10101",
+  "tells_city": "10101 Santo Domingo",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "DR Congo",
+  "iso": "CD",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Ecuador",
+  "iso": "EC",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "170150",
+  "tells_city": "170150 Quito",
+  "level": "province, canton",
+  "verified": false
+ },
+ {
+  "country": "Egypt",
+  "iso": "EG",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11511",
+  "tells_city": "11511 Cairo",
+  "level": "governorate + area",
+  "verified": false
+ },
+ {
+  "country": "El Salvador",
+  "iso": "SV",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1101",
+  "tells_city": "1101 San Salvador",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Equatorial Guinea",
+  "iso": "GQ",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Eritrea",
+  "iso": "ER",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Estonia",
+  "iso": "EE",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10111",
+  "tells_city": "10111 Tallinn",
+  "level": "county + town",
+  "verified": false
+ },
+ {
+  "country": "Eswatini",
+  "iso": "SZ",
+  "has_code": true,
+  "format": "ANNN",
+  "example": "H100",
+  "tells_city": "H100 Mbabane",
+  "level": "region letter + area",
+  "verified": false
+ },
+ {
+  "country": "Ethiopia",
+  "iso": "ET",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Addis Ababa",
+  "level": "post office",
+  "verified": false
+ },
+ {
+  "country": "Fiji",
+  "iso": "FJ",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Finland",
+  "iso": "FI",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "00100",
+  "tells_city": "00100 Helsinki",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "France",
+  "iso": "FR",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "75001",
+  "tells_city": "75 = Paris (first 2 digits = departement)",
+  "level": "departement + commune",
+  "verified": false
+ },
+ {
+  "country": "Gabon",
+  "iso": "GA",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Gambia",
+  "iso": "GM",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Georgia",
+  "iso": "GE",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "0100",
+  "tells_city": "0100 Tbilisi",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Germany",
+  "iso": "DE",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10115",
+  "tells_city": "10xxx Berlin, 80xxx Munich",
+  "level": "zone, region, town",
+  "verified": false
+ },
+ {
+  "country": "Ghana",
+  "iso": "GH",
+  "has_code": true,
+  "format": "Digital address AA-NNN-NNNN",
+  "example": "GA-123-4567",
+  "tells_city": "GA = Greater Accra",
+  "level": "region + area (GhanaPost GPS)",
+  "verified": false
+ },
+ {
+  "country": "Greece",
+  "iso": "GR",
+  "has_code": true,
+  "format": "NNN NN",
+  "example": "106 82",
+  "tells_city": "1xx Athens, 546 Thessaloniki",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Grenada",
+  "iso": "GD",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Guatemala",
+  "iso": "GT",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "01001",
+  "tells_city": "01001 Guatemala City",
+  "level": "zone",
+  "verified": false
+ },
+ {
+  "country": "Guinea",
+  "iso": "GN",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Guinea-Bissau",
+  "iso": "GW",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Guyana",
+  "iso": "GY",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Haiti",
+  "iso": "HT",
+  "has_code": true,
+  "format": "HT NNNN",
+  "example": "HT6110",
+  "tells_city": "HT6110 Port-au-Prince",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Honduras",
+  "iso": "HN",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11101",
+  "tells_city": "11101 Tegucigalpa",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Hungary",
+  "iso": "HU",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1051",
+  "tells_city": "1xxx Budapest (1 + district)",
+  "level": "town / Budapest district",
+  "verified": false
+ },
+ {
+  "country": "Iceland",
+  "iso": "IS",
+  "has_code": true,
+  "format": "NNN",
+  "example": "101",
+  "tells_city": "101 Reykjavik",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Indonesia",
+  "iso": "ID",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10110",
+  "tells_city": "10xxx Jakarta",
+  "level": "province, city, district",
+  "verified": false
+ },
+ {
+  "country": "Iran",
+  "iso": "IR",
+  "has_code": true,
+  "format": "NNNNN-NNNNN",
+  "example": "11369-12345",
+  "tells_city": "1xxxx Tehran",
+  "level": "city/zone",
+  "verified": false
+ },
+ {
+  "country": "Iraq",
+  "iso": "IQ",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10001",
+  "tells_city": "10001 Baghdad",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Ireland",
+  "iso": "IE",
+  "has_code": true,
+  "format": "ANN AAAA (Eircode)",
+  "example": "D02 X285",
+  "tells_city": "D02 = Dublin 2 routing key",
+  "level": "routing key (area) + unique address code",
+  "verified": false
+ },
+ {
+  "country": "Israel",
+  "iso": "IL",
+  "has_code": true,
+  "format": "NNNNNNN (7 digits)",
+  "example": "6100000",
+  "tells_city": "61xxxxx Tel Aviv",
+  "level": "locality",
+  "verified": false
+ },
+ {
+  "country": "Italy",
+  "iso": "IT",
+  "has_code": true,
+  "format": "NNNNN (CAP)",
+  "example": "00100",
+  "tells_city": "001xx Rome, 20xxx Milan",
+  "level": "province + town",
+  "verified": false
+ },
+ {
+  "country": "Jamaica",
+  "iso": "JM",
+  "has_code": true,
+  "format": "JM-AAANN (JMAAANN)",
+  "example": "JMAAW01",
+  "tells_city": "Kingston JMAAW",
+  "level": "parish/area",
+  "verified": false
+ },
+ {
+  "country": "Japan",
+  "iso": "JP",
+  "has_code": true,
+  "format": "NNN-NNNN",
+  "example": "100-0001",
+  "tells_city": "100 = Tokyo Chiyoda",
+  "level": "area + block",
+  "verified": false
+ },
+ {
+  "country": "Jordan",
+  "iso": "JO",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11118",
+  "tells_city": "11118 Amman",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Kazakhstan",
+  "iso": "KZ",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "050000",
+  "tells_city": "050000 Almaty, 010000 Astana",
+  "level": "city / district",
+  "verified": false
+ },
+ {
+  "country": "Kenya",
+  "iso": "KE",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "00100",
+  "tells_city": "00100 Nairobi",
+  "level": "post office",
+  "verified": false
+ },
+ {
+  "country": "Kiribati",
+  "iso": "KI",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Kuwait",
+  "iso": "KW",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "13001",
+  "tells_city": "13001 Kuwait City",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Kyrgyzstan",
+  "iso": "KG",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "720000",
+  "tells_city": "720000 Bishkek",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Laos",
+  "iso": "LA",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "01000",
+  "tells_city": "01000 Vientiane",
+  "level": "province, district",
+  "verified": false
+ },
+ {
+  "country": "Latvia",
+  "iso": "LV",
+  "has_code": true,
+  "format": "LV-NNNN",
+  "example": "LV-1050",
+  "tells_city": "LV-1050 Riga",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Lebanon",
+  "iso": "LB",
+  "has_code": true,
+  "format": "NNNN NNNN",
+  "example": "1103 2010",
+  "tells_city": "1103 Beirut",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Lesotho",
+  "iso": "LS",
+  "has_code": true,
+  "format": "NNN",
+  "example": "100",
+  "tells_city": "100 Maseru",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Liberia",
+  "iso": "LR",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Monrovia",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Libya",
+  "iso": "LY",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Liechtenstein",
+  "iso": "LI",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "9490",
+  "tells_city": "9490 Vaduz",
+  "level": "municipality",
+  "verified": false
+ },
+ {
+  "country": "Lithuania",
+  "iso": "LT",
+  "has_code": true,
+  "format": "LT-NNNNN",
+  "example": "LT-01100",
+  "tells_city": "LT-01100 Vilnius",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Luxembourg",
+  "iso": "LU",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1111",
+  "tells_city": "1xxx Luxembourg City",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "Madagascar",
+  "iso": "MG",
+  "has_code": true,
+  "format": "NNN",
+  "example": "101",
+  "tells_city": "101 Antananarivo",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Malawi",
+  "iso": "MW",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Malaysia",
+  "iso": "MY",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "50450",
+  "tells_city": "50xxx Kuala Lumpur",
+  "level": "state group + town",
+  "verified": false
+ },
+ {
+  "country": "Maldives",
+  "iso": "MV",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "20026",
+  "tells_city": "20xxx Male",
+  "level": "island/area",
+  "verified": false
+ },
+ {
+  "country": "Mali",
+  "iso": "ML",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Malta",
+  "iso": "MT",
+  "has_code": true,
+  "format": "AAA NNNN",
+  "example": "VLT 1117",
+  "tells_city": "VLT = Valletta",
+  "level": "locality",
+  "verified": false
+ },
+ {
+  "country": "Marshall Islands",
+  "iso": "MH",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Mauritania",
+  "iso": "MR",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Mauritius",
+  "iso": "MU",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11328",
+  "tells_city": "Port Louis area",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Mexico",
+  "iso": "MX",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "06000",
+  "tells_city": "06xxx Mexico City, 44xxx Guadalajara",
+  "level": "state, municipality, colonia",
+  "verified": false
+ },
+ {
+  "country": "Micronesia",
+  "iso": "FM",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Moldova",
+  "iso": "MD",
+  "has_code": true,
+  "format": "MD-NNNN",
+  "example": "MD-2001",
+  "tells_city": "MD-2001 Chisinau",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Monaco",
+  "iso": "MC",
+  "has_code": true,
+  "format": "980NN",
+  "example": "98000",
+  "tells_city": "98000 Monaco",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Mongolia",
+  "iso": "MN",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "14200",
+  "tells_city": "14200 Ulaanbaatar",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Montenegro",
+  "iso": "ME",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "81000",
+  "tells_city": "81000 Podgorica",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "Morocco",
+  "iso": "MA",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "20000",
+  "tells_city": "20000 Casablanca, 10000 Rabat",
+  "level": "city",
+  "verified": false
+ },
+ {
+  "country": "Mozambique",
+  "iso": "MZ",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1100",
+  "tells_city": "1100 Maputo",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Myanmar",
+  "iso": "MM",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11011",
+  "tells_city": "11xxx Yangon",
+  "level": "township",
+  "verified": false
+ },
+ {
+  "country": "Namibia",
+  "iso": "NA",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10005",
+  "tells_city": "10005 Windhoek",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Nauru",
+  "iso": "NR",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Nepal",
+  "iso": "NP",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "44600",
+  "tells_city": "44600 Kathmandu, 44700 Lalitpur",
+  "level": "district/area",
+  "verified": false
+ },
+ {
+  "country": "Netherlands",
+  "iso": "NL",
+  "has_code": true,
+  "format": "NNNN AA",
+  "example": "1011 AB",
+  "tells_city": "10xx Amsterdam",
+  "level": "neighbourhood + street section",
+  "verified": false
+ },
+ {
+  "country": "New Zealand",
+  "iso": "NZ",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "6011",
+  "tells_city": "6011 Wellington, 1010 Auckland",
+  "level": "suburb",
+  "verified": false
+ },
+ {
+  "country": "Nicaragua",
+  "iso": "NI",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11001",
+  "tells_city": "11001 Managua",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Niger",
+  "iso": "NE",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Nigeria",
+  "iso": "NG",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "100001",
+  "tells_city": "1xxxxx Lagos",
+  "level": "region, district, post office",
+  "verified": false
+ },
+ {
+  "country": "North Korea",
+  "iso": "KP",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "North Macedonia",
+  "iso": "MK",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Skopje",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "Norway",
+  "iso": "NO",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "0150",
+  "tells_city": "01xx Oslo",
+  "level": "post office",
+  "verified": false
+ },
+ {
+  "country": "Oman",
+  "iso": "OM",
+  "has_code": true,
+  "format": "NNN",
+  "example": "112",
+  "tells_city": "112 Muscat",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Pakistan",
+  "iso": "PK",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "74000",
+  "tells_city": "74xxx Karachi, 54000 Lahore",
+  "level": "city/district",
+  "verified": false
+ },
+ {
+  "country": "Palau",
+  "iso": "PW",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Palestine",
+  "iso": "PS",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "P-NNN",
+  "tells_city": "varies",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Panama",
+  "iso": "PA",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "0801",
+  "tells_city": "0801 Panama City",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Papua New Guinea",
+  "iso": "PG",
+  "has_code": true,
+  "format": "NNN",
+  "example": "111",
+  "tells_city": "111 Port Moresby",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Paraguay",
+  "iso": "PY",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1209",
+  "tells_city": "1209 Asuncion",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Peru",
+  "iso": "PE",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "15001",
+  "tells_city": "150xx Lima",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Philippines",
+  "iso": "PH",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Manila",
+  "level": "city/district",
+  "verified": false
+ },
+ {
+  "country": "Poland",
+  "iso": "PL",
+  "has_code": true,
+  "format": "NN-NNN",
+  "example": "00-001",
+  "tells_city": "00-xxx Warsaw",
+  "level": "region + post office",
+  "verified": false
+ },
+ {
+  "country": "Portugal",
+  "iso": "PT",
+  "has_code": true,
+  "format": "NNNN-NNN",
+  "example": "1000-001",
+  "tells_city": "1xxx Lisbon, 4xxx Porto",
+  "level": "district/area + street",
+  "verified": false
+ },
+ {
+  "country": "Qatar",
+  "iso": "QA",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Republic of the Congo",
+  "iso": "CG",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Romania",
+  "iso": "RO",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "010011",
+  "tells_city": "0xxxxx Bucharest",
+  "level": "sector/district",
+  "verified": false
+ },
+ {
+  "country": "Russia",
+  "iso": "RU",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "101000",
+  "tells_city": "101000 Moscow, 190000 Saint Petersburg",
+  "level": "region + post office",
+  "verified": false
+ },
+ {
+  "country": "Rwanda",
+  "iso": "RW",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Saint Kitts and Nevis",
+  "iso": "KN",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Saint Lucia",
+  "iso": "LC",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Saint Vincent and the Grenadines",
+  "iso": "VC",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Samoa",
+  "iso": "WS",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "San Marino",
+  "iso": "SM",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "São Tomé and Príncipe",
+  "iso": "ST",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Saudi Arabia",
+  "iso": "SA",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11564",
+  "tells_city": "11xxx Riyadh, 21xxx Jeddah",
+  "level": "city + district",
+  "verified": false
+ },
+ {
+  "country": "Senegal",
+  "iso": "SN",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "Serbia",
+  "iso": "RS",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11000",
+  "tells_city": "11000 Belgrade",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "Seychelles",
+  "iso": "SC",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Sierra Leone",
+  "iso": "SL",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Singapore",
+  "iso": "SG",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "238801",
+  "tells_city": "2 digit = sector; 23xxxx Orchard",
+  "level": "building/block",
+  "verified": false
+ },
+ {
+  "country": "Slovakia",
+  "iso": "SK",
+  "has_code": true,
+  "format": "NNN NN",
+  "example": "811 01",
+  "tells_city": "8xx Bratislava",
+  "level": "post office",
+  "verified": false
+ },
+ {
+  "country": "Slovenia",
+  "iso": "SI",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Ljubljana",
+  "level": "town",
+  "verified": false
+ },
+ {
+  "country": "Solomon Islands",
+  "iso": "SB",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Somalia",
+  "iso": "SO",
+  "has_code": null,
+  "note": "not yet researched"
+ },
+ {
+  "country": "South Africa",
+  "iso": "ZA",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "2000",
+  "tells_city": "2000 Johannesburg, 8001 Cape Town",
+  "level": "suburb/box",
+  "verified": false
+ },
+ {
+  "country": "South Korea",
+  "iso": "KR",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "04524",
+  "tells_city": "0xxxx Seoul",
+  "level": "district + street (5-digit since 2015)",
+  "verified": false
+ },
+ {
+  "country": "South Sudan",
+  "iso": "SS",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Spain",
+  "iso": "ES",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "28001",
+  "tells_city": "28 = Madrid, 08 = Barcelona (first 2 = province)",
+  "level": "province + area",
+  "verified": false
+ },
+ {
+  "country": "Sri Lanka",
+  "iso": "LK",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "00100",
+  "tells_city": "00100 Colombo 1",
+  "level": "post office",
+  "verified": false
+ },
+ {
+  "country": "Sudan",
+  "iso": "SD",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11111",
+  "tells_city": "11111 Khartoum",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Suriname",
+  "iso": "SR",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Sweden",
+  "iso": "SE",
+  "has_code": true,
+  "format": "NNN NN",
+  "example": "111 21",
+  "tells_city": "1xx Stockholm",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Switzerland",
+  "iso": "CH",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "8001",
+  "tells_city": "8001 Zurich, 3000 Bern",
+  "level": "post town",
+  "verified": false
+ },
+ {
+  "country": "Syria",
+  "iso": "SY",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Tajikistan",
+  "iso": "TJ",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "734000",
+  "tells_city": "734xxx Dushanbe",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Tanzania",
+  "iso": "TZ",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11101",
+  "tells_city": "11101 Dar es Salaam",
+  "level": "region + district",
+  "verified": false
+ },
+ {
+  "country": "Thailand",
+  "iso": "TH",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10110",
+  "tells_city": "10xxx Bangkok",
+  "level": "province + district",
+  "verified": false
+ },
+ {
+  "country": "Timor-Leste",
+  "iso": "TL",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Togo",
+  "iso": "TG",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Tonga",
+  "iso": "TO",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "iso": "TT",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "100001",
+  "tells_city": "area",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Tunisia",
+  "iso": "TN",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1000",
+  "tells_city": "1000 Tunis",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Turkey",
+  "iso": "TR",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "34000",
+  "tells_city": "34 = Istanbul, 06 = Ankara (first 2 = province)",
+  "level": "province + district",
+  "verified": false
+ },
+ {
+  "country": "Turkmenistan",
+  "iso": "TM",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "744000",
+  "tells_city": "744000 Ashgabat",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Tuvalu",
+  "iso": "TV",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Uganda",
+  "iso": "UG",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Ukraine",
+  "iso": "UA",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "01001",
+  "tells_city": "01xxx Kyiv",
+  "level": "post office",
+  "verified": false
+ },
+ {
+  "country": "United Arab Emirates",
+  "iso": "AE",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "United Kingdom",
+  "iso": "GB",
+  "has_code": true,
+  "format": "outward + inward (e.g. AN NAA)",
+  "example": "SW1A 1AA",
+  "tells_city": "SW = South West London; outward = district",
+  "level": "postcode district + sector + unit",
+  "verified": false
+ },
+ {
+  "country": "United States",
+  "iso": "US",
+  "has_code": true,
+  "format": "NNNNN (ZIP) / NNNNN-NNNN",
+  "example": "10001",
+  "tells_city": "1xxxx NY, 9xxxx California; first digit = region",
+  "level": "region, city/sorting center, delivery area",
+  "verified": false
+ },
+ {
+  "country": "Uruguay",
+  "iso": "UY",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "11000",
+  "tells_city": "11000 Montevideo",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Uzbekistan",
+  "iso": "UZ",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "100000",
+  "tells_city": "100000 Tashkent",
+  "level": "district",
+  "verified": false
+ },
+ {
+  "country": "Vanuatu",
+  "iso": "VU",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Vatican City",
+  "iso": "VA",
+  "has_code": true,
+  "format": "00120",
+  "example": "00120",
+  "tells_city": "00120",
+  "level": "single code",
+  "verified": false
+ },
+ {
+  "country": "Venezuela",
+  "iso": "VE",
+  "has_code": true,
+  "format": "NNNN",
+  "example": "1010",
+  "tells_city": "1010 Caracas",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Vietnam",
+  "iso": "VN",
+  "has_code": true,
+  "format": "NNNNNN",
+  "example": "100000",
+  "tells_city": "10xxxx Hanoi, 70xxxx Ho Chi Minh City",
+  "level": "province + district",
+  "verified": false
+ },
+ {
+  "country": "Yemen",
+  "iso": "YE",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "Zambia",
+  "iso": "ZM",
+  "has_code": true,
+  "format": "NNNNN",
+  "example": "10101",
+  "tells_city": "10101 Lusaka",
+  "level": "area",
+  "verified": false
+ },
+ {
+  "country": "Zimbabwe",
+  "iso": "ZW",
+  "has_code": false,
+  "note": "no national postal code system (use city + area name)"
+ },
+ {
+  "country": "India",
+  "iso": "IN",
+  "has_code": true,
+  "format": "NNNNNN (PIN)",
+  "example": "110001",
+  "tells_city": "1st digit = region, first 3 = sorting district, last 3 = post office",
+  "level": "post office",
+  "verified": false
+ }
+]

@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find a city by postal code - BharatMed Direct</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px;color:#1d2b2a}h1{font-size:1.3rem}select,input,button{font:inherit;padding:12px;width:100%;box-sizing:border-box;margin:6px 0;min-height:44px;border:1px solid #9bb;border-radius:8px}button{background:#0b6b5e;color:#fff;border:0}.c{border:1px solid #cde;border-radius:10px;padding:12px;margin:10px 0}.s{color:#566;font-size:.9rem}</style></head><body>
+<h1>Find the city for a postal code</h1>
+<p class="s">India uses the 6-digit PIN. Other countries use their own code. Pick a country, type a code or a city.</p>
+<label>Country<select id="c"></select></label>
+<label>Postal code or city<input id="q" inputmode="text" autocomplete="off" placeholder="e.g. 482001"></label>
+<button id="go">Search</button>
+<div id="o" aria-live="polite"></div>
+<script>
+const $=id=>document.getElementById(id);let S=[],P={},AB={};
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+Promise.all(['postal/systems.json','postal/india-pin-prefix.json','postal/abroad-city.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([s,p,a])=>{S=s;P=p;AB=a;
+ $('c').innerHTML=s.slice().sort((x,y)=>(x.country=='India'?-1:y.country=='India'?1:x.country.localeCompare(y.country))).map(x=>`<option>${esc(x.country)}</option>`).join('');info()}).catch(()=>{$('o').textContent='Could not load the code list. Check your network and reload.'});
+function info(){const s=S.find(x=>x.country==$('c').value);if(!s)return;$('o').innerHTML=s.has_code?`<div class="c"><b>${esc(s.country)}</b> code format: ${esc(s.format)}<br>Example: ${esc(s.example)} (${esc(s.tells_city)})<br><span class="s">The code tells you: ${esc(s.level)}.${s.verified?'':' Format not yet double-checked.'}</span></div>`:s.has_code===false?`<div class="c">${esc(s.country)} has no national postal code. Search by city name instead.</div>`:`<div class="c">${esc(s.country)}: postal code system not researched yet.</div>`}
+$('c').onchange=info;
+function go(){const cn=$('c').value,q=$('q').value.trim();if(!q){$('o').textContent='Type a postal code or a city.';return}let h='';
+ if(cn=='India'&&/^\d{3,6}$/.test(q)){const r=P[q.slice(0,3)];h=r?`<div class="c"><b>${esc(r.district)}, ${esc(r.state)}</b><br>PIN starts ${q.slice(0,3)}<br>${r.hospitals} hospitals listed in this PIN area<br>${r.doctors?r.doctors+' doctors listed ('+esc(r.doctor_cities.join(', '))+')':'No doctor list yet for this area'}</div>`:'<div class="c">No such PIN prefix.</div>'}
+ else{const c=AB[cn]||{},ql=q.toLowerCase();const m=Object.entries(c).filter(([city,v])=>city.toLowerCase().includes(ql)||v.postal_codes.some(p=>p.toLowerCase().replace(/\s/g,'').startsWith(ql.replace(/\s/g,''))));h=m.length?m.map(([city,v])=>`<div class="c"><b>${esc(city)}</b>, ${esc(cn)}<br>${v.hospitals} hospitals listed${v.postal_codes.length?'<br>Codes: '+esc(v.postal_codes.join(', ')):''}</div>`).join(''):`<div class="c">Nothing listed yet for "${esc(q)}" in ${esc(cn)}.</div>`}
+ $('o').innerHTML=h}
+$('go').onclick=go;$('q').onkeydown=e=>{if(e.key=='Enter')go()};
+</script></body></html>
