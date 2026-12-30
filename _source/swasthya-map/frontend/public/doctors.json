@@ -93963,7 +93963,7 @@
    "phone": "0487 230 4000",
    "book": "https://amalaims.org/hospital/our-doctors",
    "source": "https://amalaims.org/hospital/departments",
-   "note": "Taken from the hospital's own department pages for about 31 of its 41 departments, covering heart, bone, cancer, neuro, plastic surgery, dental, women's health, kidney, ENT, eye, skin, chest, mind, hormones, children and urology. Partial: uro-oncology, palliative medicine, endocrine surgery, nuclear medicine, vascular surgery and PMR were not read.",
+   "note": "Taken from the hospital's own department pages for about 31 of its 41 departments, covering heart, bone, cancer, neuro, plastic surgery, dental, women's health, kidney, ENT, eye, skin, chest, mind, hormones, children and urology. Partial: uro-oncology, palliative medicine, endocrine surgery, nuclear medicine, vascular surgery and PMR were not read. Faculty additions from the college NMC faculty list, November 2025. Tutors and residents not included.",
    "doctors": [
     {
      "name": "Dr. Sathee Devi P",
@@ -94848,6 +94848,318 @@
     {
      "name": "Dr. Nandakumar R",
      "dept": "Pediatric Oncology (cancer)"
+    },
+    {
+     "name": "Dr. Satheedevi P",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anu David",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shabeer P K",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Lola Das",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Mini Kariappa",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. S Monica Diana",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Stelin Agnes Michael",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Mathew Joseph",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Remith P R",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Sindu P C",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Ajith T A",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. R Sandeep Varma",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Sruthi Sugathan",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Rajesh Gopinathan",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Geo Fi George K",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Saju C R",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sruthi M V",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Jose Vincent",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sandra Paulson",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Maliakel Steffi Francis",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sruthi C M",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sneha Georgy",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Prince M Paul",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Boban Babu",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Ajin Joseph",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Neeraja B",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. S Narayanan Potty",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Merly M V",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tabitha Merium Sabu",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Abhishek V",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rakesh Anto",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. C K Theesneem",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vishnuprasad C",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Haritha Theresa Joseph",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Arun K Kealan",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Prasanth P",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Reena John",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Suseela K V",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Aiswariya Alex",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Subi Das",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Maria Thomas",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Geethalakshmi",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Arunnath K",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Reshmadevi M R",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. B Vipin",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Jainy Joseph Em Matty",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ajith John K",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Sreenivasan V K",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Aparna Anand Gulvadi",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Anila A P",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Savithri M C",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Lekha K Nair",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Usha Mary Abraham",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Divya S",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. C G Geetha",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Aniya Antony",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sreya P B",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Taniya George",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ienice Joy",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. V K Prathibha",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Boney Rajan",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Anusha Bose",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Bindu C B",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. R Lilly Pushpam",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Tinu James",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Rakesh L John",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Nayana Sunil",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Reena Renjit",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. K Rennis Davis",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Thomas Vadakkan Devassy",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Lisha P V",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Robert P Ambooken",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Varun Narayan",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Jijo Joseph",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Indu Jacob",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Anstin Jose",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Salini S",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Minnu Prabhulakumar",
+     "dept": "Radiodiagnosis"
     }
    ]
   },
