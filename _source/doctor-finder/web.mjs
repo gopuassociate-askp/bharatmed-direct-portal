@@ -244,7 +244,7 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && ['/bhopal.json', '/photos.json', '/listed.json', '/contributed.json', '/live-found.json'].includes(path)) {
     return fs.readFile(dir + path, 'utf8', (e, t) => e ? send(res, 404, {}) : send(res, 200, t));
   }
-  if (req.method !== 'POST' || !['/upload', '/join', '/contribute', '/live', '/remove', '/qa', '/usage', '/budget'].includes(path)) return send(res, 404, {});
+  if (req.method !== 'POST' || !['/upload', '/join', '/contribute', '/live', '/waitlist', '/remove', '/qa', '/usage', '/budget'].includes(path)) return send(res, 404, {});
   const chunks = []; let size = 0;
   req.on('data', c => { size += c.length; if (size <= 6 * MB) chunks.push(c); });
   req.on('end', async () => {
@@ -299,6 +299,19 @@ const server = http.createServer((req, res) => {
       if (path === '/live') {
         if (!allow('live:' + ip, 6, HOUR)) return send(res, 429, { message: 'You have searched online several times. Please try again in an hour.' });
         return send(res, ...(await liveSearch(p)));
+      }
+      if (path === '/waitlist') {
+        // Waiting list for "help planning treatment in India". Stored privately (never served). Needs consent.
+        if (!allow('wait:' + ip, 5, HOUR) || !allow('wait', 500, DAY)) return send(res, 429, { ok: false, message: 'Too many requests. Please try again later.' });
+        const email = String(p.email || '').trim().toLowerCase().slice(0, 120);
+        if (p.consent !== true) return send(res, 400, { ok: false, message: 'Please tick the agreement box.' });
+        if (!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(email)) return send(res, 400, { ok: false, message: 'Please check the email address.' });
+        const row = { t: new Date().toISOString().slice(0, 10), email, country: String(p.country || '').slice(0, 60), need: String(p.need || '').replace(/[\r\n]+/g, ' ').slice(0, 300) };
+        const f = `${E.QA_DIR || dir}/waitlist.jsonl`;
+        let have = ''; try { have = fs.readFileSync(f, 'utf8'); } catch {}
+        if (have.split('\n').length > 20000) return send(res, 503, { ok: false, message: 'The list is full for now.' });
+        if (!have.includes(JSON.stringify(email))) fs.appendFileSync(f, JSON.stringify(row) + '\n');
+        return send(res, 200, { ok: true, message: 'You are on the list. We will write to you once.' });
       }
       if (path === '/contribute') {
         if (!allow('contrib:' + ip, 8, HOUR) || !allow('contrib', 300, DAY)) return send(res, 429, { ok: false, message: 'We have received many contributions. Please try again later.' });

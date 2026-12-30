@@ -49,6 +49,10 @@
     {
       "source": "/api/found-doctors/live",
       "destination": "http://189.72.180.193:8787/live"
+    },
+    {
+      "source": "/api/found-doctors/waitlist",
+      "destination": "http://189.72.180.193:8787/waitlist"
     }
   ],
   "headers": [
