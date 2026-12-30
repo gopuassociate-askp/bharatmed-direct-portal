@@ -480,3 +480,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 Thrissur Amala IMS: merge from NMC faculty list Nov 2025
 - 2026-12-30 Dharwad SDM MCH: preclinical/paraclinical + medicine additions from dept PDFs 2026
 - 2026-12-30 Faridabad Amrita Hospital: merge from NMC faculty list 2025-26
+- 2026-12-30 Kochi Amrita Institute: merge from School of Medicine Kochi faculty page
