@@ -1725,7 +1725,7 @@
    "name": "Aga Khan University Hospital",
    "book": "https://hospitals.aku.edu/nairobi/ForPatientAndVisitors/Pages/Tele-consultation.aspx",
    "source": "https://hospitals.aku.edu/nairobi/Documents/MEET%20OUR%20DOCTORS%20AT%20AGA%20KHAN%20UNIVERSITY%20HOSPITAL.pdf",
-   "note": "Faculty physicians from the hospital own Faculty Physician Referral Guide PDF (Meet our doctors); names are written there without Dr. The PDF has no date, so some may have left; it covers faculty doctors only, not visiting consultants.",
+   "note": "Faculty physicians from the hospital own Faculty Physician Referral Guide PDF (Meet our doctors); names are written there without Dr. The PDF has no date, so some may have left; it covers faculty doctors only, not visiting consultants. Merged with the hospital own \"Meet our doctors\" PDF.",
    "doctors": [
     {
      "name": "Dr. Angela Ongewe",
@@ -2186,6 +2186,10 @@
     {
      "name": "Dr. Radovan Boca",
      "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Mansoor Saleh",
+     "dept": "Haematology-Oncology"
     }
    ]
   },
