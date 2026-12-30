@@ -15,4 +15,4 @@ docker run -d --name doctor-finder-web --restart unless-stopped --user 1000:1000
 sleep 4
 ok() { curl -fsS --max-time 5 "http://127.0.0.1:8787/$1" >/dev/null; }
 for f in bhopal.json photos.json listed.json contributed.json; do if ok $f; then echo "$f: ON"; else echo "$f: not answering. Please tell Claude."; fi; done
-curl -fsS --max-time 10 -XPOST http://127.0.0.1:8787/contribute -d '{"consent":false}' && echo && echo "Contribute receiver: ON"
+if curl -sS --max-time 10 -XPOST http://127.0.0.1:8787/contribute -d '{"consent":false}' | grep -q 'agreement box'; then echo "Contribute receiver: ON"; else echo "Contribute receiver: not answering. Please tell Claude."; fi
