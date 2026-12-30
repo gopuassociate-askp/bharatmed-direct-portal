@@ -1326,9 +1326,11 @@
   "state": "Gujarat",
   "district": "Mahesana",
   "hospitals": 244,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 63,
+  "doctor_cities": [
+   "Mahesana (Vadnagar)"
+  ]
  },
  "385": {
   "state": "Gujarat",

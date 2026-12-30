@@ -251469,6 +251469,272 @@
      "dept": "Anaesthesiology"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHS24004398"
+   ],
+   "name": "GMERS Medical College and General Hospital, Vadnagar",
+   "city": "Mahesana (Vadnagar)",
+   "state": "Gujarat",
+   "phone": "",
+   "book": "",
+   "source": "https://www.gmersmchvadnagar.com/Files/TeachingStaffList.pdf",
+   "note": "Professors, associate and assistant professors of the clinical departments from the college's own teaching staff list dated 1 July 2026, read on 30 Dec 2026. Tutors and residents left out.",
+   "doctors": [
+    {
+     "name": "Dr. Nitinkumar J. Barot",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Bhavsinh Parmar",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sunil kumar Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sanket Mathukiya",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Arpitkumar H.Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Vaidehi K.Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Prins B. Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Parth R. Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Avani Modi",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Kinnari P. Trivedi",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Rajesh Pimpaldra",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Dharmrajsinh H. Parmar",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Pragya Khanna",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Nikhil Prajapati",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Ratna D. Bhojak",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Vishwa R. Vachharajani",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Mughdha M. Shah",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Harshad S. Patel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rashminkumar M. Kalaswa",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ankitkumar B. Bagdai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Amit H. Desai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Daxkumar H. Prajapati",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jaydeep V. Bhimani",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mrugesh Chudasama",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Lomesh A. Prajapati",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bhaumik B. Patel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bhavin P. Prajapati",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Savankumar K. Shah",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Jayesh N. Solanki",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Vikas P. Khakhariya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rasik B. Dabhi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Haresh F. Chaudhary",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Munir Upadhyay",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Hitendra P. Patel",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Yash Oza",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Samarth P. Shah",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Bhargavkumar G. Parmar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Deep N. Shah",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Apurva H. Suthar",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Mitesh R. Rathod",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Bhargav Patel",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Swati Mishra",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Devanshi Modi",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Sweta Gupta",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mukundbhai B. Patel",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rameshbhai C. Patel",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Manan D. Parikh",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Jigarkumar M. Desai",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nayna S. Solanki",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Madhavi S. Mavani",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Anil S. Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Yogesh Chauhan",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dineshbhai Chaudhry",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Parul J. Oza",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Kaushikkumar D. Prajapati",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Ajay G. Prajapati",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Urvi T. Shah",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bharatkumar M. Chaudhari",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pooja Prajapati",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Pratik H. Panasara",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Devarshkumar B. Patel",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Aumkar Trivedi",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Jigar Thakkar",
+     "dept": "Dentistry"
+    }
+   ]
   }
  ]
 }
