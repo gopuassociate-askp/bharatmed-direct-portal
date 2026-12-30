@@ -401,3 +401,5 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: added Bharati Vidyapeeth Medical College and Hospital, Sangli (own-site May 2026 list); new city Sangli.
 - 2026-12-30: skipped Krishna Institute Karad July 2026 list (site client_error; Karad already 197).
 - 2026-12-30: RIMS Imphal re-check against Aug 2025 list: +1 name only (already complete). Skipped Sikkim CRH (no readable faculty list).
+- 2026-12-30: skipped Manipal Tata Jamshedpur (monthly list links not readable), Madras Medical College (robots unreachable), Kozhikode/Kottayam (no readable current list), Vydehi/Saveetha (no readable list).
+- 2026-12-30: added GMERS Medical College and Hospital, Gotri, Vadodara (own-site Aug 2025 list). Skipped Patiala (exists), Rohtak PGIMS (only 2017 pages), Bikaner/Kota (no official list found).

@@ -213216,6 +213216,473 @@
      "dept": "Respiratory Medicine"
     }
    ]
+  },
+  {
+   "ids": [
+    "h8241",
+    "aHS24019217"
+   ],
+   "name": "GMERS Medical College and Hospital, Gotri, Vadodara",
+   "city": "Vadodara",
+   "state": "Gujarat",
+   "phone": "",
+   "book": "https://gmersmcgv.ac.in/",
+   "source": "https://gmersmcgv.ac.in/wp-content/uploads/2025/08/NMC-Faculties-Details-.pdf",
+   "note": "Clinical faculty and senior residents from the college NMC faculty list (Aug 2025) on its own site; tutors, junior residents and non-clinical departments left out.",
+   "doctors": [
+    {
+     "name": "Dr. Varsha Godbole",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Meenakshi Shah",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shubhangi Deshpande",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Chirag Rathod",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Irfan Nagori",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rikin Raj",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Shreya S Bhagat",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Vaishali Vegda",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nehal N. Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Darshit Doshi",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Heti P. Mistry",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Kshitij Rajesh Sumple",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Maharshi Nitinkumar Prajapati",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Keyur Ghanshyambhai Dhameliya",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Rutvik Silipkumar Patel",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Kunjal Kasta",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nimisha Pandya",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Lalit Nainiwal",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Nawaz Z. Patel",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Jigar Thacker",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Gautam Shah",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Putun Patel",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Vinit N Mehta",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Nileshkumar Shah",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Anju Mohandas Ezhawa",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Divya Kiritbhai Vaghela",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Helly Ratish Shah",
+     "dept": "Paediatrics"
+    },
+    {
+     "name": "Dr. Raksha M. Patel",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Roshni Vahora",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Ankush A. Ajbani",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Maitri Jayantibhai Patel",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Mayur Adalja",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Anand K Patel",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Achal Parekh",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Piyush Ganeshbhai Vaghasiya",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Amul Bhedi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ajit Gohil",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Samir Ray",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hitesh D. Patel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Mithun V. Barot",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Gaurang Raiyani",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ashish O. Sachdev",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bhavin H Patel",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ankit Rathwa",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hitesh D. Tadvi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Ajay M. Tiwari",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Juneja Mohd Asad Ayubbhai",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kartik K. Agrawal",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Rushil Ashok Dalwadi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Pinal Rajeshbhai Mehta",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Shraddha Madhavjibhai Lakhani",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Nisarg Akshaykumar Shah",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Kartik Parmabhai Ajediya",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Divyesh P. Jasani",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Twisha Divyesh Shah",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Chirag Thakkar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Mukesh Dwivedi",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Tarun V. Desai",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Smit N. Shah",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Prashant L. Alwani",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Dhaval M. Tailor",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vismay J. Kothari",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Dhaval D. Pandya",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Raviprakash C. Gupta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Jainam Alpeshkumar Salot",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Ruchit Pradipkumar Vyas",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Akash Rameshbhai Jeswani",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Vishala K. Pandya",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Hiren D. Soni",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Nimisha U. Nimkar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Rachna M. Prajapati",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Vidhi D Shah",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ayushi Jyotindra Sharma",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Swara Ketankumar Bhatt",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Ashwini Sapre",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Heena Radadia",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Jignesh J. Jethva",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Hemali Patel",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Rutviben T. Parikh",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Krutika Haresh Nankani",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Prapti Sanjay Rathod",
+     "dept": "Ophthalmology"
+    },
+    {
+     "name": "Dr. Ashishkumar Shah",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Dipa Pitre",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Anjali Soni",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nidhi Pancholi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rutik Thorat",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Neha Makwana",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kirtikumar M. Devda",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nisha K. Panchal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Mansi Arvindbhai Mayatra",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Forum Ashish Desai",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Dixit Gunvantbhai Prajapati",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rana Vaidehi Hitendra",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Anup Chandnani",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Neeta Bose",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Bhavesh Dalwadi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. S. R. Dubey",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vishal Srimali",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dhara B. Tanna",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vrushali Aterkar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Heena K. Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Saji Manual",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Chiragi Bumiya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shruti H. Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Dhruval Pravinbhai Patel",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Shree Supriya",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Reetika Rajinder Bansal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Vijay N. Vaidya",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Ashish A. Bhalodiya",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Jigar M. Chaudhary",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Rishabh Hitendra Sheth",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Ujas Manish Dhakan",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Rajveersinh Pankajkumar Chavda",
+     "dept": "Radiodiagnosis"
+    }
+   ]
   }
  ]
 }
