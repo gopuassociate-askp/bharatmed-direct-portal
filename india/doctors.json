@@ -148040,7 +148040,7 @@
    "state": "Punjab",
    "phone": "",
    "book": "https://gmc.edu.in/",
-   "source": "https://gmc.edu.in/pdf/Details-of-Faculty-Members-1st-January-2025.pdf",
+   "source": "https://www.gmc.edu.in/nmc",
    "note": "Clinical faculty from the college's own faculty list dated 1 January 2025 (newest found on its site); pre-clinical, laboratory and administration staff and first-name-only entries left out. Some names occur twice in different departments (e.g. Rajiv Arora in Cardiology and Psychiatry, Ashok Kumar twice in Surgery) and are listed once.",
    "doctors": [
     {
@@ -148514,6 +148514,114 @@
     {
      "name": "Dr. Mandeep Singh Sandhu",
      "dept": "Surgery"
+    },
+    {
+     "name": "Dr. JP Attri",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Pankaj",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tejbir Singh",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Apeksha Mittal",
+     "dept": "Cardiothoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Guneet",
+     "dept": "Chest and TB"
+    },
+    {
+     "name": "Dr. Jashandeep Kaur",
+     "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Sapna",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Kunal Bansal",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Nilanjan Mazumder",
+     "dept": "Neurosurgery"
+    },
+    {
+     "name": "Dr. Jyothi",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rupinder Kaur",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Rukku Kalra",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Maninderjit Kaur",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Prabhleen Kaur",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Jatinder Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Simranjeet Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Surishta K Rana",
+     "dept": "Paediatric Surgery"
+    },
+    {
+     "name": "Dr. Permeet Kaur Bagga",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Jaspreet Singh",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Vinay Sharma",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Poonam Kattru",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Amandeep Kaur Addiwal",
+     "dept": "Plastic Surgery"
+    },
+    {
+     "name": "Dr. Shiny Dehal",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Rajdeep Kaur",
+     "dept": "Psychiatry"
+    },
+    {
+     "name": "Dr. Navtej Singh",
+     "dept": "Radiodiagnosis"
+    },
+    {
+     "name": "Dr. Niharika Mittal",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Rajan",
+     "dept": "General Surgery"
     }
    ]
   },
