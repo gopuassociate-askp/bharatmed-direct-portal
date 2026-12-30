@@ -481,3 +481,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 Faridabad Amrita Hospital: merge from NMC faculty list 2025-26
 - 2026-12-30 Kochi Amrita Institute: merge from School of Medicine Kochi faculty page
 2026-12-30 07:1x abroad postcodes: Malaysia 15 total, Turkey Acibadem Maslak/Altunizade/Sogutozu (3) from group directory + medikalakademi
+2026-12-30 abroad postcodes: Bangkok HQ 10310, Raffles SG 188770, Acibadem Kent Izmir 35630, Kadikoy 34718

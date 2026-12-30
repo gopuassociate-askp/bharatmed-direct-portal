@@ -127,13 +127,16 @@
   },
   "Izmir": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "35630"
+   ]
   },
   "Istanbul": {
    "hospitals": 11,
    "postal_codes": [
     "34457",
-    "34662"
+    "34662",
+    "34718"
    ]
   },
   "Kayseri": {
@@ -234,13 +237,17 @@
  "Thailand": {
   "Bangkok": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "10310"
+   ]
   }
  },
  "Singapore": {
   "Singapore": {
    "hospitals": 1,
-   "postal_codes": []
+   "postal_codes": [
+    "188770"
+   ]
   }
  },
  "Saudi Arabia": {
