@@ -326,7 +326,7 @@ function abDoctors(h){
   const d=abDocs[h.country+'|'+h.name];if(!d||!d.doctors.length)return'';
   const g={};d.doctors.forEach(x=>{(g[x.dept]=g[x.dept]||[]).push(x.name)});
   const rows=Object.keys(g).sort().map(k=>`<div style="margin-top:8px"><strong>${esc(k)}</strong><br>${g[k].map(esc).join('<br>')}</div>`).join('');
-  const src=d.source?`<p style="margin-top:8px"><small>${T('Doctor names from the hospital\'s own website.')} <a href="${esc(d.source)}" target="_blank" rel="noopener">${T('Source')}</a>${d.checked?' · '+esc(d.checked):''}</small></p>`:'';
+  const src=d.source?`<p style="margin-top:8px"><small>${d.byVisitor?T('Names sent by visitors and found on the public page below.'):T('Doctor names from the hospital\'s own website.')} <a href="${esc(d.source)}" target="_blank" rel="noopener">${T('Source')}</a>${d.checked?' · '+esc(d.checked):''}</small></p>`:'';
   return`<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">${T('Doctors')} (${d.doctors.length})</summary>${rows}${src}</details>`;
 }
 fetch('/abroad/doctors.json').then(r=>r.ok?r.json():{}).then(j=>{(j.hospitals||[]).forEach(x=>{x.checked=j.checked;abDocs[x.country+'|'+x.name]=x});if(abroad.length)renderAbroad(false)}).catch(()=>{});
@@ -335,9 +335,21 @@ function renderAbroad(changed){
   if(changed)$('abCity').innerHTML=opts('All cities',[...new Set(inC.map(h=>h.city))],x=>x);
   const shown=inC.filter(h=>!$('abCity').value||h.city==$('abCity').value);
   $('abCount').textContent=L=='en'?shown.length+(shown.length==1?' hospital':' hospitals'):T('hospitals: {}').replace('{}',shown.length);
-  $('abGrid').innerHTML=shown.map(h=>`<div class="card"><h3>${esc(h.name)}</h3><small>${esc(h.city)}, ${esc(CNn(h.country))} · ${esc(T(h.type))}</small><div style="margin-top:8px">${T('Postal / PIN code:')} <strong>${h.postal?esc(h.postal):T('not found')}</strong><br>${T('Phone:')} <a href="tel:${esc(h.phone.replace(/[^+\d]/g,''))}">${esc(h.phone)}</a><br>${T('Email:')} ${h.email?`<a href="mailto:${esc(h.email)}">${esc(h.email)}</a>`:T('not found')}<br>${T('Price:')} ${h.price?esc(h.price):T('awaiting hospital quote')}</div>${h.verified?'':`<div class="warn">${T('From a directory or older list. Confirm before use.')}</div>`}${abDoctors(h)}</div>`).join('');
+  $('abGrid').innerHTML=shown.map(h=>`<div class="card"><h3>${esc(h.name)}</h3><small>${esc(h.city)}, ${esc(CNn(h.country))} · ${esc(T(h.type))}</small><div style="margin-top:8px">${T('Postal / PIN code:')} <strong>${h.postal?esc(h.postal):T('not found')}</strong><br>${T('Phone:')} ${h.phone?`<a href="tel:${esc(h.phone.replace(/[^+\d]/g,''))}">${esc(h.phone)}</a>`:T('not found')}<br>${T('Email:')} ${h.email?`<a href="mailto:${esc(h.email)}">${esc(h.email)}</a>`:T('not found')}<br>${T('Price:')} ${h.price?esc(h.price):T('awaiting hospital quote')}</div>${h.verified?'':`<div class="warn">${T('From a directory or older list. Confirm before use.')}</div>`}${abDoctors(h)}</div>`).join('');
 }
-Promise.all([ready,fetch('/countries.json').then(r=>r.json()).then(l=>{countries=l}).catch(()=>{})]).then(()=>fetch('/hospitals-abroad.json')).then(r=>r.json()).then(l=>{
+const nk=x=>String(x||'').toLowerCase().replace(/[^a-z0-9]+/g,'');
+function mergeVisitors(l,cs){
+  for(const c of cs){
+    let h=l.find(x=>x.country==c.country&&nk(x.name)==nk(c.hospital));
+    if(!h){h={country:c.country,name:c.hospital,city:c.city,type:'Hospital',postal:'',phone:'',email:'',verified:false,price:''};l.push(h)}
+    const k=h.country+'|'+h.name,d=abDocs[k]||(abDocs[k]={doctors:[],source:c.source,checked:c.date,byVisitor:true});
+    if(!d.byVisitor)continue;
+    const have=new Set(d.doctors.map(x=>nk(x.name)));
+    c.doctors.forEach(x=>{if(!have.has(nk(x.name))){d.doctors.push({name:x.name,dept:x.dept||T('Other')});have.add(nk(x.name))}});
+  }
+}
+Promise.all([ready,fetch('/countries.json').then(r=>r.json()).then(l=>{countries=l}).catch(()=>{})]).then(()=>Promise.all([fetch('/hospitals-abroad.json').then(r=>r.json()),fetch('/api/found-doctors/contributed.json').then(r=>r.ok?r.json():[]).catch(()=>[])])).then(([l,cs])=>{
+  mergeVisitors(l,Array.isArray(cs)?cs:[]);
   abroad=l;$('abCountry').innerHTML=opts('All countries',[...new Set(l.map(h=>h.country))],CNn);
   const c=countries.find(x=>x.iso==store.get('country'));
   if(c&&l.some(h=>h.country==c.name))$('abCountry').value=c.name;
