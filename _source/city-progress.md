@@ -483,3 +483,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 2026-12-30 07:1x abroad postcodes: Malaysia 15 total, Turkey Acibadem Maslak/Altunizade/Sogutozu (3) from group directory + medikalakademi
 2026-12-30 abroad postcodes: Bangkok HQ 10310, Raffles SG 188770, Acibadem Kent Izmir 35630, Kadikoy 34718
 2026-12-30 abroad doctors attempt (no data added): Bumrungrad (JS-only list), Shifa Islamabad (JS-only), Evercare Lekki (robots unreachable), Aga Khan Nairobi (page error), Kenyatta National (robots unreachable), AKU Karachi (JS search). Aggregators (healthwire, marham, oladoc) skipped by rule.
+2026-12-30 07:5x abroad: Reddington Hospital Lagos +2 doctors (own page lists only 2). Skipped: Shox Tashkent, Hargeisa Intl (robots unreachable); medihealgroup.com is a template site with placeholder names, not used.

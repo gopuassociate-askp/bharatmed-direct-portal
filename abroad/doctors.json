@@ -59468,6 +59468,24 @@
      "dept": "Chest and Respiratory Diseases"
     }
    ]
+  },
+  {
+   "country": "Nigeria",
+   "city": "Lagos",
+   "name": "Reddington Hospital",
+   "book": "https://www.reddingtonhospital.com/our-doctors",
+   "source": "https://www.reddingtonhospital.com/our-doctors",
+   "note": "Names and departments from the hospital's own Our Doctors page, 30 Dec 2026. The page shows only two doctors; the chief operating officer is not a doctor and is left out.",
+   "doctors": [
+    {
+     "name": "Dr. Soe Moe Aung",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Olutunde Lalude",
+     "dept": "General and Laparoscopic Surgery"
+    }
+   ]
   }
  ]
 }
