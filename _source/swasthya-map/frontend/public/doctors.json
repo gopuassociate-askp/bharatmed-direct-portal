@@ -221124,7 +221124,7 @@
    "phone": "",
    "book": "",
    "source": "https://www.smu.edu.in/smims/dept-of-general-medicine.php",
-   "note": "Faculty and senior residents from the medical college's own clinical department pages, read on 30 Dec 2026 in a browser. Central Referral Hospital is its teaching hospital. The site shows one doctor each for dermatology and respiratory medicine.",
+   "note": "Faculty and senior residents from the medical college's own clinical department pages, read on 30 Dec 2026 in a browser. Central Referral Hospital is its teaching hospital. The site shows one doctor each for dermatology and respiratory medicine. Faculty added from the SMIMS department pages (undated).",
    "doctors": [
     {
      "name": "Dr. Meyong Pincho Bhutia",
@@ -221337,6 +221337,34 @@
     {
      "name": "Dr. Vibek Yadav",
      "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. MD. Nazar Imam",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Muralidhar V Pai",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Annet Thatal",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Charu Bhatia",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sana Sharfuddin",
+     "dept": "Obstetrics & Gynaecology"
+    },
+    {
+     "name": "Dr. Sunder Kishore Dewan",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Niraj Kumar Gupta",
+     "dept": "Radiodiagnosis"
     }
    ]
   },
