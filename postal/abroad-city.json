@@ -131,7 +131,10 @@
   },
   "Istanbul": {
    "hospitals": 11,
-   "postal_codes": []
+   "postal_codes": [
+    "34457",
+    "34662"
+   ]
   },
   "Kayseri": {
    "hospitals": 1,
@@ -143,7 +146,9 @@
   },
   "Ankara": {
    "hospitals": 2,
-   "postal_codes": []
+   "postal_codes": [
+    "06250"
+   ]
   },
   "Bodrum": {
    "hospitals": 1,

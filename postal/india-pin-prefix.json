@@ -1925,9 +1925,11 @@
   "state": "Andhra Pradesh",
   "district": "Anantapur",
   "hospitals": 60,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 71,
+  "doctor_cities": [
+   "Anantapur"
+  ]
  },
  "516": {
   "state": "Andhra Pradesh",
@@ -1951,9 +1953,11 @@
   "state": "Andhra Pradesh",
   "district": "Kurnool",
   "hospitals": 115,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 26,
+  "doctor_cities": [
+   "Kurnool"
+  ]
  },
  "520": {
   "state": "Andhra Pradesh",
