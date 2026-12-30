@@ -59422,6 +59422,52 @@
      "dept": "General Surgery"
     }
    ]
+  },
+  {
+   "country": "Iraq",
+   "city": "Erbil",
+   "name": "Erbil International Hospital",
+   "book": "https://eiherbil.com/eih-doctors/",
+   "source": "https://eiherbil.com/eih-doctors/",
+   "note": "From the hospital's own Our Doctors page (10 listed; one entry with a different spelling of the same surname was left out). Partial list.",
+   "doctors": [
+    {
+     "name": "Dr. Haval Saber Faki Smail",
+     "dept": "General and Bariatric Surgery"
+    },
+    {
+     "name": "Dr. Muzahim Taha",
+     "dept": "Orthopaedic, Trauma and Spine Surgery"
+    },
+    {
+     "name": "Dr. Hiwa Rostam",
+     "dept": "Orthopaedic, Trauma and Spine Surgery"
+    },
+    {
+     "name": "Dr. Muthafar Barzani",
+     "dept": "Cardiology"
+    },
+    {
+     "name": "Dr. Zhwan Maghdid Azeez",
+     "dept": "ENT, Head and Neck Surgery"
+    },
+    {
+     "name": "Dr. Sohaib Hasan Ali Mizori",
+     "dept": "Interventional Radiology"
+    },
+    {
+     "name": "Dr. Darbaz Hamad Khoshkani",
+     "dept": "Cardio-Thoracic and Vascular Surgery"
+    },
+    {
+     "name": "Dr. Raman Sabir Nanakali",
+     "dept": "Urology"
+    },
+    {
+     "name": "Dr. Jaafar Sayed Ibrahim Saeed",
+     "dept": "Chest and Respiratory Diseases"
+    }
+   ]
   }
  ]
 }
