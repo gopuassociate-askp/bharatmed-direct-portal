@@ -220653,7 +220653,7 @@
    "phone": "",
    "book": "https://mchsangli.bharatividyapeeth.edu/",
    "source": "https://mchsangli.bharatividyapeeth.edu/media/pdf/Faculty-list_08052026.pdf",
-   "note": "Clinical faculty and senior residents from the college faculty list of May 2026 on its own site; tutors, junior residents and non-clinical departments left out.",
+   "note": "Clinical faculty and senior residents from the college faculty list of May 2026 on its own site; tutors, junior residents and non-clinical departments left out. Faculty additions from the college faculty list 2025-26 (updated May 2026); some names are written surname first.",
    "doctors": [
     {
      "name": "Dr. Nilakhe Sachin Sharad",
@@ -221422,6 +221422,238 @@
     {
      "name": "Dr. Meera P",
      "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Joshi Uttama Umesh",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Dhobale Manisha Randhir",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Patil Priya Santosh",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Jadhav Shailendra Sacchidanand",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Salunkhe Archana Vishwasrao",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Katti Anupama Shrinivas",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Bande Anandi Neel",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Parekh Meena Kanu",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Pagar Atish Bhaskar",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Shinde Smita Ajaykumar",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Kole Sharad Babaso",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Munjappa Hemlata Bipin",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Ingale Sunita Shailendra",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Kadam Geeta Sudhir",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Mote Suman Dajiram",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Devale Asmabi Tousifimadad",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Shaheen Banu Shaikh",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Nagane Nitin Sopan",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Dhonde Sushma Prakash",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Belwalkar Gajanan Jagannath",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Bhandare Vaishali Shrikant",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Gadgil Shubhangi Anirudha",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Shah Shilpa Rajesh",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Mohite Ravindra Shivaji",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Suryawanshi Rohini Milind",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Attar Neelam Riyaz",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Karanje Nisha Chaitanya",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Hawaldar Kavita Parag",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Turambekar Amruta Anant",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Mane Vaibhav Pandurang",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Gotekar Yashodhara Rajesh",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Sale Sheetal Maheshkumar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Shinde Aparna Girish",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Wakker Darshana Narayan",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Magdum Swapna Somnath",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Paul Anuja Uddhavrao",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Chandrashree J",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Methe Nikhita Ruturaj",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Salunkhe Dhairyasheel Sanjay",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Limaye Ramchandra Prabhakar",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Pore Shraddha Milind",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Patil Aditi Nitin",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Magadum Madhushree Sunil",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Jagdale Sachin Ganpatrao",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Sunil S.K.",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Dhumale Girish Bhimrao",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Quraishi Sanjaykumar Raguel",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Mane Kusum Shrirang",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Waghachavare Vivek Baliram",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Dhobale Randhir Vishnupant",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Chavan Vishwajeet Manohar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Chavan Girish Manohar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sawant Meenakshi Rajendra",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Kadam Jitesh Hanmantrao",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Kadam Prashant Raghunath",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Akhila Keshava Rao",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Kotawadekar Rajeshree Arvind",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Gore Alka Dilip",
+     "dept": "Community Medicine"
     }
    ]
   },

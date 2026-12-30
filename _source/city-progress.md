@@ -470,3 +470,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 JIPMER duplicate entry merged into one
 - 2026-12-30 Visakhapatnam: NEW GITAM GIMSR, faculty list Oct 2025
 - 2026-12-30 Nashik: NEW Dr Vasantrao Pawar MC, teaching staff list March 2026
+- 2026-12-30 Sangli Bharati MCH: merge from faculty list 2025-26
