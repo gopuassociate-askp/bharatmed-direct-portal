@@ -165076,8 +165076,8 @@
    "state": "Jammu and Kashmir",
    "phone": "+91-1922295586",
    "book": "https://www.gmckathua.in/staff.php",
-   "source": "https://gmckathua.in/pdf/Faculty Department Wise AEBAS ID NMC July 2025.pdf",
-   "note": "Clinical faculty from the college's department-wise faculty list for NMC (July 2025) on its own site; pre-clinical, pathology, microbiology and blood transfusion staff left out.",
+   "source": "https://gmckathua.in/pdf/Faculty Department Wise AEBAS ID NMC July 2025.pdf ; https://www.gmckathua.in/pdf/Annexure 1 Faculty Department Wise AEBAS ID NMC March 2026.pdf",
+   "note": "Clinical faculty from the college's department-wise faculty list for NMC (July 2025) on its own site; pre-clinical, pathology, microbiology and blood transfusion staff left out. Also checked against the college faculty list (March 2026).",
    "doctors": [
     {
      "name": "Dr. Sanjay Kalsotra",
@@ -165258,6 +165258,14 @@
     {
      "name": "Dr. Manik Mahajan",
      "dept": "Tuberculosis & Respiratory Diseases"
+    },
+    {
+     "name": "Dr. Gagandeep Singh",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Meenu Gupta",
+     "dept": "Radiotherapy"
     }
    ]
   },
