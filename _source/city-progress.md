@@ -428,3 +428,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30: abroad: Erbil International Hospital (Iraq) 9 doctors from own Our Doctors page.
 - 30 Dec 2026 06:05 IST: NMCH Patna faculty merge +29 (own Annexure-I page nmchpatna.ac.in, Oct 2026; single-word names skipped)
 - 30 Dec 2026 06:10 IST: L.N. Medical College Bhopal new, 25 General Medicine only (own undated list lnctu.ac.in; other depts not matched)
+- 30 Dec 2026 06:20 IST: JIPMER Puducherry new, clinical departments from own department pages (dated 2022-2024)
