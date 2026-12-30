@@ -467,3 +467,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 30 Dec 2026: GMCH Chandigarh merged from official seniority list (2023)
 - 2026-12-30 Safdarjung Delhi: +added from official staff list 2025
 - 2026-12-30 JIPMER duplicate entry merged into one
+- 2026-12-30 Visakhapatnam: NEW GITAM GIMSR, faculty list Oct 2025
