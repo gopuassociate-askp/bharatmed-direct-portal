@@ -475,3 +475,4 @@ The app loads `india/doctors/<city>.json` (one small file per city) and `india/d
 - 2026-12-30 Mangaluru Yenepoya MCH: merge from faculty Annexure I, 31 Jul 2026
 - 2026-12-30 Vijayapura Al-Ameen MCH: merge from NMC faculty list Jan 2026
 - 2026-12-30 NEW Kasturba Medical College Hospital Attavar Mangaluru: faculty list May 2026
+- 2026-12-30 Raichur Navodaya MC: merge from Annexure-1 faculty sheet Aug 2025 (preclinical to Dermatology)

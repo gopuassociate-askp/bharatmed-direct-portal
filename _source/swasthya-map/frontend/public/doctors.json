@@ -218570,7 +218570,7 @@
    "phone": "",
    "book": "",
    "source": "https://docs.google.com/spreadsheets/d/1jRDLbhphlsiDiUJdS6vC5eY7bzHHa5gg/edit",
-   "note": "Partial list: medicine, respiratory medicine and dermatology from the college faculty sheet (August 2025); other clinical departments not readable yet.",
+   "note": "Partial list: medicine, respiratory medicine and dermatology from the college faculty sheet (August 2025); other clinical departments not readable yet. Additions from the college Annexure-1 faculty sheet, 5 Aug 2025 (first part: Anatomy to Dermatology).",
    "doctors": [
     {
      "name": "Dr. Shankarappa M Mudgal",
@@ -218727,6 +218727,206 @@
     {
      "name": "Dr. Dhanraj Bhulabhai Patel",
      "dept": "Dermatology"
+    },
+    {
+     "name": "Dr. Vishal Manoharrao Salve",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Sudha Prabhakar Patil",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Ratna Srivallabh",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Vijaylaxmi Pattanshetti",
+     "dept": "Anatomy"
+    },
+    {
+     "name": "Dr. Raju Hanmantrao Taklikar",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Rashmi Narayanrao Gitte",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Anitha K",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Trupti",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Jaya Simha Reddy",
+     "dept": "Physiology"
+    },
+    {
+     "name": "Dr. Vishal Kalasker",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Srinivasa Rao Kadiyala",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Pallavi",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Netravati Sajjan",
+     "dept": "Biochemistry"
+    },
+    {
+     "name": "Dr. Venkatesh M Patil",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Prabhakar Raosaheb Patil",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. A. Sudha Madhuri",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Shree Harsha H",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Roopa Gadagi",
+     "dept": "Pharmacology"
+    },
+    {
+     "name": "Dr. Anand Anantha Rao Shankar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Kajal B Punyashetty",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Chaya Annigeri",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Ashraf Ahmed Zubair",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Madhavi Ajit Kulkarni",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. N Prasanna",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Shruti Kulkarni",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Viscukamalla Sandeep Kumar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Namita Hegde Katte",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Nithya Jayakumar",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Saara Neeha",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Keerti Sahi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Shruthi",
+     "dept": "Pathology"
+    },
+    {
+     "name": "Dr. Rajeshwari R Surpur",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Anandkumar Harwalkar",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Vinay Hajare",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Aaftab G Pendari",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Preeti Sharma",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Papabathini Sandhya",
+     "dept": "Microbiology"
+    },
+    {
+     "name": "Dr. Bande Nawaz",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Suraj",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Murahari Mounika Ragini",
+     "dept": "Forensic Medicine"
+    },
+    {
+     "name": "Dr. Boramma",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Arshiya Taranum",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Pavan S Kalasker",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Sujatha N",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Lakshmidevi Patil",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Roopakala N",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Radha",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Pratibharani Reddy",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Shiv Kumar",
+     "dept": "Community Medicine"
+    },
+    {
+     "name": "Dr. Doddi Kummari Veeresappa",
+     "dept": "Community Medicine"
     }
    ]
   },
