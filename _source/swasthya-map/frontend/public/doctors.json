@@ -251735,6 +251735,466 @@
      "dept": "Dentistry"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP19G26223269"
+   ],
+   "name": "Tamralipto Government Medical College and Hospital, Tamluk",
+   "city": "Medinipur East (Tamluk)",
+   "state": "West Bengal",
+   "phone": "",
+   "book": "",
+   "source": "https://tgmch.ac.in/documents/List-of-faculties-5.pdf",
+   "note": "Professors, associate and assistant professors of the clinical departments from the college's own list of faculty, file dated 3 June 2026, read on 31 Dec 2026. Senior residents and tutors left out; a few names that spill onto the next page of the list could not be tied to a department and were left out.",
+   "doctors": [
+    {
+     "name": "Dr. Sudeshna Bhar Kundu",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Amitayu Nandi",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Madhurima Ray",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Mriduchhanda Das",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Arnab Adhikari",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Md. Ebrahim Sardar",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Chandra Bhanu Pratap",
+     "dept": "Dentistry"
+    },
+    {
+     "name": "Dr. Suchibrata Das",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Partha Sarathi Nayak",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Subhadeep Mallick",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Aniruddha Ray",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Parinita Halder Ranjit",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tanuka Mandal",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Amit De",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Dipankar Pradhan",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Samiran Misra",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Tushar Kumar Mandal",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Malay Kumar Barman",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Subhashis Karmakar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Amalesh Barman",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Bikas Naskar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Himadri Sekhar Kar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Suchindran Bandyopadhyay",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Saibal Maiti",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Sukanta Sikdar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Swapan Das",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Alpana Chhetri",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sanjoy Mukherjee",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Doyel Pradhan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nabanita Barua",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Anant Kumar Garg",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Arijit Das",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Bhajan Chandra Sarkar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Shib Sankar Dey",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Supratim Giri",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Pranay Chatterjee",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Apurba Sarkar",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Soumik Saha",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Bidyut Kumar Khuntdar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Kishalaya Dhar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Anupam Sinha",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sudipta Kumar Maity",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Moumita Barman",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Subhasis Sardar",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Paramita Patra",
+     "dept": "Psychiatry (mind)"
+    },
+    {
+     "name": "Dr. Sk. Samsuz Zaman",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Suman Hela",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sabnam Parveen",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Joydeep Basu",
+     "dept": "Radiotherapy"
+    },
+    {
+     "name": "Dr. Kaushik Saha",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Sangita Howlader",
+     "dept": "Respiratory Medicine"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "aHOSP19G26193165"
+   ],
+   "name": "Prafulla Chandra Sen Government Medical College and Hospital, Arambagh",
+   "city": "Hooghly (Arambagh)",
+   "state": "West Bengal",
+   "phone": "",
+   "book": "",
+   "source": "https://pcsgmch.ac.in/departments",
+   "note": "Professors, associate and assistant professors from the college's own clinical department pages as shown on 31 Dec 2026 (the pages carry no year). Senior residents left out.",
+   "doctors": [
+    {
+     "name": "Dr. Suchismita Pal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tofazzel Haque Sahana",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sabarni Sanyal",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Sourav Mallik",
+     "dept": "Anaesthesiology"
+    },
+    {
+     "name": "Dr. Tanusree Sarkar",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Sisir Das",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Subhasmita Baisya",
+     "dept": "Dermatology (skin)"
+    },
+    {
+     "name": "Dr. Avijit Gain",
+     "dept": "Emergency Medicine"
+    },
+    {
+     "name": "Dr. Keshab Sinharay",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Saumyajit Ghosh",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Dinobandhu Naga",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Sourish Chaterjee",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Anirban Sinha",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Ayan Midya",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Soumyasil Das",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Arif Mahammad Bhuniya",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Jitamitra Mondal",
+     "dept": "General Medicine"
+    },
+    {
+     "name": "Dr. Abhiram Maji",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Saugata Samanta",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Partha Bhar",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Dipankar Saha",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Hansaraj Chattopadhyay",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Avijit Bakshi",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Soumya Banerjee",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Srijan Basu",
+     "dept": "General Surgery"
+    },
+    {
+     "name": "Dr. Subhankar Dasgupta",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Aparna Khan Mandal",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Abhijit Rakshit",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Aparna Chakraborty",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Anarul Haque",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Bidyut Baran Pan",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Kamal Kanti De",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Paran Chandra Tudu",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Sushanta Kumar Das",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Nandini Goswami",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Masihon Murmu",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Santanu Bar",
+     "dept": "Obstetrics and Gynaecology"
+    },
+    {
+     "name": "Dr. Saumen Ghara",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Debasmita Nandi",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Puskar Ghosh",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Kusum Kumari Prasad",
+     "dept": "Ophthalmology (eye)"
+    },
+    {
+     "name": "Dr. Arnab Karmakar",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Banamali Samanta",
+     "dept": "Orthopaedics"
+    },
+    {
+     "name": "Dr. Monoj Mukherjee",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Gourab Manna",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Kazi Abedur Rahaman",
+     "dept": "ENT"
+    },
+    {
+     "name": "Dr. Biswajit Biswas",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Sayan Chatterjee",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Krishnendu Bandyopadhyay",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Bapan Kabiraj",
+     "dept": "Paediatrics (children)"
+    },
+    {
+     "name": "Dr. Anirban Das",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Pronoy Sen",
+     "dept": "Respiratory Medicine"
+    },
+    {
+     "name": "Dr. Susmita Jana (Giri)",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Nupur Basu",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Sayan Bhoumik",
+     "dept": "Radiology"
+    },
+    {
+     "name": "Dr. Ishita Dey",
+     "dept": "Physical Medicine and Rehabilitation"
+    },
+    {
+     "name": "Dr. Soumadip Mandal",
+     "dept": "Physical Medicine and Rehabilitation"
+    }
+   ]
   }
  ]
 }

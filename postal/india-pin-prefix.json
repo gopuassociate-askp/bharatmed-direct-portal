@@ -3149,9 +3149,12 @@
   "state": "West Bengal",
   "district": "Hooghly",
   "hospitals": 109,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 57,
+  "doctor_cities": [
+   "Hooghly (Arambagh)"
+  ],
+  "by_district": true
  },
  "713": {
   "state": "West Bengal",
@@ -3168,9 +3171,11 @@
   "state": "West Bengal",
   "district": "Medinipur East",
   "hospitals": 172,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 51,
+  "doctor_cities": [
+   "Medinipur East (Tamluk)"
+  ]
  },
  "722": {
   "state": "West Bengal",
