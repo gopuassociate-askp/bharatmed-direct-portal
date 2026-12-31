@@ -2980,13 +2980,12 @@
  "671": {
   "state": "Kerala",
   "district": "Kasaragod",
-  "hospitals": 38,
+  "hospitals": 39,
   "doctor_hospitals": 1,
-  "doctors": 1,
+  "doctors": 54,
   "doctor_cities": [
    "Kasaragod"
-  ],
-  "by_district": true
+  ]
  },
  "673": {
   "state": "Kerala",
@@ -3083,17 +3082,21 @@
   "state": "Kerala",
   "district": "Alappuzha",
   "hospitals": 30,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 105,
+  "doctor_cities": [
+   "Alappuzha (Chengannur)"
+  ],
+  "by_district": true
  },
  "689": {
   "state": "Kerala",
   "district": "Pathanamthitta",
-  "hospitals": 52,
-  "doctor_hospitals": 1,
-  "doctors": 161,
+  "hospitals": 53,
+  "doctor_hospitals": 2,
+  "doctors": 266,
   "doctor_cities": [
+   "Alappuzha (Chengannur)",
    "Pathanamthitta (Thiruvalla)"
   ]
  },
@@ -3101,9 +3104,12 @@
   "state": "Kerala",
   "district": "Alappuzha",
   "hospitals": 41,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 105,
+  "doctor_cities": [
+   "Alappuzha (Chengannur)"
+  ],
+  "by_district": true
  },
  "691": {
   "state": "Kerala",
