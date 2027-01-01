@@ -25,7 +25,8 @@ for (const { h, d } of sample) {
   let out = { found: false };
   for (const x of organic) {
     let host = ''; try { host = new URL(x.link).hostname.replace(/^www\./, ''); } catch { continue; }
-    if (NOT_OWN.test(host + '.')) continue;
+    const gov = /(^|\.)(gov\.in|nic\.in|ac\.in|edu\.in)$/i.test(host); let sh = ''; try { sh = new URL(h.book || '').hostname.replace(/^www\./, ''); } catch {}
+    if (!(gov || (sh && (host === sh || host.endsWith('.' + sh)))) || /\.pdf($|\?)/i.test(String(x.link))) continue;
     const text = `${x.title || ''} | ${x.snippet || ''}`, wt = words(text);
     if (!nameWords.every(w => wt.includes(w)) || !place.some(w => wt.includes(w))) continue;
     const nums = [...new Set((text.match(NUM) || []).map(n => n.replace(/[^\d+]/g, '').replace(/^(\+?91)(?=\d{10}$)/, '')))];
@@ -35,6 +36,8 @@ for (const { h, d } of sample) {
   results.push({ name, hospital, city, err, ...out });
   await new Promise(r => setTimeout(r, 1500));
 }
+fs.writeFileSync(OUT, JSON.stringify(results, null, 1));
+const cnt = {}; results.forEach(r => { if (r.found) cnt[r.phone] = (cnt[r.phone] || 0) + 1 }); results.forEach(r => { if (r.found && cnt[r.phone] > 1) { r.found = false; r.shared = true } });
 fs.writeFileSync(OUT, JSON.stringify(results, null, 1));
 const f = results.filter(r => r.found), e = results.filter(r => r.err);
 console.log(`Doctors tried: ${results.length}   searches used: ${calls}   errors: ${e.length}`);

@@ -89,6 +89,7 @@ try { phoneCache = JSON.parse(fs.readFileSync(`${E.QA_DIR || dir}/phone-cache.js
 async function phoneLookup(p) {
   const name = clean(p.name, 80).replace(/^(dr\.?\s+)+/i, ''), hospital = clean(p.hospital, 120), city = clean(p.city, 80);
   if (name.length < 3 || (!hospital && !city)) return [400, { found: false, message: 'Not enough details to look up.' }];
+  let siteHost = ''; try { siteHost = new URL(String(p.site || '')).hostname.replace(/^www\./, ''); } catch {}
   const key = words(`${name} ${hospital} ${city}`), now = Date.now(), c = phoneCache[key];
   if (c && now - c.t < (c.found ? 30 : 7) * 864e5) return [200, { found: c.found, phone: c.phone, source: c.source, date: c.date }];
   if (!allow('phonelook', 300, DAY)) return [429, { found: false, message: 'Too many lookups today. Please try again tomorrow.' }];
@@ -104,11 +105,14 @@ async function phoneLookup(p) {
   let out = { found: false };
   for (const x of organic) {
     let h = ''; try { h = new URL(x.link).hostname.replace(/^www\./, ''); } catch { continue; }
-    if (NOT_OWN.test(h + '.')) continue;
+    // Own pages only: the hospital's own site, or a government or college site. Never PDFs.
+    const gov = /(^|\.)(gov\.in|nic\.in|ac\.in|edu\.in)$/i.test(h), own = siteHost && (h === siteHost || h.endsWith('.' + siteHost));
+    if (!(gov || own) || /\.pdf($|\?)/i.test(String(x.link))) continue;
     const text = `${x.title || ''} | ${x.snippet || ''}`, wt = words(text);
     if (!nameWords.every(w => wt.includes(w)) || !place.some(w => wt.includes(w))) continue;
     const nums = [...new Set((text.match(NUM) || []).map(n => n.replace(/[^\d+]/g, '').replace(/^(\+?91)(?=\d{10}$)/, '')))];
     if (nums.length !== 1) continue;
+    if (Object.entries(phoneCache).some(([k, v]) => k !== key && v.found && v.phone === nums[0])) continue; // a number seen for another doctor is a shared line
     out = { found: true, phone: nums[0], source: String(x.link).slice(0, 300), date: new Date().toISOString().slice(0, 10) }; break;
   }
   phoneCache[key] = { t: now, ...out };
