@@ -29,7 +29,7 @@ function draw(){const w=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),
   for(const x of rows.slice(0,200)){const c=el('div','','card');
     c.append(el('strong',(x.kind=='doctor'?'Dr. ':'')+x.name));
     for(const t of [[x.speciality,x.qualification].filter(Boolean).join(' · '),x.place,[x.address,x.city,x.state,x.country].filter(Boolean).join(', '),x.days&&'Days: '+x.days,x.timing&&'Timing: '+x.timing,x.registration&&'Registration no. given: '+x.registration,x.about]) if(t) c.append(el('div',t,'muted'));
-    if(x.phone){const a=el('a','Call '+x.phone);a.href='tel:'+x.phone;const p=el('div');p.append(a);if(/^https?:/.test(x.phoneSource||'')){const s=el('a',' (source, checked '+(x.phoneChecked||'')+')');s.href=x.phoneSource;s.target='_blank';s.rel='noopener';s.style.fontSize='12px';p.append(s)}c.append(p)}
+    if(x.phone){const a=el('a','Call '+x.phone);a.href='tel:'+x.phone;const p=el('div');p.append(a);c.append(p)}
     if(x.website&&/^https?:/.test(x.website)){const a=el('a','Website');a.href=x.website;a.target='_blank';a.rel='noopener nofollow';const p=el('div');p.append(a);c.append(p)}
     const p=el('p');p.append(el('span',x.verified?'Found online':'Self-added, not yet verified','tag '+(x.verified?'ok':'self')));c.append(p);
     if($('pw').value){const b=el('button','Remove');b.onclick=async()=>{if(!confirm('Remove '+x.name+'?'))return;

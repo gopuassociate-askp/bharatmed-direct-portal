@@ -43,8 +43,7 @@ button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;f
 <label>Country *<input type="text" name="country" required maxlength="80" value="India"></label>
 <label>Days<input type="text" name="days" maxlength="120" placeholder="e.g. Monday to Saturday"></label>
 <label>Timing<input type="text" name="timing" maxlength="120" placeholder="e.g. 10 am to 2 pm"></label>
-<label>Phone number patients may call (optional)<input type="tel" name="phone" maxlength="20"></label>
-<label style="font-weight:400;display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="phoneok" style="margin-top:5px"><span>I agree that this phone number may be shown publicly next to my name. I can ask for it to be changed or removed at any time. (Leave this unticked and no number is kept.)</span></label>
+<label>Phone for patients<input type="tel" name="phone" maxlength="20"></label>
 <label>Website<input type="url" name="website" maxlength="300" placeholder="https://"></label>
 <label>Anything patients should know<textarea name="about" rows="3" maxlength="600"></textarea></label>
 <label style="font-weight:400;display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="agree" required style="margin-top:5px"><span>I am this doctor, or I am authorised by this hospital. The details are true, I agree to them being shown publicly, and I accept the disclaimer below.</span></label>
@@ -57,11 +56,10 @@ button,.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;f
 <li>Details are supplied by the person submitting them, who alone is responsible for their truth and for following the law and the rules of their medical council, including rules on advertising by doctors.</li>
 <li>No claims of cure or guaranteed results are allowed.</li>
 <li>Listings are screened automatically. "Found online" means only that a public web search shows the same name and place. It is not a check of the licence, registration or skill. Patients should verify these themselves.</li>
-<li>A phone number or website is shown only with your consent, and may be held back until we can match it with public information or check it ourselves.</li>
+<li>A phone number or website may be held back until we can match it with public information.</li>
 <li>We may refuse, edit or remove any listing at any time, including on a complaint.</li>
 <li>We do not provide medical advice and are not a party to any consultation, treatment or payment between a patient and a listed doctor or hospital.</li>
 </ol></div>
-<p class="muted">Hospital wanting to list many doctors' contact details? <a href="/hospital-contacts">Send them here</a>.</p>
 <p><a href="/listed">See doctors and hospitals already listed →</a></p>
 </div>
 <script>
@@ -79,7 +77,7 @@ if(q.get('state')) f.state.value=q.get('state');
 if(q.get('from')=='world') f.country.value='';
 $('kind').onchange();
 f.onsubmit=async e=>{e.preventDefault();$('go').disabled=true;$('msg').textContent='Checking your details, this takes a few seconds...';
-  const d=Object.fromEntries(new FormData(f));d.kind=$('kind').value;d.agree=$('agree').checked;d.phoneConsent=$('phoneok').checked;if(d.phone&&!d.phoneConsent){$('msg').textContent='Please tick the box that lets us show your phone number, or clear the number.';$('go').disabled=false;return}
+  const d=Object.fromEntries(new FormData(f));d.kind=$('kind').value;d.agree=$('agree').checked;
   if(d.kind=='hospital'){d.speciality=$('services').value;d.qualification=d.registration=d.place='';
     const fac=[...document.querySelectorAll('#h-fac input:checked')].map(x=>x.value);
     d.about=[$('h-beds').value&&'Beds: '+$('h-beds').value,$('h-icu').value&&'ICU beds: '+$('h-icu').value,$('h-rooms').value&&'Room per day: '+$('h-rooms').value,$('h-mach').value&&'Machines: '+$('h-mach').value,fac.length&&'Facilities: '+fac.join(', '),$('h-doctors').value&&'Doctors: '+$('h-doctors').value,d.about].filter(Boolean).join('. ');
