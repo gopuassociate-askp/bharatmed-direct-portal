@@ -82,6 +82,40 @@ const saveListed = () => { fs.writeFileSync(`${dir}/listed.json.tmp`, JSON.strin
 if (!fs.existsSync(`${dir}/listed.json`)) saveListed();
 const FIELDS = { name: 120, speciality: 160, qualification: 160, registration: 80, place: 160, address: 300, city: 80, state: 80, country: 80, days: 120, timing: 120, about: 600 };
 const words = s => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+// Phone numbers found on a public page, looked up only when a visitor asks for one doctor.
+const NOT_OWN = /(^|\.)(practo|justdial|lybrate|sulekha|credihealth|docprime|1mg|medifee|drlogy|healthgrades|zocdoc|vitals|facebook|instagram|linkedin|twitter|x|youtube|quora|wikipedia|pinterest|indiamart|yellowpages|asklaila)\./i;
+let phoneCache = {};
+try { phoneCache = JSON.parse(fs.readFileSync(`${E.QA_DIR || dir}/phone-cache.json`)); } catch {}
+async function phoneLookup(p) {
+  const name = clean(p.name, 80).replace(/^(dr\.?\s+)+/i, ''), hospital = clean(p.hospital, 120), city = clean(p.city, 80);
+  if (name.length < 3 || (!hospital && !city)) return [400, { found: false, message: 'Not enough details to look up.' }];
+  const key = words(`${name} ${hospital} ${city}`), now = Date.now(), c = phoneCache[key];
+  if (c && now - c.t < (c.found ? 30 : 7) * 864e5) return [200, { found: c.found, phone: c.phone, source: c.source, date: c.date }];
+  if (!allow('phonelook', 300, DAY)) return [429, { found: false, message: 'Too many lookups today. Please try again tomorrow.' }];
+  let organic = [];
+  try {
+    const r = await fetch(SERPER, { method: 'POST', signal: AbortSignal.timeout(15000), headers: { 'X-API-KEY': E.SERPER_KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ q: `Dr ${name} ${hospital} ${city} appointment phone`, num: 10 }) });
+    if (!r.ok) throw new Error(`Serper said ${r.status}`);
+    organic = ((await r.json()).organic || []).slice(0, 8);
+  } catch (e) { console.log(e.message); return [503, { found: false, message: 'Could not look this up just now. Please try again later.' }]; }
+  const nameWords = words(name).split(' ').filter(w => w.length > 2), place = words(hospital).split(' ').filter(w => w.length > 3).slice(0, 1).concat(words(city).split(' ').filter(w => w.length > 2).slice(0, 1));
+  const NUM = /(?:\+?91[\s-]?)?(?:0\d{2,4}[\s-]?\d{6,8}|[6-9]\d{4}[\s-]?\d{5})/g;
+  let out = { found: false };
+  for (const x of organic) {
+    let h = ''; try { h = new URL(x.link).hostname.replace(/^www\./, ''); } catch { continue; }
+    if (NOT_OWN.test(h + '.')) continue;
+    const text = `${x.title || ''} | ${x.snippet || ''}`, wt = words(text);
+    if (!nameWords.every(w => wt.includes(w)) || !place.some(w => wt.includes(w))) continue;
+    const nums = [...new Set((text.match(NUM) || []).map(n => n.replace(/[^\d+]/g, '').replace(/^(\+?91)(?=\d{10}$)/, '')))];
+    if (nums.length !== 1) continue;
+    out = { found: true, phone: nums[0], source: String(x.link).slice(0, 300), date: new Date().toISOString().slice(0, 10) }; break;
+  }
+  phoneCache[key] = { t: now, ...out };
+  const ks = Object.keys(phoneCache); if (ks.length > 20000) for (const k of ks.slice(0, 2000)) delete phoneCache[k];
+  try { fs.writeFileSync(`${E.QA_DIR || dir}/phone-cache.json`, JSON.stringify(phoneCache)); } catch (e) { console.log(e.message); }
+  return [200, out];
+}
 async function listing(p) {
   const d = { kind: p.kind === 'hospital' ? 'hospital' : 'doctor' };
   for (const [f, max] of Object.entries(FIELDS)) d[f] = clean(p[f], max);
@@ -128,7 +162,6 @@ Reply as JSON:
   // A phone number or website is shown only if Google already shows it, so nobody can attach their own number to a doctor's name.
   const digits = phone.replace(/\D/g, '').slice(-10);
   // Only a practice number counts: it must sit on a page that also shows the name, and not on an aggregator, social or Q&A site.
-  const NOT_OWN = /(^|\.)(practo|justdial|lybrate|sulekha|credihealth|docprime|1mg|medifee|drlogy|healthgrades|zocdoc|vitals|facebook|instagram|linkedin|twitter|x|youtube|quora|wikipedia|pinterest|indiamart|yellowpages|asklaila)\./i;
   const nameWords = words(d.name).split(' ').filter(w => w.length > 2);
   const pi = hits.findIndex((h, i) => h.replace(/[\s()-]/g, '').includes(digits) && !NOT_OWN.test(hosts[i] + '.') && nameWords.every(w => words(h).includes(w)));
   const phoneOk = found && digits.length >= 8 && pi >= 0;
@@ -251,7 +284,7 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && ['/bhopal.json', '/photos.json', '/listed.json', '/contributed.json', '/live-found.json'].includes(path)) {
     return fs.readFile(dir + path, 'utf8', (e, t) => e ? send(res, 404, {}) : send(res, 200, t));
   }
-  if (req.method !== 'POST' || !['/upload', '/join', '/contribute', '/live', '/waitlist', '/hospital-contacts', '/remove', '/qa', '/usage', '/budget'].includes(path)) return send(res, 404, {});
+  if (req.method !== 'POST' || !['/upload', '/join', '/contribute', '/live', '/waitlist', '/hospital-contacts', '/phone', '/remove', '/qa', '/usage', '/budget'].includes(path)) return send(res, 404, {});
   const chunks = []; let size = 0;
   req.on('data', c => { size += c.length; if (size <= 6 * MB) chunks.push(c); });
   req.on('end', async () => {
@@ -302,6 +335,10 @@ const server = http.createServer((req, res) => {
       if (path === '/join') {
         if (!allow('join:' + ip, 6, HOUR) || !allow('join', 150, DAY)) return send(res, 429, { message: 'We have received many listings. Please try again later.' });
         return send(res, ...(await listing(p)));
+      }
+      if (path === '/phone') {
+        if (!allow('phone:' + ip, 10, HOUR)) return send(res, 429, { found: false, message: 'Too many lookups. Please try again in an hour.' });
+        return send(res, ...(await phoneLookup(p)));
       }
       if (path === '/live') {
         if (!allow('live:' + ip, 6, HOUR)) return send(res, 429, { message: 'You have searched online several times. Please try again in an hour.' });

@@ -57,6 +57,10 @@
     {
       "source": "/api/found-doctors/hospital-contacts",
       "destination": "http://189.72.180.193:8787/hospital-contacts"
+    },
+    {
+      "source": "/api/found-doctors/phone",
+      "destination": "http://189.72.180.193:8787/phone"
     }
   ],
   "headers": [
