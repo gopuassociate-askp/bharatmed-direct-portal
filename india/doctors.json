@@ -38321,7 +38321,7 @@
    "name": "Medanta Hospital, Sushant Golf City, Lucknow",
    "city": "Lucknow",
    "state": "Uttar Pradesh",
-   "phone": "",
+   "phone": "+91-880-000-1068",
    "book": "https://www.medanta.org/doctor-listing/doctors-in-lucknow",
    "source": "https://www.medanta.org/doctor-listing/doctors-in-lucknow",
    "note": "All 18 pages of Medanta's Lucknow doctor list were read, but the fetcher served stored copies from different dates (Oct 2026), so a few names may be missing where page boundaries shifted (overlaps seen between pages 6-7 and 13-14). Two different doctors are both named Dr. Ankit Singh (Cardiac Care and Neurosciences); only one is kept, and one entry with only a first name was left out.",
@@ -38902,7 +38902,9 @@
      "name": "Dr. Vineet Mishra",
      "dept": "Radiology & Imaging"
     }
-   ]
+   ],
+   "phone_source": "https://www.medanta.org/contact-us",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -127012,7 +127014,7 @@
    "name": "Aster MIMS Hospital, Chala East, Kannur",
    "city": "Kannur",
    "state": "Kerala",
-   "phone": "",
+   "phone": "+ 91-497 353 8000",
    "book": "https://asterhospitals.in/hospitals/aster-mims-kannur",
    "source": "https://www.asterhospitals.in/doctors/hospital/aster-mims-kannur-1300",
    "note": "Taken from the Aster group's own doctor list for Aster MIMS Kannur (5 doctors a page), pages 0 to 22. Partial: the list still showed Load More after page 22, the site served stored copies of different dates so a few names may be missed, and six entries giving only a first name were left out.",
@@ -127449,7 +127451,9 @@
      "name": "Dr. Arjun Unnikrishnan",
      "dept": "Plastic, Reconstructive & Aesthetic Surgery"
     }
-   ]
+   ],
+   "phone_source": "https://asterhospitals.in/hospitals/aster-mims-kannur",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -131972,7 +131976,7 @@
    "name": "Sri Siddhartha Medical College Hospital & Research Centre, Agalakote, B.H. Road, Tumakuru",
    "city": "Tumakuru",
    "state": "Karnataka",
-   "phone": "",
+   "phone": "+91 -816- 2278867",
    "book": "https://ssahe.edu.in/ssmc/super-speciality.html",
    "source": "https://ssahe.edu.in/NAAC/AQAR-2023-24/Criteria2/2.4.3/A-B-Faculty-List-for-year-2023-24.pdf",
    "note": "Clinical and super-speciality faculty from Sri Siddhartha Academy's own faculty list for 2023-24 (the newest found on its site); staff it marks as relieved were left out. This list is older than a year, so some doctors may have changed.",
@@ -132621,7 +132625,9 @@
      "name": "Dr. Mohan S",
      "dept": "Radiology"
     }
-   ]
+   ],
+   "phone_source": "https://ssahe.edu.in/ssmc/super-speciality.html",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -134169,7 +134175,7 @@
    "name": "Government General Hospital (Rangaraya Medical College), Kakinada",
    "city": "Kakinada",
    "state": "Andhra Pradesh",
-   "phone": "",
+   "phone": "18004252450",
    "book": "https://rmckakinada.com/teaching_staff.php",
    "source": "https://rmckakinada.com/teaching_staff.php",
    "note": "Clinical teaching staff of Rangaraya Medical College, which runs GGH Kakinada, from the college's own teaching staff page (clinical list dated 07-10-2025, super-specialities 31-10-2025). Pre-clinical, pathology, microbiology and admin posts left out, as were two doctors the page marks as on unauthorised absence.",
@@ -134842,7 +134848,9 @@
      "name": "Dr. M.Samanth Kumar",
      "dept": "Surgical Oncology (cancer)"
     }
-   ]
+   ],
+   "phone_source": "https://rmckakinada.com/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -234285,7 +234293,7 @@
    "name": "Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Adgaon, Nashik",
    "city": "Nashik",
    "state": "Maharashtra",
-   "phone": "",
+   "phone": "0253 - 2220500",
    "book": "https://drvasantraopawarmedicalcollege.com/",
    "source": "https://drvasantraopawarmedicalcollege.com/wp-content/uploads/2026/04/Teaching-Staff-list_March_2026.pdf",
    "note": "Professors, Associate and Assistant Professors from the college's own teaching staff list (March 2026). Names are written surname first as in the source; some scanned names may have small spelling errors. Phone not confirmed.",
@@ -234938,7 +234946,9 @@
      "name": "Dr. Kosankar Apurva",
      "dept": "Dentistry"
     }
-   ]
+   ],
+   "phone_source": "https://drvasantraopawarmedicalcollege.com/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
