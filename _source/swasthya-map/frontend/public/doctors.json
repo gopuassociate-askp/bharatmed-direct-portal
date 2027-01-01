@@ -23712,15 +23712,17 @@
    "phone": "+91-011 2616 5060",
    "book": "https://vmmc-sjh.mohfw.gov.in/faculty-departmental",
    "source": "https://vmmc-sjh.mohfw.gov.in/faculty-departmental",
-   "note": "Clinical faculty from the hospital's own departmental faculty directory, plus its faculty PDFs for Surgery, Urology and Endocrinology. Partial: Anaesthesia, Critical Care, Medical Oncology and most of Neurology are given only as PDFs that could not be read, so those doctors are missing. Missing departments added on 27 Dec 2026 from the same site. Faculty additions from official VMMC & Safdarjung Hospital staff list (2025).",
+   "note": "Clinical faculty from the hospital's own departmental faculty directory, plus its faculty PDFs for Surgery, Urology and Endocrinology. Partial: Anaesthesia, Critical Care, Medical Oncology and most of Neurology are given only as PDFs that could not be read, so those doctors are missing. Missing departments added on 27 Dec 2026 from the same site. Faculty additions from official VMMC & Safdarjung Hospital staff list (2025). Designations added 1 Jan 2027 from the same faculty page.",
    "doctors": [
     {
      "name": "Dr Anjali Sharma",
-     "dept": "Blood Centre and Transfusion Medicine"
+     "dept": "Blood Centre and Transfusion Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Sunil Ranga",
-     "dept": "Blood Centre and Transfusion Medicine"
+     "dept": "Blood Centre and Transfusion Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Rekha Tirkey",
@@ -23728,7 +23730,8 @@
     },
     {
      "name": "Dr. Sachin Bajaj",
-     "dept": "Blood Centre and Transfusion Medicine"
+     "dept": "Blood Centre and Transfusion Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Kapil Jagga",
@@ -23736,67 +23739,83 @@
     },
     {
      "name": "Dr. Sujata Sarabahi",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Shalabh Kumar",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Savita Arora",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Deepak Nanda",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Harish Kumar Sharma",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Upendra Kumar Sharma",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Durga Karki",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Sunil Sharma",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Raman Tandon",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Rakesh Kain",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Piyush K. Thayal",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Gupta K. Gaurav",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Amrita More",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Deepti Gupta",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Archana Sinha",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Komal Tripathi",
-     "dept": "Burns, Plastic and Maxillofacial Surgery"
+     "dept": "Burns, Plastic and Maxillofacial Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. GM Bhardawaj",
@@ -23804,27 +23823,33 @@
     },
     {
      "name": "Dr. Muhammad Abid Geelani",
-     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)"
+     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Anubhav Gupta",
-     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)"
+     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)",
+     "desig": "Director Professor & Head of Department"
     },
     {
      "name": "Dr. Ajit Kumar Padhy",
-     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)"
+     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Subrata Pramanik",
-     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)"
+     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Vishesh Sharma",
-     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)"
+     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Shrividiya S",
-     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)"
+     "dept": "Cardio Thoracic and Vascular Surgery (CTVS)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Manju Gupta",
@@ -23980,15 +24005,18 @@
     },
     {
      "name": "Dr. Rashmi Sarkar",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Director Professor & Head of Department"
     },
     {
      "name": "Dr. R. K. Anand",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr Niti Khunger",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Professor"
     },
     {
      "name": "Dr Premlata",
@@ -23996,15 +24024,18 @@
     },
     {
      "name": "Dr Sanchita Karmakar",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr Sunil Kumar",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr Bijaylaxmi Sahoo",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr Sushruta Kathuria",
@@ -24012,11 +24043,13 @@
     },
     {
      "name": "Dr Shikha Bansal",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Professor"
     },
     {
      "name": "Dr Prashant Verma",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Professor"
     },
     {
      "name": "Dr Payal",
@@ -24040,11 +24073,13 @@
     },
     {
      "name": "Dr Sumathi Muralidhar",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Professor"
     },
     {
      "name": "Dr Manju Bala",
-     "dept": "Dermatology and STD (skin)"
+     "dept": "Dermatology and STD (skin)",
+     "desig": "Professor"
     },
     {
      "name": "Dr Manju Rani",
@@ -24052,15 +24087,18 @@
     },
     {
      "name": "Dr. Nikhilesh Chandra",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. R. P Arora",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Krishan Kumar",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Gaurav Arora",
@@ -24068,11 +24106,13 @@
     },
     {
      "name": "Dr. Sanjay Naiding",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Surinder Kumar",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Arin Choudhury",
@@ -24292,63 +24332,78 @@
     },
     {
      "name": "Dr. Deepthi Nair",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr Malini R Capoor",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shilpee Kumar",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Monika Matlani",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vikramjeet Dutta",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Gopi Tamilarasan",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr Bhawna Sharma",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr Mohit Bhatia",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Pragyan S. Panda",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Rushika Saksena",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mehvash Haider",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Biswajeet Sahoo",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Madhavi Kirti",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ruma Das",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Apoorva Sharma",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sanjiv Mahajan",
@@ -24356,43 +24411,53 @@
     },
     {
      "name": "Dr. Himanshu Verma",
-     "dept": "Nephrology and Renal Transplant Medicine (kidney)"
+     "dept": "Nephrology and Renal Transplant Medicine (kidney)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rajesh Kumar",
-     "dept": "Nephrology and Renal Transplant Medicine (kidney)"
+     "dept": "Nephrology and Renal Transplant Medicine (kidney)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sourabh Sharma",
-     "dept": "Nephrology and Renal Transplant Medicine (kidney)"
+     "dept": "Nephrology and Renal Transplant Medicine (kidney)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Pallavi Prasad",
-     "dept": "Nephrology and Renal Transplant Medicine (kidney)"
+     "dept": "Nephrology and Renal Transplant Medicine (kidney)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Adarsh Kumar",
-     "dept": "Nephrology and Renal Transplant Medicine (kidney)"
+     "dept": "Nephrology and Renal Transplant Medicine (kidney)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Anupam Aggarwal",
-     "dept": "Nephrology and Renal Transplant Medicine (kidney)"
+     "dept": "Nephrology and Renal Transplant Medicine (kidney)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Monika Yadav",
-     "dept": "Nephrology and Renal Transplant Medicine (kidney)"
+     "dept": "Nephrology and Renal Transplant Medicine (kidney)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr K B Shankar",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Director Professor & Head of Department"
     },
     {
      "name": "Dr Amit Dagar",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr Dipanker Singh Mankotia",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr Amit Kumar Sharma",
@@ -24400,23 +24465,28 @@
     },
     {
      "name": "Dr Atul Agrawal",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr Sarita Kumari",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Pawan Choudhary",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Anurag",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Sampad Dash",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Padma A. Namgyal",
@@ -24424,7 +24494,8 @@
     },
     {
      "name": "Dr. R. S. Sethi",
-     "dept": "Nuclear Medicine"
+     "dept": "Nuclear Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Aditi Khurana",
@@ -24432,11 +24503,13 @@
     },
     {
      "name": "Dr. Deepa Kumar",
-     "dept": "Nuclear Medicine"
+     "dept": "Nuclear Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Tejesh P. Singh",
-     "dept": "Nuclear Medicine"
+     "dept": "Nuclear Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Sunita Yadav",
@@ -24448,19 +24521,23 @@
     },
     {
      "name": "Dr. Jyotsna Suri",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Consultant & Head of Department"
     },
     {
      "name": "Dr. Saritha Shamsunder",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Upma Saxena",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Kumari Usha Rani",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr Yamini Sarwal",
@@ -24468,11 +24545,13 @@
     },
     {
      "name": "Dr Rajesh Kumari",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Harsha S. Gaikwad",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr Sujata Das",
@@ -24480,7 +24559,8 @@
     },
     {
      "name": "Dr Anita Kumar",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Sarita Singh",
@@ -24500,47 +24580,58 @@
     },
     {
      "name": "Dr. Garima Kapoor",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rekha Bharti",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Archana Mishra",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Monika Gupta",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Divya Pandey",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sheeba Marwah",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Kavita Agarwal",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr Triveni G. S",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr Panchampreet Kaur",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr Nishi Choudhary",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr Zeba Khanam",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Sugandha Dev",
@@ -24548,11 +24639,13 @@
     },
     {
      "name": "Dr Asmita Saran",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Stuti Gupta",
-     "dept": "Obstetrics and Gynaecology"
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Lakhsyaa Chawla",
@@ -24640,7 +24733,8 @@
     },
     {
      "name": "Dr. Samir Kant Acharya",
-     "dept": "Paediatric Surgery (children)"
+     "dept": "Paediatric Surgery (children)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Nariender Tekchandani",
@@ -24648,7 +24742,8 @@
     },
     {
      "name": "Dr. Nidhi Sugandhi",
-     "dept": "Paediatric Surgery (children)"
+     "dept": "Paediatric Surgery (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vaibhav Garg",
@@ -24656,7 +24751,8 @@
     },
     {
      "name": "Dr. Viji G",
-     "dept": "Paediatric Surgery (children)"
+     "dept": "Paediatric Surgery (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Priya",
@@ -24692,39 +24788,48 @@
     },
     {
      "name": "Dr Sandeep Kumar",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Consultant & Head of Department"
     },
     {
      "name": "Dr. Rani Gera",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Pradeep K. Debata",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ajay Kumar",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Shobha Sharma",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Sugandha Arya",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. K.R. Meena",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rachna Sehgal",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Satish Kumar Meena",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Yogesh Gautam",
@@ -24736,11 +24841,13 @@
     },
     {
      "name": "Dr. Satnam Kaur",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Bhavna Anand",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Shamsuddin Hassan",
@@ -24748,7 +24855,8 @@
     },
     {
      "name": "Dr. Nidhi Chopra",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Amit Kumar",
@@ -24756,27 +24864,33 @@
     },
     {
      "name": "Dr. Amitabh Singh",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Anita Yadav",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Isha Saini",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shyam S. Meena",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Archana Kashyap",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Kanika Kapoor",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Meetu Salhan",
@@ -24792,83 +24906,103 @@
     },
     {
      "name": "Dr Tapas Bandyopadhyay",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rajesh Kr Meena",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Arpita Gupta",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Richa Mittal",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Sanghamitra Ray",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Himani Bhasin",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rhea Shriyan",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Pamali M.Nanda",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Onkar S Bhinder",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Prashant Prabhakar",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Md Naseem",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Asma Shaheen Tak",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mukul Singh",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Poonam Khambra",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Charanjeet Ahluwalia",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sufian Zaheer",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Sachin S Kolte",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Amit K Yadav",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Chintamani Pathak",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Neha Kawatra Madan",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Meetu Agrawal",
@@ -24876,19 +25010,23 @@
     },
     {
      "name": "Dr. Sheetal Arora",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sonam Sharma",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Nimisha Sharma",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Neelam Sahani",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Akanksha Malik",
@@ -24908,7 +25046,8 @@
     },
     {
      "name": "Dr. Arshi Tandon",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Ajay Gupta",
@@ -25032,27 +25171,33 @@
     },
     {
      "name": "Dr. Pankaj Verma",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Consultant & Head of Department"
     },
     {
      "name": "Dr. Kuldip Kumar",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Abhilasha Yadav",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rahul Saha",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Manushree Gupta",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Shaily Mina",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr Swarndeep Singh",
@@ -25060,27 +25205,33 @@
     },
     {
      "name": "Dr Tanmaya Talukdar",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Director Professor & Head of Department"
     },
     {
      "name": "Dr Neeraj Kr. Gupta",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Professor"
     },
     {
      "name": "Dr Rohit Kumar",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr Pranav Ish",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr Nitesh Gupta",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr Rajnish Kaushik",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr Rakesh N Desai",
@@ -25100,87 +25251,108 @@
     },
     {
      "name": "Dr. (Prof.) Jaspreet Kaur",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. (Prof.) Akhilesh Mishra",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Professor"
     },
     {
      "name": "Dr Abhidha",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Ratika Gupta",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Astha Srivastava",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr Asmita Kulshrestha",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ritu Nair Misra",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Amita Malik",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Kavita Vani",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rupi Jamwal",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shefali Gupta",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Rohini Gupta Ghasi",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Charu Paruthi",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Puneet Garg",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nishith Kumar",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Neha Bagri",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Dharmendra Kumar Singh",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Reeta Kanaujiya",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Anuradha Sharma",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Krishna Bhardwaj",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Geetika Sindhwani",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nishu Raj",
@@ -25192,39 +25364,48 @@
     },
     {
      "name": "Dr. Aanchal Bhayana",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Chirag Jain",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. M. Sarthak Swarup",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Jyoti Gupta",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Megha Jain",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Renu Yadav",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Kirti Gehlot",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Neha Bansal",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Stuti Chandola",
-     "dept": "Radiodiagnosis and Interventional Radiology"
+     "dept": "Radiodiagnosis and Interventional Radiology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Punit Kumar Sah",
@@ -25236,35 +25417,43 @@
     },
     {
      "name": "Dr. Hitesh Lal",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Skand Sinha",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Davinder Singh",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vineet Jain",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ankit Goyal",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nitin Mehta",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Pallav Mishra",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Jaswant Kumar",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Mukul Mohindra",
@@ -25276,7 +25465,8 @@
     },
     {
      "name": "Dr. Harleen Uppal",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Anil Yadav",
@@ -25284,51 +25474,63 @@
     },
     {
      "name": "Dr. Shikha Dhaundiyal",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sushmita Kushwaha",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Jujhar Singh",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rahul Grover",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mayank Daral",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Akshit Srivastava",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ashu Kumar Meena",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Manoj Kumar",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ravisha Bhardwaj",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Pankaj Kumar Verma",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ashwani Kumar",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ravindra Kumar",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ruchi Kumari",
@@ -25340,11 +25542,13 @@
     },
     {
      "name": "Dr. Meena Kumari",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Surbhi Saini",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Akshay Kumar Rai",
@@ -25356,11 +25560,13 @@
     },
     {
      "name": "Dr. Paridhi Kaler",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Neelakshi Koul",
-     "dept": "Sports Injury Centre"
+     "dept": "Sports Injury Centre",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rakesh Kumar",
@@ -25616,7 +25822,8 @@
     },
     {
      "name": "Dr. Charanjeet Kaur",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Anita Rani",
@@ -25624,31 +25831,38 @@
     },
     {
      "name": "Dr. Amita Yadav",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Director Professor & Head of Department"
     },
     {
      "name": "Dr. Rajni Saijpaul",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Rajni Dawar",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Megha Arora",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shilpa Suneja",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Surabhi Yadav",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vandana Saini",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nalini Kaushik",
@@ -25656,19 +25870,23 @@
     },
     {
      "name": "Dr. Sukanya Gangopadhyay",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vibha Uppal",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Deepa Haldar",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Khageshwar Mahato",
-     "dept": "Biochemistry"
+     "dept": "Biochemistry",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Janvie Manhas",
@@ -25676,43 +25894,53 @@
     },
     {
      "name": "Dr. Jugal Kishore",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Anita Khokhar",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Richa Kapoor",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Poornima Tiwari",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Anita Verma",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. V.P. Gautam",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Geeta Yadav",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Shalini Smanla",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shveta Lukhmana",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sneha Kumari",
-     "dept": "Community Medicine"
+     "dept": "Community Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Jeevan Jyoti Meena",
@@ -25724,39 +25952,48 @@
     },
     {
      "name": "Dr. S. K. Tandon",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. G. V. Jain",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Manish Kumath",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Yogesh Tyagi",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. Monisha Pradhan",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Mohit Gupta",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sanjay Kumar",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shashank Tyagi",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Manav Sharma",
-     "dept": "Forensic Medicine & Toxicology"
+     "dept": "Forensic Medicine & Toxicology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rajni Gaind",
@@ -25772,7 +26009,8 @@
     },
     {
      "name": "Dr. Rajni",
-     "dept": "Pathology"
+     "dept": "Pathology",
+     "desig": "Director Professor & Head of Department"
     },
     {
      "name": "Dr. Amit Kumar Yadav",
@@ -25780,23 +26018,28 @@
     },
     {
      "name": "Dr. Sparsh Gupta",
-     "dept": "Pharmacology"
+     "dept": "Pharmacology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Veena Verma",
-     "dept": "Pharmacology"
+     "dept": "Pharmacology",
+     "desig": "Director Professor"
     },
     {
      "name": "Dr. A. Sangeetha Lakshmi",
-     "dept": "Pharmacology"
+     "dept": "Pharmacology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Preeta Kaur Chugh",
-     "dept": "Pharmacology"
+     "dept": "Pharmacology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Kamlesh Garg",
-     "dept": "Pharmacology"
+     "dept": "Pharmacology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vikram Patil",
@@ -25804,7 +26047,8 @@
     },
     {
      "name": "Dr. Biacin Babu",
-     "dept": "Pharmacology"
+     "dept": "Pharmacology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Himani Ahluwalia",
@@ -25840,7 +26084,8 @@
     },
     {
      "name": "Dr. Reeta",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Pradeep Kr Debata",
@@ -25864,7 +26109,8 @@
     },
     {
      "name": "Dr. Bharti",
-     "dept": "Pediatrics"
+     "dept": "Pediatrics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Asma Shaheen",
@@ -25920,13 +26166,15 @@
     },
     {
      "name": "Dr. Swarna",
-     "dept": "Radiodiagnosis"
+     "dept": "Radiodiagnosis",
+     "desig": "Professor"
     },
     {
      "name": "Dr. M Sarthak Swaroop",
      "dept": "Radiodiagnosis"
     }
-   ]
+   ],
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -47945,19 +48193,22 @@
    "phone": "1800 180 6002",
    "book": "https://www.mgmch.org/find-a-doctor",
    "source": "https://www.mgmch.org/find-a-doctor",
-   "note": "All doctors on the hospital's Find a Doctor page plus the clinical faculty in its own faculty-details list on mgmch.org; departments come from that faculty list, as the doctor page gives only degrees. Pre-clinical faculty, psychologists and ten MD doctors with no clinical department found were left out; two different doctors are named Dr. Ashish Jain and two Dr. Manoj Sharma.",
+   "note": "All doctors on the hospital's Find a Doctor page plus the clinical faculty in its own faculty-details list on mgmch.org; departments come from that faculty list, as the doctor page gives only degrees. Pre-clinical faculty, psychologists and ten MD doctors with no clinical department found were left out; two different doctors are named Dr. Ashish Jain and two Dr. Manoj Sharma. Designations added 1 Jan 2027 from the same find-a-doctor page.",
    "doctors": [
     {
      "name": "Dr. Naveen Gupta",
-     "dept": "Clinical Hematology"
+     "dept": "Clinical Hematology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Saroj Kapoor Chhabra",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Paresh Kumar Sukhani",
-     "dept": "Radio-diagnosis"
+     "dept": "Radio-diagnosis",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Bhawani Shanker Sharma",
@@ -47965,63 +48216,78 @@
     },
     {
      "name": "Dr. Vijay Mathur",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Nikhil Bansal",
-     "dept": "Interventional Radiology"
+     "dept": "Interventional Radiology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Yash Khatod",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Assistant Professor & Head of Department"
     },
     {
      "name": "Dr. Bhagwant Rai Mittal",
-     "dept": "Nuclear Medicine"
+     "dept": "Nuclear Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Arvind Kumar Shukla",
-     "dept": "Paediatric Surgery (children)"
+     "dept": "Paediatric Surgery (children)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Madan Mohan Gupta",
-     "dept": "Neuroimaging & Neurointervention Radiology"
+     "dept": "Neuroimaging & Neurointervention Radiology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Devendra Lakhotia",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Lalit Mohan Sharma",
-     "dept": "Clinical Hematology"
+     "dept": "Clinical Hematology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Manisha Nijhawan",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Rajkamal Kanojia",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Rachna Narain",
-     "dept": "Immuno Haematology & Blood Transfusion (blood)"
+     "dept": "Immuno Haematology & Blood Transfusion (blood)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Hemant Malhotra",
-     "dept": "Medical Oncology (cancer)"
+     "dept": "Medical Oncology (cancer)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Manju Bhaskar",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Mahesh Kumar Mishra",
-     "dept": "Respiratory Medicine"
+     "dept": "Respiratory Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Sudha Sarna",
-     "dept": "Palliative Medicine"
+     "dept": "Palliative Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Usha Shekhawat",
@@ -48029,63 +48295,78 @@
     },
     {
      "name": "Dr. Puneet Rijhwani",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Shahid Ali Siddiqui",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Chetanya Prakash Gupta",
-     "dept": "Ophthalmology (eye)"
+     "dept": "Ophthalmology (eye)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. (Col) Pramod Kumar",
-     "dept": "Hospital Administration"
+     "dept": "Hospital Administration",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Tarun Ojha",
-     "dept": "ENT (Oto-Rhino-Laryngology)"
+     "dept": "ENT (Oto-Rhino-Laryngology)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Shuchita Vaya",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Pankaj Gupta",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Gaurav Goyal",
-     "dept": "Cardiac Anaesthesia (heart)"
+     "dept": "Cardiac Anaesthesia (heart)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Sudhir Sachdev",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Madhu Mathur",
-     "dept": "Neonatology"
+     "dept": "Neonatology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Suraj Godara",
-     "dept": "Nephrology (kidney)"
+     "dept": "Nephrology (kidney)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Sunita Sharma",
-     "dept": "Neuro Anaesthesia"
+     "dept": "Neuro Anaesthesia",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Vipin Kumar Goyal",
-     "dept": "Organ Transplant Anaesthesia & Critical Care"
+     "dept": "Organ Transplant Anaesthesia & Critical Care",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Siddharth Singh Rathore",
-     "dept": "Paediatric Surgery (children)"
+     "dept": "Paediatric Surgery (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rajeev Sharma",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Ashish Jain",
@@ -48093,7 +48374,8 @@
     },
     {
      "name": "Dr. Murtaza Ahmad Chishti",
-     "dept": "CTVS"
+     "dept": "CTVS",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Surendra Kumar Sharma",
@@ -48101,19 +48383,23 @@
     },
     {
      "name": "Dr. Ranu Patni",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. (Prof.) Naimish N. Mehta",
-     "dept": "Hepato Pancreato Biliary Surgery"
+     "dept": "Hepato Pancreato Biliary Surgery",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Manisha Choudhary",
-     "dept": "Reproductive Medicine & Surgery"
+     "dept": "Reproductive Medicine & Surgery",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Ajay Sharma",
-     "dept": "Surgical Gastroenterology (stomach and liver)"
+     "dept": "Surgical Gastroenterology (stomach and liver)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Raj Govind Sharma",
@@ -48121,135 +48407,168 @@
     },
     {
      "name": "Dr. Hoti Lal Gupta",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Vivek Anand Saraswat",
-     "dept": "Hepatology"
+     "dept": "Hepatology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Sapana Bothra Jain",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Abha Mathur",
-     "dept": "Onco Pathology"
+     "dept": "Onco Pathology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Rajendra Singh Jain",
-     "dept": "Neurology (brain and nerves)"
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Sandeep Nijhawan",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Rupesh Masand",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Suresh Koolwal",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Sunil K. Kaushal",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Priya Marwah",
-     "dept": "Paediatric Critical Care (children)"
+     "dept": "Paediatric Critical Care (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ram Mohan Jaiswal",
-     "dept": "Immuno Haematology & Blood Transfusion (blood)"
+     "dept": "Immuno Haematology & Blood Transfusion (blood)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shweta Sharma",
-     "dept": "Immuno Haematology & Blood Transfusion (blood)"
+     "dept": "Immuno Haematology & Blood Transfusion (blood)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Mohit Kumar",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Aditya Soni",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sonu Singh",
-     "dept": "Physical Medicine & Rehabilitation"
+     "dept": "Physical Medicine & Rehabilitation",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Swati Garg",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Dharam Prakash Bansal",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Kuldeep Kumar Mendiratta",
-     "dept": "Radio-diagnosis"
+     "dept": "Radio-diagnosis",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Jai Chowdhary",
-     "dept": "Radio-diagnosis"
+     "dept": "Radio-diagnosis",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Tushar Prabha",
-     "dept": "Radio-diagnosis"
+     "dept": "Radio-diagnosis",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sumit Goyal",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Virendra Kumar Gupta",
-     "dept": "Family Medicine"
+     "dept": "Family Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Jaya Devendra",
-     "dept": "Ophthalmology (eye)"
+     "dept": "Ophthalmology (eye)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Amit Kumar Agarwal",
-     "dept": "Neurology (brain and nerves)"
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rohin Bhatia",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Jitendra Singh Verma",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sourabh Singh",
-     "dept": "Neonatology"
+     "dept": "Neonatology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Buddhi Prakash Sharma",
-     "dept": "Plastic & Reconstructive Surgery"
+     "dept": "Plastic & Reconstructive Surgery",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Ramanand Prasad Sinha",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rajeev Kasliwal",
-     "dept": "Endocrinology (diabetes, hormones)"
+     "dept": "Endocrinology (diabetes, hormones)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Rajat Bhargava",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Dinesh Yadav",
-     "dept": "Surgical Oncology (cancer)"
+     "dept": "Surgical Oncology (cancer)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nitin Khunteta",
-     "dept": "Surgical Oncology (cancer)"
+     "dept": "Surgical Oncology (cancer)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. T. C. Sadasukhi",
@@ -48257,323 +48576,403 @@
     },
     {
      "name": "Dr. Abhay Kumar Nahar",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Anjana Mitta",
-     "dept": "Laboratory Medicine"
+     "dept": "Laboratory Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Prachi Verma",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. S. S. Jaiswal",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Senior Professor"
     },
     {
      "name": "Dr. Vinay K Kapoor",
-     "dept": "Surgical Gastroenterology (stomach and liver)"
+     "dept": "Surgical Gastroenterology (stomach and liver)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Manoj Sharma",
-     "dept": "Onco Pathology"
+     "dept": "Onco Pathology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. (Lt Col) Rahul Nayyar",
-     "dept": "Hospital Administration"
+     "dept": "Hospital Administration",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Apoorva Tak",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Priyanka Soni",
-     "dept": "Clinical Hematology"
+     "dept": "Clinical Hematology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Manish Rijhwani",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sanjay Singhal",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ajay Yadav",
-     "dept": "Medical Oncology (cancer)"
+     "dept": "Medical Oncology (cancer)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Rajat Jangir",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nand Kishore Tak",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nipun Lamba",
-     "dept": "Palliative Medicine"
+     "dept": "Palliative Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Jaya Choudhary",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Shikha Dhal",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Raman Sharma",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vineet Pradhan",
-     "dept": "Ophthalmology (eye)"
+     "dept": "Ophthalmology (eye)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Nikhil Kumar Soni",
-     "dept": "ENT (Oto-Rhino-Laryngology)"
+     "dept": "ENT (Oto-Rhino-Laryngology)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Saurabh Gupta",
-     "dept": "Cardiac Anaesthesia (heart)"
+     "dept": "Cardiac Anaesthesia (heart)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Rajendra Dabaria",
-     "dept": "ENT (Oto-Rhino-Laryngology)"
+     "dept": "ENT (Oto-Rhino-Laryngology)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Arjun Verma",
-     "dept": "Neonatology"
+     "dept": "Neonatology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ravindra Singh Sisodia",
-     "dept": "Neuro Anaesthesia"
+     "dept": "Neuro Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Manish Singhal",
-     "dept": "Plastic & Reconstructive Surgery"
+     "dept": "Plastic & Reconstructive Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Srishti Jain",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ajay Meena",
-     "dept": "CTVS"
+     "dept": "CTVS",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Akash Rajender",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sangita Sharma",
-     "dept": "Reproductive Medicine & Surgery"
+     "dept": "Reproductive Medicine & Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vinay Kumar Mahala",
-     "dept": "Surgical Gastroenterology (stomach and liver)"
+     "dept": "Surgical Gastroenterology (stomach and liver)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Manish Gupta",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Varun Chhabra",
-     "dept": "Cardiac Anaesthesia (heart)"
+     "dept": "Cardiac Anaesthesia (heart)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Neha Sethi",
-     "dept": "Onco Pathology"
+     "dept": "Onco Pathology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sunil Kumar",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Devendra Choudhary",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Tarun Kumar Jain",
-     "dept": "Nuclear Medicine"
+     "dept": "Nuclear Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Jasleen Kaur",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Saloni Jain",
-     "dept": "Endocrinology (diabetes, hormones)"
+     "dept": "Endocrinology (diabetes, hormones)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Neha Agrawal",
-     "dept": "Radio-diagnosis"
+     "dept": "Radio-diagnosis",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Himanshi Baid",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Namrata Pareek",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Yashu Saini",
-     "dept": "Paediatric Nephrology (kidney)"
+     "dept": "Paediatric Nephrology (kidney)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shivi Nijhawan",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Lakshman Agarwal",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Satyajeet Soni",
-     "dept": "Medical Oncology (cancer)"
+     "dept": "Medical Oncology (cancer)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Anand Sharma",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Geetika Chopra",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Samta Bali Rathore",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Deepak Gupta",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Anushree Loyal",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Sarita Jain",
-     "dept": "Ophthalmology (eye)"
+     "dept": "Ophthalmology (eye)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Namita Gupta",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nisha Sharma",
-     "dept": "Neuro Anaesthesia"
+     "dept": "Neuro Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Karan Kumar",
-     "dept": "Hepatology"
+     "dept": "Hepatology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Rahul Gupta",
-     "dept": "Surgical Oncology (cancer)"
+     "dept": "Surgical Oncology (cancer)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ashish Sharma",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Maneesh Kumar Vijay",
-     "dept": "Onco Pathology"
+     "dept": "Onco Pathology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sumit Yadav",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Damini Shaktawat",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sakshi Kanoji",
-     "dept": "Organ Transplant Anaesthesia & Critical Care"
+     "dept": "Organ Transplant Anaesthesia & Critical Care",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Minal Soni",
-     "dept": "Reproductive Medicine & Surgery"
+     "dept": "Reproductive Medicine & Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sanjay Khatri",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Satyen K Hemrajani",
-     "dept": "Neonatology"
+     "dept": "Neonatology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Anil Kumar Gupta",
-     "dept": "Hepato Pancreato Biliary Surgery"
+     "dept": "Hepato Pancreato Biliary Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ram Krishna Sai",
-     "dept": "Medical Oncology (cancer)"
+     "dept": "Medical Oncology (cancer)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Arpit Gupta",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Umesh Bansal",
-     "dept": "Plastic & Reconstructive Surgery"
+     "dept": "Plastic & Reconstructive Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Omkar Kalidasrao Choudhari",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Harshita Gupta",
-     "dept": "Department not stated on website"
+     "dept": "Department not stated on website",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Shireesh Gupta",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Kuldeep Jareda",
-     "dept": "Immuno Haematology & Blood Transfusion (blood)"
+     "dept": "Immuno Haematology & Blood Transfusion (blood)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Heera Ram",
-     "dept": "Interventional Radiology"
+     "dept": "Interventional Radiology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ankur Punia",
-     "dept": "Medical Oncology (cancer)"
+     "dept": "Medical Oncology (cancer)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sameeksha Shringi",
-     "dept": "Respiratory Medicine"
+     "dept": "Respiratory Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mukesh Kumar Sarna",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Shalini Garg",
-     "dept": "Family Medicine"
+     "dept": "Family Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Priyanshi Gupta",
-     "dept": "ENT (Oto-Rhino-Laryngology)"
+     "dept": "ENT (Oto-Rhino-Laryngology)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Balveen Singh",
-     "dept": "Neurology (brain and nerves)"
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Kalpana Verma",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Nripesh Sadasukhi",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Kishor Moolrajani",
@@ -48581,7 +48980,8 @@
     },
     {
      "name": "Dr. Anchin Kalia",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Pardeep Agarwal",
@@ -48589,7 +48989,8 @@
     },
     {
      "name": "Dr. Manish Raj Pahadia",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Mukesh Kumar Jain",
@@ -48597,7 +48998,8 @@
     },
     {
      "name": "Dr. Shrikant Choudhary",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ashutosh Chaturvedi",
@@ -48605,7 +49007,8 @@
     },
     {
      "name": "Dr. Animesh Gaur",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Akhil Gupta",
@@ -48621,7 +49024,8 @@
     },
     {
      "name": "Dr. Ambika Tyagi",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Krishan Kumar Meena",
@@ -48629,7 +49033,8 @@
     },
     {
      "name": "Dr. Arun Kumar",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Akshat Bhargava",
@@ -48637,7 +49042,8 @@
     },
     {
      "name": "Dr. Utkarsh Kimmatkar",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Divya Meena",
@@ -48649,19 +49055,23 @@
     },
     {
      "name": "Dr. Pratibha Sharma",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Arushi Suri",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Shikha Sharma",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Priyam Gupta",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. S Sitaraman",
@@ -48673,15 +49083,18 @@
     },
     {
      "name": "Dr. Gaurav Agarwal",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ajay Goenka",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Nikita Pal",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vaibhava Upadhyay",
@@ -48689,31 +49102,38 @@
     },
     {
      "name": "Dr. Trapta Goyal",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Pawan Kumar",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sandeep Kumar Jakhar",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Divya Chaudhary",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Surendra Singh Meena",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Arti Yadav",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mahinder Pal Kochar",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Neel Kamal",
@@ -48729,7 +49149,8 @@
     },
     {
      "name": "Dr. Ankur Avesthi",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Khem Chand Bansal",
@@ -48745,7 +49166,8 @@
     },
     {
      "name": "Dr. Mahendra Kumar Meena",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vipul Kumar Jain",
@@ -48753,11 +49175,13 @@
     },
     {
      "name": "Dr. Rajat Goyal",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Prachi Nayak",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Tanya Singh",
@@ -48769,23 +49193,28 @@
     },
     {
      "name": "Dr. Sandeep Kumar",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ajay Singh",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ashwani Bilandi",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Kartik Purohit",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Abhishek Chandra",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Gomes Nihal Adriel",
@@ -48793,11 +49222,13 @@
     },
     {
      "name": "Dr. Divyank Gupta",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Shubhanshu Saini",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Shaily Chirag Modi",
@@ -48813,7 +49244,8 @@
     },
     {
      "name": "Dr. Somya Sharma",
-     "dept": "Ophthalmology (eye)"
+     "dept": "Ophthalmology (eye)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Farendra Bharadwaj",
@@ -48821,27 +49253,33 @@
     },
     {
      "name": "Dr. Kalpana Tiwari",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Urvashi Sharma",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shagun Gupta",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ranjana Atal",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Priyanka Goel",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Prateek Suren",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Shobit Swarankar",
@@ -48849,7 +49287,8 @@
     },
     {
      "name": "Dr. Meeta Sharma",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Anshul Kulshrestha",
@@ -48865,11 +49304,13 @@
     },
     {
      "name": "Dr. Sunaina Bumrah",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sarika Yadav",
-     "dept": "Obstetrics & Gynecology"
+     "dept": "Obstetrics & Gynecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Maithili Kumari",
@@ -48885,31 +49326,38 @@
     },
     {
      "name": "Dr. Mangilal Deganwa",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Munesh Kumar Meena",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Vigya Goyal",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shubham Khandelwal",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Narendra Kumar",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Akshita Singla",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Swati Choudhary",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Kaushal Singh Bagel",
@@ -48917,39 +49365,48 @@
     },
     {
      "name": "Dr. Isha Bijarnia",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Pooja Mongia",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Praveen Kumar Shekhrajka",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Astha Agarwal",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Anshika Kataria",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Jyothi Jain",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sangita Kumawat",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Reena Singhal",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Priyanka Sharma",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mohammad Hashir Akhtar",
@@ -48957,19 +49414,23 @@
     },
     {
      "name": "Dr. Ayushi Jain",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Tanmay Mathur",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Urvashi Kharayat",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vineet Mishra",
-     "dept": "Radio-diagnosis"
+     "dept": "Radio-diagnosis",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Himanshu Agarwal",
@@ -48981,7 +49442,8 @@
     },
     {
      "name": "Dr. Sanyukta Gupta",
-     "dept": "Radio-diagnosis"
+     "dept": "Radio-diagnosis",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Aakanksha Agarwal Chandra",
@@ -48989,7 +49451,8 @@
     },
     {
      "name": "Dr. Anindita Bose",
-     "dept": "Radio-diagnosis"
+     "dept": "Radio-diagnosis",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Nirmala Kalwaniya",
@@ -49005,7 +49468,8 @@
     },
     {
      "name": "Dr. Revant Agarwal",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Namrata Mathur",
@@ -49029,11 +49493,13 @@
     },
     {
      "name": "Dr. Kavita Bhati",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Priyanka Gupta",
-     "dept": "Radiation Oncology (cancer)"
+     "dept": "Radiation Oncology (cancer)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Garima Damnani",
@@ -49045,7 +49511,8 @@
     },
     {
      "name": "Dr. Kanika Hissaria",
-     "dept": "Family Medicine"
+     "dept": "Family Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Jitendra Kumar Mangtani",
@@ -49053,7 +49520,8 @@
     },
     {
      "name": "Dr. Awaneesh Katiyar",
-     "dept": "Traumatology & Surgery"
+     "dept": "Traumatology & Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Tanu Malhotra",
@@ -49093,15 +49561,18 @@
     },
     {
      "name": "Dr. Yudhishther Kuntal",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Abhinav Gupta",
-     "dept": "Cardiac Anaesthesia (heart)"
+     "dept": "Cardiac Anaesthesia (heart)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Priyanka Choudhary",
-     "dept": "Medical Oncology (cancer)"
+     "dept": "Medical Oncology (cancer)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rohit Jain",
@@ -49109,7 +49580,8 @@
     },
     {
      "name": "Dr. Ravi Jain",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Divyansh Gupta",
@@ -49117,15 +49589,18 @@
     },
     {
      "name": "Dr. Puneet Panwar",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Subhash Chandra",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Kaushal Kumar",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Atibhi Goyal",
@@ -49145,11 +49620,13 @@
     },
     {
      "name": "Dr. Suma Katyaeni Danduri",
-     "dept": "Organ Transplant Anaesthesia & Critical Care"
+     "dept": "Organ Transplant Anaesthesia & Critical Care",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Shweta Bansal",
-     "dept": "Onco Pathology"
+     "dept": "Onco Pathology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Usha Kiran Raina",
@@ -49177,11 +49654,13 @@
     },
     {
      "name": "Dr. Roop Sharma",
-     "dept": "Paediatric Critical Care (children)"
+     "dept": "Paediatric Critical Care (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ramesh Chand Bairwa",
-     "dept": "Paediatric Critical Care (children)"
+     "dept": "Paediatric Critical Care (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Satvir Singh",
@@ -49197,23 +49676,28 @@
     },
     {
      "name": "Dr. Girraj Prasad Sharma",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Om Kumar Yadav",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Swarjith Nimmakayala",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Anurag Srivastava",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ankur Patni",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Manish Jain",
@@ -49225,7 +49709,8 @@
     },
     {
      "name": "Dr. S K Hussainur Rehman",
-     "dept": "CTVS"
+     "dept": "CTVS",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vikas Chandra Swarankar",
@@ -49233,7 +49718,8 @@
     },
     {
      "name": "Dr. Arti N Mehta",
-     "dept": "Reproductive Medicine & Surgery"
+     "dept": "Reproductive Medicine & Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ankita Choudhary",
@@ -49247,7 +49733,8 @@
      "name": "Dr. Naina Kumar",
      "dept": "Surgical Oncology (cancer)"
     }
-   ]
+   ],
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -51590,7 +52077,7 @@
    "phone": "0484 2401141",
    "book": "https://lisiehospital.org/doctors",
    "source": "https://lisiehospital.org/doctors",
-   "note": "All doctors on the hospital's Find a Doctor page, read in two parts on 18 Dec 2026; entries with only a first name, a counsellor and a pharmacologist were left out. Two doctors named Dr. Alan Kurian are listed (Anaesthesia and General Medicine). The Lisie Cancer Centre (ow1457672393) is part of the same campus but kept as a separate directory id.",
+   "note": "All doctors on the hospital's Find a Doctor page, read in two parts on 18 Dec 2026; entries with only a first name, a counsellor and a pharmacologist were left out. Two doctors named Dr. Alan Kurian are listed (Anaesthesia and General Medicine). The Lisie Cancer Centre (ow1457672393) is part of the same campus but kept as a separate directory id. Designations added 1 Jan 2027 from the same doctors page.",
    "doctors": [
     {
      "name": "Dr. Tess Jose",
@@ -51634,11 +52121,13 @@
     },
     {
      "name": "Dr. Dhanika Suresh",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Jayakrishnan R",
-     "dept": "Endovascular & Interventional Radiology"
+     "dept": "Endovascular & Interventional Radiology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. AshlyK Alias",
@@ -51674,7 +52163,8 @@
     },
     {
      "name": "Dr. Jayant Thomas Mathew",
-     "dept": "Nephrology (kidney)"
+     "dept": "Nephrology (kidney)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Mitu C Shankar",
@@ -51682,7 +52172,8 @@
     },
     {
      "name": "Dr. Soumya V C",
-     "dept": "Neurology (brain and nerves)"
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Akshay Kumar R",
@@ -51718,7 +52209,8 @@
     },
     {
      "name": "Dr. N Mallikarjuna Rao Medam",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Anoora S Shareef",
@@ -51750,7 +52242,8 @@
     },
     {
      "name": "Dr. Manoj T K",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Arun George A",
@@ -51758,7 +52251,8 @@
     },
     {
      "name": "Dr. Koruth George P",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Subin Dileep",
@@ -51766,7 +52260,8 @@
     },
     {
      "name": "Dr. Abid Iqbal V T",
-     "dept": "Pediatric Cardiac Surgery (heart)"
+     "dept": "Pediatric Cardiac Surgery (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. George Paulose",
@@ -51774,7 +52269,8 @@
     },
     {
      "name": "Dr. Anila Sudhakaran",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Sherin Sebastian",
@@ -51782,11 +52278,13 @@
     },
     {
      "name": "Dr. Sachin George",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Priyanka Shyam",
-     "dept": "Ophthalmology (eye)"
+     "dept": "Ophthalmology (eye)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Afzal Ahamed",
@@ -51794,15 +52292,18 @@
     },
     {
      "name": "Dr. George Kallarackal",
-     "dept": "Rheumatology"
+     "dept": "Rheumatology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Suresh G P",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Jaideep Ravi",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Ashish Dilawar",
@@ -51810,7 +52311,8 @@
     },
     {
      "name": "Dr. Sajan Koshy",
-     "dept": "Pediatric Cardiac Surgery (heart)"
+     "dept": "Pediatric Cardiac Surgery (heart)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Sonu jojo",
@@ -51830,7 +52332,8 @@
     },
     {
      "name": "Dr. Roshni Gopinath",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Prince Hiliston Thomas",
@@ -51874,19 +52377,23 @@
     },
     {
      "name": "Dr. Sunu Joseph",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Sarath R S",
-     "dept": "Plastic and Reconstructive Surgery"
+     "dept": "Plastic and Reconstructive Surgery",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Betsy Annie Koshy",
-     "dept": "General Medicine, Diabetology"
+     "dept": "General Medicine, Diabetology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Geeta Vidyadharan",
-     "dept": "Histopathology"
+     "dept": "Histopathology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Manu S Dev",
@@ -51898,15 +52405,18 @@
     },
     {
      "name": "Dr. Sanitha Sathyan",
-     "dept": "Ophthalmology (eye)"
+     "dept": "Ophthalmology (eye)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Tanya Mampilly",
-     "dept": "Microbiology"
+     "dept": "Microbiology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Natasha Radhakrishnan",
-     "dept": "Ophthalmology (eye)"
+     "dept": "Ophthalmology (eye)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Sowmya Sethumadhavan",
@@ -51922,7 +52432,8 @@
     },
     {
      "name": "Dr. Ramaswamy . N.V",
-     "dept": "Clinical Hematology, Cellular Therapy & Stem Cell Transplant"
+     "dept": "Clinical Hematology, Cellular Therapy & Stem Cell Transplant",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Alex Robert",
@@ -51930,11 +52441,13 @@
     },
     {
      "name": "Dr. Riyas R S",
-     "dept": "Endocrinology (diabetes, hormones)"
+     "dept": "Endocrinology (diabetes, hormones)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Megha Krishnan K.V",
-     "dept": "ENT"
+     "dept": "ENT",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Sano Maleth Zachariah",
@@ -51962,11 +52475,13 @@
     },
     {
      "name": "Dr. Afin Suja Mohan",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Aneesha Fathima N.",
-     "dept": "Diabetic Foot & Podiatry"
+     "dept": "Diabetic Foot & Podiatry",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Angela Mariam George",
@@ -51974,7 +52489,8 @@
     },
     {
      "name": "Dr. Geena Susan George",
-     "dept": "Endocrinology (diabetes, hormones)"
+     "dept": "Endocrinology (diabetes, hormones)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Aiwa Savier",
@@ -52062,7 +52578,8 @@
     },
     {
      "name": "Dr. Joy M.G",
-     "dept": "Paediatric Surgery (children)"
+     "dept": "Paediatric Surgery (children)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Suramya C U",
@@ -52070,11 +52587,13 @@
     },
     {
      "name": "Dr. Afsal K",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Jubina Joy",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Anagha Sasikumar",
@@ -52098,7 +52617,8 @@
     },
     {
      "name": "Dr. Vishnu Gopal",
-     "dept": "Medical Oncology (Lisie Cancer Centre)"
+     "dept": "Medical Oncology (Lisie Cancer Centre)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Emilda Ambrose",
@@ -52182,7 +52702,8 @@
     },
     {
      "name": "Dr. Safeer Ziauddin",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Mehaboob Ali",
@@ -52202,11 +52723,13 @@
     },
     {
      "name": "Dr. Ajit Kumar Karpuram",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Melwin George",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Consultant & Head of Department"
     },
     {
      "name": "Dr. Amal Rose Joy",
@@ -52222,7 +52745,8 @@
     },
     {
      "name": "Dr. Meera Saji",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Arshad A S",
@@ -52286,7 +52810,8 @@
     },
     {
      "name": "Dr. Anna Jacob",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Sujaid Abdul Salam",
@@ -52378,7 +52903,8 @@
     },
     {
      "name": "Dr. Aparna S Nirmal",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Zainul Habid",
@@ -52394,7 +52920,8 @@
     },
     {
      "name": "Dr. Smitha Nair",
-     "dept": "Plastic and Reconstructive Surgery"
+     "dept": "Plastic and Reconstructive Surgery",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Halma Salam V A",
@@ -52458,11 +52985,13 @@
     },
     {
      "name": "Dr. Shilpa Jose",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Annliya Saji",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Parvathy Vinayan",
@@ -52510,7 +53039,8 @@
     },
     {
      "name": "Dr. Betty Urumese",
-     "dept": "Histopathology"
+     "dept": "Histopathology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Aruna Ashok",
@@ -52550,7 +53080,8 @@
     },
     {
      "name": "Dr. Priyanka Singh Rohit",
-     "dept": "Surgical Oncology (Lisie Cancer Centre)"
+     "dept": "Surgical Oncology (Lisie Cancer Centre)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Ashwin Lawrence Luiz",
@@ -52594,7 +53125,8 @@
     },
     {
      "name": "Dr. Rahul George",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Anjali Sathish",
@@ -52618,47 +53150,58 @@
     },
     {
      "name": "Dr. Sreesankar V",
-     "dept": "Pediatric Cardiac Anesthesia (heart)"
+     "dept": "Pediatric Cardiac Anesthesia (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Bobby Jacob",
-     "dept": "Orthopaedic Surgery"
+     "dept": "Orthopaedic Surgery",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Bibu George",
-     "dept": "Orthopaedic Surgery"
+     "dept": "Orthopaedic Surgery",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Harikrishnan G",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Kiran Josy Kanjamala",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Arun Peter Mathew",
-     "dept": "Surgical Oncology (Lisie Cancer Centre)"
+     "dept": "Surgical Oncology (Lisie Cancer Centre)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Venugopal B",
-     "dept": "Surgical Gastroenterology & Liver Transplantation (stomach and liver)"
+     "dept": "Surgical Gastroenterology & Liver Transplantation (stomach and liver)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Arunlal M",
-     "dept": "Radiation Oncology (Lisie Cancer Centre)"
+     "dept": "Radiation Oncology (Lisie Cancer Centre)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Vandana N Iyengar",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Remi Remakanth",
-     "dept": "Transfusion Medicine"
+     "dept": "Transfusion Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Remya R. Pai",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Arathi Menon K V",
@@ -52678,7 +53221,8 @@
     },
     {
      "name": "Dr. Shadiya Beegum",
-     "dept": "Physical Medicine And Rehabilitation"
+     "dept": "Physical Medicine And Rehabilitation",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Amitha Karmal Michael",
@@ -52690,7 +53234,8 @@
     },
     {
      "name": "Dr. Roshin Ann James",
-     "dept": "Critical Care Medicine"
+     "dept": "Critical Care Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Arjun R Gupta",
@@ -52698,7 +53243,8 @@
     },
     {
      "name": "Dr. Nita Mary John",
-     "dept": "Histopathology"
+     "dept": "Histopathology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Fathima Jafna",
@@ -52706,39 +53252,48 @@
     },
     {
      "name": "Dr. Rajesh Cyriac",
-     "dept": "Dentistry"
+     "dept": "Dentistry",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Jagan Jose",
-     "dept": "Pediatric Cardiac Anesthesia (heart)"
+     "dept": "Pediatric Cardiac Anesthesia (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Vishnu Das K R",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Divya John",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Jilse George",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Sanu Vijayan",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Mathew Abraham",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Farooque M C",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Krishna Das",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Rose Kurian",
@@ -52754,15 +53309,18 @@
     },
     {
      "name": "Dr. Ashish Rajan",
-     "dept": "Geriatric Medicine"
+     "dept": "Geriatric Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Anil Sivadasan Radha",
-     "dept": "Pediatric Cardiology (heart)"
+     "dept": "Pediatric Cardiology (heart)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Shajeer KP",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Consultant & Head of Department"
     },
     {
      "name": "Dr. Eshana Rasheed",
@@ -52770,7 +53328,8 @@
     },
     {
      "name": "Dr. Salini Nair",
-     "dept": "Psychiatry (mind)"
+     "dept": "Psychiatry (mind)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Avantika Gaur",
@@ -52778,11 +53337,13 @@
     },
     {
      "name": "Dr. John Thomas C",
-     "dept": "Paediatrics & Neonatology (children)"
+     "dept": "Paediatrics & Neonatology (children)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Rontgen Rajakumar",
-     "dept": "Diabetic Foot & Podiatry"
+     "dept": "Diabetic Foot & Podiatry",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. K. Venu Madhav",
@@ -52798,11 +53359,13 @@
     },
     {
      "name": "Dr. Jenu Rose Jose E",
-     "dept": "Pediatric Cardiology (heart)"
+     "dept": "Pediatric Cardiology (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Zubin Paul Jacob",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Jefeena Christopher John",
@@ -52814,19 +53377,23 @@
     },
     {
      "name": "Dr. Rijju G",
-     "dept": "Nuclear Medicine & Molecular Imaging (Lisie Cancer Centre)"
+     "dept": "Nuclear Medicine & Molecular Imaging (Lisie Cancer Centre)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Vishnu A K",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Janaki P Dharmarajan",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Anvin Kurian Thomas",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Haseena Beegum K C",
@@ -52842,75 +53409,93 @@
     },
     {
      "name": "Dr. Jeevesh J. Thomas",
-     "dept": "Cardio Thoracic Surgery"
+     "dept": "Cardio Thoracic Surgery",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Annie Jojo",
-     "dept": "Histopathology"
+     "dept": "Histopathology",
+     "desig": "Consultant & Head of Department"
     },
     {
      "name": "Dr. Prithvi Varghese",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Thomas Aliyattukudy",
-     "dept": "Gynaecology And Obstetrics"
+     "dept": "Gynaecology And Obstetrics",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Rajeev Kadungapuram",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Prema Antony",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Rosmy Jose",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Nisha John",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Smitha Mol Sebastian",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Job Wilson",
-     "dept": "Cardiac Anaesthesiology (heart)"
+     "dept": "Cardiac Anaesthesiology (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Jacob Abraham",
-     "dept": "Cardiac Anaesthesiology (heart)"
+     "dept": "Cardiac Anaesthesiology (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Grace Maria George",
-     "dept": "Cardiac Anaesthesiology (heart)"
+     "dept": "Cardiac Anaesthesiology (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Antony George",
-     "dept": "Cardiac Anaesthesiology (heart)"
+     "dept": "Cardiac Anaesthesiology (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Jose Chacko Periappuram",
-     "dept": "Cardio Thoracic Surgery"
+     "dept": "Cardio Thoracic Surgery",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Bhasker Ranganathan",
-     "dept": "Cardio Thoracic Surgery"
+     "dept": "Cardio Thoracic Surgery",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Murukan P",
-     "dept": "Cardio Thoracic Surgery"
+     "dept": "Cardio Thoracic Surgery",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Rony Mathew Kadavil",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Jo Joseph",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Ajit Kumar K R",
@@ -52922,19 +53507,23 @@
     },
     {
      "name": "Dr. Jimmy George",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Jacob Joseph",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Ajit Thachil",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Jabir Abdullakutty",
-     "dept": "Cardiology (heart)"
+     "dept": "Cardiology (heart)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Mohammed Jishad",
@@ -52942,19 +53531,23 @@
     },
     {
      "name": "Dr. Biji Raj",
-     "dept": "Dentistry"
+     "dept": "Dentistry",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Rajeev. S.",
-     "dept": "Dentistry"
+     "dept": "Dentistry",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Terry Thomas Edathotty",
-     "dept": "Dentistry"
+     "dept": "Dentistry",
+     "desig": "Consultant & Head of Department"
     },
     {
      "name": "Dr. Soman Peter",
-     "dept": "Dermatology (skin)"
+     "dept": "Dermatology (skin)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. James Paul K.P",
@@ -52962,31 +53555,38 @@
     },
     {
      "name": "Dr. Mathew Philip",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Prakash Zacharias",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Hasim Ahamed",
-     "dept": "Medical Gastroenterology (stomach and liver)"
+     "dept": "Medical Gastroenterology (stomach and liver)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Augustin Athappilly Kuriakose",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. T K Joseph",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. George Xavier Elenjickal",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Biju Jacob",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Joy J. Mampally",
@@ -52994,23 +53594,28 @@
     },
     {
      "name": "Dr. Paulose Jacob",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. V. Anu Thomas",
-     "dept": "Gynaecology And Obstetrics"
+     "dept": "Gynaecology And Obstetrics",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Amy D'Souza",
-     "dept": "Gynaecology And Obstetrics"
+     "dept": "Gynaecology And Obstetrics",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Simi Raj T J",
-     "dept": "Gynaecology And Obstetrics"
+     "dept": "Gynaecology And Obstetrics",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Sumi P Thampi",
-     "dept": "Gynaecology And Obstetrics"
+     "dept": "Gynaecology And Obstetrics",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Soumini Unnikrishnan",
@@ -53018,7 +53623,8 @@
     },
     {
      "name": "Dr. Nimmy Jose",
-     "dept": "Histopathology"
+     "dept": "Histopathology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Sreela S",
@@ -53026,31 +53632,38 @@
     },
     {
      "name": "Dr. Lijesh Kumar",
-     "dept": "Endovascular & Interventional Radiology"
+     "dept": "Endovascular & Interventional Radiology",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Amel Antony",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. George Joseph",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Suseel Elias Isaac",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Vinay Varghese Thomas",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Reshma Francis Chirayath",
-     "dept": "Radiology"
+     "dept": "Radiology",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Jaisankar P",
-     "dept": "Medical Oncology (Lisie Cancer Centre)"
+     "dept": "Medical Oncology (Lisie Cancer Centre)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Rohitha S Chandra",
@@ -53058,105 +53671,131 @@
     },
     {
      "name": "Dr. Vivin Abraham",
-     "dept": "Paediatrics & Neonatology (children)"
+     "dept": "Paediatrics & Neonatology (children)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Babu Francis",
-     "dept": "Nephrology (kidney)"
+     "dept": "Nephrology (kidney)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Jose P Paul",
-     "dept": "Nephrology (kidney)"
+     "dept": "Nephrology (kidney)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. B. Bindu",
-     "dept": "Neurology (brain and nerves)"
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. John J Vaidya",
-     "dept": "Neurology (brain and nerves)"
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Arun Kumar M. L",
-     "dept": "Neurology (brain and nerves)"
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Anu Gangadharan",
-     "dept": "Neurology (brain and nerves)"
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Koshy George",
-     "dept": "Neurosurgery"
+     "dept": "Neurosurgery",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Suresh Paul",
-     "dept": "Orthopaedic Surgery"
+     "dept": "Orthopaedic Surgery",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Rajaram K",
-     "dept": "Orthopaedic Surgery"
+     "dept": "Orthopaedic Surgery",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Reena Varghese",
-     "dept": "ENT"
+     "dept": "ENT",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Frankie J Kavalakat",
-     "dept": "ENT"
+     "dept": "ENT",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Divya Mohan Vadakkedathu",
-     "dept": "ENT"
+     "dept": "ENT",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Joseph Mathew",
-     "dept": "ENT"
+     "dept": "ENT",
+     "desig": "Consultant"
     },
     {
      "name": "Dr. Tonny Paul Mampilly",
-     "dept": "Paediatrics & Neonatology (children)"
+     "dept": "Paediatrics & Neonatology (children)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Jessy Thomas",
-     "dept": "Paediatrics & Neonatology (children)"
+     "dept": "Paediatrics & Neonatology (children)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Hima Mathews P",
-     "dept": "Paediatrics & Neonatology (children)"
+     "dept": "Paediatrics & Neonatology (children)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Rosakutty K. P",
-     "dept": "Pain and Palliative Care"
+     "dept": "Pain and Palliative Care",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Thomas Kurian",
-     "dept": "Pulmonary Medicine (chest)"
+     "dept": "Pulmonary Medicine (chest)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Shaji Ponnambathayil",
-     "dept": "Surgical Gastroenterology & Liver Transplantation (stomach and liver)"
+     "dept": "Surgical Gastroenterology & Liver Transplantation (stomach and liver)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Pramil Kaniyarakkal",
-     "dept": "Surgical Gastroenterology & Liver Transplantation (stomach and liver)"
+     "dept": "Surgical Gastroenterology & Liver Transplantation (stomach and liver)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Sandeep Suresh",
-     "dept": "Head & Neck Surgical Oncology (Lisie Cancer Centre)"
+     "dept": "Head & Neck Surgical Oncology (Lisie Cancer Centre)",
+     "desig": "Consultant & Head of Department"
     },
     {
      "name": "Dr. Damodaran Nambiar P.",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Senior Consultant"
     },
     {
      "name": "Dr. Viju George",
-     "dept": "Urology (urinary tract)"
+     "dept": "Urology (urinary tract)",
+     "desig": "Senior Consultant & Head of Department"
     },
     {
      "name": "Dr. Shabna Abbas",
-     "dept": "Radiation Oncology (Lisie Cancer Centre)"
+     "dept": "Radiation Oncology (Lisie Cancer Centre)",
+     "desig": "Consultant"
     }
-   ]
+   ],
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -131961,27 +132600,32 @@
    "phone": "",
    "book": "https://subbaiah.org/faculty",
    "source": "https://subbaiah.org/faculty",
-   "note": "Clinical medical staff from the college's own faculty page (emergency, ortho, surgery, paediatrics, anaesthesia, OBG, general medicine). Partial: the page was too long to read to the end, so later departments (e.g. ENT, eye, skin, psychiatry, radiology) are missing; a run of names read after the OBG heading were taken as OBG, and a second Dr. Harshitha M (OBG) was dropped as a same-name duplicate.",
+   "note": "Clinical medical staff from the college's own faculty page (emergency, ortho, surgery, paediatrics, anaesthesia, OBG, general medicine). Partial: the page was too long to read to the end, so later departments (e.g. ENT, eye, skin, psychiatry, radiology) are missing; a run of names read after the OBG heading were taken as OBG, and a second Dr. Harshitha M (OBG) was dropped as a same-name duplicate. Designations added 1 Jan 2027 from the same faculty page.",
    "doctors": [
     {
      "name": "Dr. Santhosh K B",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Swaranalatha M C",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Basavaraj. B",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Pranav M S",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Rakesh Nayaka K",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vijay Kumar Shetty",
@@ -132025,7 +132669,8 @@
     },
     {
      "name": "Dr. Madhushree V D",
-     "dept": "Emergency Medicine"
+     "dept": "Emergency Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Suman Pateel G H",
@@ -132081,63 +132726,78 @@
     },
     {
      "name": "Dr. Harish S Pai",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Shishir S M",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sandeep Kubsad",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Bharath Shekarappa",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Girish Kumar K",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Prajwal B N",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Anil K G",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Suresha B",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shivakumar H C",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vinay Kumar S I",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Bharath H D",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Deepak H G",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Girish A",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sukruth A Patel",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Akash Hosthota",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sidgiddi Akash Amrendra",
@@ -132209,7 +132869,8 @@
     },
     {
      "name": "Dr. Chethan M N",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. G H Balaraj",
@@ -132217,7 +132878,8 @@
     },
     {
      "name": "Dr. Nithin K R",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Kiran Kumar P M",
@@ -132225,7 +132887,8 @@
     },
     {
      "name": "Dr. Arjun Rao Pawar",
-     "dept": "Orthopaedics"
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. K Gokul",
@@ -132269,23 +132932,28 @@
     },
     {
      "name": "Dr. Gopinath H V",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Suresh B P",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ramakrishna H K",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Jaichandra H C",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Narayan Panji",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Vivek H",
@@ -132297,67 +132965,83 @@
     },
     {
      "name": "Dr. Sudheer M Bhat",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Rakesh B H",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Rakesh R",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Herald Prasanna Cutino",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Madhusudhan A",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ramesh N",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Arun S",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Prasanna Basavarajappa",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Shreyamsa M",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Akshay Pai A",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sunil Kumar K P",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Bharath Kumar T J",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Manjunath T",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Hareesh H D",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sunil M Naik",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Prasad Ramesh Shanbhag",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Javvadi Sai Aishwarya",
@@ -132405,11 +133089,13 @@
     },
     {
      "name": "Dr. Sriranganath H S",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Meghan G S",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mohammad Riyaz",
@@ -132421,7 +133107,8 @@
     },
     {
      "name": "Dr. Shalini G S",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rakesh D R",
@@ -132469,7 +133156,8 @@
     },
     {
      "name": "Dr. L K Ganesh",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vishwanathan Lal Gaurav",
@@ -132477,7 +133165,8 @@
     },
     {
      "name": "Dr. Supreeth K",
-     "dept": "General Surgery"
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Dokku Vijaya Chaitanya Yadav",
@@ -132505,7 +133194,8 @@
     },
     {
      "name": "Dr. Vikram S Kumar",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Vinayaka G",
@@ -132513,55 +133203,68 @@
     },
     {
      "name": "Dr. Raghavendra C G",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Manjunathaswamy R",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Niranjan Kamble",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Nithin S Shagale",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Niveditha H V",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Vijaya Surya Kiran K M",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Shreeja D Nayak",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Latha S P",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vinod Kumar M K",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Monisha B",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vidya B U",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Srinivas Hatwar K S",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Pooja Lakkol P S",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Vinayaka Hegade P",
@@ -132621,7 +133324,8 @@
     },
     {
      "name": "Dr. Shruthi S",
-     "dept": "Paediatrics (children)"
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Syed Shabuddin Hussain Hamzavi",
@@ -132685,79 +133389,98 @@
     },
     {
      "name": "Dr. Shivakumar M C",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Swetha Purohit",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Pooja Shah",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sandhya D",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Srinivasa Ramachandra",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Manjunath B N",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Kiran M",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shobha M M",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mallikarjun G U",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Swathi V C",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Manjunath B K",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rouhi Kauser",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Meghana R P",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Shruthi K",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Srihari S S",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Thrupthi B P",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Bindu Ganesh",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Nikitha S",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rini R Dsouza",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Bhavya Mohan K",
@@ -132773,7 +133496,8 @@
     },
     {
      "name": "Dr. Rajani R Kunthe",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Soumya M",
@@ -132809,7 +133533,8 @@
     },
     {
      "name": "Dr. Vinutha Patil C N",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Kavyashree S",
@@ -132845,31 +133570,38 @@
     },
     {
      "name": "Dr. Pavithra H",
-     "dept": "Anaesthesia"
+     "dept": "Anaesthesia",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Ashwini Harish Pai",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Lakshmidevi K",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Shubha vailaya",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Mayekar Shonali",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Shashikumar N S",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Arpitha V J",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Aparna K S",
@@ -132877,31 +133609,38 @@
     },
     {
      "name": "Dr. Rao chethana Narayan",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Gokul Raghunatha",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sumayya Tabassum M",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Madhurya R M",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Thejaswini B L",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Veena M Varnekar",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Sahana H Saraf",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sushmitha Vangara",
@@ -132945,7 +133684,8 @@
     },
     {
      "name": "Dr. Spoorthi H S",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. E S Himasri",
@@ -132993,15 +133733,18 @@
     },
     {
      "name": "Dr. Bhavya H U",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. G S Spoorthi",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Nayana K C",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ankitha S",
@@ -133009,19 +133752,23 @@
     },
     {
      "name": "Dr. Serwin Hajira S",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Ambika H E",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Lepakshi B G",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Smitha A Jayanna",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Chaitra N S",
@@ -133041,11 +133788,13 @@
     },
     {
      "name": "Dr. Shreya Mallesh",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Meghana Raj R V",
-     "dept": "Obstetrics & Gynaecology"
+     "dept": "Obstetrics & Gynaecology",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Anusha A Raikar",
@@ -133077,27 +133826,33 @@
     },
     {
      "name": "Dr. Nagendra S",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Praveenkumar Devarabhavi",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Mallikarjun H P",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor"
     },
     {
      "name": "Dr. Dayananda A S",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Ramya Bhat",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Professor & Head of Department"
     },
     {
      "name": "Dr. Manjunath A P",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Irfan Ahmed H B",
@@ -133105,55 +133860,68 @@
     },
     {
      "name": "Dr. Girish Iyyanna",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Pooja S Motimath",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Channakeshava Murthy",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Satheesha B C",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Kavyashree S M",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Sudheendra B R",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Deepa K",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Lingaraju K S",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Anil Sankol S M",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Pavan Kumar B C",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Suresh B N",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Deepak D",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Samhitha S R",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Mohamed Fareed Ur Rehman",
@@ -133265,11 +134033,13 @@
     },
     {
      "name": "Dr. Abhishek M S",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Pavan kumar D S",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Karthik K H",
@@ -133281,7 +134051,8 @@
     },
     {
      "name": "Dr. Sujith M S",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Priya Kumar S P",
@@ -133305,11 +134076,13 @@
     },
     {
      "name": "Dr. Raveesh K R",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
     },
     {
      "name": "Dr. Mohan S",
-     "dept": "General Medicine"
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
     },
     {
      "name": "Dr. Rohith S",
@@ -133351,7 +134124,8 @@
      "name": "Dr. Bindu B A",
      "dept": "General Medicine"
     }
-   ]
+   ],
+   "checked": "2027-01-01"
   },
   {
    "ids": [
