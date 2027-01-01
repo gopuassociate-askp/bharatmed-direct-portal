@@ -38321,7 +38321,6 @@
    "name": "Medanta Hospital, Sushant Golf City, Lucknow",
    "city": "Lucknow",
    "state": "Uttar Pradesh",
-   "phone": "+91-880-000-1068",
    "book": "https://www.medanta.org/doctor-listing/doctors-in-lucknow",
    "source": "https://www.medanta.org/doctor-listing/doctors-in-lucknow",
    "note": "All 18 pages of Medanta's Lucknow doctor list were read, but the fetcher served stored copies from different dates (Oct 2026), so a few names may be missing where page boundaries shifted (overlaps seen between pages 6-7 and 13-14). Two different doctors are both named Dr. Ankit Singh (Cardiac Care and Neurosciences); only one is kept, and one entry with only a first name was left out.",
@@ -38902,9 +38901,7 @@
      "name": "Dr. Vineet Mishra",
      "dept": "Radiology & Imaging"
     }
-   ],
-   "phone_source": "https://www.medanta.org/contact-us",
-   "checked": "2027-01-01"
+   ]
   },
   {
    "ids": [
@@ -114558,7 +114555,7 @@
    "name": "R.D. Gardi Medical College & C.R. Gardi Hospital, Surasa, Agar Road, Ujjain",
    "city": "Ujjain",
    "state": "Madhya Pradesh",
-   "phone": "+91-7368- 261235",
+   "phone": "+91-7368-261235",
    "book": "https://rdgmc.edu.in/",
    "source": "https://rdgmc.edu.in/department-of-medicine",
    "note": "Faculty and senior residents of the 13 clinical department pages on the college's own site (Medicine, Surgery, Paediatrics, Orthopaedics, OBG, Ophthalmology, ENT, Anaesthesia, Radiodiagnosis, Pulmonary Medicine, Dermatology, Psychiatry, Dentistry), read 24 Dec 2026; pre-clinical and para-clinical departments left out. Two different doctors named Dr. Richa Sharma (Medicine and OBG).",
@@ -127014,7 +127011,7 @@
    "name": "Aster MIMS Hospital, Chala East, Kannur",
    "city": "Kannur",
    "state": "Kerala",
-   "phone": "+ 91-497 353 8000",
+   "phone": "+91-497 353 8000",
    "book": "https://asterhospitals.in/hospitals/aster-mims-kannur",
    "source": "https://www.asterhospitals.in/doctors/hospital/aster-mims-kannur-1300",
    "note": "Taken from the Aster group's own doctor list for Aster MIMS Kannur (5 doctors a page), pages 0 to 22. Partial: the list still showed Load More after page 22, the site served stored copies of different dates so a few names may be missed, and six entries giving only a first name were left out.",
@@ -131976,7 +131973,7 @@
    "name": "Sri Siddhartha Medical College Hospital & Research Centre, Agalakote, B.H. Road, Tumakuru",
    "city": "Tumakuru",
    "state": "Karnataka",
-   "phone": "+91 -816- 2278867",
+   "phone": "+91-816-2278867",
    "book": "https://ssahe.edu.in/ssmc/super-speciality.html",
    "source": "https://ssahe.edu.in/NAAC/AQAR-2023-24/Criteria2/2.4.3/A-B-Faculty-List-for-year-2023-24.pdf",
    "note": "Clinical and super-speciality faculty from Sri Siddhartha Academy's own faculty list for 2023-24 (the newest found on its site); staff it marks as relieved were left out. This list is older than a year, so some doctors may have changed.",
@@ -218145,7 +218142,7 @@
    "name": "Al-Ameen Medical College Hospital, Vijayapura",
    "city": "Vijayapura",
    "state": "Karnataka",
-   "phone": "08352 - 270113",
+   "phone": "08352-270113",
    "book": "https://www.alameenmedical.org/",
    "source": "https://www.alameenmedical.org/pdf/Faculty%20NMC%20Update%20January%202026.pdf",
    "note": "Faculty and senior residents of clinical departments from the college faculty list (January 2026) on its own site; casualty medical officers, tutors, junior residents and non-clinical departments left out. Faculty additions from the college NMC faculty list, January 2026.",
@@ -234293,7 +234290,7 @@
    "name": "Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Adgaon, Nashik",
    "city": "Nashik",
    "state": "Maharashtra",
-   "phone": "0253 - 2220500",
+   "phone": "0253-2220500",
    "book": "https://drvasantraopawarmedicalcollege.com/",
    "source": "https://drvasantraopawarmedicalcollege.com/wp-content/uploads/2026/04/Teaching-Staff-list_March_2026.pdf",
    "note": "Professors, Associate and Assistant Professors from the college's own teaching staff list (March 2026). Names are written surname first as in the source; some scanned names may have small spelling errors. Phone not confirmed.",
