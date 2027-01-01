@@ -28829,7 +28829,7 @@
    "name": "St. John's Medical College Hospital, Koramangala, Bengaluru",
    "city": "Bengaluru",
    "state": "Karnataka",
-   "phone": "",
+   "phone": "+91 80 2206 5000",
    "book": "https://www.stjohns.in/hospital/faculty-staff",
    "source": "https://www.stjohns.in/hospital/faculty-staff",
    "note": "Partial: pages 1 to 14 and 18 of the 34-page Faculty & Staff list on the hospital's own site; pages 15 to 17 and 19 to 34 were not reached. Physiotherapists, nurses, social workers, clergy and forensic medicine staff left out; many entries give no department.",
@@ -29498,7 +29498,9 @@
      "name": "Shilpa S Cholachagudda",
      "dept": "Paediatrics (children)"
     }
-   ]
+   ],
+   "phone_source": "https://www.stjohns.in/hospital/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -60992,7 +60994,7 @@
    "name": "Christian Medical College (CMC), Ida Scudder Road, Vellore",
    "city": "Vellore",
    "state": "Tamil Nadu",
-   "phone": "",
+   "phone": "+91 8000338855",
    "book": "https://clin.cmcvellore.ac.in/",
    "source": "https://www.cmch-vellore.edu/departments/",
    "note": "Partial: faculty of 12 clinical departments taken from the hospital's own department pages (Cardiology, CTVS, Orthopaedics, Medical and Radiation Oncology, Neurosciences, Plastic Surgery, Dentistry, Reproductive Medicine, Nephrology, Urology, HPB Surgery). The other clinical departments (about 50) are not yet taken; the separate eye hospital on Arni Road is a different place.",
@@ -61965,7 +61967,9 @@
      "name": "Dr. Dhruv Gupta",
      "dept": "Hepato Pancreato Biliary Surgery"
     }
-   ]
+   ],
+   "phone_source": "https://www.cmch-vellore.edu/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -114552,7 +114556,7 @@
    "name": "R.D. Gardi Medical College & C.R. Gardi Hospital, Surasa, Agar Road, Ujjain",
    "city": "Ujjain",
    "state": "Madhya Pradesh",
-   "phone": "",
+   "phone": "+91-7368- 261235",
    "book": "https://rdgmc.edu.in/",
    "source": "https://rdgmc.edu.in/department-of-medicine",
    "note": "Faculty and senior residents of the 13 clinical department pages on the college's own site (Medicine, Surgery, Paediatrics, Orthopaedics, OBG, Ophthalmology, ENT, Anaesthesia, Radiodiagnosis, Pulmonary Medicine, Dermatology, Psychiatry, Dentistry), read 24 Dec 2026; pre-clinical and para-clinical departments left out. Two different doctors named Dr. Richa Sharma (Medicine and OBG).",
@@ -115197,7 +115201,9 @@
      "name": "Dr. Ishan Pandit",
      "dept": "Dentistry"
     }
-   ]
+   ],
+   "phone_source": "https://rdgmc.edu.in/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -120057,7 +120063,7 @@
    "name": "Narayana Medical College Hospital (Narayana General & Super Speciality Hospital), Chinthareddypalem, Nellore",
    "city": "Nellore",
    "state": "Andhra Pradesh",
-   "phone": "",
+   "phone": "0861-2317965",
    "book": "https://www.narayanamedicalcollege.com/",
    "source": "https://www.narayanamedicalcollege.com/wp-content/uploads/2025/08/NarayanaMedicalCollege-teching-Staff-list.pdf",
    "note": "Professors, associate and assistant professors and senior residents of 20 clinical departments from the medical college's own teaching staff list (scanned PDF uploaded August 2025); junior residents, tutors, staff marked relieved, pre-clinical and laboratory departments, and names the scan left unreadable are left out, so the list is partial. Two different doctors named G. Chandra Sekhar (Ophthalmology and Paediatrics) appear, so only one is kept; the Narayana Rural Hospital at Gudur is a separate place.",
@@ -121110,7 +121116,9 @@
      "name": "Dr. Rahul Ashok",
      "dept": "Surgical Gastroenterology (stomach and liver)"
     }
-   ]
+   ],
+   "phone_source": "https://www.narayanamedicalcollege.com/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -122086,7 +122094,7 @@
    "name": "Dr. Panjabrao Deshmukh Memorial Medical College and Hospital, Shivaji Nagar, Amravati",
    "city": "Amravati",
    "state": "Maharashtra",
-   "phone": "",
+   "phone": "0721-2662323",
    "book": "https://www.pdmmc.edu.in/pages/hospital_facilities.php",
    "source": "https://pdmmc.edu.in/pdf/ANNEXUR_I_NMC_Teaching_List_June_2026.pdf",
    "note": "Clinical teaching faculty and senior residents from the college's own NMC teaching list of June 2026 (pre-clinical departments, Physical Medicine and Rehabilitation, and M.Sc. demonstrators left out).",
@@ -122939,7 +122947,9 @@
      "name": "Dr. Sanchita Samir Pande",
      "dept": "Dentistry"
     }
-   ]
+   ],
+   "phone_source": "https://www.pdmmc.edu.in/pages/hospital_facilities.php",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -126122,7 +126132,7 @@
    "name": "Travancore Medical College Hospital (Travancore Medicity), Umayanalloor, Kollam",
    "city": "Kollam",
    "state": "Kerala",
-   "phone": "",
+   "phone": "+91 474 2729393",
    "book": "https://travancoremedicity.com/medicity/our-doctors/",
    "source": "https://travancoremedicity.com/medicity/our-doctors/",
    "note": "All doctors on the hospital's own Our Doctors page (one page), read on 24 Dec 2026; the page says its update is ongoing. Left out: psychologists and a physiotherapist, seven entries giving only one name, and a second Dr. Kavya S Kumar listed under Pediatrics (kept the one under Radiation Oncology); Dr. Aneez A appears under both Pediatric Neurology and Neuro Medicine and is kept once.",
@@ -126991,7 +127001,9 @@
      "name": "Dr. Sujeesh R",
      "dept": "Critical Care Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://travancoremedicity.com/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -132619,7 +132631,7 @@
    "name": "Subbaiah Medical College Hospital & Research Centre, NH-13, Purle, Shivamogga",
    "city": "Shivamogga",
    "state": "Karnataka",
-   "phone": "",
+   "phone": "+91 95133 50017",
    "book": "https://subbaiah.org/faculty",
    "source": "https://subbaiah.org/faculty",
    "note": "Clinical medical staff from the college's own faculty page (emergency, ortho, surgery, paediatrics, anaesthesia, OBG, general medicine). Partial: the page was too long to read to the end, so later departments (e.g. ENT, eye, skin, psychiatry, radiology) are missing; a run of names read after the OBG heading were taken as OBG, and a second Dr. Harshitha M (OBG) was dropped as a same-name duplicate. Designations added 1 Jan 2027 from the same faculty page.",
@@ -134147,7 +134159,8 @@
      "dept": "General Medicine"
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-01",
+   "phone_source": "https://subbaiah.org/"
   },
   {
    "ids": [
@@ -136907,7 +136920,7 @@
    "name": "Muzaffarnagar Medical College & Mahesh Hospital, Begrajpur, Muzaffarnagar",
    "city": "Muzaffarnagar",
    "state": "Uttar Pradesh",
-   "phone": "",
+   "phone": "+91-9760010816",
    "book": "https://mmcollege.org/updated_faculty_list.html",
    "source": "https://mmcollege.org/updated_faculty_list.html",
    "note": "Faculty and senior residents from the college's own department lists (Sep-Dec 2026 PDFs) for General Medicine, General Surgery, Obstetrics & Gynaecology, Orthopaedics, Paediatrics and Cardiology only. Partial: 11 other clinical departments (Eye, ENT, Anaesthesia, Radiology, Urology, Skin, Psychiatry, Dental, Emergency, PMR, Chest) not yet taken; first-name-only entries left out.",
@@ -137720,7 +137733,9 @@
      "name": "Dr. Prashant Yadav",
      "dept": "Cardiology (heart)"
     }
-   ]
+   ],
+   "phone_source": "https://mmcollege.org/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -144228,7 +144243,7 @@
    "name": "Gandhi Medical College and Hospital, Musheerabad, Secunderabad, Hyderabad",
    "city": "Hyderabad",
    "state": "Telangana",
-   "phone": "",
+   "phone": "040-27505566",
    "book": "https://gmcsecunderabad.org/",
    "source": "http://gmcsecunderabad.org/wp-content/uploads/2024/12/GMC-Faculty-list-for-website.pdf",
    "note": "All clinical and super-speciality faculty in the college's own faculty list PDF (posted Dec 2024, undated), read 25 Dec 2026; pre-clinical, para-clinical and hospital administration staff left out, and eight single-name entries left out. The department web pages themselves show empty tables.",
@@ -145005,7 +145020,9 @@
      "name": "Dr. V. Srinivas",
      "dept": "Radio Therapy"
     }
-   ]
+   ],
+   "phone_source": "https://gmcsecunderabad.org/contact-us/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -145014,7 +145031,7 @@
    "name": "Osmania General Hospital (Osmania Medical College), Afzalgunj, Hyderabad",
    "city": "Hyderabad",
    "state": "Telangana",
-   "phone": "",
+   "phone": "040 24656992",
    "book": "https://omc.ac.in/",
    "source": "https://omc.ac.in/pdfs/faculty-seniorresidents-tutor.pdf",
    "note": "Faculty and senior residents from Osmania Medical College's own staff list (undated), read 25 Dec 2026, for the departments that work at Osmania General Hospital: General Medicine, General Surgery, Orthopaedics, Anaesthesia, Radio Diagnosis, Dermatology and the super-specialities (Cardiology, Endocrinology, Gastroenterology, Nephrology, Neurology, CTVS, Neurosurgery, Plastic Surgery, Surgical Gastroenterology, Urology). Paediatrics, OBG, Ophthalmology, ENT, Psychiatry, Chest and cancer departments were left out because the college runs them at its other teaching hospitals (Niloufer, maternity, Sarojini Devi Eye, ENT, Mental Health, Chest and MNJ hospitals); names written as the list gives them, many without Dr.",
@@ -145903,7 +145920,9 @@
      "name": "Dr. Sriramadasu yashwanth",
      "dept": "Urology (urinary tract)"
     }
-   ]
+   ],
+   "phone_source": "https://omc.ac.in/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -145915,7 +145934,7 @@
    "name": "Government Stanley Medical College and Hospital, Old Jail Road, Royapuram, Chennai",
    "city": "Chennai",
    "state": "Tamil Nadu",
-   "phone": "",
+   "phone": "9363475462",
    "book": "https://stanleymedicalcollege.ac.in/page/super-specialities",
    "source": "https://stanleymedicalcollege.ac.in/page/super-specialities",
    "note": "Partial: faculty and senior residents of Orthopaedics, General Surgery, Neurosurgery, Plastic Surgery, Urology and Medical Oncology from the college's own department pages and PDFs (2025-26), read 25 Dec 2026. Cardiology, Neurology and Nephrology PDFs have no readable text, the General Medicine page shows another department's table, and other clinical departments were not read yet; four single-name entries in Orthopaedics left out. Missing departments added on 25 Dec 2026 from the same site. Missing departments added on 27 Dec 2026 from the same site.",
@@ -146588,7 +146607,9 @@
      "name": "Dr. Anju V.Gopi",
      "dept": "Anaesthesiology"
     }
-   ]
+   ],
+   "phone_source": "https://stanleymedicalcollege.ac.in/page/contact",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -146599,7 +146620,7 @@
    "name": "B.J. Medical College and Civil Hospital, Asarwa, Ahmedabad",
    "city": "Ahmedabad",
    "state": "Gujarat",
-   "phone": "",
+   "phone": "079-22681024",
    "book": "https://bjmcabd.edu.in/",
    "source": "https://bjmcabd.edu.in/departments/general-surgery/",
    "note": "Faculty tables from the college's own department pages for General Surgery, General Medicine, Orthopaedics, Obstetrics and Gynaecology, Paediatrics, Neurosurgery, Plastic Surgery, Urology, ENT and Paediatric Surgery. Partial: Psychiatry, Dermatology, Anaesthesia, Radiology, Pulmonary Medicine and Emergency Medicine pages were not read, and the Ophthalmology page has no faculty table; a second Dr. Dhaval Patel (Plastic Surgery) is a different doctor from the neurosurgeon of the same name. Missing departments added on 25 Dec 2026 from the same site.",
@@ -147428,7 +147449,9 @@
      "name": "Dr. Swati Devanhalli",
      "dept": "Ophthalmology"
     }
-   ]
+   ],
+   "phone_source": "https://bjmcabd.edu.in/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -149811,7 +149834,7 @@
    "name": "BYL Nair Charitable Hospital (TN Medical College), Mumbai Central, Mumbai",
    "city": "Mumbai",
    "state": "Maharashtra",
-   "phone": "",
+   "phone": "022-23027000",
    "book": "https://tnmcnair.edu.in/faculty-2/",
    "source": "https://tnmcnair.edu.in/faculty-2/",
    "note": "Faculty doctors of the clinical departments taken from the college's own Faculty page (stored copy of 22 Oct 2026), Anaesthesiology to Neurosurgery; residents, tutors and pre- and para-clinical departments left out. Partial: the page (434 names) is cut off by the reading tool at the start of Obstetrics and Gynaecology, so OBGY, Ophthalmology, Orthopaedics, Paediatrics, Paediatric Surgery, Plastic Surgery, Psychiatry, Radiation Oncology, Radiology, Respiratory Medicine, Rheumatology and Urology are missing, and the department pages carry no names. Missing departments added on 25 Dec 2026 from the same site.",
@@ -150916,7 +150939,9 @@
      "name": "Dr. Gaurav Malvi",
      "dept": "Urology"
     }
-   ]
+   ],
+   "phone_source": "https://tnmcnair.edu.in/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -153508,7 +153533,7 @@
    "name": "Government Medical College and Guru Nanak Dev Hospital, Majitha Road, Amritsar",
    "city": "Amritsar",
    "state": "Punjab",
-   "phone": "",
+   "phone": "+91 (183) 242 6918",
    "book": "https://gmc.edu.in/",
    "source": "https://www.gmc.edu.in/nmc",
    "note": "Clinical faculty from the college's own faculty list dated 1 January 2025 (newest found on its site); pre-clinical, laboratory and administration staff and first-name-only entries left out. Some names occur twice in different departments (e.g. Rajiv Arora in Cardiology and Psychiatry, Ashok Kumar twice in Surgery) and are listed once.",
@@ -154093,7 +154118,9 @@
      "name": "Dr. Rajan",
      "dept": "General Surgery"
     }
-   ]
+   ],
+   "phone_source": "https://gmc.edu.in/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -164570,7 +164597,7 @@
    "name": "Sri Venkateswara Medical College and SVRR Government General (Ruia) Hospital, Tirupati",
    "city": "Tirupati",
    "state": "Andhra Pradesh",
-   "phone": "",
+   "phone": "+91 877 2286211",
    "book": "https://www.svmctpt.edu.in/departments",
    "source": "https://www.svmctpt.edu.in/departments",
    "note": "Faculty from the college's own department pages (medicine, surgery, gynaecology, paediatrics, orthopaedics, pulmonology, cardiology, neurology, CTVS, urology, neurosurgery, plastic surgery, oncology, dental); first-name-only entries left out; nephrology and surgical oncology pages list no faculty yet. Partial: ophthalmology, ENT, anaesthesia, radiology, skin, psychiatry, emergency and paediatric surgery pages were not read. More departments added on 27 Dec 2026 from the same site.",
@@ -165419,7 +165446,9 @@
      "name": "Dr. S Suhani",
      "dept": "Psychiatry"
     }
-   ]
+   ],
+   "phone_source": "https://www.svmctpt.edu.in/departments",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -175808,7 +175837,7 @@
    "name": "Gajra Raja Medical College and J.A. Group of Hospitals, Lashkar, Gwalior",
    "city": "Gwalior",
    "state": "Madhya Pradesh",
-   "phone": "",
+   "phone": "+91 (0751) 2403400",
    "book": "https://grmcgwalior.org/clinical-department/",
    "source": "https://grmcgwalior.org/clinical-department/",
    "note": "PARTIAL: teaching faculty of four departments only (General Medicine, General Surgery, Obstetrics & Gynaecology, Ophthalmology) from the college's own department pages (undated, site footer 2026); the other clinical departments each have their own page and were not read yet. Senior residents and medical officers left out. Missing departments added on 26 Dec 2026 from the same site.",
@@ -176797,7 +176826,9 @@
      "name": "Dr. Aditya Prakash Diwan",
      "dept": "Urology (Super Speciality Hospital)"
     }
-   ]
+   ],
+   "phone_source": "https://grmcgwalior.org/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -176976,7 +177007,7 @@
    "name": "Government Medical College and General Hospital, Ensanpalli, Siddipet",
    "city": "Siddipet",
    "state": "Telangana",
-   "phone": "",
+   "phone": "+91 08457 224108",
    "book": "https://gmcsiddipet.org/about/department-wise-staff/",
    "source": "https://gmcsiddipet.org/wp-content/uploads/2024/07/Master-Sheet-Faculty-Data-GMC-SDPT-Juy-30th-2024.pdf",
    "note": "All clinical doctors in the college's own faculty master sheet (file dated 30 July 2024), read 26 Dec 2026; pre-clinical and para-clinical departments left out. The sheet has no pulmonary, emergency or super-speciality sections, and two different doctors named Dr. B. Soujanya (Paediatrics and Ophthalmology) are kept once.",
@@ -177757,7 +177788,9 @@
      "name": "Dr. Jannu Jeevana Jyothi",
      "dept": "Orthopaedics"
     }
-   ]
+   ],
+   "phone_source": "https://gmcsiddipet.org/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -187452,7 +187485,7 @@
    "name": "Sri Aurobindo Institute of Medical Sciences (SAIMS) Hospital, MR-10 Crossing, Indore-Ujjain Road, Indore",
    "city": "Indore",
    "state": "Madhya Pradesh",
-   "phone": "",
+   "phone": "0731-423-1000",
    "book": "https://hospital.sriaurobindouniversity.edu.in/doctors",
    "source": "https://hospital.sriaurobindouniversity.edu.in/doctors",
    "note": "Taken from the hospital's own 'Doctors With Us' page (senior leadership and department-wise consultants, one page). Pre-clinical and lab departments (Bio-Chemistry, Forensic Medicine, Microbiology, Pathology) were left out; the site lists two different doctors named Dr. Vishal Yadav (General Medicine and Orthopaedics), so only the first is kept. SAIMS Dental Hospital is a separate place and was not given this list.",
@@ -188189,7 +188222,9 @@
      "name": "Dr. Akshay Jain",
      "dept": "Urology (urinary tract)"
     }
-   ]
+   ],
+   "phone_source": "https://hospital.sriaurobindouniversity.edu.in/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -192089,7 +192124,7 @@
    "name": "Era's Lucknow Medical College and Hospital, Sarfarazganj, Hardoi Road, Lucknow",
    "city": "Lucknow",
    "state": "Uttar Pradesh",
-   "phone": "",
+   "phone": "0522-6600777",
    "book": "https://elmcindia.org/",
    "source": "https://elmcindia.org/assets/pdf/Faculty-list-05-02-2026.pdf",
    "note": "Clinical and hospital-service faculty from the college's own faculty list dated 5 Feb 2026; pre-clinical departments, clinical psychologists and one-word names left out. The list has no senior residents and no super-speciality departments.",
@@ -192682,7 +192717,9 @@
      "name": "Dr. Sana Fatima",
      "dept": "Radiology"
     }
-   ]
+   ],
+   "phone_source": "https://elmcindia.org/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -192875,7 +192912,7 @@
    "name": "Dr D Y Patil Medical College Hospital and Research Centre, Pimpri, Pune",
    "city": "Pune",
    "state": "Maharashtra",
-   "phone": "",
+   "phone": "020 6711 6401",
    "book": "https://medical.dpu.edu.in/teaching-staff.aspx",
    "source": "https://medical.dpu.edu.in/teaching-staff.aspx",
    "note": "Faculty and senior residents of General Medicine and General Surgery from the college's own department faculty pages (details submitted November 2026). Partial: the other 29 clinical departments have their own faculty pages and were not yet read. More departments added on 29 Dec 2026 from the same site.",
@@ -194320,7 +194357,9 @@
      "name": "Dr. Bhagyashri Bharat Lahane",
      "dept": "Critical Care Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://dpuhospital.com/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -196076,7 +196115,7 @@
    "name": "GCS Medical College, Hospital and Research Centre, Naroda Road (opp. DRM Office), Ahmedabad",
    "city": "Ahmedabad",
    "state": "Gujarat",
-   "phone": "",
+   "phone": "079 6604 8000",
    "book": "https://gcsmc.org/",
    "source": "https://gcsmc.org/b1",
    "note": "Clinical faculty and senior residents from the college's own GCS Faculty Data page (undated live page, read 28 Dec 2026); pre-clinical and para-clinical departments, tutors and the administration rows left out. The page gives no year, so a few recent joiners or leavers may differ.",
@@ -196773,7 +196812,9 @@
      "name": "Dr. Kavin P. Rawal",
      "dept": "Surgical Oncology (cancer)"
     }
-   ]
+   ],
+   "phone_source": "https://gcsmc.org/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -213843,7 +213884,7 @@
    "name": "Narayan Medical College and Hospital, Jamuhar, Sasaram",
    "city": "Sasaram",
    "state": "Bihar",
-   "phone": "",
+   "phone": "+91-8578003027",
    "book": "https://nmch.ac.in/",
    "source": "https://nmch.ac.in/wp-content/uploads/2026/06/Faculty_NMCH.pdf",
    "note": "Faculty and senior residents of clinical departments from the college faculty list on its own site; junior residents and non-clinical departments left out.",
@@ -214832,7 +214873,9 @@
      "name": "Dr. Aditya Vikram Singh",
      "dept": "Pathology"
     }
-   ]
+   ],
+   "phone_source": "https://nmch.ac.in/contact-us/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -214841,7 +214884,7 @@
    "name": "Katihar Medical College and Hospital, Katihar",
    "city": "Katihar",
    "state": "Bihar",
-   "phone": "",
+   "phone": "+91 6452 239202",
    "book": "https://kmckatihar.org/",
    "source": "https://kmckatihar.org/assets/pdf/clauselist/FacultyListMar26.pdf",
    "note": "Faculty and senior residents of clinical departments from the college faculty list (March 2026) on its own site; junior residents left out. The list was read in parts, so a few anaesthesia entries may be missing.",
@@ -215522,7 +215565,9 @@
      "name": "Dr. Karishma Anand",
      "dept": "Dentistry"
     }
-   ]
+   ],
+   "phone_source": "https://kmckatihar.org/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -218092,7 +218137,7 @@
    "name": "Al-Ameen Medical College Hospital, Vijayapura",
    "city": "Vijayapura",
    "state": "Karnataka",
-   "phone": "",
+   "phone": "08352 - 270113",
    "book": "https://www.alameenmedical.org/",
    "source": "https://www.alameenmedical.org/pdf/Faculty%20NMC%20Update%20January%202026.pdf",
    "note": "Faculty and senior residents of clinical departments from the college faculty list (January 2026) on its own site; casualty medical officers, tutors, junior residents and non-clinical departments left out. Faculty additions from the college NMC faculty list, January 2026.",
@@ -218953,7 +218998,9 @@
      "name": "Dr. Nazeer Ahmed K",
      "dept": "Anaesthesiology"
     }
-   ]
+   ],
+   "phone_source": "https://www.alameenmedical.org/ContactUs.html",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -222675,7 +222722,7 @@
    "name": "Sree Gokulam Medical College and Research Foundation, Venjaramoodu, Thiruvananthapuram",
    "city": "Thiruvananthapuram",
    "state": "Kerala",
-   "phone": "",
+   "phone": "0470 354 1000",
    "book": "https://www.sgmc.in/",
    "source": "https://www.sgmc.in/medical-college/storage/app/media/nmc-pro-farma/2025/Faculty%20List%20June%202025.pdf",
    "note": "Faculty and senior residents of clinical departments from the college NMC faculty list (June 2025) on its own site; tutors, junior residents and non-clinical departments left out.",
@@ -223392,7 +223439,9 @@
      "name": "Dr. Jerry Mathew",
      "dept": "Emergency Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://www.sgmc.in/hospital",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -224560,7 +224609,7 @@
    "name": "Bharati Vidyapeeth Medical College and Hospital, Sangli",
    "city": "Sangli",
    "state": "Maharashtra",
-   "phone": "",
+   "phone": "+91-233-2212780",
    "book": "https://mchsangli.bharatividyapeeth.edu/",
    "source": "https://mchsangli.bharatividyapeeth.edu/media/pdf/Faculty-list_08052026.pdf",
    "note": "Clinical faculty and senior residents from the college faculty list of May 2026 on its own site; tutors, junior residents and non-clinical departments left out. Faculty additions from the college faculty list 2025-26 (updated May 2026); some names are written surname first.",
@@ -225565,7 +225614,9 @@
      "name": "Dr. Gore Alka Dilip",
      "dept": "Community Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://mchsangli.bharatividyapeeth.edu/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
