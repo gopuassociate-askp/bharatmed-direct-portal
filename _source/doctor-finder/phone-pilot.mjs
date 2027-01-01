@@ -29,8 +29,8 @@ for (const { h, d } of sample) {
     if (!(gov || (sh && (host === sh || host.endsWith('.' + sh)))) || /\.pdf($|\?)/i.test(String(x.link))) continue;
     const text = `${x.title || ''} | ${x.snippet || ''}`, wt = words(text);
     if (!nameWords.every(w => wt.includes(w)) || !place.some(w => wt.includes(w))) continue;
-    const nums = [...new Set((text.match(NUM) || []).map(n => n.replace(/[^\d+]/g, '').replace(/^(\+?91)(?=\d{10}$)/, '')))];
-    if (nums.length !== 1) continue;
+    const nums = [...new Set((text.match(NUM) || []).map(n => { let d = n.replace(/\D/g, ''); if (d.startsWith('91') && d.length >= 12) d = d.slice(2); return d; }))];
+    if (nums.length !== 1 || (gov && !(sh && (host === sh || host.endsWith('.' + sh))) && !nums[0].startsWith('0'))) continue;
     out = { found: true, phone: nums[0], source: x.link }; break;
   }
   results.push({ name, hospital, city, err, ...out });

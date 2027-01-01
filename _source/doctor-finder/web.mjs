@@ -110,8 +110,8 @@ async function phoneLookup(p) {
     if (!(gov || own) || /\.pdf($|\?)/i.test(String(x.link))) continue;
     const text = `${x.title || ''} | ${x.snippet || ''}`, wt = words(text);
     if (!nameWords.every(w => wt.includes(w)) || !place.some(w => wt.includes(w))) continue;
-    const nums = [...new Set((text.match(NUM) || []).map(n => n.replace(/[^\d+]/g, '').replace(/^(\+?91)(?=\d{10}$)/, '')))];
-    if (nums.length !== 1) continue;
+    const nums = [...new Set((text.match(NUM) || []).map(n => { let d = n.replace(/\D/g, ''); if (d.startsWith('91') && d.length >= 12) d = d.slice(2); return d; }))];
+    if (nums.length !== 1 || (gov && !own && !nums[0].startsWith('0'))) continue;
     if (Object.entries(phoneCache).some(([k, v]) => k !== key && v.found && v.phone === nums[0])) continue; // a number seen for another doctor is a shared line
     out = { found: true, phone: nums[0], source: String(x.link).slice(0, 300), date: new Date().toISOString().slice(0, 10) }; break;
   }
