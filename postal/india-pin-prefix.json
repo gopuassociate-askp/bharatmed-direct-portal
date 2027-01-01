@@ -1024,9 +1024,11 @@
   "state": "Rajasthan",
   "district": "Ajmer",
   "hospitals": 72,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 125,
+  "doctor_cities": [
+   "Ajmer"
+  ]
  },
  "306": {
   "state": "Rajasthan",
@@ -1106,9 +1108,11 @@
   "state": "Rajasthan",
   "district": "Kota",
   "hospitals": 103,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 150,
+  "doctor_cities": [
+   "Kota"
+  ]
  },
  "325": {
   "state": "Rajasthan",
@@ -3243,9 +3247,11 @@
   "state": "West Bengal",
   "district": "Jalpaiguri",
   "hospitals": 11,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 69,
+  "doctor_cities": [
+   "Jalpaiguri"
+  ]
  },
  "736": {
   "state": "West Bengal",

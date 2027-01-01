@@ -253033,6 +253033,1775 @@
      "dept": "Critical Care"
     }
    ]
+  },
+  {
+   "ids": [
+    "aHOSP19G26229701"
+   ],
+   "name": "Jalpaiguri Government Medical College and Hospital",
+   "city": "Jalpaiguri",
+   "state": "West Bengal",
+   "phone": "",
+   "book": "https://onlinehmis.wbhealth.gov.in/Login.aspx",
+   "source": "https://jgmch.edu.in/department.php",
+   "note": "Professors, associate and assistant professors from the college's own clinical department pages as shown on 1 Jan 2027 (the pages carry no year). Senior residents left out.",
+   "doctors": [
+    {
+     "name": "Dr. Gangotri Barui",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Assistant Professor & HOD"
+    },
+    {
+     "name": "Dr. Sisir Mandal",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Arindam Roy",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ankit Kandoi",
+     "dept": "ENT",
+     "desig": "Assistant Professor & HOD"
+    },
+    {
+     "name": "Dr. Purbita Mitra",
+     "dept": "ENT",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Titasa Pakira",
+     "dept": "ENT",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Titas Kar",
+     "dept": "ENT",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Soumen Biswas",
+     "dept": "ENT",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Smarajit Banik",
+     "dept": "General Medicine",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Sudipan Mitra",
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Amit Sarkar",
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Apu Adhikary",
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Kaushik Kumar Das",
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Utpal Roy",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Subhadip Basak",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sandipan Banik",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Mrityunjay Sinha",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Liton Sarkar",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Nitish Kumar",
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor & HOD"
+    },
+    {
+     "name": "Dr. Koushik Roy",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Kuntal Kanti Das",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Kallol Paul",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ashis Kumar Saha",
+     "dept": "General Surgery",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Jishnu Sankar Roy Basunia",
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Sabyasachi Sarkar",
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Abhishek Mondal",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Pinaki Baidya",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sanjib Kumar Roy",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Rajat Kumar Bhattacharjee",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Soumen Mandal",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Rakesh Mandal",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Arijit Koley",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sumitava Pachal",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Soham Patra",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ananda Kisor Pal",
+     "dept": "Orthopaedics",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Anupam Saha",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sourav Naskar",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sohini Bhattacharjee",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Prabodh Sachidananda Soreng",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Selim Akhtar",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Palash Paul",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Seema Das",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Subhendu Choudhury",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Sankar Roy",
+     "dept": "Anaesthesiology",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Manisankar Nath",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Utpal Dutta",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Tanuka Mandal",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Anirban Das",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Leena Bhowmick",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Biplab Sarkar",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sayani Mandal",
+     "dept": "Radiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Subhra Shankha Roy",
+     "dept": "Radiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Mukul Chakraborty",
+     "dept": "Respiratory Medicine",
+     "desig": "Associate Professor & HOD"
+    },
+    {
+     "name": "Dr. Sanjay Dhali",
+     "dept": "Respiratory Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Anirban Ray",
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Prasenjit Ray",
+     "dept": "Psychiatry (mind)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Abhijit Chakraborty",
+     "dept": "Psychiatry (mind)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sreetama Bhattacharjee",
+     "dept": "Dentistry",
+     "desig": "Assistant Professor & HOD"
+    },
+    {
+     "name": "Dr. Surajit Kumar Biswas",
+     "dept": "Dermatology (skin)",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Prodip Sarkar",
+     "dept": "Dermatology (skin)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Bidisha Roy",
+     "dept": "Dermatology (skin)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sabina Liangom Rongong",
+     "dept": "Dermatology (skin)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Subham Chattapadhyay",
+     "dept": "Dermatology (skin)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Debojyoti Swarnakar",
+     "dept": "Emergency Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Rizwana Parvin",
+     "dept": "Physical Medicine and Rehabilitation",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Prem Nath Dutta",
+     "dept": "Oncology (cancer)",
+     "desig": "Assistant Professor & HOD"
+    },
+    {
+     "name": "Dr. Rahul Bhowmick",
+     "dept": "Oncology (cancer)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Souvik Ghosh",
+     "dept": "Oncology (cancer)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Debankan Ojha",
+     "dept": "Oncology (cancer)",
+     "desig": "Assistant Professor"
+    }
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "ids": [
+    "h22525",
+    "h22526",
+    "on7027700056"
+   ],
+   "name": "J.L.N. Medical College and Attached Hospitals, Ajmer",
+   "city": "Ajmer",
+   "state": "Rajasthan",
+   "phone": "",
+   "book": "",
+   "source": "https://medicaleducation.rajasthan.gov.in/jlnajmer/#/pages/sm/dept-profile/66786/57",
+   "note": "Professors, associate and assistant professors from the college's own clinical department pages on the Rajasthan medical education portal, read on 1 Jan 2027 (portal last updated 28 Dec 2026). Residents and single-name entries left out; no phone numbers, emails or addresses taken.",
+   "checked": "2027-01-01",
+   "doctors": [
+    {
+     "name": "Dr. Arvind Khare",
+     "dept": "Anaesthesiology",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Pooja Mathur",
+     "dept": "Anaesthesiology",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Maina Singh",
+     "dept": "Anaesthesiology",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Beena Thada",
+     "dept": "Anaesthesiology",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Meera Kumari",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Deepika Meena",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Pradeep Kumar",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ratan Lal",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Kuldeep Jonwal",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Mukut Kanwar",
+     "dept": "Anaesthesiology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ashish Agrawal",
+     "dept": "Cardiology (heart)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Monika Maheshwari",
+     "dept": "Cardiology (heart)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Pramod Pareek",
+     "dept": "Cardiology (heart)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Balram Choudhary",
+     "dept": "Dentistry",
+     "desig": "HoD & Professor"
+    },
+    {
+     "name": "Dr. Akshay Raj Goyal",
+     "dept": "Dentistry",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Kanica Singhal",
+     "dept": "Dentistry",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Jahnu Bhoj Nagal",
+     "dept": "Emergency Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. M.P. Sharma",
+     "dept": "Gastroenterology (stomach and liver)",
+     "desig": "HoD/Sr. Professor"
+    },
+    {
+     "name": "Dr. Manoj Kumar",
+     "dept": "Gastroenterology (stomach and liver)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Rajesh Jain",
+     "dept": "General Medicine",
+     "desig": "Senior Professor & Head"
+    },
+    {
+     "name": "Dr. Pinki Tak",
+     "dept": "General Medicine",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Ajay Shankar Garg",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ibraheem Khan",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sanjiv Maheshwari",
+     "dept": "General Medicine",
+     "desig": "Senior Professor & Head"
+    },
+    {
+     "name": "Dr. Bhanwar Lal Bhakar",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Pawan Kumawat",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Mani Ram Kumhar",
+     "dept": "General Medicine",
+     "desig": "Senior Professor & Head"
+    },
+    {
+     "name": "Dr. Ravindra Kumar Tiwari",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ravi Gaur",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Anil Samaria",
+     "dept": "General Medicine",
+     "desig": "Senior Professor & Head"
+    },
+    {
+     "name": "Dr. Harsh Tak",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Bhupendra Arya",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sunil Kumar Gothwal",
+     "dept": "General Medicine",
+     "desig": "Associate Professor & Unit Head"
+    },
+    {
+     "name": "Dr. Rajesh Kumar Prajapat",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Poonam Kumari",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Hardayal Meena",
+     "dept": "General Medicine",
+     "desig": "Associate Professor & Unit Head"
+    },
+    {
+     "name": "Dr. Monika Choudhary",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Munesh Kumar",
+     "dept": "General Medicine",
+     "desig": "Associate Professor & Unit Head"
+    },
+    {
+     "name": "Dr. Piyush Kumar Kuldeep",
+     "dept": "General Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Rekha Porwal",
+     "dept": "General Surgery",
+     "desig": "HoD/Sr. Professor"
+    },
+    {
+     "name": "Dr. Shyam Bhutra",
+     "dept": "General Surgery",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Shiv Kumar Bunkar",
+     "dept": "General Surgery",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Naresh Meena",
+     "dept": "General Surgery",
+     "desig": "Asso. Professor"
+    },
+    {
+     "name": "Dr. Prashant Jain",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Pradeep Kumar Verma",
+     "dept": "General Surgery",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Amit Gushiwal",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Anil Kumar Sharma",
+     "dept": "General Surgery",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Shivaji H. Vidyarthi",
+     "dept": "General Surgery",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Vishnu Meena",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Kalpana Agarwal",
+     "dept": "General Surgery",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Vijay Saini",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Mayank Shrivastava",
+     "dept": "Geriatric Medicine",
+     "desig": "Associate Professor & Head"
+    },
+    {
+     "name": "Dr. Ranveer Singh Chaoudhary",
+     "dept": "Nephrology (kidney)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Pankaj Kumar Saini",
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Dilip Nagarwal",
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Sushil Acharya",
+     "dept": "Neurosurgery",
+     "desig": "HoD and Professor"
+    },
+    {
+     "name": "Dr. Gograj Garhwal",
+     "dept": "Neurosurgery",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Chirag Hirani",
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Purnima Pachori",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Ajay Sharma",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Deepali Jain",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Senior Professor & HOD"
+    },
+    {
+     "name": "Dr. Suchitra Narayan",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. C.M.Yadav",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sandhya Choudhary",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Dharmendra Singh Fatehpuria",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Meenakshi Samaria",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Rakesh Porwal",
+     "dept": "Ophthalmology (eye)",
+     "desig": "HoD/Sr. Professor"
+    },
+    {
+     "name": "Dr. Ramswaroop Harsolia",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Ankur Kumar",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Archana Garg",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Rajesh Kumar Saini",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Urvashi Meena",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Vaibhav Jirotiya",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. S. K. Bhaskar",
+     "dept": "Orthopaedics",
+     "desig": "Senior Professor (Unit Head)"
+    },
+    {
+     "name": "Dr. Rakesh Verma",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sumit Raj",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Vishnu Meena",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Pradeep Bagaria",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Nitin Jeenjwadia",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Umesh Samria",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Sumer Singh",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Pradeep Khinchi",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Manish Kumar Sharma",
+     "dept": "Orthopaedics",
+     "desig": "Associate Professor (Unit Head)"
+    },
+    {
+     "name": "Dr. Avinah Kumar",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ishaan Meena",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ishan Sharma",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Dinesh Kumar Barolia",
+     "dept": "Paediatric Surgery",
+     "desig": "Asst. Prof."
+    },
+    {
+     "name": "Dr. Pukhraj Garg",
+     "dept": "Paediatrics (children)",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Mamta Bajad",
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Chandradeep Mastan",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Lakhan Poswal",
+     "dept": "Paediatrics (children)",
+     "desig": "HoD/Sr. Professor"
+    },
+    {
+     "name": "Dr. Mahendra Nimel",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Bharti Lal",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Jaiprakash Narayan",
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Laxman Singh Charan",
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Sanjeev Kumar",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ramawtar Mitharwal",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Lalit Prakash Mali",
+     "dept": "Paediatrics (children)",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Kamal Kishore Soni",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Daya Lal",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Mahesh Hemnani",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Preeti Soni",
+     "dept": "Physical Medicine and Rehabilitation",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Nadeem Tuglak",
+     "dept": "Physical Medicine and Rehabilitation",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Napo P. Vidhyarthi",
+     "dept": "Plastic Surgery",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Charan Singh Jilowa",
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Parth Singh Meena",
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Prem Prakash",
+     "dept": "Psychiatry (mind)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Narender Singh Shah",
+     "dept": "Oncology (cancer)",
+     "desig": "HOD & Senior Professor"
+    },
+    {
+     "name": "Dr. Dhiraj Daga",
+     "dept": "Oncology (cancer)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Reena Mathur",
+     "dept": "Radiology",
+     "desig": "Sr. Prof. & HOD"
+    },
+    {
+     "name": "Dr. Avinash Gupta",
+     "dept": "Radiology",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Vidisha Malpani",
+     "dept": "Radiology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Devraj Yadav",
+     "dept": "Radiology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Nirbhay Singh",
+     "dept": "Radiology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Subhash Saini",
+     "dept": "Radiology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Anita Dhayal",
+     "dept": "Radiology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Neha Kotiya",
+     "dept": "Radiology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Neeraj Gupta",
+     "dept": "Respiratory Medicine",
+     "desig": "Sr. Professor & HoD"
+    },
+    {
+     "name": "Dr. Rajveer Kuldeep",
+     "dept": "Respiratory Medicine",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Ranjeet Meghwanshi",
+     "dept": "Respiratory Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Swapnil Rajvanshi",
+     "dept": "Respiratory Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ramakant Dixit",
+     "dept": "Respiratory Medicine",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Piyush Arora",
+     "dept": "Respiratory Medicine",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Pradeep Chaudhary",
+     "dept": "Respiratory Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Rohit Ajmera",
+     "dept": "Urology (urinary tract)",
+     "desig": "Sr. Professor"
+    }
+   ]
+  },
+  {
+   "ids": [
+    "h23476",
+    "h23477",
+    "on3268292063"
+   ],
+   "name": "Government Medical College Kota and Attached Hospitals (MBS and New Medical College Hospital)",
+   "city": "Kota",
+   "state": "Rajasthan",
+   "phone": "",
+   "book": "",
+   "source": "https://medicaleducation.rajasthan.gov.in/mckota/#/pages/sm/dept-profile/66874/57",
+   "note": "Professors, associate and assistant professors from the college's own clinical department pages on the Rajasthan medical education portal, read on 1 Jan 2027 (portal last updated 31 Dec 2026; joining dates run to 2025). Residents and single-name entries left out; where a page listed a doctor twice, the fuller name was kept. No phone numbers, emails or addresses taken.",
+   "checked": "2027-01-01",
+   "doctors": [
+    {
+     "name": "Dr. Mukesh Somvanshi",
+     "dept": "Anaesthesiology",
+     "desig": "Sr. Professor & HOD"
+    },
+    {
+     "name": "Dr. Suresh Chandra Dulara",
+     "dept": "Anaesthesiology",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Chetan Shukla",
+     "dept": "Anaesthesiology",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Archana Tripathi",
+     "dept": "Anaesthesiology",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Sanjay Kalani",
+     "dept": "Anaesthesiology",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Usha Daria",
+     "dept": "Anaesthesiology",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Manoj Singhal",
+     "dept": "Anaesthesiology",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Vijeta Khandelwal",
+     "dept": "Anaesthesiology",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Neha Sharma",
+     "dept": "Anaesthesiology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Chiranji Lal Khedia",
+     "dept": "Anaesthesiology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Shilpi Jain",
+     "dept": "Anaesthesiology",
+     "desig": "Asst Professor"
+    },
+    {
+     "name": "Dr. Khushboo Malav",
+     "dept": "Anaesthesiology",
+     "desig": "Asst Professor"
+    },
+    {
+     "name": "Dr. Anita Meena",
+     "dept": "Anaesthesiology",
+     "desig": "Asst Professor"
+    },
+    {
+     "name": "Dr. Anita Kanwariya",
+     "dept": "Anaesthesiology",
+     "desig": "Asst Professor"
+    },
+    {
+     "name": "Dr. Hansraj Charan",
+     "dept": "Anaesthesiology",
+     "desig": "Asst Professor (UTB)"
+    },
+    {
+     "name": "Dr. Yogita Jain",
+     "dept": "Anaesthesiology",
+     "desig": "Asst Professor (UTB)"
+    },
+    {
+     "name": "Dr. Devraj Kuldeep",
+     "dept": "Anaesthesiology",
+     "desig": "Asst Professor (UTB)"
+    },
+    {
+     "name": "Dr. Amit Tiwadi",
+     "dept": "Anaesthesiology",
+     "desig": "Asst Professor (UTB)"
+    },
+    {
+     "name": "Dr. Hansraj Meena",
+     "dept": "Cardiology (heart)",
+     "desig": "Asst. Professor (UTB)"
+    },
+    {
+     "name": "Dr. Rajendra Kumar",
+     "dept": "Cardiothoracic Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Anurag Srivastava",
+     "dept": "Dentistry",
+     "desig": "Associate Professor & HOD"
+    },
+    {
+     "name": "Dr. Parul Sharma",
+     "dept": "Dentistry",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ridhima Sharma",
+     "dept": "Dentistry",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Vijay Kumar Meena",
+     "dept": "ENT",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Rajkumar Jain",
+     "dept": "ENT",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Shiv Kumar",
+     "dept": "ENT",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Payal Mittal",
+     "dept": "ENT",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Deepak Saharan",
+     "dept": "ENT",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Arushi Malav",
+     "dept": "ENT",
+     "desig": "Asst. Professor (UTB)"
+    },
+    {
+     "name": "Dr. Nitesh Kumar",
+     "dept": "Endocrinology (diabetes, hormones)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Anil Sharma",
+     "dept": "Gastroenterology (stomach and liver)",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. B.L. Meena",
+     "dept": "Gastroenterology (stomach and liver)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Meenaxi Sharda",
+     "dept": "General Medicine",
+     "desig": "Senior Professor & HOD"
+    },
+    {
+     "name": "Dr. Deepti Sharma",
+     "dept": "General Medicine",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. S. Jelia",
+     "dept": "General Medicine",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Nirmal Sharma",
+     "dept": "General Medicine",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Manoj Saluja",
+     "dept": "General Medicine",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Pankaj Jain",
+     "dept": "General Medicine",
+     "desig": "Associate Prof."
+    },
+    {
+     "name": "Dr. Shyam Bihari Meena",
+     "dept": "General Medicine",
+     "desig": "Associate Prof."
+    },
+    {
+     "name": "Dr. Saurabh Chittora",
+     "dept": "General Medicine",
+     "desig": "Asst Prof"
+    },
+    {
+     "name": "Dr. Mohammed Rafeek",
+     "dept": "General Medicine",
+     "desig": "Associate Prof"
+    },
+    {
+     "name": "Dr. Mridulata Prajapati",
+     "dept": "General Medicine",
+     "desig": "Associate Prof"
+    },
+    {
+     "name": "Dr. Devendra Ajmera",
+     "dept": "General Medicine",
+     "desig": "Asst. Prof"
+    },
+    {
+     "name": "Dr. Pramod Choursiya",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Ravi Kumar Verma",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Subhash Chandra Meena",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Chetan Suman",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Hemant Kumar",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Om Prakash Meena",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Sumit Sharma",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Pawan Sen",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Naveen Dayma",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Ramakant Bissa",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Gordhan Lal Nagar",
+     "dept": "General Medicine",
+     "desig": "Asst Prof (UTB)"
+    },
+    {
+     "name": "Dr. Neeraj Kumar Dewanda",
+     "dept": "General Surgery",
+     "desig": "Senior Professor and HOD"
+    },
+    {
+     "name": "Dr. Komal Singh Meena",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Rajesh Vaswani",
+     "dept": "General Surgery",
+     "desig": "Senior Professor and Unit Head"
+    },
+    {
+     "name": "Dr. Kamal Kumar",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Anju Nagar",
+     "dept": "General Surgery",
+     "desig": "Professor and Unit Head"
+    },
+    {
+     "name": "Dr. Manish Khandelwal",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Atul Sharma",
+     "dept": "General Surgery",
+     "desig": "Professor and Unit Head"
+    },
+    {
+     "name": "Dr. Rekha Patidar",
+     "dept": "General Surgery",
+     "desig": "Professor & Unit Head"
+    },
+    {
+     "name": "Dr. Sunil Meena",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ram Gopal Meena",
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Navneet Kumar Sharma",
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Dharmraj Meena",
+     "dept": "General Surgery",
+     "desig": "Associate Professor and Unit Head"
+    },
+    {
+     "name": "Dr. Hariom Bairwa",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Shahid Hussain",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Dayaram Meena",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Manoj Gupta",
+     "dept": "General Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Omesh Kumar Meena",
+     "dept": "General Surgery",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Meenaxi Sharda",
+     "dept": "Geriatric Medicine",
+     "desig": "Senior Professor and HOD"
+    },
+    {
+     "name": "Dr. Kunal Mittal",
+     "dept": "Geriatric Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Vikas Khandelia",
+     "dept": "Nephrology (kidney)",
+     "desig": "Professor and HOD"
+    },
+    {
+     "name": "Dr. Dilip Maheshwari",
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Vijay Sardana",
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Sr Professor"
+    },
+    {
+     "name": "Dr. Bharat Bhushan",
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Asso. Professor"
+    },
+    {
+     "name": "Dr. Gaurav Bhargava",
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Asst. Prof"
+    },
+    {
+     "name": "Dr. Prakarsh Sharma",
+     "dept": "Neurology (brain and nerves)",
+     "desig": "Asst. Prof"
+    },
+    {
+     "name": "Dr. S.N. Gautam",
+     "dept": "Neurosurgery",
+     "desig": "Prof & HOD"
+    },
+    {
+     "name": "Dr. Banesh Jain",
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Kalp Shandiya",
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Kanishk Goyal",
+     "dept": "Neurosurgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Nirmala Sharma",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Sr. Professor & HOD"
+    },
+    {
+     "name": "Dr. Bharti Saxena",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Mamta Sharma",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Sr. Professor"
+    },
+    {
+     "name": "Dr. Kumkum Gupta",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Santosh Meena",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Assoc. Professor"
+    },
+    {
+     "name": "Dr. Sanjana Jorwal",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Neha Sehra",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Aushima Vijay",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Asso. Professor"
+    },
+    {
+     "name": "Dr. Khushbu Meena",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Suman Meena",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Bhawna Gupta",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ruhina Khan",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Shradha Jain",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Vinita Gupta",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Janka Raj Soni",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Shardha Upaydhaya",
+     "dept": "Obstetrics and Gynaecology",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ashok Kumar Meena",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Sr. Professor & Unit Head (HOD)"
+    },
+    {
+     "name": "Dr. Jaishree Singh",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Sr. Professor & Unit Head"
+    },
+    {
+     "name": "Dr. Nahar Singh Choudhary",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Renu Meena",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Aditi Verma",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Asst. Professor"
+    },
+    {
+     "name": "Dr. Samiksha Agrawal",
+     "dept": "Ophthalmology (eye)",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Ram Prasad Meena",
+     "dept": "Orthopaedics",
+     "desig": "Senior Professor and HOD"
+    },
+    {
+     "name": "Dr. Sachin Joshi",
+     "dept": "Orthopaedics",
+     "desig": "Professor and Unit Head"
+    },
+    {
+     "name": "Dr. Dinesh Kumar Meena",
+     "dept": "Orthopaedics",
+     "desig": "Professor and Unit Head"
+    },
+    {
+     "name": "Dr. Kishan Gopal Nama",
+     "dept": "Orthopaedics",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Ram Khiladi Meena",
+     "dept": "Orthopaedics",
+     "desig": "Associate Professor and Unit Head"
+    },
+    {
+     "name": "Dr. Raj Kumar Bairwa",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Amit Gupta",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Arpit Khandelwal",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Nihit Mantri",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Umesh Kumar Meena",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Aayush Birla",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Mahendra Kumar Meena",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Rakesh Bheel",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Rahul Rajawat",
+     "dept": "Orthopaedics",
+     "desig": "Assistant Professor (UTB)"
+    },
+    {
+     "name": "Dr. Ashok K Goyal",
+     "dept": "Paediatric Surgery",
+     "desig": "Professor and HOD"
+    },
+    {
+     "name": "Dr. Amrita Mayanger",
+     "dept": "Paediatrics (children)",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Pankaj Kumar Singhal",
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Sunita Khandelwal",
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Gopikishan Sharma",
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Mohit Ajmera",
+     "dept": "Paediatrics (children)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Jitendra Kumar Jain",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Yatendra Sahu",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Dinesh Kumar Meena",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Swati Mehta",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Amar Pal Singh",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Priya Meena",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Rohit Jain",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Jagdish Nagar",
+     "dept": "Paediatrics (children)",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Ritika Parihar",
+     "dept": "Physical Medicine and Rehabilitation",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Nirmal Kumar Gupta",
+     "dept": "Plastic Surgery",
+     "desig": "Associate Professor & HOD"
+    },
+    {
+     "name": "Dr. Manojit Midya",
+     "dept": "Plastic Surgery",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. B. S. Shekhawat",
+     "dept": "Psychiatry (mind)",
+     "desig": "Sr. Professor & HOD"
+    },
+    {
+     "name": "Dr. Vinod Kumar Daria",
+     "dept": "Psychiatry (mind)",
+     "desig": "Professor"
+    },
+    {
+     "name": "Dr. Mithlesh Khinchi",
+     "dept": "Psychiatry (mind)",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Sangeeta Saxena",
+     "dept": "Radiology",
+     "desig": "Senior Professor and HOD"
+    },
+    {
+     "name": "Dr. Dharmraj Meena",
+     "dept": "Radiology",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Harsh Vardhan",
+     "dept": "Radiology",
+     "desig": "Asso. Prof"
+    },
+    {
+     "name": "Dr. Pankaj Meena",
+     "dept": "Radiology",
+     "desig": "Asso. Prof"
+    },
+    {
+     "name": "Dr. Ravi Sani",
+     "dept": "Radiology",
+     "desig": "Asst. Prof"
+    },
+    {
+     "name": "Dr. Vinod Kumar Jangid",
+     "dept": "Respiratory Medicine",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Babulal Bansiwal",
+     "dept": "Respiratory Medicine",
+     "desig": "Associate Professor"
+    },
+    {
+     "name": "Dr. Amit Sharma",
+     "dept": "Respiratory Medicine",
+     "desig": "Assistant Professor"
+    },
+    {
+     "name": "Dr. Shailendra Goyal",
+     "dept": "Urology (urinary tract)",
+     "desig": "Professor & HOD"
+    },
+    {
+     "name": "Dr. Nilesh Kumar Jain",
+     "dept": "Urology (urinary tract)",
+     "desig": "Senior Professor"
+    },
+    {
+     "name": "Dr. Ankur Jhanwar",
+     "dept": "Urology (urinary tract)",
+     "desig": "Assistant Professor"
+    }
+   ]
   }
  ]
 }
