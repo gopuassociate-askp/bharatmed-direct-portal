@@ -16449,7 +16449,7 @@
    "name": "Sir H. N. Reliance Foundation Hospital and Research Centre, Girgaon, Mumbai",
    "city": "Mumbai",
    "state": "Maharashtra",
-   "phone": "",
+   "phone": "022-35475757",
    "book": "https://www.rfhospital.org/about-us/doctors-directory",
    "source": "https://www.rfhospital.org/about-us/doctors-directory",
    "note": "Taken from the hospital's A-Z Doctors Directory, which shows names without 'Dr.'. Partial: the reading tool stops at 120,000 characters, so doctors from 'Prashant B. Joshi' onwards (letters P to Z) are missing; two different doctors both named Gaurav Gupta are merged into one entry.",
@@ -17566,7 +17566,9 @@
      "name": "Prashant B. Joshi",
      "dept": "Paediatric Surgery (children)"
     }
-   ]
+   ],
+   "phone_source": "https://www.rfhospital.org/contact-us",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -37050,7 +37052,7 @@
    "name": "King George's Medical University (KGMU) and Gandhi Memorial & Associated Hospitals, Chowk, Lucknow",
    "city": "Lucknow",
    "state": "Uttar Pradesh",
-   "phone": "",
+   "phone": "05222258880",
    "book": "https://www.kgmu.org/department.php?dept_type=2&department=Faculty-of-Medicine",
    "source": "https://www.kgmu.org/allfaculty.php",
    "note": "Partial: clinical faculty from the university's All Faculty page (cut off after Neuro Surgery) plus its department faculty pages for OBG, ophthalmology, ENT, surgery, urology, psychiatry, paediatric surgery, radiation oncology, neurology and paediatrics. Orthopaedics (head only), respiratory and pulmonary medicine, radiodiagnosis, surgical gastroenterology and oncology, plastic, trauma, vascular and some other departments could not be read; pre-clinical, lab and research faculty, psychologists, medical physicists and single-name entries were left out. Two different faculty are both named Dr. Sudhir Singh (Pediatric Surgery and Radiation Oncology); only one is kept. Missing departments added on 27 Dec 2026 from the same site.",
@@ -38303,7 +38305,9 @@
      "name": "Dr. Narendra Kumar",
      "dept": "Trauma Surgery"
     }
-   ]
+   ],
+   "phone_source": "https://www.kgmu.org/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -39093,7 +39097,7 @@
    "name": "Sanjay Gandhi Postgraduate Institute of Medical Sciences (SGPGIMS), Raebareli Road, Lucknow",
    "city": "Lucknow",
    "state": "Uttar Pradesh",
-   "phone": "",
+   "phone": "0522-2494070",
    "book": "https://sgpgims.org.in/Home/Departments.html",
    "source": "https://sgpgims.org.in/Home/Departments.html",
    "note": "Faculty from the institute's own department Faculty pages for 26 clinical departments (cardiology, nephrology, neurology, gastro, urology, surgery, anaesthesia and others). Partial: critical care, infectious disease, medical oncology, radiology, nuclear medicine, paediatric endocrinology, paediatric CVTS, paediatric urology and lab departments were not fetched; entries with only a first name and faculty serving elsewhere were left out; two different faculty are both named Dr. Shalini Singh (Hematology and Radiotherapy), only one is kept. Missing departments added on 27 Dec 2026 from the same site.",
@@ -39970,7 +39974,9 @@
      "name": "Dr. Archana Kumari",
      "dept": "Pediatric Endocrinology"
     }
-   ]
+   ],
+   "phone_source": "https://sgpgims.org.in/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -50149,7 +50155,7 @@
    "name": "Amrita Institute of Medical Sciences (Amrita Hospital), Edappally, Kochi",
    "city": "Kochi",
    "state": "Kerala",
-   "phone": "",
+   "phone": "+91 484 2852100",
    "book": "https://www.amritahospitals.org/kochi/doctors",
    "source": "https://www.amritahospitals.org/kochi/doctors",
    "note": "Partial: the site lists 365 doctors but loads them only through a Load more button, so 69 doctors were taken from the department pages for cardiology, orthopaedics, neurosurgery, neurosciences, medical and surgical oncology, and the organ transplant centre. Other departments (including dental, IVF and most general specialties) are not yet included. Faculty additions from the Amrita School of Medicine Kochi faculty page. Tutors, senior residents and medical officers not included.",
@@ -51198,7 +51204,9 @@
      "name": "Dr. Veena S",
      "dept": "Immuno Haematology & Blood Transfusion"
     }
-   ]
+   ],
+   "phone_source": "https://www.amritahospitals.org/kochi",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -57463,7 +57471,7 @@
    "name": "KIMS Hospital (Kalinga Institute of Medical Sciences & Pradyumna Bal Memorial Hospital), KIIT Campus 5, Patia, Bhubaneswar",
    "city": "Bhubaneswar",
    "state": "Odisha",
-   "phone": "",
+   "phone": "(0674) 7111000",
    "book": "https://hospital.kims.ac.in/our-doctors/",
    "source": "https://hospital.kims.ac.in/our-doctors/",
    "note": "All doctors on KIMS Hospital's own Our Doctors page (one page), read 18 Dec 2026; pre-clinical and laboratory staff, pharmacists and entries with only a first name left out. The site's misspelt department labels (Orthologist, Dermatogist, Gastroentrology) are written as Orthopedist, Dermatologist and Gastroenterology. Names of faculty and senior residents also taken from the college NMC faculty list (August 2026) at kims.kiit.ac.in.",
@@ -59540,7 +59548,9 @@
      "name": "Dr. Avinash Barpanda",
      "dept": "Critical Care Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://hospital.kims.ac.in/appointment/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -77355,7 +77365,7 @@
    "name": "JSS Hospital (Jagadguru Sri Shivarathreeshwara Hospital), M G Road, Mysuru",
    "city": "Mysuru",
    "state": "Karnataka",
-   "phone": "",
+   "phone": "0821-2335555",
    "book": "https://jsshospital.in/doctors/",
    "source": "https://jsshospital.in/doctors/",
    "note": "Doctors listed by department on the hospital's own Doctors page; its doctor drop-down holds about 290 names, so a few may be missing here. Clinical psychologists, dietitians, biochemistry staff and one entry with only a first name were left out.",
@@ -78260,7 +78270,9 @@
      "name": "Dr. Archana. S",
      "dept": "Pathology"
     }
-   ]
+   ],
+   "phone_source": "https://jsshospital.in/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -80879,7 +80891,7 @@
    "name": "Medanta - The Medicity, Sector 38, Gurugram",
    "city": "Gurugram",
    "state": "Haryana",
-   "phone": "",
+   "phone": "+91-880-000-1068",
    "book": "https://www.medanta.org/doctor-listing/doctors-in-gurugram",
    "source": "https://www.medanta.org/doctor-listing/doctors-in-gurugram",
    "note": "Partial: the Gurugram list runs to 45 pages of 9. Taken in full: Cardiology (all 8 pages), Cardiac Surgery (3 pages), Cancer Care (all 4 pages), Neurosurgery (2), Neurology (2), Liver Transplant (1 page; page 2 is empty), Dentistry (2), Kidney Transplant (1) and Orthopaedics (1 page; page 2 is empty), plus the first page of Plastic Surgery. Other specialities (gastro, renal care, paediatrics, women's health and more) are not yet read; the site has no IVF filter, and many pages were served as stored copies from Oct 2026. Single-name entries and a Ms. therapist were left out.",
@@ -81596,7 +81608,9 @@
      "name": "Dr. Tsering Dekyi Bhutia",
      "dept": "Dentistry"
     }
-   ]
+   ],
+   "phone_source": "https://www.medanta.org/contact-us",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -94089,7 +94103,7 @@
    "name": "Aster MIMS Hospital, Govindapuram, Kozhikode",
    "city": "Kozhikode",
    "state": "Kerala",
-   "phone": "",
+   "phone": "0495-2488-222",
    "book": "https://www.asterhospitals.in/hospitals/aster-mims-calicut",
    "source": "https://www.asterhospitals.in/doctors/hospital/aster-mims-calicut-1678",
    "note": "Taken from the Aster MIMS Calicut doctor list on asterhospitals.in (5 doctors per page): pages 0 to 41 were read. Partial: pages after 41 were not read, and the site served stored copies of different dates, so a few names may be missed.",
@@ -94910,7 +94924,9 @@
      "name": "Dr. Dhanya S M",
      "dept": "Paediatrics (children), Paediatric Endocrinology"
     }
-   ]
+   ],
+   "phone_source": "https://www.asterhospitals.in/hospitals/aster-mims-calicut",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -105324,7 +105340,7 @@
    "name": "Sri Venkateswara Institute of Medical Sciences (SVIMS), Tirupati",
    "city": "Tirupati",
    "state": "Andhra Pradesh",
-   "phone": "",
+   "phone": "0877-2287777",
    "book": "https://svimstpt.ap.nic.in/",
    "source": "https://svimstpt.ap.nic.in/nmc/faculty-list-05-07-2026.pdf",
    "note": "Clinical department doctors from the institute's own faculty list dated 5 July 2026; pre-clinical, lab, transfusion and hospital administration staff left out, and six entries giving only one name left out. The list has two entries named Dr Nithya K (Emergency Medicine and Nephrology); only one is kept in the file.",
@@ -106605,7 +106621,9 @@
      "name": "Dr. Hariprasath Ganesan",
      "dept": "Urology (urinary tract)"
     }
-   ]
+   ],
+   "phone_source": "https://svimstpt.ap.nic.in/Contact.html",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -127929,7 +127947,7 @@
    "name": "S. Nijalingappa Medical College & HSK Hospital and Research Centre, Navanagar, Bagalkot",
    "city": "Bagalkot",
    "state": "Karnataka",
-   "phone": "",
+   "phone": "08354-200300",
    "book": "https://www.snmcbgk.in/",
    "source": "https://www.snmcbgk.in/storage/files/1%20NMC%20Website%20Info/2%20A)%20Teaching%20Staff%20List/AEBAS%20ANNEXURE%20I%20JULY%202026%20.pdf",
    "note": "Clinical teaching staff (incl. residents) from the college's own July 2026 staff list; pre-clinical, pathology and microbiology left out. The list showed no respiratory medicine, emergency or super-speciality departments, and a few entries with only one name were left out.",
@@ -129626,7 +129644,9 @@
      "name": "Dr. Nisha P Basanagoudar",
      "dept": "Radio-Diagnosis"
     }
-   ]
+   ],
+   "phone_source": "https://www.snmcbgk.in/contact-us",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -130671,7 +130691,7 @@
    "name": "S.S. Institute of Medical Sciences & Research Centre, Jnanashankara, NH-4 Bypass, Davangere",
    "city": "Davangere",
    "state": "Karnataka",
-   "phone": "",
+   "phone": "08192-266000",
    "book": "https://www.ssimsrc.com/",
    "source": "https://www.ssimsrc.com/assets/nmcst/gm0626.pdf",
    "note": "Clinical faculty and residents from the institute's own June 2026 department staff lists (medicine, surgery, OBG, ortho, paediatrics, ENT, eye, skin, psychiatry, respiratory, emergency, radiology). Partial: no anaesthesia list was found, and the separate SS Narayana heart centre and SPARSH ortho centre were not included.",
@@ -131928,7 +131948,9 @@
      "name": "Dr. Suryanshi Bansal",
      "dept": "Radiology"
     }
-   ]
+   ],
+   "phone_source": "https://www.ssimsrc.com/contact-us.php",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -150904,7 +150926,7 @@
    "name": "Grant Government Medical College and Sir JJ Group of Hospitals, Byculla, Mumbai",
    "city": "Mumbai",
    "state": "Maharashtra",
-   "phone": "",
+   "phone": "(022) 23735555",
    "book": "https://gmcjjh.edu.in/jj-hospital-opd-information/",
    "source": "https://gmcjjh.edu.in/grant-medical-college-departments/",
    "note": "Faculty doctors taken from the department faculty sheets (PDFs) on gmcjjh.edu.in for Anaesthesia, CVTS, General Medicine, General Surgery, Neurology, Obstetrics and Gynaecology, Ophthalmology, Orthopaedics, Paediatrics, Paediatric Surgery, Psychiatry, Radiology and Urology; residents and pre-clinical departments left out. Partial: the site's Faculty page did not load, and Cardiology, Nephrology, Neurosurgery, Plastic Surgery, Dermatology, ENT, Dentistry and Respiratory Medicine were not found; the Neurology sheet lists Dr Rakesh K Singh twice under two spellings, kept once. Missing departments added on 25 Dec 2026 from the same site. Missing departments added on 27 Dec 2026 from the same site. Faculty additions from the official GMC and Sir JJ Group faculty page (section dates Dec 2025 to Aug 2026). Residents and tutors not included.",
@@ -152425,7 +152447,9 @@
      "name": "Dr. Aanchal",
      "dept": "Physiology"
     }
-   ]
+   ],
+   "phone_source": "https://gmcjjh.edu.in/contact-us/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -184222,7 +184246,7 @@
    "name": "Chirayu Medical College and Hospital, Bhainsakhedi, Bhopal",
    "city": "Bhopal",
    "state": "Madhya Pradesh",
-   "phone": "",
+   "phone": "0755 2709101",
    "book": "https://cmchbhopal.com/",
    "source": "https://cmchbhopal.com/nmcd/FacultyList3.pdf",
    "note": "Taken from the college's own faculty list PDF (stored copy of Nov 2026; current to about April 2026): clinical departments only, faculty and senior residents; junior residents, tutors, medical officers, pre-clinical and para-clinical departments left out. Four first-name-only entries left out; two names appear in two departments (Dr. Sanjay Gupta, Medicine and Orthopaedics; Dr. Sonal Jain, Medicine and Obs-Gyn) and only the first was kept, as they may be different doctors. Names are in capitals as the PDF writes them.",
@@ -186255,7 +186279,9 @@
      "name": "Dr. A Hareesh",
      "dept": "Critical Care Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://cmchbhopal.com/hospital-enquiry/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -190203,7 +190229,7 @@
    "name": "Bharati Hospital and Research Centre, Dhankawadi, Pune",
    "city": "Pune",
    "state": "Maharashtra",
-   "phone": "",
+   "phone": "020-40555555",
    "book": "https://bharatihospital.com/contact/",
    "source": "https://mcpune.bharatividyapeeth.edu/media/pdfs/Faculty_list_27022026.pdf",
    "note": "Clinical and hospital-service faculty and senior residents from the faculty list of Bharati Vidyapeeth Medical College, Pune (the hospital's own teaching college), file dated 27 Feb 2026; pre-clinical departments, tutors and non-doctors left out. Names kept as the list writes them (often surname first); super-speciality departments not in the college list (e.g. neurosurgery, nephrology, oncology) are not covered. Faculty merged from Bharati Vidyapeeth Medical College Pune's own faculty list dated 27 Feb 2026; some names are written surname first as on that list.",
@@ -192052,7 +192078,9 @@
      "name": "Dr. Prashant Bharadwaj",
      "dept": "Cardiology"
     }
-   ]
+   ],
+   "phone_source": "https://bharatihospital.com/contact/",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -215504,7 +215532,7 @@
    "name": "Amrita Hospital, Sector 88, Faridabad",
    "city": "Faridabad",
    "state": "Haryana",
-   "phone": "",
+   "phone": "0129-3521234",
    "book": "https://www.amritahospitals.org/faridabad",
    "source": "https://webfiles.amrita.edu/2025/12/sZydMfCY-nmc-faculty-details-fbd-2025-2026.pdf",
    "note": "Faculty and senior residents of clinical departments from the medical college faculty list (2025-26) on the Amrita site; tutors, junior residents and non-clinical departments left out. Faculty additions from the Amrita NMC faculty list 2025-26 (Faridabad). Tutors and residents not included.",
@@ -216493,7 +216521,9 @@
      "name": "Dr. Surinderpal Singh",
      "dept": "Physiology"
     }
-   ]
+   ],
+   "phone_source": "https://www.amritahospitals.org/faridabad",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
@@ -221380,7 +221410,7 @@
    "name": "Yenepoya Medical College Hospital, Deralakatte, Mangaluru",
    "city": "Mangaluru",
    "state": "Karnataka",
-   "phone": "",
+   "phone": "0824 220 6000",
    "book": "https://www.ymc.yenepoya.edu.in/",
    "source": "https://www.ymc.yenepoya.edu.in/img/pdf/Annexure%20-%20I%20Faculty%20Details%20-%20as%20on%2031.07.2026.pdf",
    "note": "Faculty and senior residents of clinical departments from the college Annexure-I list (31 July 2026) on its own site; tutors, junior residents, blood transfusion and non-clinical departments left out. Faculty additions from the college Annexure I faculty details as on 31 July 2026. Tutors and residents not included.",
@@ -222633,7 +222663,9 @@
      "name": "Dr. Ganesh Kini K",
      "dept": "Psychiatry"
     }
-   ]
+   ],
+   "phone_source": "https://www.ymc.yenepoya.edu.in/hospital-contact-hospital.php",
+   "checked": "2027-01-01"
   },
   {
    "ids": [
