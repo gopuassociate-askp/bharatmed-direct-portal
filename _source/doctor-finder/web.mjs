@@ -89,7 +89,8 @@ async function listing(p) {
   if (d.name.length < 3 || !d.city || !d.country) return [400, { message: 'Please fill in the name, city and country.' }];
   if (d.kind === 'doctor' && !d.registration) return [400, { message: 'Please give your medical council registration number.' }];
   if (p.agree !== true) return [400, { message: 'Please tick the box to accept the declaration.' }];
-  const phone = String(p.phone || '').replace(/[^\d+]/g, '').slice(0, 16);
+  // A number is used only if the person ticked the separate box saying it may be shown publicly.
+  const phone = p.phoneConsent === true ? String(p.phone || '').replace(/[^\d+]/g, '').slice(0, 16) : '';
   let site = ''; try { const u = new URL(String(p.website || '')); if (/^https?:$/.test(u.protocol)) site = u.href.slice(0, 300); } catch {}
   let hits = [], hosts = [];
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
@@ -133,7 +134,9 @@ Reply as JSON:
   listed = listed.filter(x => !same(x));
   if (listed.length >= 50000) return [503, { message: 'We cannot take new listings just now.' }];
   listed.unshift(row); saveListed();
-  return [200, { added: true, message: found ? 'Thank you! We found you online as well, and your listing is now live.' : 'Thank you! Your listing is now live, marked \u201cself-added, not yet verified\u201d. Your phone number will appear once we can verify it.' }];
+  // A number that could not be matched online is kept privately (never served) until the owner checks it.
+  if (phone && !phoneOk) { try { fs.appendFileSync(`${E.QA_DIR || dir}/listed-phone-held.jsonl`, JSON.stringify({ ref: row.ref, t: row.date, name: d.name, city: d.city, phone }) + '\n'); } catch (e) { console.log(e.message); } }
+  return [200, { added: true, message: found ? 'Thank you! We found you online as well, and your listing is now live.' : 'Thank you! Your listing is now live, marked \u201cself-added, not yet verified\u201d. Your phone number, if you gave one, will appear once we can check it.' }];
 }
 
 // Contributions from the /contribute page (any country). Checked by contribute-check.js, then each name is looked for on the public source page.
