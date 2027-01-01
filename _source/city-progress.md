@@ -532,3 +532,29 @@ Tried 31 Dec night round (about 10:50-11:00 PM, his 12:22 PM brief; his Chrome n
 Round summary 31 Dec about 11:00 PM (Duet about $97 used this week at start): hospitals added 0, doctors added 0; blank prefixes left 99 in the postal index and 133 by the India page's own check. Stopped after two batches added nothing: the official Rajasthan and Tamil Nadu lists open only from India and his Chrome was not connected.
 Note 30 Dec 8:52 AM: Hosur, Ongole and Thiruvalla renamed "Krishnagiri (Hosur)", "Prakasam (Ongole)", "Pathanamthitta (Thiruvalla)" so the PIN search finds their district. About 30 more blank PIN prefixes already have doctors under a city whose name differs from the register district (Kochi/Ernakulam, Gurugram/Gurgaon, Bhubaneswar/Khordha, Mangaluru/Dakshina Kannada, Manipal/Udupi, Burla/Sambalpur, Berhampur/Ganjam, Karad/Satara, Loni/Ahmednagar, Rajahmundry and Kakinada/East Godavari, Tirupati/Chittoor, Siliguri/Darjeeling, Balasore/Baleswar, Rourkela/Sundargarh, Diamond Harbour/24 Paraganas South, Mohali/Rupnagar, Patiala/Fatehgarh Sahib and others). Fixing these needs the site's PIN matching code to also use each hospital's register district; that is code, not data, so left for his Claude Code side.
 - 2026-12-30: waitlist (/waitlist page, server /waitlist, private waitlist.jsonl) and /nmc embed page built; NMC disclaimer bars copying, so embed/link only
+Done 1 Jan 2027 (his 7:06 AM brief, read in his Chrome; every entry has "desig" per doctor and "checked": "2027-01-01"; no phone numbers, emails or addresses taken):
+- Jalpaiguri Government Medical College and Hospital (Jalpaiguri, West Bengal): 69 doctors from jgmch.edu.in department pages; book = the state OPD booking page the college links to; no public enquiry phone or institutional email shown.
+- JLN Medical College, Ajmer: 125 doctors, medicaleducation.rajasthan.gov.in/jlnajmer.
+- Government Medical College, Kota: 150 doctors, /mckota.
+- Sardar Patel Medical College and P.B.M. Hospital, Bikaner: 117 doctors, /mcbikaner.
+- Jhalawar Medical College and S.R.G. Hospital: 74 doctors, /mcjhalawar.
+- GMC Sikar and S.K. Hospital: 48 doctors, /mcsikar.
+- GMC Barmer: 48 doctors, /mcbarmer.
+- Pt. Deendayal Upadhyay MC and D.B. Hospital, Churu: 47 doctors, /mcchuru.
+- GMC Bhilwara: 47 doctors, /mcbhilwara.
+- Maharana Pratap GMC and Bangur Hospital, Pali: 45 doctors, /mcpali.
+- GMC Bundi: 44 doctors, /mcbundi.
+- GMC Nagaur and J.L.N. Hospital: 37 unit OPD doctors, /mcnagaur (designation given only for heads of department).
+- GMC Sri Ganganagar: 31 doctors, /mcganganagar.
+- GMC Jhunjhunu and B.D.K. Hospital: 31 doctors, /mcjhunjhunu.
+- GMC Chittorgarh: 22 doctors, /mcchittorgarh.
+- GMC Dholpur: 22 doctors, /mcdholpur.
+- GMC Alwar: 21 doctors, /mcalwar.
+- GMC Karauli: 21 doctors, /mckarauli.
+- GMC Dungarpur: 16 doctors, /mcdungarpur.
+- GMC Bharatpur: 15 doctors, /mcbharatpur.
+- GMC Tonk and Saadat Hospital: 9 doctors, /mctonk.
+Blocked 1 Jan 2027 (his Chrome): Tamil Nadu college sites on tn.gov.in (Thoothukudi, Virudhunagar, Kanyakumari and the rest) show an error page or never load; educationsector.rajasthan.gov.in asks for a login; the old education.rajasthan.gov.in teaching-staff links are gone (404).
+No source found 1 Jan 2027: GMC Sirohi (department pages have no staff table); Banswara, Baran, Jaisalmer, Sawai Madhopur colleges (no link found on the portal home); Jamnagar, Hazaribag, Valsad, Bokaro, Panchmahal, Hassan, Ballari, Malda, Murshidabad, Mahabubnagar, Nalgonda, Mandi (web search shows only aggregator faculty lists, no own page).
+Not done yet: backfill of desig/email/checked for the 20 largest hospitals (next round).
+Round summary 1 Jan 2027 (Duet about $105 used this week at start, about $130 at end): hospitals added 21, doctors added 1,039; blank prefixes left 79 in the postal index and 113 by the India page's own check; districts with no source: Sirohi, Banswara, Baran, Jaisalmer, Sawai Madhopur, Jamnagar, Hazaribag, Valsad, Bokaro, Panchmahal, Hassan, Ballari, Malda, Murshidabad, Mahabubnagar, Nalgonda, Mandi, and the Tamil Nadu college districts (blocked).

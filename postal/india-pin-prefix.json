@@ -987,9 +987,11 @@
   "state": "Rajasthan",
   "district": "Alwar",
   "hospitals": 117,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 21,
+  "doctor_cities": [
+   "Alwar"
+  ]
  },
  "302": {
   "state": "Rajasthan",
@@ -1016,9 +1018,12 @@
   "state": "Rajasthan",
   "district": "Tonk",
   "hospitals": 17,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 9,
+  "doctor_cities": [
+   "Tonk"
+  ],
+  "by_district": true
  },
  "305": {
   "state": "Rajasthan",
@@ -1034,9 +1039,11 @@
   "state": "Rajasthan",
   "district": "Pali",
   "hospitals": 27,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 45,
+  "doctor_cities": [
+   "Pali"
+  ]
  },
  "307": {
   "state": "Rajasthan",
@@ -1050,17 +1057,21 @@
   "state": "Rajasthan",
   "district": "Bhilwara",
   "hospitals": 48,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 47,
+  "doctor_cities": [
+   "Bhilwara"
+  ]
  },
  "312": {
   "state": "Rajasthan",
   "district": "Chittorgarh",
   "hospitals": 15,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 22,
+  "doctor_cities": [
+   "Chittorgarh"
+  ]
  },
  "313": {
   "state": "Rajasthan",
@@ -1076,17 +1087,21 @@
   "state": "Rajasthan",
   "district": "Dungarpur",
   "hospitals": 11,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 16,
+  "doctor_cities": [
+   "Dungarpur"
+  ]
  },
  "321": {
   "state": "Rajasthan",
   "district": "Bharatpur",
   "hospitals": 34,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 15,
+  "doctor_cities": [
+   "Bharatpur"
+  ]
  },
  "322": {
   "state": "Rajasthan",
@@ -1100,9 +1115,11 @@
   "state": "Rajasthan",
   "district": "Bundi",
   "hospitals": 10,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 44,
+  "doctor_cities": [
+   "Bundi"
+  ]
  },
  "324": {
   "state": "Rajasthan",
@@ -1126,9 +1143,11 @@
   "state": "Rajasthan",
   "district": "Jhalawar",
   "hospitals": 20,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 74,
+  "doctor_cities": [
+   "Jhalawar"
+  ]
  },
  "327": {
   "state": "Rajasthan",
@@ -1142,57 +1161,75 @@
   "state": "Rajasthan",
   "district": "Dholpur",
   "hospitals": 8,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 22,
+  "doctor_cities": [
+   "Dholpur"
+  ],
+  "by_district": true
  },
  "331": {
   "state": "Rajasthan",
   "district": "Churu",
   "hospitals": 12,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 47,
+  "doctor_cities": [
+   "Churu"
+  ],
+  "by_district": true
  },
  "332": {
   "state": "Rajasthan",
   "district": "Sikar",
   "hospitals": 41,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 48,
+  "doctor_cities": [
+   "Sikar"
+  ]
  },
  "333": {
   "state": "Rajasthan",
   "district": "Jhunjhunu",
   "hospitals": 32,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 31,
+  "doctor_cities": [
+   "Jhunjhunu"
+  ]
  },
  "334": {
   "state": "Rajasthan",
   "district": "Bikaner",
   "hospitals": 25,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 117,
+  "doctor_cities": [
+   "Bikaner"
+  ]
  },
  "335": {
   "state": "Rajasthan",
   "district": "Ganganagar",
   "hospitals": 74,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 31,
+  "doctor_cities": [
+   "Sri Ganganagar (Ganganagar)"
+  ],
+  "by_district": true
  },
  "341": {
   "state": "Rajasthan",
   "district": "Nagaur",
   "hospitals": 19,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 37,
+  "doctor_cities": [
+   "Nagaur"
+  ],
+  "by_district": true
  },
  "342": {
   "state": "Rajasthan",
@@ -1216,9 +1253,11 @@
   "state": "Rajasthan",
   "district": "Barmer",
   "hospitals": 12,
-  "doctor_hospitals": 0,
-  "doctors": 0,
-  "doctor_cities": []
+  "doctor_hospitals": 1,
+  "doctors": 48,
+  "doctor_cities": [
+   "Barmer"
+  ]
  },
  "345": {
   "state": "Rajasthan",
