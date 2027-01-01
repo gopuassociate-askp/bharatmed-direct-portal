@@ -2,7 +2,7 @@
 # Updates the free listing form rule: a phone number is kept only with a separate consent tick; unmatched numbers are held privately. Keeps your keys and owner password. Touches only doctor-finder things.
 set -e
 D=/opt/doctor-finder
-BASE=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/12c948c28c92cc145bd6a3357830e5c33226c96f/_source/doctor-finder
+BASE=https://raw.githubusercontent.com/gopuassociate-askp/bharatmed-direct-portal/158726c341df744412dbd0f418883f474de87c5c/_source/doctor-finder
 [ -f "$D/web.env" ] || { echo "Your saved settings were not found. Nothing changed. Please tell Claude."; exit 1; }
 curl -fsSL "$BASE/web.mjs" -o "$D/web.mjs.new"
 curl -fsSL "$BASE/contribute-check.js" -o "$D/contribute-check.js.new"
