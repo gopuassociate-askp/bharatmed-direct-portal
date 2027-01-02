@@ -107215,7 +107215,7 @@
    "name": "North Eastern Indira Gandhi Regional Institute of Health and Medical Sciences (NEIGRIHMS), Mawdiangdiang, Shillong",
    "city": "Shillong",
    "state": "Meghalaya",
-   "phone": "",
+   "phone": "0364-2538076",
    "book": "https://www.neigrihms.gov.in/department.html",
    "source": "https://www.neigrihms.gov.in/authorityMedicalcollege.html",
    "note": "Clinical faculty from the institute's medical college faculty list, with extra names from its own pages for Cardiology, Orthopaedics, Obstetrics, Anaesthesiology, Burns & Plastic and Paediatric Surgery. Other department pages were not opened, so the list may be partial; two entries giving only a first name were left out. Missing departments added on 26 Dec 2026 from the same site. Extra names added from the institute's own medical college page (undated).",
@@ -107492,7 +107492,9 @@
      "name": "Dr. Shikha",
      "dept": "Dermatology"
     }
-   ]
+   ],
+   "phone_source": "https://www.neigrihms.gov.in/contact.html",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -136688,7 +136690,7 @@
    "name": "Kalpana Chawla Government Medical College & Hospital, Karnal",
    "city": "Karnal",
    "state": "Haryana",
-   "phone": "",
+   "phone": "+91-184-2267222",
    "book": "https://kcgmc.edu.in/KCGMCHome/OnlineBookAppointment?IsCancel=False",
    "source": "https://kcgmc.edu.in/KCGMCHome/Faculty",
    "note": "Faculty from the college's own department pages for General Medicine, General Surgery, Obstetrics & Gynaecology, Paediatrics and Orthopaedics. Partial: other clinical departments (Eye, ENT, Anaesthesia, Radiology, Skin, Psychiatry, Dental, Respiratory) not yet taken; some pages spell names two ways, the faculty-table spelling was used. Missing departments added on 27 Dec 2026 from the same site.",
@@ -136909,7 +136911,9 @@
      "name": "Dr. Ashish Aggarwal",
      "dept": "Psychiatry (mind)"
     }
-   ]
+   ],
+   "phone_source": "https://kcgmc.edu.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -169033,7 +169037,7 @@
    "name": "Chhattisgarh Institute of Medical Sciences (CIMS), Bilaspur",
    "city": "Bilaspur (CG)",
    "state": "Chhattisgarh",
-   "phone": "",
+   "phone": "+91-07752-224800",
    "book": "https://cimsbilaspur.ac.in/department.html",
    "source": "https://cimsbilaspur.ac.in/NMC_Data/faculty%20nov2025/Medicine_Faculty.pdf",
    "note": "Teaching staff from the college's own department lists: Medicine and Obstetrics and Gynaecology (Nov 2025 lists), General Surgery (July 2024 list linked from the Surgery page), and the heads of Orthopaedics and Paediatrics from their department pages. Partial: the Orthopaedics and Paediatrics lists are scanned images that cannot be read, and other departments were not taken. Missing departments added on 27 Dec 2026 from the same site.",
@@ -169262,7 +169266,9 @@
      "name": "Dr. Silpi Lakra",
      "dept": "Skin & VD (Dermatology)"
     }
-   ]
+   ],
+   "phone_source": "https://cimsbilaspur.ac.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -179751,7 +179757,7 @@
    "name": "Deben Mahata Government Medical College & Hospital, Ranchi Road, Purulia",
    "city": "Purulia",
    "state": "West Bengal",
-   "phone": "",
+   "phone": "6295642044",
    "book": "https://dmgmch.edu.in/",
    "source": "https://dmgmch.edu.in/assets/uploads/files/Proforma-18-27-05-25.pdf",
    "note": "Clinical faculty and senior residents from the college's own faculty proforma dated 27 May 2025 (junior residents and pre-clinical, pathology and microbiology staff left out). The proforma covers only some departments (no ENT, eye, psychiatry), so the list is partial; one orthopaedics professor appears twice under two surname spellings with the same registration number and was kept once. ENT, eye and psychiatry added on 26 Dec 2026 from the college's August 2025 faculty list and department pages.",
@@ -180052,7 +180058,9 @@
      "name": "Dr. Subrata Das",
      "dept": "Psychiatry"
     }
-   ]
+   ],
+   "phone_source": "https://dmgmch.edu.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -213708,7 +213716,7 @@
    "name": "Mahatma Gandhi Memorial (M.G.M.) Medical College and Hospital, Jamshedpur",
    "city": "Jamshedpur",
    "state": "Jharkhand",
-   "phone": "",
+   "phone": "+91 657 2432138",
    "book": "https://mgmmedicalcollege.org/",
    "source": "https://mgmmedicalcollege.org/faculty-directory/",
    "note": "Faculty names from the college faculty directory. Surgery, anaesthesia and some other departments were not readable and are not listed.",
@@ -213877,7 +213885,9 @@
      "name": "Dr. Nisha Kumari Munda",
      "dept": "Dermatology"
     }
-   ]
+   ],
+   "phone_source": "https://mgmmedicalcollege.org/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -226094,7 +226104,7 @@
    "name": "Government Medical College and Associated District Hospital, Handwara",
    "city": "Handwara",
    "state": "Jammu and Kashmir",
-   "phone": "",
+   "phone": "01955295194",
    "book": "https://gmchandwara.co.in/",
    "source": "https://gmchandwara.co.in/faculty.php",
    "note": "Clinical faculty from the college own faculty page; non-clinical departments left out.",
@@ -226199,7 +226209,9 @@
      "name": "Dr. Samia Aleem",
      "dept": "Dermatology"
     }
-   ]
+   ],
+   "phone_source": "https://gmchandwara.co.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -228237,7 +228249,7 @@
    "name": "L.N. Medical College and J K Hospital, Bhopal",
    "city": "Bhopal",
    "state": "Madhya Pradesh",
-   "phone": "",
+   "phone": "0755-4087000",
    "book": "https://lnctu.ac.in/",
    "source": "https://lnctu.ac.in/wp-content/uploads/Medical-Faculty-list.pdf",
    "note": "Partial: only the General Medicine faculty could be matched to a department from the college's own undated faculty list. Other departments not added. Some doctors may have moved.",
@@ -228342,7 +228354,9 @@
      "name": "Dr. Premlata Solanki",
      "dept": "General Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://lnctu.ac.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
