@@ -61977,7 +61977,7 @@
    "name": "Naruvi Hospitals, Collector's Office Road, Vellore",
    "city": "Vellore",
    "state": "Tamil Nadu",
-   "phone": "",
+   "phone": "0416-666 1111",
    "book": "https://www.naruvihospitals.com/find-a-doctor",
    "source": "https://www.naruvihospitals.com/services",
    "note": "Doctors from the hospital's own Find a Doctor list, read in full on 30 Dec 2026 in a browser; laboratory doctors and entries with only one name left out.",
@@ -62202,7 +62202,9 @@
      "name": "Dr. Pranita Vanjare",
      "dept": "Internal Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://www.naruvihospitals.com/contact-us",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -70646,7 +70648,7 @@
    "name": "MGM Healthcare, Aminjikarai, Chennai",
    "city": "Chennai",
    "state": "Tamil Nadu",
-   "phone": "",
+   "phone": "+91 44 4524 2407",
    "book": "https://mgmhealthcare.in/all-doctors/",
    "source": "https://mgmhealthcare.in/all-doctors/",
    "note": "Doctors from the hospital's All Doctors page plus its cardiac, cardiac surgery, neurology, neurosurgery, orthopaedics, liver and multi-visceral transplant speciality pages. Partial: about 30 other speciality pages were not read, and the dental, oncology and cardiothoracic pages name no doctors; the MGM Cancer Institute next door has its own site and is not included.",
@@ -70899,7 +70901,9 @@
      "name": "Dr. Sudharsan S B",
      "dept": "Urology (urinary tract)"
     }
-   ]
+   ],
+   "phone_source": "https://mgmhealthcare.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -82031,7 +82035,7 @@
    "name": "Ananthapuri Hospitals and Research Institute, Chacka, Thiruvananthapuram",
    "city": "Thiruvananthapuram",
    "state": "Kerala",
-   "phone": "",
+   "phone": "0471 2579900",
    "book": "https://www.ananthapurihospitals.com/doctors",
    "source": "https://www.ananthapurihospitals.com/doctors",
    "note": "All doctors on the hospital's single-page doctor list, read 20 Dec 2026; repeated entries merged and therapists, psychologists and dieticians left out. Two entries with only a first name (Dr. Manjima, Dr. Nasin) were left out, and about 20 doctors show no department on the site.",
@@ -82548,7 +82552,9 @@
      "name": "Dr. Ramgopal Madhavan Pillai",
      "dept": "Department not stated on website"
     }
-   ]
+   ],
+   "phone_source": "https://www.ananthapurihospitals.com/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -91789,7 +91795,7 @@
    "name": "Pondicherry Institute of Medical Sciences (PIMS), Ganapathichettikulam, Kalapet, Puducherry",
    "city": "Puducherry",
    "state": "Puducherry",
-   "phone": "",
+   "phone": "91-413-2656702",
    "book": "https://pimsmmm.com/pimshospital",
    "source": "https://pimsmmm.com/cardiology.php",
    "note": "Faculty and senior residents from the Meet our Doctors section of 15 clinical department pages on pimsmmm.com (junior residents and former faculty left out; the Neurosurgery page names no doctors). Partial: dermatology, emergency medicine, ophthalmology, psychiatry, respiratory medicine, endocrinology, neonatology, paediatric surgery, PMR and radiology pages were not fetched. Two different doctors are both listed as Dr. Karthikeyan M (Anaesthesiology senior resident and Nephrology & General Medicine), so only one appears. The PIMS city centre clinic is a separate place.",
@@ -92326,7 +92332,9 @@
      "name": "Dr. Priyadharshini D",
      "dept": "ENT"
     }
-   ]
+   ],
+   "phone_source": "https://pimsmmm.com/pimshospital/contact.php",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -93542,7 +93550,7 @@
    "name": "All India Institute of Medical Sciences (AIIMS), Tatibandh, G E Road, Raipur",
    "city": "Raipur",
    "state": "Chhattisgarh",
-   "phone": "",
+   "phone": "0771-2572240",
    "book": "https://www.aiimsraipur.edu.in/user/faculty-directory.php",
    "source": "https://www.aiimsraipur.edu.in/user/faculty-directory.php",
    "note": "Clinical faculty from 22 of AIIMS Raipur's own department faculty pages (heart, bone, cancer, neuro, dental, kidney, stomach, medicine, surgery, children, ENT, eye, mind). Partial: the Obstetrics & Gynaecology, Pulmonary Medicine and Burns & Plastic Surgery pages name only the Director, and Anaesthesiology, Radiology, Dermatology, Endocrinology, Haematology, Neonatology, Nuclear Medicine, PMR and Trauma & Emergency were not read; repeated entries (e.g. Jeewan and Jeevan Verma in General Surgery) appear once and one single-name entry was dropped. Missing departments added on 27 Dec 2026 from the same site.",
@@ -94095,7 +94103,9 @@
      "name": "Dr. Mudalsha Ravina",
      "dept": "Nuclear Medicine"
     }
-   ]
+   ],
+   "phone_source": "https://www.aiimsraipur.edu.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -98933,7 +98943,7 @@
    "name": "All India Institute of Medical Sciences (AIIMS) Bathinda, Bathinda",
    "city": "Bathinda",
    "state": "Punjab",
-   "phone": "",
+   "phone": "0164-2867250",
    "book": "https://aiimsbathinda.edu.in/OPD_DutyRoster.aspx",
    "source": "https://aiimsbathinda.edu.in/OPD_DutyRoster.aspx",
    "note": "Partial: full faculty from 7 department pages (General Medicine, Cardiology, Orthopaedics, General Surgery, ENT, Ophthalmology, Psychiatry) plus every doctor on the institute's OPD schedule for the other clinical departments; the Surgical Oncology page and the site directory refused the reader, and other department pages were not read. Three OPD entries in Obstetrics with only a first name were left out. Missing departments added on 27 Dec 2026 from the same site.",
@@ -99214,7 +99224,9 @@
      "name": "Dr. Mohammad Luqman",
      "dept": "Anaesthesiology"
     }
-   ]
+   ],
+   "phone_source": "https://aiimsbathinda.edu.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -141955,7 +141967,7 @@
    "name": "Maulana Azad Medical College and Lok Nayak (LNJP) Hospital, Jawaharlal Nehru Marg, New Delhi",
    "city": "New Delhi",
    "state": "Delhi",
-   "phone": "",
+   "phone": "011-23236000",
    "book": "https://lnjp.delhi.gov.in/",
    "source": "https://mamc.delhi.gov.in/mamc-dept-regular-faculty-list",
    "note": "Clinical faculty from MAMC's own regular faculty list (Pathology, Microbiology and pre-clinical departments left out), plus 12 extra specialists and clinic names from Lok Nayak Hospital's own OPD schedule PDF (undated), read 25 Dec 2026. Cardiology, Neurology, Gastroenterology and other super-specialities of MAMC sit at GB Pant (GIPMER) and are not on this list; six single-name entries left out.",
@@ -142500,7 +142512,9 @@
      "name": "Dr. Archana Aggarwal",
      "dept": "Radiotherapy"
     }
-   ]
+   ],
+   "phone_source": "https://lnjp.delhi.gov.in/lnjp/contact-us-13",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
@@ -194760,7 +194774,7 @@
    "name": "Hakeem Abdul Hameed Centenary Hospital (HIMSR, Jamia Hamdard), Hamdard Nagar, New Delhi",
    "city": "Delhi",
    "state": "Delhi",
-   "phone": "",
+   "phone": "011-35404949",
    "book": "https://www.himsr.co.in/department-wise-faculty-list/",
    "source": "https://www.himsr.co.in/wp-content/uploads/2026/07/HIMSR-HAHCH-College-Hospital-details-July-26.pdf",
    "note": "Clinical faculty (Professors, Associate and Assistant Professors) from HIMSR's own July 2026 college-hospital details; that file could only be read up to ENT, so Obstetrics, Anaesthesiology, Radio-Diagnosis and Dentistry come from HIMSR's own June 2025 department-wise faculty list. Pre-clinical, pathology and microbiology faculty, tutors and junior residents left out; one anaesthesia entry with only a first name left out.",
@@ -195157,7 +195171,9 @@
      "name": "Dr. Qazi Jameel",
      "dept": "Dentistry"
     }
-   ]
+   ],
+   "phone_source": "https://www.himsr.co.in/",
+   "checked": "2027-01-02"
   },
   {
    "ids": [
